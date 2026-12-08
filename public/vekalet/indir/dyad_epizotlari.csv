@@ -1,0 +1,608 @@
+﻿d_epid,dyad_id,dyad_name,location,start,end,ended,outcome,duration,proxy,proxy_share,proxy_heavy,sup_reb,sup_gov,comp,kin,ethnic,excluded,toprak,region,soguk_savas,sonuc,grup
+40603,406,Government of Iran - KDPI,Iran: Kurdistan,1979,1988.0,1.0,5.0,10,1,0.1,1,1,0,0,1,1.0,1.0,1,2.0,1,Düşük aktivite,Vekalet
+40604,406,Government of Iran - KDPI,Iran: Kurdistan,1990,1990.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+40605,406,Government of Iran - KDPI,Iran: Kurdistan,1993,1993.0,1.0,5.0,1,1,1.0,0,1,0,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Vekalet
+40606,406,Government of Iran - KDPI,Iran: Kurdistan,1996,1996.0,1.0,5.0,1,1,1.0,0,1,0,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Vekalet
+40607,406,Government of Iran - KDPI,Iran: Kurdistan,2016,2016.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+41102,411,Government of Philippines - CPP,Philippines: Government,1997,1997.0,1.0,2.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Ateşkes,Dış destek yok
+41103,411,Government of Philippines - CPP,Philippines: Government,1999,,0.0,,19,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,,Dış destek yok
+41201,412,"Government of Philippines - Military faction (forces of Honasan, Abenina & Zumel)",Philippines: Government,1987,1987.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,1,Düşük aktivite,Dış destek yok
+41202,412,"Government of Philippines - Military faction (forces of Honasan, Abenina & Zumel)",Philippines: Government,1989,1990.0,1.0,5.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,1,Düşük aktivite,Dış destek yok
+42601,426,Government of Paraguay - Military faction (forces of Andres Rodriguez),Paraguay: Government,1989,1989.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,1,İsyancı zaferi,Dış destek yok
+42802,428,Government of Myanmar (Burma) - KNU,Myanmar (Burma): Karen,1994,1995.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+42803,428,Government of Myanmar (Burma) - KNU,Myanmar (Burma): Karen,1997,1998.0,1.0,5.0,2,0,0.0,0,1,1,1,0,1.0,1.0,1,3.0,0,Düşük aktivite,Rekabetçi müdahale
+42804,428,Government of Myanmar (Burma) - KNU,Myanmar (Burma): Karen,2000,2011.0,1.0,2.0,12,0,0.0,0,1,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Rakip olmayan dış destek
+42901,429,Government of Myanmar (Burma) - God's Army,Myanmar (Burma): Karen,2000,2000.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+43001,430,Government of Myanmar (Burma) - DKBA 5,Myanmar (Burma): Karen,2010,2011.0,1.0,2.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+43002,430,Government of Myanmar (Burma) - DKBA 5,Myanmar (Burma): Karen,2013,2013.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+43401,434,Government of Myanmar (Burma) - ABSDF,Myanmar (Burma): Government,1990,1992.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+43402,434,Government of Myanmar (Burma) - ABSDF,Myanmar (Burma): Government,1994,1994.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+44001,440,Government of Myanmar (Burma) - ALP,Myanmar (Burma): Arakan,1977,1977.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,3.0,1,Hükümet zaferi,Dış destek yok
+44201,442,Government of Myanmar (Burma) - RSO,Myanmar (Burma): Arakan,1991,1991.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+44202,442,Government of Myanmar (Burma) - RSO,Myanmar (Burma): Arakan,1994,1994.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+44502,445,Government of Myanmar (Burma) - NMSP,Myanmar (Burma): Mon,1990,1990.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+44601,446,Government of Myanmar (Burma) - BMA,Myanmar (Burma): Mon,1996,1996.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+45101,451,Government of India - PWG,India: Government,1991,1994.0,1.0,5.0,4,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+45102,451,Government of India - PWG,India: Government,1996,2004.0,1.0,6.0,9,1,0.2222222222222222,1,1,1,0,0,0.0,0.0,0,3.0,0,Aktör sona erdi,Vekalet
+45201,452,Government of India - MCC,India: Government,1999,2004.0,1.0,6.0,6,1,0.16666666666666666,1,1,1,0,0,0.0,0.0,0,3.0,0,Aktör sona erdi,Vekalet
+45301,453,Government of India - CPI-Maoist,India: Government,2005,,0.0,,13,0,0.0,0,0,1,0,0,1.0,0.0,0,3.0,0,,Dış destek yok
+45801,458,Government of Yemen (North Yemen) - NDF,Yemen (North Yemen): Government,1979,1982.0,1.0,5.0,4,1,1.0,1,1,0,0,1,1.0,0.0,0,2.0,1,Düşük aktivite,Vekalet
+45901,459,Government of Yemen (North Yemen) - AQAP,Yemen (North Yemen): Government,2009,,0.0,,7,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,0,,Dış destek yok
+46102,461,Government of Myanmar (Burma) - KIO,Myanmar (Burma): Kachin,2011,,0.0,,7,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,,Dış destek yok
+46503,465,Government of Guatemala - FAR I,Guatemala: Government,1981,1981.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,1,Aktör sona erdi,Dış destek yok
+46701,467,Government of Guatemala - EGP,Guatemala: Government,1975,1981.0,1.0,6.0,7,0,0.0,0,0,1,0,0,1.0,1.0,0,5.0,1,Aktör sona erdi,Dış destek yok
+46801,468,Government of Guatemala - ORPA,Guatemala: Government,1979,1981.0,1.0,6.0,3,0,0.0,0,0,1,0,0,1.0,1.0,0,5.0,1,Aktör sona erdi,Dış destek yok
+46901,469,Government of Guatemala - URNG,Guatemala: Government,1982,1995.0,1.0,1.0,14,0,0.0,0,0,1,0,0,1.0,1.0,0,5.0,1,Barış anlaşması,Dış destek yok
+47401,474,Government of Israel - PFLP,Israel: Palestine,1989,1989.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,1,Düşük aktivite,Dış destek yok
+47402,474,Government of Israel - PFLP,Israel: Palestine,2001,2001.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+47501,475,Government of Israel - PFLP-GC,Israel: Palestine,1989,1989.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,1,2.0,1,Düşük aktivite,Vekalet
+47601,476,Government of Israel - Fatah,Israel: Palestine,1990,1992.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Barış anlaşması,Dış destek yok
+47602,476,Government of Israel - Fatah,Israel: Palestine,2000,2002.0,1.0,5.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+47603,476,Government of Israel - Fatah,Israel: Palestine,2005,2007.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Barış anlaşması,Dış destek yok
+47701,477,Government of Israel - Hamas,Israel: Palestine,1993,1994.0,1.0,5.0,2,1,1.0,1,1,1,1,1,1.0,1.0,1,2.0,0,Düşük aktivite,Rekabetçi müdahale
+47702,477,Government of Israel - Hamas,Israel: Palestine,2001,2009.0,1.0,5.0,9,1,1.0,1,1,1,1,1,1.0,1.0,1,2.0,0,Düşük aktivite,Rekabetçi müdahale
+47703,477,Government of Israel - Hamas,Israel: Palestine,2011,2012.0,1.0,2.0,2,1,1.0,1,1,1,1,1,1.0,1.0,1,2.0,0,Ateşkes,Rekabetçi müdahale
+47704,477,Government of Israel - Hamas,Israel: Palestine,2014,2014.0,1.0,2.0,1,0,0.0,0,1,1,0,1,1.0,1.0,1,2.0,0,Ateşkes,Rakip olmayan dış destek
+47801,478,Government of Israel - PIJ,Israel: Palestine,1995,1995.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,1,2.0,0,Düşük aktivite,Vekalet
+47802,478,Government of Israel - PIJ,Israel: Palestine,2001,2012.0,1.0,5.0,12,1,1.0,1,1,1,1,1,1.0,1.0,1,2.0,0,Düşük aktivite,Rekabetçi müdahale
+47803,478,Government of Israel - PIJ,Israel: Palestine,2014,2014.0,1.0,2.0,1,1,1.0,0,1,1,1,1,1.0,1.0,1,2.0,0,Ateşkes,Rekabetçi müdahale
+47901,479,Government of Israel - PNA,Israel: Palestine,1996,1996.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+47902,479,Government of Israel - PNA,Israel: Palestine,2000,2002.0,1.0,2.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Ateşkes,Dış destek yok
+48001,480,Government of Israel - AMB,Israel: Palestine,2002,2004.0,1.0,6.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Aktör sona erdi,Dış destek yok
+48101,481,Government of Israel - PRC,Israel: Palestine,2006,2006.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,Düşük aktivite,Dış destek yok
+50301,503,Government of Argentina - Montoneros,Argentina: Government,1975,1977.0,1.0,3.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,1,Hükümet zaferi,Dış destek yok
+50801,508,Government of India - NSCN-IM,India: Nagaland,1992,1997.0,1.0,2.0,6,1,0.8333333333333334,1,1,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Vekalet
+50802,508,Government of India - NSCN-IM,India: Nagaland,2000,2000.0,1.0,2.0,1,1,1.0,1,1,0,0,0,1.0,1.0,1,3.0,0,Ateşkes,Vekalet
+51102,511,Government of Myanmar (Burma) - KNPP,Myanmar (Burma): Karenni,1987,1987.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Dış destek yok
+51103,511,Government of Myanmar (Burma) - KNPP,Myanmar (Burma): Karenni,1992,1992.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+51104,511,Government of Myanmar (Burma) - KNPP,Myanmar (Burma): Karenni,1996,1996.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+51105,511,Government of Myanmar (Burma) - KNPP,Myanmar (Burma): Karenni,2005,2005.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+52101,521,Government of Iraq - SCIRI,Iraq: Government,1982,1984.0,1.0,5.0,3,1,1.0,1,1,0,0,0,1.0,1.0,0,2.0,1,Düşük aktivite,Vekalet
+52102,521,Government of Iraq - SCIRI,Iraq: Government,1987,1987.0,1.0,5.0,1,1,1.0,1,1,0,0,0,1.0,1.0,0,2.0,1,Düşük aktivite,Vekalet
+52103,521,Government of Iraq - SCIRI,Iraq: Government,1991,1996.0,1.0,5.0,6,1,1.0,1,1,0,0,0,1.0,1.0,0,2.0,0,Düşük aktivite,Vekalet
+52301,523,Government of Iraq - Ansar al-Islam,Iraq: Government,2004,2007.0,1.0,5.0,4,0,0.0,0,0,1,0,0,1.0,0.0,0,2.0,0,Düşük aktivite,Dış destek yok
+52302,523,Government of Iraq - Ansar al-Islam,Iraq: Government,2011,2011.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,2.0,0,Düşük aktivite,Dış destek yok
+52401,524,Government of Iraq - IS,Iraq: Government,2004,,0.0,,14,0,0.0,0,1,1,1,1,1.0,1.0,0,2.0,0,,Rekabetçi müdahale
+52501,525,Government of Iraq - RJF,Iraq: Government,2005,2007.0,1.0,5.0,3,0,0.0,0,0,1,0,0,1.0,0.0,0,2.0,0,Düşük aktivite,Dış destek yok
+52701,527,Government of Lebanon - NSF,Lebanon: Government,1975,1976.0,1.0,2.0,2,0,0.0,0,1,0,0,1,1.0,0.0,0,2.0,1,Ateşkes,Rakip olmayan dış destek
+52702,527,Government of Lebanon - NSF,Lebanon: Government,1982,1984.0,1.0,6.0,3,1,0.3333333333333333,1,1,1,1,1,1.0,0.0,0,2.0,1,Aktör sona erdi,Rekabetçi müdahale
+52801,528,Government of Lebanon - LAA,Lebanon: Government,1976,1976.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,2.0,1,Ateşkes,Dış destek yok
+52901,529,Government of Lebanon - Amal,Lebanon: Government,1983,1984.0,1.0,6.0,2,0,0.0,0,0,1,0,0,1.0,0.0,0,2.0,1,Aktör sona erdi,Dış destek yok
+53001,530,Government of Lebanon - NUF,Lebanon: Government,1985,1986.0,1.0,5.0,2,1,0.5,1,1,0,0,0,0.0,0.0,0,2.0,1,Düşük aktivite,Vekalet
+53101,531,Government of Lebanon - Lebanese Forces - Hobeika faction,Lebanon: Government,1986,1986.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,2.0,1,Düşük aktivite,Dış destek yok
+53201,532,Government of Lebanon - Forces of Michel Aoun,Lebanon: Government,1989,1990.0,1.0,3.0,2,0,0.0,0,1,1,1,0,1.0,0.0,0,2.0,1,Hükümet zaferi,Rekabetçi müdahale
+53301,533,Government of Lebanon - Lebanese Forces,Lebanon: Government,1989,1989.0,1.0,2.0,1,0,0.0,0,1,1,1,0,1.0,0.0,0,2.0,1,Ateşkes,Rekabetçi müdahale
+53403,534,Government of Malaysia - CPM,Malaysia: Government,1981,1981.0,1.0,5.0,1,0,0.0,0,1,0,0,0,0.0,0.0,0,3.0,1,Düşük aktivite,Rakip olmayan dış destek
+53701,537,Government of Laos - LRM,Laos: Government,1989,1990.0,1.0,3.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,3.0,1,Hükümet zaferi,Dış destek yok
+54602,546,Government of Myanmar (Burma) - SURA,Myanmar (Burma): Shan,1976,1983.0,1.0,6.0,8,0,0.0,0,1,1,0,1,1.0,1.0,1,3.0,1,Aktör sona erdi,Rakip olmayan dış destek
+54701,547,Government of Myanmar (Burma) - SSRA,Myanmar (Burma): Shan,1976,1976.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,1,Düşük aktivite,Dış destek yok
+54801,548,Government of Myanmar (Burma) - TRC,Myanmar (Burma): Shan,1984,1984.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,1,Aktör sona erdi,Dış destek yok
+54901,549,Government of Myanmar (Burma) - MTA,Myanmar (Burma): Shan,1985,1988.0,1.0,5.0,4,0,0.0,0,1,1,0,1,1.0,1.0,1,3.0,1,Düşük aktivite,Rakip olmayan dış destek
+54902,549,Government of Myanmar (Burma) - MTA,Myanmar (Burma): Shan,1993,1995.0,1.0,2.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+55001,550,Government of Myanmar (Burma) - RCSS,Myanmar (Burma): Shan,1996,2002.0,1.0,5.0,7,0,0.0,0,1,1,0,1,1.0,1.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+55002,550,Government of Myanmar (Burma) - RCSS,Myanmar (Burma): Shan,2005,2011.0,1.0,2.0,7,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+55003,550,Government of Myanmar (Burma) - RCSS,Myanmar (Burma): Shan,2013,2013.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+55401,554,Government of Ethiopia - EPRP,Ethiopia: Government,1976,1977.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Dış destek yok
+55402,554,Government of Ethiopia - EPRP,Ethiopia: Government,1984,1987.0,1.0,5.0,4,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Dış destek yok
+55501,555,Government of Ethiopia - TPLF,Ethiopia: Government,1976,1976.0,1.0,5.0,1,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Vekalet
+55502,555,Government of Ethiopia - TPLF,Ethiopia: Government,1978,1988.0,1.0,6.0,11,1,0.6363636363636364,1,1,1,0,0,1.0,1.0,0,4.0,1,Aktör sona erdi,Vekalet
+55601,556,Government of Ethiopia - EDU,Ethiopia: Government,1977,1978.0,1.0,5.0,2,1,1.0,1,1,1,1,0,1.0,1.0,0,4.0,1,Düşük aktivite,Rekabetçi müdahale
+55701,557,Government of Ethiopia - EPDM,Ethiopia: Government,1983,1985.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Dış destek yok
+55801,558,Government of Ethiopia - EPRDF,Ethiopia: Government,1989,1991.0,1.0,4.0,3,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,1,İsyancı zaferi,Vekalet
+55901,559,Government of Ethiopia - Military faction (forces of Amsha Desta and Merid Negusie),Ethiopia: Government,1989,1989.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+56201,562,Government of Nepal - CPN-M,Nepal: Government,1996,2006.0,1.0,1.0,11,0,0.0,0,0,1,0,0,1.0,1.0,0,3.0,0,Barış anlaşması,Dış destek yok
+56403,564,Government of Iraq - KDP,Iraq: Kurdistan,1979,1984.0,1.0,5.0,6,1,1.0,1,1,1,0,1,1.0,1.0,1,2.0,1,Düşük aktivite,Vekalet
+56404,564,Government of Iraq - KDP,Iraq: Kurdistan,1986,1991.0,1.0,5.0,6,1,0.6666666666666666,1,1,1,1,1,1.0,1.0,1,2.0,1,Düşük aktivite,Rekabetçi müdahale
+56501,565,Government of Iraq - PUK,Iraq: Kurdistan,1976,1978.0,1.0,5.0,3,1,1.0,1,1,1,0,1,1.0,1.0,1,2.0,1,Düşük aktivite,Vekalet
+56502,565,Government of Iraq - PUK,Iraq: Kurdistan,1980,1983.0,1.0,2.0,4,1,1.0,0,1,1,1,1,1.0,1.0,1,2.0,1,Ateşkes,Rekabetçi müdahale
+56503,565,Government of Iraq - PUK,Iraq: Kurdistan,1985,1992.0,1.0,5.0,8,1,0.625,1,1,1,1,1,1.0,1.0,1,2.0,1,Düşük aktivite,Rekabetçi müdahale
+56504,565,Government of Iraq - PUK,Iraq: Kurdistan,1995,1996.0,1.0,5.0,2,1,0.5,1,1,0,0,1,1.0,1.0,1,2.0,0,Düşük aktivite,Vekalet
+56601,566,Government of Iraq - KDP-QM,Iraq: Kurdistan,1977,1978.0,1.0,6.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,2.0,1,Aktör sona erdi,Dış destek yok
+57102,571,Government of Ethiopia - EPLF,Ethiopia: Eritrea,1975,1991.0,1.0,4.0,17,1,0.7058823529411765,1,1,1,1,0,1.0,1.0,1,4.0,1,İsyancı zaferi,Rekabetçi müdahale
+57402,574,Government of Venezuela - Bandera Roja,Venezuela: Government,1982,1982.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,1,Hükümet zaferi,Dış destek yok
+57503,575,Government of Venezuela - Military faction (forces of Hugo Chávez) ,Venezuela: Government,1992,1992.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,0,Hükümet zaferi,Dış destek yok
+58301,583,Government of DR Congo (Zaire) - FLNC,DR Congo (Zaire): Government,1977,1978.0,1.0,3.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,1,Hükümet zaferi,Vekalet
+58401,584,Government of DR Congo (Zaire) - AFDL,DR Congo (Zaire): Government,1996,1997.0,1.0,4.0,2,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,0,İsyancı zaferi,Vekalet
+58501,585,Government of DR Congo (Zaire) - MLC,DR Congo (Zaire): Government,1998,2000.0,1.0,1.0,3,1,1.0,1,1,1,1,0,1.0,1.0,0,4.0,0,Barış anlaşması,Rekabetçi müdahale
+58601,586,Government of DR Congo (Zaire) - RCD,DR Congo (Zaire): Government,1998,2001.0,1.0,1.0,4,1,1.0,1,1,1,1,1,1.0,1.0,0,4.0,0,Barış anlaşması,Rekabetçi müdahale
+58801,588,Government of DR Congo (Zaire) - CNDP,DR Congo (Zaire): Government,2006,2008.0,1.0,1.0,3,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+59301,593,Government of Burundi - Palipehutu,Burundi: Government,1991,1992.0,1.0,5.0,2,0,0.0,0,1,0,0,1,1.0,0.0,0,4.0,0,Düşük aktivite,Rakip olmayan dış destek
+59401,594,Government of Burundi - CNDD,Burundi: Government,1994,1998.0,1.0,5.0,5,0,0.0,0,1,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Rakip olmayan dış destek
+59501,595,Government of Burundi - Frolina,Burundi: Government,1997,1997.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Dış destek yok
+59601,596,Government of Burundi - Palipehutu-FNL,Burundi: Government,1995,2006.0,1.0,1.0,10,0,0.0,0,1,0,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Rakip olmayan dış destek
+59602,596,Government of Burundi - Palipehutu-FNL,Burundi: Government,2008,2008.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+59701,597,Government of Burundi - CNDD-FDD ,Burundi: Government,1998,2003.0,1.0,1.0,6,1,0.3333333333333333,1,1,0,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+60101,601,Government of Chad - FAN,Chad: Government,1976,1977.0,1.0,1.0,2,0,0.0,0,1,1,0,0,1.0,0.0,0,4.0,1,Barış anlaşması,Rakip olmayan dış destek
+60102,601,Government of Chad - FAN,Chad: Government,1979,1982.0,1.0,4.0,4,0,0.0,0,1,1,1,0,1.0,0.0,0,4.0,1,İsyancı zaferi,Rekabetçi müdahale
+60201,602,Government of Chad - FAP,Chad: Government,1977,1979.0,1.0,4.0,3,1,0.6666666666666666,1,1,1,0,1,1.0,1.0,0,4.0,1,İsyancı zaferi,Vekalet
+60301,603,Government of Chad - FAT,Chad: Government,1982,1982.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Dış destek yok
+60401,604,Government of Chad - GUNT,Chad: Government,1983,1984.0,1.0,5.0,2,1,1.0,1,1,1,1,1,1.0,1.0,0,4.0,1,Düşük aktivite,Rekabetçi müdahale
+60402,604,Government of Chad - GUNT,Chad: Government,1986,1986.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,1,Düşük aktivite,Vekalet
+60501,605,Government of Chad - CDR,Chad: Government,1987,1987.0,1.0,2.0,1,1,1.0,1,1,1,0,0,0.0,0.0,0,4.0,1,Ateşkes,Vekalet
+60601,606,Government of Chad - Islamic Legion,Chad: Government,1989,1990.0,1.0,5.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,1,Düşük aktivite,Vekalet
+60701,607,Government of Chad - MOSANAT,Chad: Government,1989,1989.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,1,Aktör sona erdi,Dış destek yok
+60801,608,Government of Chad - Revolutionary Forces of 1 April ,Chad: Government,1989,1989.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,1,Aktör sona erdi,Dış destek yok
+60901,609,Government of Chad - MPS,Chad: Government,1990,1990.0,1.0,4.0,1,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,İsyancı zaferi,Vekalet
+61001,610,Government of Chad - MDD,Chad: Government,1991,1993.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+61002,610,Government of Chad - MDD,Chad: Government,1997,1997.0,1.0,2.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Ateşkes,Dış destek yok
+61101,611,Government of Chad - Military faction (forces of Maldoum Bada Abbas),Chad: Government,1991,1991.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+61201,612,Government of Chad - CNR,Chad: Government,1992,1994.0,1.0,5.0,3,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+61301,613,Government of Chad - CSNPD,Chad: Government,1992,1994.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+61401,614,Government of Chad - FNT,Chad: Government,1992,1994.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+61501,615,Government of Chad - FARF,Chad: Government,1997,1998.0,1.0,1.0,2,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+61601,616,Government of Chad - MDJT,Chad: Government,1999,2003.0,1.0,5.0,5,0,0.0,0,1,1,0,1,1.0,0.0,0,4.0,0,Düşük aktivite,Rakip olmayan dış destek
+61702,617,Government of Chad - FUCD,Chad: Government,2005,2006.0,1.0,1.0,2,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+61801,618,Government of Chad - RAFD,Chad: Government,2006,2006.0,1.0,6.0,1,1,1.0,1,1,1,0,1,1.0,0.0,0,4.0,0,Aktör sona erdi,Vekalet
+61901,619,Government of Chad - UFDD,Chad: Government,2006,2007.0,1.0,6.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Aktör sona erdi,Vekalet
+62001,620,Government of Chad - AN ,Chad: Government,2008,2008.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+62101,621,Government of Chad - UFR,Chad: Government,2009,2009.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+62201,622,Government of Chad - FPRN,Chad: Government,2010,2010.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+62404,624,Government of Colombia - ELN,Colombia: Government,1984,2006.0,1.0,5.0,23,0,0.0,0,1,1,1,0,0.0,0.0,0,5.0,1,Düşük aktivite,Rekabetçi müdahale
+62405,624,Government of Colombia - ELN,Colombia: Government,2008,2008.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,0,Düşük aktivite,Dış destek yok
+62406,624,Government of Colombia - ELN,Colombia: Government,2010,2010.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,0,Düşük aktivite,Dış destek yok
+62407,624,Government of Colombia - ELN,Colombia: Government,2013,2013.0,1.0,5.0,1,1,1.0,1,1,1,0,0,0.0,0.0,0,5.0,0,Düşük aktivite,Vekalet
+62408,624,Government of Colombia - ELN,Colombia: Government,2015,2016.0,1.0,2.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,0,Ateşkes,Dış destek yok
+62501,625,Government of Colombia - M-19,Colombia: Government,1978,1979.0,1.0,5.0,2,1,0.5,1,1,0,0,0,0.0,0.0,0,5.0,1,Düşük aktivite,Vekalet
+62502,625,Government of Colombia - M-19,Colombia: Government,1981,1986.0,1.0,5.0,6,1,1.0,1,1,0,0,0,0.0,0.0,0,5.0,1,Düşük aktivite,Vekalet
+62503,625,Government of Colombia - M-19,Colombia: Government,1988,1988.0,1.0,1.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,5.0,1,Barış anlaşması,Vekalet
+62601,626,Government of Colombia - EPL,Colombia: Government,1984,1984.0,1.0,2.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,1,Ateşkes,Dış destek yok
+62602,626,Government of Colombia - EPL,Colombia: Government,1987,1990.0,1.0,1.0,4,0,0.0,0,0,1,0,0,0.0,0.0,0,5.0,1,Barış anlaşması,Dış destek yok
+62803,628,Government of Indonesia - OPM,Indonesia: West Papua,1976,1978.0,1.0,5.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Dış destek yok
+62804,628,Government of Indonesia - OPM,Indonesia: West Papua,1981,1981.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Dış destek yok
+62805,628,Government of Indonesia - OPM,Indonesia: West Papua,1984,1984.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,1,Hükümet zaferi,Dış destek yok
+63101,631,Government of Peru - Sendero Luminoso,Peru:Government,1982,1999.0,1.0,5.0,18,0,0.0,0,0,1,0,0,1.0,1.0,0,5.0,1,Düşük aktivite,Dış destek yok
+63102,631,Government of Peru - Sendero Luminoso,Peru:Government,2007,2010.0,1.0,2.0,4,0,0.0,0,0,0,0,0,1.0,1.0,0,5.0,0,Ateşkes,Dış destek yok
+63201,632,Government of Peru - MRTA,Peru:Government,1989,1993.0,1.0,5.0,5,0,0.0,0,0,0,0,0,1.0,1.0,0,5.0,1,Düşük aktivite,Dış destek yok
+63601,636,Government of Ghana - Military faction (forces of Jerry John Rawlings),Ghana: Government,1981,1981.0,1.0,4.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,4.0,1,İsyancı zaferi,Dış destek yok
+63701,637,Government of Ghana - Military faction (forces of Ekow Dennis and Edward Adjei-Ampofo) ,Ghana: Government,1983,1983.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+64001,640,Government of Nigeria - Jama'atu Ahlis Sunna Lidda'awati wal-Jihad,Nigeria: Government,2009,2009.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+64002,640,Government of Nigeria - Jama'atu Ahlis Sunna Lidda'awati wal-Jihad,Nigeria: Government,2011,,0.0,,7,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+64301,643,Government of Syria - Muslim Brotherhood,Syria: Government,1979,1982.0,1.0,3.0,4,0,0.0,0,0,1,0,0,1.0,1.0,0,2.0,1,Hükümet zaferi,Dış destek yok
+64402,644,Government of Cambodia (Kampuchea) - KR,Cambodia (Kampuchea): Government,1979,1998.0,1.0,3.0,20,0,0.0,0,1,1,1,0,1.0,1.0,0,3.0,1,Hükümet zaferi,Rekabetçi müdahale
+64501,645,Government of Cambodia (Kampuchea) - KNUFNS,Cambodia (Kampuchea): Government,1978,1979.0,1.0,4.0,2,1,1.0,1,1,1,1,0,0.0,0.0,0,3.0,1,İsyancı zaferi,Rekabetçi müdahale
+64601,646,Government of Cambodia (Kampuchea) - KPNLF,Cambodia (Kampuchea): Government,1979,1991.0,1.0,1.0,13,0,0.0,0,1,1,1,0,0.0,0.0,0,3.0,1,Barış anlaşması,Rekabetçi müdahale
+64701,647,Government of Cambodia (Kampuchea) - FUNCINPEC,Cambodia (Kampuchea): Government,1982,1989.0,1.0,5.0,8,0,0.0,0,1,1,1,0,0.0,0.0,0,3.0,1,Düşük aktivite,Rekabetçi müdahale
+64702,647,Government of Cambodia (Kampuchea) - FUNCINPEC,Cambodia (Kampuchea): Government,1991,1991.0,1.0,1.0,1,0,0.0,0,1,1,0,0,0.0,0.0,0,3.0,0,Barış anlaşması,Rakip olmayan dış destek
+65401,654,Government of Guinea - RFDG,Guinea: Government,2000,2001.0,1.0,5.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+65602,656,Government of Philippines - MNLF,Philippines: Mindanao,1993,1993.0,1.0,2.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+65701,657,Government of Philippines - MILF,Philippines: Mindanao,1990,1990.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+65702,657,Government of Philippines - MILF,Philippines: Mindanao,1994,1994.0,1.0,2.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+65703,657,Government of Philippines - MILF,Philippines: Mindanao,1996,2005.0,1.0,5.0,10,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+65704,657,Government of Philippines - MILF,Philippines: Mindanao,2007,2009.0,1.0,2.0,3,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+65705,657,Government of Philippines - MILF,Philippines: Mindanao,2011,2011.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+65706,657,Government of Philippines - MILF,Philippines: Mindanao,2015,2015.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+65801,658,Government of Philippines - ASG,Philippines: Mindanao,1993,1998.0,1.0,5.0,6,0,0.0,0,1,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+65802,658,Government of Philippines - ASG,Philippines: Mindanao,2000,2007.0,1.0,5.0,8,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+65803,658,Government of Philippines - ASG,Philippines: Mindanao,2009,,0.0,,9,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,,Dış destek yok
+65901,659,Government of Philippines - MNLF - NM,Philippines: Mindanao,2001,2001.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+65902,659,Government of Philippines - MNLF - NM,Philippines: Mindanao,2005,2005.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+65903,659,Government of Philippines - MNLF - NM,Philippines: Mindanao,2013,2013.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+66001,660,Government of Philippines - MNLF - HM,Philippines: Mindanao,2007,2007.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+66201,662,Government of Sudan - National Front,Sudan: Government,1976,1976.0,1.0,3.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Vekalet
+66301,663,Government of Sudan - SPLM/A,Sudan: Government,1983,2004.0,1.0,1.0,22,1,0.7272727272727273,1,1,1,1,0,1.0,1.0,0,4.0,1,Barış anlaşması,Rekabetçi müdahale
+66401,664,Government of Sudan - NDA,Sudan: Government,1996,2001.0,1.0,5.0,6,1,0.6666666666666666,1,1,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+66501,665,Government of Sudan - JEM,Sudan: Government,2003,2004.0,1.0,2.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Ateşkes,Vekalet
+66502,665,Government of Sudan - JEM,Sudan: Government,2007,2011.0,1.0,6.0,5,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Aktör sona erdi,Vekalet
+66601,666,Government of Sudan - SLM/A,Sudan: Government,2003,2006.0,1.0,5.0,4,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+66602,666,Government of Sudan - SLM/A,Sudan: Government,2008,2011.0,1.0,6.0,4,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Aktör sona erdi,Vekalet
+66701,667,Government of Sudan - NRF,Sudan: Government,2006,2006.0,1.0,5.0,1,1,1.0,0,1,1,0,1,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+66801,668,Government of Sudan - SLM/A - MM,Sudan: Government,2006,2006.0,1.0,1.0,1,1,1.0,0,1,0,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+66901,669,Government of Sudan - SLFA,Sudan: Government,2007,2008.0,1.0,5.0,2,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+67001,670,Government of Sudan - SSDM/A,Sudan: Government,2010,2011.0,1.0,6.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+67402,674,Government of Sri Lanka - JVP,Sri Lanka (Ceylon): Government,1989,1990.0,1.0,3.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,1,Hükümet zaferi,Dış destek yok
+67602,676,Government of Uganda - Kikosi Maalum,Uganda: Government,1979,1979.0,1.0,6.0,1,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,1,Aktör sona erdi,Vekalet
+67801,678,Government of Uganda - Fronasa,Uganda: Government,1979,1979.0,1.0,6.0,1,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,1,Aktör sona erdi,Vekalet
+67901,679,Government of Uganda - UNLF,Uganda: Government,1979,1979.0,1.0,4.0,1,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,1,İsyancı zaferi,Vekalet
+68001,680,Government of Uganda - FUNA,Uganda: Government,1980,1981.0,1.0,5.0,2,0,0.0,0,1,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Rakip olmayan dış destek
+68101,681,Government of Uganda - NRA,Uganda: Government,1981,1986.0,1.0,4.0,6,0,0.0,0,1,1,1,0,1.0,1.0,0,4.0,1,İsyancı zaferi,Rekabetçi müdahale
+68201,682,Government of Uganda - UNRF,Uganda: Government,1981,1983.0,1.0,5.0,3,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Dış destek yok
+68301,683,Government of Uganda - UFM,Uganda: Government,1982,1989.0,1.0,3.0,1,0,0.0,0,1,1,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Rakip olmayan dış destek
+68401,684,Government of Uganda - HSM,Uganda: Government,1986,1987.0,1.0,3.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+68501,685,Government of Uganda - UPDA,Uganda: Government,1986,1987.0,1.0,1.0,2,1,0.5,1,1,1,0,0,1.0,1.0,0,4.0,1,Barış anlaşması,Vekalet
+68601,686,Government of Uganda - UPA,Uganda: Government,1987,1992.0,1.0,3.0,6,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+68701,687,Government of Uganda - Lord's Army,Uganda: Government,1988,1988.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+68801,688,Government of Uganda - LRA,Uganda: Government,1988,1991.0,1.0,5.0,4,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Dış destek yok
+68802,688,Government of Uganda - LRA,Uganda: Government,1994,1998.0,1.0,5.0,5,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+68803,688,Government of Uganda - LRA,Uganda: Government,2000,2006.0,1.0,1.0,7,1,0.2857142857142857,1,1,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+68804,688,Government of Uganda - LRA,Uganda: Government,2008,2011.0,1.0,5.0,4,1,0.5,1,1,1,1,0,1.0,1.0,0,4.0,0,Düşük aktivite,Rekabetçi müdahale
+68805,688,Government of Uganda - LRA,Uganda: Government,2013,2014.0,1.0,3.0,2,1,0.5,1,1,1,1,0,1.0,1.0,0,4.0,0,Hükümet zaferi,Rekabetçi müdahale
+68901,689,Government of Uganda - ADF,Uganda: Government,1996,2002.0,1.0,3.0,7,1,0.7142857142857143,1,1,1,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Vekalet
+68902,689,Government of Uganda - ADF,Uganda: Government,2007,2007.0,1.0,5.0,1,1,1.0,1,1,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+68903,689,Government of Uganda - ADF,Uganda: Government,2010,2011.0,1.0,5.0,2,1,0.5,1,1,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+68904,689,Government of Uganda - ADF,Uganda: Government,2013,2017.0,1.0,6.0,5,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+69001,690,Government of Uganda - WNBF,Uganda: Government,1996,1996.0,1.0,5.0,1,1,1.0,1,1,1,0,0,1.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+69101,691,Government of Uganda - UNRF II,Uganda: Government,1997,1997.0,1.0,5.0,1,1,1.0,1,1,1,0,0,1.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+69301,693,Government of United Kingdom - RIRA,United Kingdom: Northern Ireland,1998,1998.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Ateşkes,Dış destek yok
+69501,695,Government of El Salvador - ERP,El Salvador: Government,1979,1979.0,1.0,6.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,1,Aktör sona erdi,Dış destek yok
+69601,696,Government of El Salvador - FPL,El Salvador: Government,1979,1979.0,1.0,6.0,1,0,0.0,0,1,1,0,0,0.0,0.0,0,5.0,1,Aktör sona erdi,Rakip olmayan dış destek
+69701,697,Government of El Salvador - FMLN,El Salvador: Government,1980,1991.0,1.0,1.0,12,0,0.0,0,1,1,1,0,0.0,0.0,0,5.0,1,Barış anlaşması,Rekabetçi müdahale
+70101,701,Government of Zimbabwe (Rhodesia) - PF,Zimbabwe (Rhodesia): Government,1976,1979.0,1.0,1.0,4,1,1.0,1,1,1,1,1,1.0,1.0,0,4.0,1,Barış anlaşması,Rekabetçi müdahale
+70501,705,Government of Bangladesh - JSS/SB,Bangladesh: Chittagong Hill Tracts,1975,1991.0,1.0,2.0,17,0,0.0,0,1,0,0,1,1.0,1.0,1,3.0,1,Ateşkes,Rakip olmayan dış destek
+70802,708,Government of Pakistan - BLF,Pakistan: Balochistan,2012,2012.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+70803,708,Government of Pakistan - BLF,Pakistan: Balochistan,2015,2015.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+70901,709,Government of Pakistan - BLA,Pakistan: Balochistan,2004,2004.0,1.0,5.0,7,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+70902,709,Government of Pakistan - BLA,Pakistan: Balochistan,2006,2009.0,1.0,5.0,4,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+71001,710,Government of Pakistan - Baloch Ittehad,Pakistan: Balochistan,2006,2006.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Aktör sona erdi,Dış destek yok
+71102,711,Government of Pakistan - BRA,Pakistan: Balochistan,2008,2009.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+71103,711,Government of Pakistan - BRA,Pakistan: Balochistan,2012,2012.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+71104,711,Government of Pakistan - BRA,Pakistan: Balochistan,2014,2015.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+71201,712,Government of Eritrea - EIJM - AS,Eritrea: Government,1997,1997.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+71202,712,Government of Eritrea - EIJM - AS,Eritrea: Government,1999,1999.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+71203,712,Government of Eritrea - EIJM - AS,Eritrea: Government,2003,2003.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Vekalet
+71301,713,Government of Angola - FNLA,Angola: Government,1975,1979.0,1.0,5.0,5,1,1.0,1,1,1,1,1,1.0,1.0,0,4.0,1,Düşük aktivite,Rekabetçi müdahale
+71401,714,Government of Angola - UNITA,Angola: Government,1975,1995.0,1.0,5.0,21,1,1.0,1,1,1,1,0,1.0,1.0,0,4.0,1,Düşük aktivite,Rekabetçi müdahale
+71402,714,Government of Angola - UNITA,Angola: Government,1998,2002.0,1.0,1.0,5,0,0.0,0,1,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Rakip olmayan dış destek
+71701,717,Government of Ethiopia - WSLF,Ethiopia: Ogaden,1976,1983.0,1.0,3.0,8,1,1.0,1,1,1,1,1,1.0,1.0,1,4.0,1,Hükümet zaferi,Rekabetçi müdahale
+71801,718,Government of Ethiopia - AIAI,Ethiopia: Ogaden,1993,1993.0,1.0,5.0,1,1,1.0,0,1,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Vekalet
+71802,718,Government of Ethiopia - AIAI,Ethiopia: Ogaden,1996,1996.0,1.0,3.0,1,1,1.0,0,1,0,0,0,1.0,1.0,1,4.0,0,Hükümet zaferi,Vekalet
+71803,718,Government of Ethiopia - AIAI,Ethiopia: Ogaden,1999,1999.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+71901,719,Government of Ethiopia - ONLF,Ethiopia: Ogaden,1994,1994.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+71902,719,Government of Ethiopia - ONLF,Ethiopia: Ogaden,1996,1996.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Hükümet zaferi,Dış destek yok
+71903,719,Government of Ethiopia - ONLF,Ethiopia: Ogaden,1998,2016.0,1.0,5.0,19,1,0.7368421052631579,1,1,1,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Vekalet
+72001,720,Government of Indonesia - CNRT,Indonesia: East Timor,1975,1988.0,1.0,5.0,14,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Dış destek yok
+72002,720,Government of Indonesia - CNRT,Indonesia: East Timor,1992,1992.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+72003,720,Government of Indonesia - CNRT,Indonesia: East Timor,1997,1999.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+72101,721,Government of Morocco - POLISARIO,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),1975,1989.0,1.0,5.0,15,1,1.0,1,1,1,0,0,1.0,1.0,1,4.0,1,Düşük aktivite,Vekalet
+72201,722,Government of Mozambique - Renamo,Mozambique: Government,1977,1992.0,1.0,1.0,16,1,0.75,1,1,1,1,0,0.0,0.0,0,4.0,1,Barış anlaşması,Rekabetçi müdahale
+72202,722,Government of Mozambique - Renamo,Mozambique: Government,2013,2016.0,1.0,2.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Ateşkes,Dış destek yok
+72301,723,Government of Afghanistan - PDPA,Afghanistan: Government,1978,1978.0,1.0,4.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,1,İsyancı zaferi,Dış destek yok
+72401,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,Afghanistan: Government,1979,1992.0,1.0,4.0,14,1,1.0,0,1,1,1,1,1.0,1.0,0,3.0,1,İsyancı zaferi,Rekabetçi müdahale
+72402,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,Afghanistan: Government,1996,1996.0,1.0,6.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,3.0,0,Aktör sona erdi,Dış destek yok
+72501,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,Afghanistan: Government,1980,1988.0,1.0,6.0,9,1,1.0,0,1,1,1,0,1.0,0.0,0,3.0,1,Aktör sona erdi,Rekabetçi müdahale
+72601,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,Afghanistan: Government,1980,1995.0,1.0,1.0,16,1,0.8125,0,1,1,1,1,1.0,0.0,0,3.0,1,Barış anlaşması,Rekabetçi müdahale
+72602,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,Afghanistan: Government,2002,2003.0,1.0,5.0,2,0,0.0,0,1,1,1,0,1.0,0.0,0,3.0,0,Düşük aktivite,Rekabetçi müdahale
+72603,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,Afghanistan: Government,2006,2006.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+72604,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,Afghanistan: Government,2008,2011.0,1.0,5.0,4,0,0.0,0,0,1,0,0,1.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+72605,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,Afghanistan: Government,2013,2013.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+72701,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,Afghanistan: Government,1980,1991.0,1.0,1.0,12,1,1.0,0,1,1,1,1,1.0,0.0,0,3.0,1,Barış anlaşması,Rekabetçi müdahale
+72801,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,Afghanistan: Government,1980,1988.0,1.0,5.0,9,1,1.0,0,1,1,1,0,0.0,0.0,0,3.0,1,Düşük aktivite,Rekabetçi müdahale
+72901,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,Afghanistan: Government,1980,1989.0,1.0,5.0,10,1,1.0,0,1,1,1,1,1.0,0.0,0,3.0,1,Düşük aktivite,Rekabetçi müdahale
+73001,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Afghanistan: Government,1981,1988.0,1.0,5.0,8,1,1.0,0,1,1,1,0,0.0,0.0,0,3.0,1,Düşük aktivite,Rekabetçi müdahale
+73101,731,Government of Afghanistan - Harakat-i Islami-yi Afghanistan,Afghanistan: Government,1984,1984.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,1,Düşük aktivite,Dış destek yok
+73201,732,Government of Afghanistan - Hizb-i Wahdat,Afghanistan: Government,1989,1995.0,1.0,2.0,7,0,0.0,0,1,1,1,0,1.0,0.0,0,3.0,1,Ateşkes,Rekabetçi müdahale
+73301,733,Government of Afghanistan - Military faction (forces of Shahnawaz Tanay),Afghanistan: Government,1990,1990.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+73401,734,Government of Afghanistan - Junbish-i Milli-yi Islami,Afghanistan: Government,1993,1995.0,1.0,2.0,3,1,0.3333333333333333,1,1,1,1,1,1.0,0.0,0,3.0,0,Ateşkes,Rekabetçi müdahale
+73501,735,Government of Afghanistan - Taleban,Afghanistan: Government,1995,1996.0,1.0,4.0,2,1,0.5,1,1,1,1,1,1.0,0.0,0,3.0,0,İsyancı zaferi,Rekabetçi müdahale
+73502,735,Government of Afghanistan - Taleban,Afghanistan: Government,2003,,0.0,,15,0,0.0,0,1,1,1,0,1.0,0.0,0,3.0,0,,Rekabetçi müdahale
+73601,736,Government of Afghanistan - UIFSA,Afghanistan: Government,1996,2001.0,1.0,4.0,6,1,1.0,1,1,1,1,1,1.0,1.0,0,3.0,0,İsyancı zaferi,Rekabetçi müdahale
+73801,738,Government of India - TNV,India: Tripura,1979,1988.0,1.0,1.0,10,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,1,Barış anlaşması,Rakip olmayan dış destek
+73901,739,Government of India - ATTF,India: Tripura,1992,1992.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+73902,739,Government of India - ATTF,India: Tripura,1997,1997.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+74001,740,Government of India - NLFT,India: Tripura,1997,1997.0,1.0,5.0,1,1,1.0,1,1,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Vekalet
+74002,740,Government of India - NLFT,India: Tripura,1999,2003.0,1.0,2.0,5,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,0,Ateşkes,Rakip olmayan dış destek
+74101,741,Government of Nicaragua - FSLN,Nicaragua: Government,1977,1979.0,1.0,4.0,3,0,0.0,0,1,0,0,0,0.0,0.0,0,5.0,1,İsyancı zaferi,Rakip olmayan dış destek
+74201,742,Government of Nicaragua - Contras,Nicaragua: Government,1982,1990.0,1.0,2.0,9,1,0.3333333333333333,1,1,1,1,1,1.0,1.0,0,5.0,1,Ateşkes,Rekabetçi müdahale
+74301,743,Government of Somalia - SSDF,Somalia: Government,1982,1984.0,1.0,5.0,3,1,1.0,1,1,1,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Vekalet
+74401,744,Government of Somalia - SNM,Somalia: Government,1983,1984.0,1.0,5.0,2,1,1.0,1,1,1,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Vekalet
+74402,744,Government of Somalia - SNM,Somalia: Government,1986,1991.0,1.0,5.0,6,1,0.5,1,1,1,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Vekalet
+74501,745,Government of Somalia - SPM,Somalia: Government,1989,1991.0,1.0,5.0,3,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,1,Düşük aktivite,Dış destek yok
+74601,746,Government of Somalia - USC/SSA,Somalia: Government,1990,1991.0,1.0,4.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,İsyancı zaferi,Dış destek yok
+74701,747,Government of Somalia - USC/SNA,Somalia: Government,1991,1996.0,1.0,6.0,6,0,0.0,0,1,0,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Rakip olmayan dış destek
+74801,748,Government of Somalia - SRRC,Somalia: Government,2001,2002.0,1.0,6.0,2,0,0.0,0,1,1,1,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Rekabetçi müdahale
+74901,749,Government of Somalia - ARS/UIC,Somalia: Government,2006,2008.0,1.0,6.0,3,1,1.0,1,1,1,1,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Rekabetçi müdahale
+75001,750,Government of Somalia - Al-Shabaab,Somalia: Government,2008,,0.0,,10,1,0.1,1,1,1,1,0,0.0,0.0,0,4.0,0,,Rekabetçi müdahale
+75201,752,Government of Somalia - Hizbul Islam,Somalia: Government,2009,2010.0,1.0,6.0,2,0,0.0,0,1,1,1,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Rekabetçi müdahale
+75301,753,Government of Iran - MEK,Iran: Government,1979,1982.0,1.0,5.0,4,1,0.75,0,1,0,0,0,0.0,0.0,0,2.0,1,Düşük aktivite,Vekalet
+75302,753,Government of Iran - MEK,Iran: Government,1986,1988.0,1.0,3.0,3,1,1.0,1,1,0,0,0,0.0,0.0,0,2.0,1,Hükümet zaferi,Vekalet
+75303,753,Government of Iran - MEK,Iran: Government,1991,1991.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,2.0,0,Düşük aktivite,Vekalet
+75304,753,Government of Iran - MEK,Iran: Government,1993,1993.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,2.0,0,Düşük aktivite,Vekalet
+75305,753,Government of Iran - MEK,Iran: Government,1997,1997.0,1.0,5.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,2.0,0,Düşük aktivite,Vekalet
+75306,753,Government of Iran - MEK,Iran: Government,1999,2001.0,1.0,5.0,3,1,1.0,1,1,0,0,0,0.0,0.0,0,2.0,0,Düşük aktivite,Vekalet
+75401,754,Government of Iran - PJAK,Iran: Government,2005,2009.0,1.0,5.0,5,1,0.2,0,1,1,0,0,1.0,1.0,0,2.0,0,Düşük aktivite,Vekalet
+75402,754,Government of Iran - PJAK,Iran: Government,2011,2011.0,1.0,2.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,2.0,0,Ateşkes,Dış destek yok
+75501,755,Government of Iran - Jondullah,Iran: Government,2006,2010.0,1.0,5.0,5,0,0.0,0,0,0,0,0,1.0,1.0,0,2.0,0,Düşük aktivite,Dış destek yok
+75601,756,Government of Iran - APCO,Iran: Arabistan,1979,1980.0,1.0,5.0,2,1,0.5,1,1,0,0,1,1.0,1.0,1,2.0,1,Düşük aktivite,Vekalet
+75701,757,Government of Saudi Arabia - JSM,Saudi Arabia: Government,1979,1979.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,1,Hükümet zaferi,Dış destek yok
+75801,758,Government of Liberia - Military faction (forces of Samuel Doe),Liberia: Government,1980,1980.0,1.0,4.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,1,İsyancı zaferi,Dış destek yok
+75901,759,Government of Liberia - NPFL,Liberia: Government,1989,1990.0,1.0,1.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,1,Barış anlaşması,Vekalet
+76001,760,Government of Liberia - INPFL,Liberia: Government,1990,1990.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+76101,761,Government of Liberia - LURD,Liberia: Government,2000,2003.0,1.0,1.0,4,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+76201,762,Government of Liberia - MODEL,Liberia: Government,2003,2003.0,1.0,1.0,1,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+76301,763,Government of Spain - ETA,Spain: Basque,1978,1982.0,1.0,5.0,5,0,0.0,0,1,0,0,0,1.0,1.0,1,1.0,1,Düşük aktivite,Rakip olmayan dış destek
+76302,763,Government of Spain - ETA,Spain: Basque,1985,1987.0,1.0,2.0,3,0,0.0,0,0,1,0,0,1.0,1.0,1,1.0,1,Ateşkes,Dış destek yok
+76303,763,Government of Spain - ETA,Spain: Basque,1991,1991.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,1.0,0,Düşük aktivite,Dış destek yok
+76401,764,Government of Tunisia - Résistance Armée Tunisienne,Tunisia: Government,1980,1980.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+76501,765,Government of Gambia - NRC,Gambia: Government,1981,1981.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+76601,766,Government of South Africa - ANC,South Africa: Government,1981,1983.0,1.0,5.0,3,1,1.0,1,1,0,0,1,1.0,1.0,0,4.0,1,Düşük aktivite,Vekalet
+76602,766,Government of South Africa - ANC,South Africa: Government,1985,1988.0,1.0,5.0,4,1,1.0,1,1,0,0,0,1.0,1.0,0,4.0,1,Düşük aktivite,Vekalet
+76801,768,Government of India - PLA,India: Manipur,1982,1988.0,1.0,5.0,7,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Rakip olmayan dış destek
+76802,768,Government of India - PLA,India: Manipur,1995,1996.0,1.0,2.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+76803,768,Government of India - PLA,India: Manipur,1998,1998.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76804,768,Government of India - PLA,India: Manipur,2000,2000.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76805,768,Government of India - PLA,India: Manipur,2004,2004.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76806,768,Government of India - PLA,India: Manipur,2006,2006.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76901,769,Government of India - UNLF,India: Manipur,1993,1994.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76902,769,Government of India - UNLF,India: Manipur,1999,2000.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76903,769,Government of India - UNLF,India: Manipur,2003,2007.0,1.0,5.0,5,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+76904,769,Government of India - UNLF,India: Manipur,2009,2009.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+77001,770,Government of India - KCP,India: Manipur,2008,2009.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+77101,771,Government of India - PREPAK,India: Manipur,2008,2009.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+77201,772,Government of Kenya - Military faction (forces of Hezekiah Ochuka),Kenya: Government,1982,1982.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+77501,775,Government of India - Sikh insurgents,India: Punjab/Khalistan,1983,1993.0,1.0,5.0,11,0,0.0,0,0,0,0,0,1.0,0.0,1,3.0,1,Düşük aktivite,Dış destek yok
+77601,776,Government of Sri Lanka - LTTE,Sri Lanka (Ceylon): Eelam,1984,2001.0,1.0,2.0,18,0,0.0,0,1,1,1,1,1.0,1.0,1,3.0,1,Ateşkes,Rekabetçi müdahale
+77602,776,Government of Sri Lanka - LTTE,Sri Lanka (Ceylon): Eelam,2003,2003.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+77603,776,Government of Sri Lanka - LTTE,Sri Lanka (Ceylon): Eelam,2005,2009.0,1.0,3.0,5,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+77701,777,Government of Sri Lanka - TELO,Sri Lanka (Ceylon): Eelam,1984,1985.0,1.0,5.0,2,0,0.0,0,1,1,1,1,1.0,1.0,1,3.0,1,Düşük aktivite,Rekabetçi müdahale
+77801,778,Government of Sri Lanka - EPRLF,Sri Lanka (Ceylon): Eelam,1985,1985.0,1.0,6.0,1,0,0.0,0,1,1,1,1,1.0,1.0,1,3.0,1,Aktör sona erdi,Rekabetçi müdahale
+77802,778,Government of Sri Lanka - EPRLF,Sri Lanka (Ceylon): Eelam,1989,1989.0,1.0,5.0,1,0,0.0,0,1,0,0,1,1.0,1.0,1,3.0,1,Düşük aktivite,Rakip olmayan dış destek
+78001,780,Government of Cameroon - Military faction (forces of Ibrahim Saleh),Cameroon: Government,1984,1984.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+78101,781,Government of Turkey - PKK,Turkey: Kurdistan,1984,2013.0,1.0,2.0,30,1,0.5333333333333333,1,1,1,1,1,1.0,1.0,1,2.0,1,Ateşkes,Rekabetçi müdahale
+78102,781,Government of Turkey - PKK,Turkey: Kurdistan,2015,,0.0,,3,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,,Dış destek yok
+78401,784,Government of Suriname - SLA,Suriname: Government,1987,1987.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,5.0,1,Ateşkes,Dış destek yok
+78501,785,Government of Togo - MTD,Togo: Government,1986,1986.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,1,Hükümet zaferi,Dış destek yok
+78601,786,Government of South Yemen - YSP - AFI,South Yemen: Government,1986,1986.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,2.0,1,İsyancı zaferi,Dış destek yok
+78701,787,Government of Burkina Faso - Popular Front,Burkina Faso: Government,1987,1987.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,1,İsyancı zaferi,Dış destek yok
+78901,789,Government of Comoros - Presidential guard,Comoros: Government,1989,1989.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,1,İsyancı zaferi,Dış destek yok
+79001,790,Government of Ethiopia - ALF,Ethiopia: Afar,1975,1976.0,1.0,5.0,2,1,0.5,0,1,1,0,0,1.0,1.0,1,4.0,1,Düşük aktivite,Vekalet
+79101,791,Government of Ethiopia - ARDUF,Ethiopia: Afar,1996,1996.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+79201,792,Government of India - Kashmir insurgents,India: Kashmir,1990,,0.0,,28,1,1.0,1,1,1,0,1,1.0,1.0,1,3.0,0,,Vekalet
+79301,793,Government of India - ULFA,India: Assam,1990,1990.0,1.0,2.0,1,0,0.0,0,1,0,0,0,1.0,0.0,1,3.0,0,Ateşkes,Rakip olmayan dış destek
+79302,793,Government of India - ULFA,India: Assam,1994,2010.0,1.0,2.0,17,0,0.0,0,1,1,0,0,1.0,0.0,1,3.0,0,Ateşkes,Rakip olmayan dış destek
+79401,794,Government of Indonesia - GAM,Indonesia: Aceh,1990,1991.0,1.0,3.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+79402,794,Government of Indonesia - GAM,Indonesia: Aceh,1999,2005.0,1.0,1.0,7,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+79501,795,Government of Panama - Military faction (forces of Moisés Giroldi) ,Panama: Government,1989,1989.0,1.0,3.0,1,0,0.0,0,1,0,0,0,0.0,0.0,0,5.0,1,Hükümet zaferi,Rakip olmayan dış destek
+79701,797,Government of Papua New Guinea - BRA,Papua New Guinea: Bougainville,1990,1990.0,1.0,1.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Barış anlaşması,Dış destek yok
+79702,797,Government of Papua New Guinea - BRA,Papua New Guinea: Bougainville,1992,1996.0,1.0,2.0,5,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+79801,798,Government of Romania - NSF,Romania: Government,1989,1989.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,1,İsyancı zaferi,Dış destek yok
+80001,800,Government of Mali - MPA,Mali: Azawad,1990,1990.0,1.0,1.0,1,0,0.0,0,1,0,0,1,1.0,1.0,1,4.0,0,Barış anlaşması,Rakip olmayan dış destek
+80101,801,Government of Mali - FIAA,Mali: Azawad,1994,1994.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,4.0,0,Ateşkes,Dış destek yok
+80201,802,Government of Mali - ATNMC,Mali: Azawad,2007,2009.0,1.0,3.0,3,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Hükümet zaferi,Dış destek yok
+80301,803,Government of Niger - CRA,Niger: Air and Azawad,1994,1994.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,4.0,0,Barış anlaşması,Dış destek yok
+80401,804,Government of Rwanda - FPR,Rwanda: Government,1990,1994.0,1.0,4.0,5,0,0.0,0,1,1,0,1,1.0,1.0,0,4.0,0,İsyancı zaferi,Rakip olmayan dış destek
+80501,805,Government of Rwanda - ALiR,Rwanda: Government,1996,2000.0,1.0,6.0,5,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Aktör sona erdi,Vekalet
+80601,806,Government of Senegal - MFDC,Senegal: Casamance,1990,1990.0,1.0,2.0,1,0,0.0,0,1,1,0,0,1.0,0.0,1,4.0,0,Ateşkes,Rakip olmayan dış destek
+80602,806,Government of Senegal - MFDC,Senegal: Casamance,1992,1993.0,1.0,2.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Ateşkes,Dış destek yok
+80603,806,Government of Senegal - MFDC,Senegal: Casamance,1995,1995.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+80604,806,Government of Senegal - MFDC,Senegal: Casamance,1997,1998.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+80605,806,Government of Senegal - MFDC,Senegal: Casamance,2000,2001.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+80606,806,Government of Senegal - MFDC,Senegal: Casamance,2003,2003.0,1.0,1.0,1,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Barış anlaşması,Dış destek yok
+80607,806,Government of Senegal - MFDC,Senegal: Casamance,2011,2011.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+80701,807,Government of Russia (Soviet Union) - Republic of Armenia,Russia (Soviet Union): Nagorno-Karabakh,1990,1991.0,1.0,6.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Aktör sona erdi,Dış destek yok
+80801,808,Government of Russia (Soviet Union) - APF,Russia (Soviet Union): Azerbaijan,1990,1990.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Hükümet zaferi,Dış destek yok
+80901,809,Government of Trinidad and Tobago - Jamaat al-Muslimeen,Trinidad and Tobago: Government,1990,1990.0,1.0,3.0,1,0,0.0,0,1,0,0,0,1.0,0.0,0,5.0,0,Hükümet zaferi,Rakip olmayan dış destek
+81001,810,Government of Djibouti - FRUD,Djibouti: Government,1991,1994.0,1.0,1.0,4,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Dış destek yok
+81101,811,Government of Djibouti - FRUD-C,Djibouti: Government,1999,1999.0,1.0,1.0,1,1,1.0,1,1,1,1,1,1.0,0.0,0,4.0,0,Barış anlaşması,Rekabetçi müdahale
+81201,812,Government of Georgia - National Guard and Mkhedrioni,Georgia: Government,1991,1991.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,0,İsyancı zaferi,Dış destek yok
+81301,813,Government of Georgia - Zviadists,Georgia: Government,1992,1993.0,1.0,3.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,0,Hükümet zaferi,Dış destek yok
+81401,814,Government of Haiti - Military faction (forces of Himmler Rebu and Guy Francois) ,Haiti: Government,1989,1989.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,1,Hükümet zaferi,Dış destek yok
+81501,815,Government of Haiti - Military faction (forces of Raol Cédras) ,Haiti: Government,1991,1991.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,0,İsyancı zaferi,Dış destek yok
+81601,816,Government of Haiti - FLRN,Haiti: Government,2004,2004.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,0,İsyancı zaferi,Dış destek yok
+81701,817,Government of Haiti - OP Lavalas,Haiti: Government,2004,2004.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,0,Düşük aktivite,Dış destek yok
+81801,818,Government of Sierra Leone - RUF,Sierra Leone: Government,1991,2001.0,1.0,1.0,11,1,0.45454545454545453,1,1,1,1,0,0.0,0.0,0,4.0,0,Barış anlaşması,Rekabetçi müdahale
+81901,819,Government of Sierra Leone - AFRC,Sierra Leone: Government,1997,1999.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+82001,820,Government of Sierra Leone - Kamajors,Sierra Leone: Government,1997,1998.0,1.0,6.0,2,1,0.5,1,1,0,0,0,1.0,0.0,0,4.0,0,Aktör sona erdi,Vekalet
+82101,821,Government of Sierra Leone - WSB,Sierra Leone: Government,2000,2000.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+82201,822,Government of Turkey - DHKP-C,Turkey: Government,1991,,0.0,,2,1,0.5,1,1,1,0,0,0.0,0.0,0,2.0,0,,Vekalet
+82301,823,Government of Turkey - MKP,Turkey: Government,2005,2005.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,2.0,0,Hükümet zaferi,Dış destek yok
+82401,824,Government of Serbia (Yugoslavia) - Republic of Slovenia,Serbia (Yugoslavia): Slovenia,1991,1991.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,1.0,0,Ateşkes,Dış destek yok
+82501,825,Government of Serbia (Yugoslavia) - Croatian irregulars,Serbia (Yugoslavia): Croatia,1991,1991.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,1.0,0,Aktör sona erdi,Dış destek yok
+82601,826,Government of Serbia (Yugoslavia) - Republic of Croatia,Serbia (Yugoslavia): Croatia,1991,1992.0,1.0,6.0,2,0,0.0,0,1,0,0,0,1.0,1.0,1,1.0,0,Aktör sona erdi,Rakip olmayan dış destek
+82701,827,Government of Algeria - Takfir wa'l Hijra,Algeria: Government,1991,1991.0,1.0,6.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+82801,828,Government of Algeria - AIS,Algeria: Government,1992,1997.0,1.0,2.0,6,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Ateşkes,Dış destek yok
+82901,829,Government of Algeria - GIA,Algeria: Government,1993,2003.0,1.0,5.0,11,0,0.0,0,1,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Rakip olmayan dış destek
+83001,830,Government of Algeria - AQIM,Algeria: Government,1999,,0.0,,19,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+83101,831,Government of Angola - FLEC-R,Angola: Cabinda,1991,1991.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,1,4.0,0,Düşük aktivite,Vekalet
+83102,831,Government of Angola - FLEC-R,Angola: Cabinda,1994,1994.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Ateşkes,Dış destek yok
+83103,831,Government of Angola - FLEC-R,Angola: Cabinda,1997,1997.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+83104,831,Government of Angola - FLEC-R,Angola: Cabinda,2002,2002.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+83202,832,Government of Angola - FLEC-FAC,Angola: Cabinda,1994,1998.0,1.0,5.0,4,0,0.0,0,1,1,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Rakip olmayan dış destek
+83203,832,Government of Angola - FLEC-FAC,Angola: Cabinda,2002,2002.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+83204,832,Government of Angola - FLEC-FAC,Angola: Cabinda,2007,2007.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+83205,832,Government of Angola - FLEC-FAC,Angola: Cabinda,2009,2009.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+83301,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),1991,1994.0,1.0,2.0,4,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Ateşkes,Vekalet
+83302,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),1997,1998.0,1.0,5.0,2,1,1.0,1,1,0,0,1,1.0,1.0,1,1.0,0,Düşük aktivite,Vekalet
+83303,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),2005,2005.0,1.0,5.0,1,1,1.0,1,1,0,0,1,1.0,1.0,1,1.0,0,Düşük aktivite,Vekalet
+83304,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),2008,2008.0,1.0,5.0,1,1,1.0,1,1,0,0,1,1.0,1.0,1,1.0,0,Düşük aktivite,Vekalet
+83305,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),2012,2012.0,1.0,5.0,1,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Düşük aktivite,Vekalet
+83306,833,Government of Azerbaijan - Republic of Artsakh,Azerbaijan: Artsakh (Nagorno-Karabakh),2014,2017.0,1.0,5.0,4,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Düşük aktivite,Vekalet
+83401,834,Government of Bosnia-Herzegovina - Serbian irregulars,Bosnia-Herzegovina: Serb,1992,1995.0,1.0,6.0,4,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Aktör sona erdi,Vekalet
+83501,835,Government of Bosnia-Herzegovina - Serbian Republic of Bosnia-Herzegovina,Bosnia-Herzegovina: Serb,1992,1995.0,1.0,1.0,4,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Barış anlaşması,Vekalet
+83601,836,Government of Croatia - Serbian irregulars,Croatia: Serb,1992,1992.0,1.0,6.0,1,1,1.0,1,1,1,0,1,1.0,1.0,1,1.0,0,Aktör sona erdi,Vekalet
+83701,837,Government of Croatia - Serbian Republic of Krajina,Croatia: Serb,1992,1995.0,1.0,1.0,3,1,0.6666666666666666,1,1,1,0,1,1.0,1.0,1,1.0,0,Barış anlaşması,Vekalet
+83801,838,Government of Egypt - al-Gama'a al-Islamiyya,Egypt: Government,1993,1998.0,1.0,2.0,6,1,1.0,1,1,1,1,0,0.0,0.0,0,2.0,0,Ateşkes,Rekabetçi müdahale
+83901,839,Government of Georgia - Republic of Abkhazia,Georgia: Abkhazia,1992,1993.0,1.0,1.0,2,0,0.0,0,0,1,0,0,1.0,1.0,1,1.0,0,Barış anlaşması,Dış destek yok
+84001,840,Government of Georgia - Republic of South Ossetia,Georgia: South Ossetia,1992,1992.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Ateşkes,Dış destek yok
+84002,840,Government of Georgia - Republic of South Ossetia,Georgia: South Ossetia,2004,2004.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Ateşkes,Dış destek yok
+84003,840,Government of Georgia - Republic of South Ossetia,Georgia: South Ossetia,2008,2008.0,1.0,2.0,1,0,0.0,0,1,0,0,1,1.0,1.0,1,1.0,0,Ateşkes,Rakip olmayan dış destek
+84101,841,Government of Moldova - PMR,Moldova: Dniestr,1992,1992.0,1.0,2.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,1.0,0,Ateşkes,Dış destek yok
+84201,842,Government of Tajikistan - UTO,Tajikistan: Government,1992,1996.0,1.0,1.0,5,0,0.0,0,1,1,0,0,1.0,1.0,0,3.0,0,Barış anlaşması,Rakip olmayan dış destek
+84202,842,Government of Tajikistan - UTO,Tajikistan: Government,1998,1998.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+84301,843,Government of Tajikistan - Forces of Khudoberdiyev,Tajikistan: Government,1997,1998.0,1.0,3.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+84401,844,Government of Azerbaijan - Military faction (forces of Suret Husseinov),Azerbaijan: Government,1993,1993.0,1.0,4.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,0,İsyancı zaferi,Dış destek yok
+84501,845,Government of Azerbaijan - OPON Forces,Azerbaijan: Government,1995,1995.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,0,Hükümet zaferi,Dış destek yok
+84601,846,Government of Bosnia-Herzegovina - Autonomous Province of Western Bosnia,Bosnia-Herzegovina: Bihaca Krajina,1993,1995.0,1.0,3.0,3,0,0.0,0,0,0,0,0,0.0,0.0,1,1.0,0,Hükümet zaferi,Dış destek yok
+84701,847,Government of Bosnia-Herzegovina - Croatian irregulars,Bosnia-Herzegovina: Croat,1993,1994.0,1.0,6.0,2,1,0.5,1,1,0,0,1,1.0,0.0,1,1.0,0,Aktör sona erdi,Vekalet
+84801,848,Government of Bosnia-Herzegovina - Croatian Republic of Bosnia-Herzegovina,Bosnia-Herzegovina: Croat,1992,1994.0,1.0,1.0,2,1,1.0,1,1,0,0,1,1.0,0.0,1,1.0,0,Barış anlaşması,Vekalet
+84901,849,Government of Russia (Soviet Union) - Parliamentary Forces,Russia (Soviet Union): Government,1993,1993.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,0,Hükümet zaferi,Dış destek yok
+85001,850,Government of Mexico - EZLN,Mexico: Government,1994,1994.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,5.0,0,Ateşkes,Dış destek yok
+85101,851,Government of Mexico - EPR,Mexico: Government,1996,1996.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,5.0,0,Düşük aktivite,Dış destek yok
+85201,852,Government of Russia (Soviet Union) - Chechen Republic of Ichkeria,Russia (Soviet Union): Chechnya,1994,1996.0,1.0,2.0,3,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Ateşkes,Dış destek yok
+85202,852,Government of Russia (Soviet Union) - Chechen Republic of Ichkeria,Russia (Soviet Union): Chechnya,1999,2007.0,1.0,6.0,9,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Aktör sona erdi,Dış destek yok
+85301,853,Government of Yemen (North Yemen) - Democratic Republic of Yemen,Yemen (North Yemen): South Yemen,1994,1994.0,1.0,3.0,1,1,1.0,1,1,1,1,1,1.0,0.0,1,2.0,0,Hükümet zaferi,Rekabetçi müdahale
+85501,855,Government of Pakistan - MQM,Pakistan: Government,1990,1990.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,3.0,0,Düşük aktivite,Dış destek yok
+85502,855,Government of Pakistan - MQM,Pakistan: Government,1994,1996.0,1.0,5.0,3,0,0.0,0,0,0,0,0,1.0,1.0,0,3.0,0,Düşük aktivite,Dış destek yok
+85701,857,Government of Pakistan - TTP,Pakistan: Government,2007,,0.0,,11,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,,Dış destek yok
+85901,859,Government of Niger - FDR,Niger: Eastern Niger,1995,1995.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+86001,860,Government of Comoros - MPA/Republic of Anjouan,Comoros: Anjouan,1997,1997.0,1.0,4.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,4.0,0,İsyancı zaferi,Dış destek yok
+86101,861,Government of Congo - Ninjas,Congo: Government,1993,1993.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,0,Ateşkes,Dış destek yok
+86102,861,Government of Congo - Ninjas,Congo: Government,1998,1998.0,1.0,1.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Dış destek yok
+86201,862,Government of Congo - Cobras,Congo: Government,1997,1997.0,1.0,4.0,1,0,0.0,0,1,0,0,0,1.0,1.0,0,4.0,0,İsyancı zaferi,Rakip olmayan dış destek
+86301,863,Government of Congo - Cocoyes,Congo: Government,1997,1999.0,1.0,1.0,3,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+86401,864,Government of Congo - Ntsiloulous,Congo: Government,1998,1999.0,1.0,1.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Dış destek yok
+86402,864,Government of Congo - Ntsiloulous,Congo: Government,2002,2002.0,1.0,2.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Ateşkes,Dış destek yok
+86403,864,Government of Congo - Ntsiloulous,Congo: Government,2016,2016.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,0,Ateşkes,Dış destek yok
+86601,866,"Government of Guinea-Bissau - Military Junta for the Consolidation of Democracy, Peace and Justice",Guinea-Bissau: Government,1998,1999.0,1.0,4.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,İsyancı zaferi,Dış destek yok
+86701,867,Government of Lesotho - Military faction (Lesotho),Lesotho: Government,1998,1998.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+86801,868,Government of Serbia (Yugoslavia) - UCK,Serbia (Yugoslavia): Kosovo,1998,1999.0,1.0,1.0,2,0,0.0,0,1,0,0,1,1.0,1.0,1,1.0,0,Barış anlaşması,Rakip olmayan dış destek
+86901,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,1977,1978.0,1.0,5.0,2,1,0.5,1,1,1,0,0,1.0,1.0,1,4.0,1,Düşük aktivite,Vekalet
+86902,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,1980,1981.0,1.0,5.0,2,1,0.5,1,1,1,1,0,1.0,1.0,1,4.0,1,Düşük aktivite,Rekabetçi müdahale
+86903,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,1983,1992.0,1.0,5.0,10,1,0.8,1,1,1,1,0,1.0,1.0,1,4.0,1,Düşük aktivite,Rekabetçi müdahale
+86904,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,1994,1995.0,1.0,5.0,2,1,0.5,1,1,0,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Vekalet
+86905,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,1998,2013.0,1.0,5.0,16,1,1.0,1,1,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Vekalet
+86906,869,Government of Ethiopia - OLF,Ethiopia: Oromiya,2015,2016.0,1.0,5.0,2,1,1.0,1,1,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Vekalet
+87001,870,Government of Russia (Soviet Union) - Wahhabi movement of the Buinaksk district,Russia (Soviet Union): Dagestan,1999,1999.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,1.0,0,Hükümet zaferi,Dış destek yok
+87101,871,Government of Uzbekistan - IMU,Uzbekistan: Government,1999,2000.0,1.0,5.0,2,0,0.0,0,1,1,0,0,,,0,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+87201,872,Government of Uzbekistan - JIG,Uzbekistan: Government,2004,2004.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+87301,873,Government of Central African Republic - Military faction (forces of André Kolingba),Central African Republic: Government,2001,2001.0,1.0,3.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+87401,874,Government of Central African Republic - Forces of Francois Bozize,Central African Republic: Government,2002,2002.0,1.0,4.0,1,0,0.0,0,1,0,0,0,0.0,0.0,0,4.0,0,İsyancı zaferi,Rakip olmayan dış destek
+87501,875,Government of Central African Republic - UFDR,Central African Republic: Government,2006,2006.0,1.0,1.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+87601,876,Government of Central African Republic - CPJP,Central African Republic: Government,2009,2011.0,1.0,1.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+87701,877,Government of North Macedonia - UCK,"Macedonia, FYR: Government",2001,2001.0,1.0,1.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,1.0,0,Barış anlaşması,Dış destek yok
+87801,878,Government of United States of America - al-Qaida ,United States of America: Government,2001,2017.0,1.0,5.0,17,1,0.8823529411764706,1,1,1,1,0,,,0,5.0,0,Düşük aktivite,Rekabetçi müdahale
+87901,879,Government of Ivory Coast - MPCI,Ivory Coast: Government,2002,2002.0,1.0,1.0,1,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+88001,880,Government of Ivory Coast - MPIGO,Ivory Coast: Government,2002,2003.0,1.0,1.0,2,1,1.0,1,1,1,0,1,1.0,0.0,0,4.0,0,Barış anlaşması,Vekalet
+88101,881,Government of Ivory Coast - MJP,Ivory Coast: Government,2003,2003.0,1.0,1.0,1,1,1.0,1,1,0,0,0,0.0,0.0,0,4.0,0,Barış anlaşması,Vekalet
+88201,882,Government of Ivory Coast - FRCI,Ivory Coast: Government,2004,2004.0,1.0,1.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,4.0,0,Barış anlaşması,Dış destek yok
+88401,884,Government of India - ABSU,India: Bodoland,1989,1990.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,1,Düşük aktivite,Dış destek yok
+88501,885,Government of India - NDFB,India: Bodoland,1994,1994.0,1.0,5.0,1,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+88502,885,Government of India - NDFB,India: Bodoland,1996,1999.0,1.0,5.0,4,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+88503,885,Government of India - NDFB,India: Bodoland,2001,2004.0,1.0,2.0,4,0,0.0,0,1,1,0,0,1.0,1.0,1,3.0,0,Ateşkes,Rakip olmayan dış destek
+88601,886,Government of India - NDFB - RD,India: Bodoland,2009,2010.0,1.0,2.0,2,1,0.5,0,1,0,0,0,1.0,1.0,1,3.0,0,Ateşkes,Vekalet
+88701,887,Government of Myanmar (Burma) - UWSA,Myanmar (Burma): Wa,1997,1997.0,1.0,4.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,İsyancı zaferi,Dış destek yok
+88801,888,Government of Thailand - Patani insurgents,Thailand: Patani,2003,,0.0,,15,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,,Dış destek yok
+88901,889,Government of Nigeria - Ahlul Sunnah Jamaa,Nigeria: Northern Nigeria,2004,2004.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,4.0,0,Hükümet zaferi,Dış destek yok
+89001,890,Government of Nigeria - NDPVF,Nigeria: Niger Delta,2004,2004.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Ateşkes,Dış destek yok
+89101,891,Government of Israel - Hezbollah,Israel: Southern Lebanon,1990,,0.0,,10,1,1.0,1,1,1,1,1,1.0,0.0,1,2.0,0,,Rekabetçi müdahale
+89102,891,Government of Israel - Hezbollah,Israel: Southern Lebanon,2006,2006.0,1.0,2.0,1,1,1.0,1,1,1,1,1,1.0,0.0,1,2.0,0,Ateşkes,Rekabetçi müdahale
+89301,893,Government of Mauritania - POLISARIO,Mauritania: Sahrawi Arab Democratic Republic (Western Sahara),1975,1978.0,1.0,1.0,4,0,0.0,0,1,1,1,0,1.0,1.0,1,4.0,1,Barış anlaşması,Rekabetçi müdahale
+89401,894,Government of DR Congo (Zaire) - BDK,DR Congo (Zaire): Kongo Kingdom,2007,2008.0,1.0,3.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Hükümet zaferi,Dış destek yok
+89402,894,Government of DR Congo (Zaire) - BDK,DR Congo (Zaire): Kongo Kingdom,2017,2017.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+89501,895,Government of Niger - FLAA,Niger: Government,1991,1992.0,1.0,1.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Dış destek yok
+89601,896,Government of Niger - UFRA,Niger: Government,1997,1997.0,1.0,2.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Ateşkes,Dış destek yok
+89701,897,Government of Niger - MNJ,Niger: Government,2007,2008.0,1.0,2.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Ateşkes,Dış destek yok
+89901,899,Government of Russia (Soviet Union) - Forces of the Caucasus Emirate,Russia (Soviet Union): Caucasus Emirate,2007,2015.0,1.0,3.0,9,0,0.0,0,0,0,0,0,1.0,1.0,1,1.0,0,Hükümet zaferi,Dış destek yok
+90101,901,Government of India - PULF,India: Islamic State,2008,2008.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+90301,903,Government of Ethiopia - SALF,"Ethiopia: Arssi, Bale & Sidamo",1977,1980.0,1.0,5.0,4,1,1.0,1,1,1,1,1,1.0,1.0,1,4.0,1,Düşük aktivite,Rekabetçi müdahale
+90402,904,Government of Ethiopia - SLM,Ethiopia: Sidamaland,1983,1983.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,1,Hükümet zaferi,Dış destek yok
+90601,906,Government of Myanmar (Burma) - MNDAA,Myanmar (Burma): Kokang,2009,2009.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+90602,906,Government of Myanmar (Burma) - MNDAA,Myanmar (Burma): Kokang,2014,2015.0,1.0,5.0,2,0,0.0,0,1,0,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+90603,906,Government of Myanmar (Burma) - MNDAA,Myanmar (Burma): Kokang,2017,2017.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+90801,908,Government of Tajikistan - IMU,Tajikistan: Government,2010,2011.0,1.0,3.0,2,0,0.0,0,0,1,0,0,1.0,1.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+90901,909,Government of Mauritania - AQIM,Mauritania: Government,2010,2010.0,1.0,5.0,1,0,0.0,0,0,1,0,0,,,0,4.0,0,Düşük aktivite,Dış destek yok
+1000601,10006,Government of Ethiopia - IGLF,Ethiopia: Hararghe,1991,1991.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1050901,10509,Government of DR Congo (Zaire) - APCLS,DR Congo (Zaire): Government,2013,2014.0,1.0,5.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1051601,10516,Government of Turkey - TAK,Turkey: Government,2016,2016.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,2.0,0,Düşük aktivite,Dış destek yok
+1058901,10589,Government of Kenya - Al-Shabaab,Kenya: Northeastern Province and Coast,2015,,0.0,,3,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1084201,10842,Government of Ivory Coast - FDSI-CI,Ivory Coast: Government,2011,2011.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1085501,10855,Government of Yemen (North Yemen) - Ansarallah,Yemen (North Yemen): Government,2014,2015.0,1.0,4.0,2,1,1.0,1,1,1,1,0,1.0,0.0,0,2.0,0,İsyancı zaferi,Rekabetçi müdahale
+1088501,10885,Government of Libya - Forces of Muammar Gaddafi,Libya: Government,2011,2011.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1096101,10961,Government of Pakistan - IMU,Pakistan: Government,2014,2014.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Aktör sona erdi,Dış destek yok
+1098501,10985,Government of Bangladesh - PBCP,Bangladesh: Government,2005,2005.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1101801,11018,Government of Myanmar (Burma) - NSCN-K,Myanmar (Burma): Nagaland,1991,1991.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1101802,11018,Government of Myanmar (Burma) - NSCN-K,Myanmar (Burma): Nagaland,1995,1995.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1101803,11018,Government of Myanmar (Burma) - NSCN-K,Myanmar (Burma): Nagaland,2000,2001.0,1.0,5.0,2,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1101804,11018,Government of Myanmar (Burma) - NSCN-K,Myanmar (Burma): Nagaland,2005,2007.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1124601,11246,Government of Philippines - BIFM,Philippines: Mindanao,2012,2016.0,1.0,6.0,5,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Aktör sona erdi,Dış destek yok
+1129901,11299,Government of India - NLFT-B,India: Tripura,2004,2004.0,1.0,5.0,1,0,0.0,0,1,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Rakip olmayan dış destek
+1133601,11336,Government of Pakistan - Lashkar-e-Islam,Pakistan: Government,2009,2010.0,1.0,5.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1133602,11336,Government of Pakistan - Lashkar-e-Islam,Pakistan: Government,2012,2014.0,1.0,5.0,3,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1137701,11377,Government of DR Congo (Zaire) - CNPSC,DR Congo (Zaire): Government,2011,2012.0,1.0,5.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1137702,11377,Government of DR Congo (Zaire) - CNPSC,DR Congo (Zaire): Government,2014,2014.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1137703,11377,Government of DR Congo (Zaire) - CNPSC,DR Congo (Zaire): Government,2017,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+1149701,11497,Government of Pakistan - TTP - TA,Pakistan: Government,2012,2012.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1152101,11521,Government of Pakistan - UBA,Pakistan: Balochistan,2016,2016.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1180501,11805,Government of South Sudan - SSDM/A - Cobra Faction,South Sudan: Government,2013,2013.0,1.0,1.0,1,1,1.0,1,1,0,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+1193201,11932,Government of India - CPI-ML-J,India: Government,2000,2000.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1197101,11971,Government of India - GNLA,India: Garoland,2012,2012.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1197102,11971,Government of India - GNLA,India: Garoland,2014,2014.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,3.0,0,Aktör sona erdi,Dış destek yok
+1197201,11972,Government of Myanmar (Burma) - SSPP,Myanmar (Burma): Shan,2011,2011.0,1.0,2.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Ateşkes,Dış destek yok
+1197202,11972,Government of Myanmar (Burma) - SSPP,Myanmar (Burma): Shan,2013,2013.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1197203,11972,Government of Myanmar (Burma) - SSPP,Myanmar (Burma): Shan,2015,2015.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1197301,11973,Government of Syria - Syrian insurgents,Syria: Government,2011,,0.0,,7,1,1.0,1,1,1,1,1,1.0,1.0,0,2.0,0,,Rekabetçi müdahale
+1197501,11975,Government of Sudan - SPLM/A-North,Sudan: Government,2011,2011.0,1.0,1.0,1,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+1197601,11976,Government of Sudan - SSLM/A,Sudan: Government,2011,2011.0,1.0,6.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1197701,11977,Government of Sudan - Republic of South Sudan,Sudan: Abyei,2011,2011.0,1.0,6.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,4.0,0,Aktör sona erdi,Dış destek yok
+1197801,11978,Government of South Sudan - SSDM/A,South Sudan: Government,2011,2011.0,1.0,1.0,1,1,1.0,1,1,0,0,0,,,0,4.0,0,Barış anlaşması,Vekalet
+1197901,11979,Government of South Sudan - SSLM/A,South Sudan: Government,2011,2012.0,1.0,2.0,2,0,0.0,0,0,0,0,0,,,0,4.0,0,Ateşkes,Dış destek yok
+1198001,11980,Government of Libya - NTC,Libya: Government,2011,2011.0,1.0,4.0,1,1,1.0,1,1,1,1,0,0.0,0.0,0,4.0,0,İsyancı zaferi,Rekabetçi müdahale
+1198201,11982,Government of DR Congo (Zaire) - M23,DR Congo (Zaire): Government,2012,2013.0,1.0,1.0,2,1,1.0,1,1,1,0,1,1.0,1.0,0,4.0,0,Barış anlaşması,Vekalet
+1198202,11982,Government of DR Congo (Zaire) - M23,DR Congo (Zaire): Government,2017,2017.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1198401,11984,Government of Algeria - MUJAO,Algeria: Government,2012,2012.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1198501,11985,Government of Mali - CMA,Mali: Azawad,2012,2012.0,1.0,4.0,1,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,İsyancı zaferi,Dış destek yok
+1198502,11985,Government of Mali - CMA,Mali: Azawad,2014,2015.0,1.0,1.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Barış anlaşması,Dış destek yok
+1198601,11986,Government of Mali - Ansar Dine,Mali: Government,2012,2013.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1198602,11986,Government of Mali - Ansar Dine,Mali: Government,2015,2016.0,1.0,6.0,2,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1198701,11987,Government of Mali - Military faction (Red Berets),Mali: Government,2012,2012.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1198801,11988,Government of Sudan - SRF,Sudan: Government,2011,2017.0,1.0,2.0,7,1,1.0,1,1,1,0,0,0.0,0.0,0,4.0,0,Ateşkes,Vekalet
+1199001,11990,Government of China - ETIM,"China: East Turkestan
+",2008,2008.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1199101,11991,Government of Bangladesh - PBCP-J,Bangladesh: Government,2005,2006.0,1.0,5.0,2,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1200901,12009,Government of DR Congo (Zaire) - Kata Katanga,DR Congo (Zaire): Katanga,2013,2014.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1210201,12102,Government of Rwanda - FDLR,Rwanda: Government,2001,2002.0,1.0,5.0,2,1,1.0,1,1,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Vekalet
+1210202,12102,Government of Rwanda - FDLR,Rwanda: Government,2009,2012.0,1.0,5.0,4,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1210203,12102,Government of Rwanda - FDLR,Rwanda: Government,2016,2016.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,1.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1210401,12104,Government of Ethiopia - Forces of Harar garrison,Ethiopia: Government,1991,1991.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1213901,12139,Government of Malaysia - Sultanate of Sulu,Malaysia: Sabah,2013,2013.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,0,Hükümet zaferi,Dış destek yok
+1229801,12298,Government of Tajikistan - PFT,Tajikistan: Government,1992,1992.0,1.0,2.0,1,0,0.0,0,1,0,0,0,0.0,0.0,0,3.0,0,Ateşkes,Rakip olmayan dış destek
+1230001,12300,Government of Tajikistan - Forces of Mullo Abdullo,Tajikistan: Government,2000,2000.0,1.0,3.0,1,0,0.0,0,1,0,0,0,0.0,0.0,0,3.0,0,Hükümet zaferi,Rakip olmayan dış destek
+1230002,12300,Government of Tajikistan - Forces of Mullo Abdullo,Tajikistan: Government,2010,2010.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,3.0,0,Hükümet zaferi,Dış destek yok
+1238001,12380,Government of Central African Republic - anti-Balaka,Central African Republic: Government,2013,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+1241301,12413,Government of South Sudan - SPLM/A - IO,South Sudan: Government,2013,,0.0,,5,1,0.6,1,1,1,1,1,1.0,0.0,0,4.0,0,,Rekabetçi müdahale
+1242201,12422,Government of Cameroon - Jama'atu Ahlis Sunna Lidda'awati wal-Jihad,Cameroon: Government,2015,2017.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1246301,12463,Government of DR Congo (Zaire) - Forces of Paul Joseph Mukungubila,DR Congo (Zaire): Government,2013,2013.0,1.0,3.0,1,0,0.0,0,0,0,0,0,1.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1248701,12487,Government of Egypt - Ansar Bayt al-Maqdis,Egypt: Government,2014,2014.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,0,Aktör sona erdi,Dış destek yok
+1257101,12571,Government of Mali - MUJAO,Mali: Government,2013,2013.0,1.0,6.0,1,0,0.0,0,0,1,0,0,,,0,4.0,0,Aktör sona erdi,Dış destek yok
+1257501,12575,Government of Mali - AQIM,Mali: Government,2009,2009.0,1.0,5.0,1,0,0.0,0,0,1,0,0,,,0,4.0,0,Düşük aktivite,Dış destek yok
+1257502,12575,Government of Mali - AQIM,Mali: Government,2013,2017.0,1.0,6.0,5,0,0.0,0,0,1,0,0,,,0,4.0,0,Aktör sona erdi,Dış destek yok
+1257801,12578,Government of Mali - Signed-in-Blood Battalion,Mali: Government,2013,2013.0,1.0,6.0,1,0,0.0,0,0,1,0,0,1.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1258201,12582,Government of Mali - al-Murabitun,Mali: Government,2014,2014.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1382101,13821,Government of Syria - PYD,Syria: Rojava Kurdistan,2012,2015.0,1.0,6.0,3,0,0.0,0,0,0,0,0,1.0,1.0,1,2.0,0,Aktör sona erdi,Dış destek yok
+1389101,13891,Government of Iraq - al-Mahdi Army,Iraq: Government,2004,2004.0,1.0,2.0,1,0,0.0,0,1,1,1,0,1.0,0.0,0,2.0,0,Ateşkes,Rekabetçi müdahale
+1389102,13891,Government of Iraq - al-Mahdi Army,Iraq: Government,2007,2008.0,1.0,2.0,2,0,0.0,0,1,1,1,0,1.0,0.0,0,2.0,0,Ateşkes,Rekabetçi müdahale
+1405901,14059,Government of Libya - Forces of the House of Representatives,Libya: Government,2014,2015.0,1.0,1.0,2,0,0.0,0,1,1,1,0,0.0,0.0,0,4.0,0,Barış anlaşması,Rekabetçi müdahale
+1405902,14059,Government of Libya - Forces of the House of Representatives,Libya: Government,2017,2017.0,1.0,5.0,1,0,0.0,0,1,1,1,0,0.0,0.0,0,4.0,0,Düşük aktivite,Rekabetçi müdahale
+1408501,14085,Government of Ukraine - Maidan,Ukraine: Government,2014,2014.0,1.0,4.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,1.0,0,İsyancı zaferi,Dış destek yok
+1410201,14102,Government of India - NDFB-S,India: Bodoland,2013,2014.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1412401,14124,Government of Ukraine - DPR,Ukraine: Donetsk,2014,2014.0,1.0,6.0,1,1,1.0,1,1,1,1,1,1.0,0.0,1,1.0,0,Aktör sona erdi,Rekabetçi müdahale
+1413401,14134,Government of Sudan - SARC,Sudan: Government,2014,2014.0,1.0,2.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Ateşkes,Dış destek yok
+1413402,14134,Government of Sudan - SARC,Sudan: Government,2017,2017.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1415001,14150,Government of Sudan - Darfur Joint Resistance Forces,Sudan: Government,2014,2015.0,1.0,6.0,2,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1418401,14184,Government of Ukraine - LPR,Ukraine: Lugansk,2014,2014.0,1.0,6.0,1,1,1.0,1,1,1,1,1,1.0,0.0,1,1.0,0,Aktör sona erdi,Rekabetçi müdahale
+1421001,14210,Government of Ukraine - United Armed Forces of Novorossiya,Ukraine: Novorossiya,2014,2015.0,1.0,6.0,2,1,1.0,1,1,1,1,1,1.0,1.0,1,1.0,0,Aktör sona erdi,Rekabetçi müdahale
+1422701,14227,Government of Pakistan - Jamaat-ul-Ahrar,Pakistan: Government,2014,2014.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,3.0,0,Aktör sona erdi,Dış destek yok
+1424401,14244,Government of Lebanon - IS,Lebanon: Islamic State,2014,2015.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1424402,14244,Government of Lebanon - IS,Lebanon: Islamic State,2017,2017.0,1.0,5.0,1,0,0.0,0,0,1,0,0,1.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1424901,14249,Government of Libya - Zintan Military Council,Libya: Government,2014,2014.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1427301,14273,Government of Myanmar (Burma) - PSLF,Myanmar (Burma): Government,2013,2015.0,1.0,5.0,3,0,0.0,0,0,0,0,0,1.0,1.0,0,3.0,0,Düşük aktivite,Dış destek yok
+1427302,14273,Government of Myanmar (Burma) - PSLF,Myanmar (Burma): Government,2017,,0.0,,1,0,0.0,0,0,0,0,0,1.0,1.0,0,3.0,0,,Dış destek yok
+1431901,14319,Government of Pakistan - IS,Pakistan: Islamic State,2016,,0.0,,2,0,0.0,0,0,1,0,0,0.0,0.0,1,3.0,0,,Dış destek yok
+1432001,14320,Government of Afghanistan - IS,Afghanistan: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,1.0,0.0,1,3.0,0,,Dış destek yok
+1447101,14471,Government of Romania - Military faction (forces of Nicolae Ceausescu),Romania: Government,1989,1989.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,1.0,1,Hükümet zaferi,Dış destek yok
+1452801,14528,Government of Burundi - Military faction (forces of Godefroid Niyombare),Burundi: Government,2015,2015.0,1.0,6.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Aktör sona erdi,Dış destek yok
+1459501,14595,Government of Yemen (North Yemen) - Forces of Hadi,Yemen (North Yemen): Government,2015,,0.0,,3,0,0.0,0,1,1,1,0,0.0,0.0,0,2.0,0,,Rekabetçi müdahale
+1460901,14609,Government of Yemen (North Yemen) - IS,Yemen (North Yemen): Islamic State,2015,2015.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1461001,14610,Government of Mali - FLM,Mali: Macina Empire,2015,2015.0,1.0,6.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,Aktör sona erdi,Dış destek yok
+1461901,14619,Government of Russia (Soviet Union) - IS,Russia: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,1.0,1.0,1,1.0,0,,Dış destek yok
+1462001,14620,Government of Syria - IS,Syria: Islamic State,2013,,0.0,,5,0,0.0,0,0,1,0,0,1.0,1.0,1,2.0,0,,Dış destek yok
+1464901,14649,Government of Burundi - FPB,Burundi: Government,2015,2015.0,1.0,5.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1466601,14666,Government of Cameroon - IS,Cameroon: Islamic State,2015,2016.0,1.0,5.0,2,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1466701,14667,Government of Chad - IS,Chad: Islamic State,2015,2015.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1466702,14667,Government of Chad - IS,Chad: Islamic State,2017,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1466801,14668,Government of Niger - IS,Niger: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1466901,14669,Government of Nigeria - IS,Nigeria: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1467701,14677,Government of Egypt - IS,Egypt: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,0.0,0.0,1,2.0,0,,Dış destek yok
+1468501,14685,Government of India - UNLFW,India: Western South East Asia,2015,,0.0,,3,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,,Dış destek yok
+1470101,14701,Government of Turkey - IS,Turkey: Islamic State,2015,2017.0,1.0,5.0,3,0,0.0,0,0,1,0,0,0.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1471801,14718,Government of Bangladesh - IS,Bangladesh: Islamic State,2016,2017.0,1.0,5.0,2,0,0.0,0,0,1,0,0,1.0,0.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1474101,14741,Government of Jordan - IS,Jordan: Islamic State,2016,2016.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1474501,14745,Government of Libya - IS,Libya: Islamic State,2015,,0.0,,3,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1474701,14747,Government of Tunisia - IS,Tunisia: Islamic State,2016,2016.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1478401,14784,Government of Syria - SDF,Syria: Government/Rojava Kurdistan,2016,2016.0,1.0,5.0,1,0,0.0,0,0,0,0,0,1.0,1.0,0,2.0,0,Düşük aktivite,Dış destek yok
+1484201,14842,Government of Burundi - RED-TABARA ,Burundi: Government,2014,,0.0,,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+1484701,14847,Government of Algeria - IS,Algeria: Islamic State,2015,2015.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,Düşük aktivite,Dış destek yok
+1489501,14895,Government of Iran - IS,Iran: Islamic State,2017,2017.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,1,2.0,0,Düşük aktivite,Dış destek yok
+1491301,14913,Government of Philippines - Maute group,Philippines: Mindanao,2016,2016.0,1.0,6.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Aktör sona erdi,Dış destek yok
+1492901,14929,Government of DR Congo (Zaire) - Kamuina Nsapu,DR Congo (Zaire): Government,2016,,0.0,,2,0,0.0,0,0,0,0,0,1.0,1.0,0,4.0,0,,Dış destek yok
+1497301,14973,Government of Egypt - Harakit Sawa'id Misr,Egypt: Government,2017,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,0,,Dış destek yok
+1506501,15065,Government of Turkey - Yurtta Sulh Konseyi,Turkey: Government,2016,2016.0,1.0,3.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,0,Hükümet zaferi,Dış destek yok
+1506901,15069,Government of Myanmar (Burma) - ARSA,Myanmar (Burma): Arakan,2016,2017.0,1.0,5.0,2,0,0.0,0,0,0,0,0,1.0,1.0,1,3.0,0,Düşük aktivite,Dış destek yok
+1510001,15100,Government of Ukraine - DPR,Ukraine: Novorossiya,2015,,0.0,,3,1,1.0,1,1,1,1,1,1.0,1.0,1,1.0,0,,Rekabetçi müdahale
+1510101,15101,Government of Ukraine - LPR,Ukraine: Novorossiya,2015,,0.0,,3,1,1.0,1,1,1,1,1,1.0,1.0,1,1.0,0,,Rekabetçi müdahale
+1510801,15108,Government of Mali - JNIM,Mali: Government,2017,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,,Dış destek yok
+1513501,15135,Government of DR Congo (Zaire) - MNR,DR Congo (Zaire): Government,2017,2017.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,4.0,0,Düşük aktivite,Dış destek yok
+1522501,15225,Government of Libya - Forces of Khalifa al-Ghawil,Libya: Government,2017,2017.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1525901,15259,Government of Mali - IS,Mali: Islamic State,2017,,0.0,,1,0,0.0,0,0,1,0,0,0.0,0.0,1,4.0,0,,Dış destek yok
+1526201,15262,Government of Egypt - Jama'at Ansar al-Islam,Egypt: Government,2017,2017.0,1.0,5.0,1,0,0.0,0,0,1,0,0,0.0,0.0,0,2.0,0,Düşük aktivite,Dış destek yok
+1533301,15333,Government of Libya - PFLL,Libya: Government,2017,2017.0,1.0,3.0,1,0,0.0,0,0,0,0,0,0.0,0.0,0,4.0,0,Hükümet zaferi,Dış destek yok
+1547301,15473,Government of Philippines - IS,Philippines: Islamic State,2016,,0.0,,2,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,,Dış destek yok
+1547401,15474,Government of Philippines - al-Harakat al-Islamiyah,Philippines: Mindanao,2016,2016.0,1.0,6.0,1,0,0.0,0,0,1,0,0,1.0,1.0,1,3.0,0,Aktör sona erdi,Dış destek yok

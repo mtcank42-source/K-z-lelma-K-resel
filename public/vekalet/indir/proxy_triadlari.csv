@@ -1,0 +1,1008 @@
+﻿year,dyad_id,dyad_name,conflict_id,location,actor_name,oppo_name,ext_name,sup_cow,loc_cow,rivalry_name,ext_alleged,ext_elements,proxy_strict,ext_x,ext_p,ext_y,ext_w,ext_m,ext_t,ext_f,ext_i,ext_l,ext_o,ext_u,ext_sum
+1975,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1975,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1975,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1975,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,0,1,0,0,0,0,0,3
+1975,644,Government of Cambodia (Kampuchea) - KR,300,Cambodia (Kampuchea): Government,KR,Government of Cambodia (Kampuchea),Government of Vietnam (North Vietnam),816.0,811,Cambodia-Vietnam,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1975,790,Government of Ethiopia - ALF,363,Ethiopia: Afar,ALF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1975,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,2
+1975,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Egypt,651.0,666,Egypt-Israel,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1975,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1975,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1975,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,1,1,1,1,0,0,0,0,0,4
+1975,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1975,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1975,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1975,488,Government of Thailand - CPT,240,Thailand: Government,CPT,Government of Thailand,Government of Vietnam (North Vietnam),816.0,800,Thailand-Vietnam 2,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1975,700,Government of Zimbabwe (Rhodesia) - ZANU,318,Zimbabwe (Rhodesia): Government,ZANU,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1976,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1976,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,0,1,0,0,0,0,0,3
+1976,570,Government of Ethiopia - ELF,275,Ethiopia: Eritrea,ELF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+1976,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1976,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Egypt,651.0,666,Egypt-Israel,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1976,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1976,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1976,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,1,0,0,1,1,0,0,0,1,0,0,4
+1976,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1976,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1976,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1976,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1976,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,662,Government of Sudan - National Front,309,Sudan: Government,National Front,Government of Sudan,Government of Libya,620.0,625,Libya-Sudan,0,0.0,1,0,0,0,1,0,1,0,0,0,0,0,2
+1976,488,Government of Thailand - CPT,240,Thailand: Government,CPT,Government of Thailand,Government of Vietnam (North Vietnam),816.0,800,Thailand-Vietnam 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1976,700,Government of Zimbabwe (Rhodesia) - ZANU,318,Zimbabwe (Rhodesia): Government,ZANU,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1976,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Zambia,551.0,552,Zambia-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1977,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1977,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1977,602,Government of Chad - FAP,288,Chad: Government,FAP,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1977,583,Government of DR Congo (Zaire) - FLNC,283,DR Congo (Zaire): Government,FLNC,Government of DR Congo (Zaire),Government of Angola,540.0,490,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,903,Government of Ethiopia - SALF,436,"Ethiopia: Arssi, Bale & Sidamo",SALF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,1,1,0,1,0,0,0,0,0,3
+1977,570,Government of Ethiopia - ELF,275,Ethiopia: Eritrea,ELF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,556,Government of Ethiopia - EDU,267,Ethiopia: Government,EDU,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1977,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,1,0,1,1,0,1,1,0,1,0,0,6
+1977,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1977,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1977,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1977,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1977,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of Zimbabwe (Rhodesia),552.0,541,Mozambique-Zimbabwe,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1977,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1977,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1977,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1977,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,488,Government of Thailand - CPT,240,Thailand: Government,CPT,Government of Thailand,Government of Vietnam (North Vietnam),816.0,800,Thailand-Vietnam 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1977,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1977,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Zambia,551.0,552,Zambia-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1978,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1978,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1978,645,Government of Cambodia (Kampuchea) - KNUFNS,300,Cambodia (Kampuchea): Government,KNUFNS,Government of Cambodia (Kampuchea),Government of Vietnam (North Vietnam),816.0,811,Cambodia-Vietnam,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1978,602,Government of Chad - FAP,288,Chad: Government,FAP,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1978,583,Government of DR Congo (Zaire) - FLNC,283,DR Congo (Zaire): Government,FLNC,Government of DR Congo (Zaire),Government of Angola,540.0,490,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,903,Government of Ethiopia - SALF,436,"Ethiopia: Arssi, Bale & Sidamo",SALF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,1,1,0,1,0,0,0,0,0,3
+1978,570,Government of Ethiopia - ELF,275,Ethiopia: Eritrea,ELF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,556,Government of Ethiopia - EDU,267,Ethiopia: Government,EDU,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,1,1,1,0,1,0,1,0,0,5
+1978,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,566,Government of Iraq - KDP-QM,271,Iraq: Kurdistan,KDP-QM,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,1,0.0,0,0,0,0,0,0,0,0,0,1,0,1,2
+1978,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1978,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Iraq,645.0,666,Iraq-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1978,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1978,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1978,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1978,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of Zimbabwe (Rhodesia),552.0,541,Mozambique-Zimbabwe,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1978,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1978,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1978,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,488,Government of Thailand - CPT,240,Thailand: Government,CPT,Government of Thailand,Government of Vietnam (North Vietnam),816.0,800,Thailand-Vietnam 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1978,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1978,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Zambia,551.0,552,Zambia-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1979,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1979,713,Government of Angola - FNLA,327,Angola: Government,FNLA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1979,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1979,645,Government of Cambodia (Kampuchea) - KNUFNS,300,Cambodia (Kampuchea): Government,KNUFNS,Government of Cambodia (Kampuchea),Government of Vietnam (North Vietnam),816.0,811,Cambodia-Vietnam,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1979,602,Government of Chad - FAP,288,Chad: Government,FAP,Government of Chad,Government of Libya,620.0,483,Chad-Libya,1,0.0,0,0,1,0,0,0,0,0,0,0,0,0,1
+1979,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1979,903,Government of Ethiopia - SALF,436,"Ethiopia: Arssi, Bale & Sidamo",SALF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,1,0,1,0,0,0,0,0,2
+1979,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1979,756,Government of Iran - APCO,339,Iran: Arabistan,APCO,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1979,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1979,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1979,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1979,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1979,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of Zimbabwe (Rhodesia),552.0,541,Mozambique-Zimbabwe,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1979,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1979,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1979,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1979,676,Government of Uganda - Kikosi Maalum,314,Uganda: Government,Kikosi Maalum,Government of Uganda,Government of Tanzania,510.0,500,Tanzania-Uganda,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1979,678,Government of Uganda - Fronasa,314,Uganda: Government,Fronasa,Government of Uganda,Government of Tanzania,510.0,500,Tanzania-Uganda,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1979,679,Government of Uganda - UNLF,314,Uganda: Government,UNLF,Government of Uganda,Government of Tanzania,510.0,500,Tanzania-Uganda,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1979,458,Government of Yemen (North Yemen) - NDF,230,Yemen (North Yemen): Government,NDF,Government of Yemen (North Yemen),Government of South Yemen,680.0,678,N. Yemen-S. Yemen,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1979,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Mozambique,541.0,552,Mozambique-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1979,701,Government of Zimbabwe (Rhodesia) - PF,318,Zimbabwe (Rhodesia): Government,PF,Government of Zimbabwe (Rhodesia),Government of Zambia,551.0,552,Zambia-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1980,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1980,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1980,903,Government of Ethiopia - SALF,436,"Ethiopia: Arssi, Bale & Sidamo",SALF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,1,0,1,0,0,0,0,0,2
+1980,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+1980,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1980,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1980,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1980,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1980,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1980,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1980,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1980,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1980,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1980,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1980,458,Government of Yemen (North Yemen) - NDF,230,Yemen (North Yemen): Government,NDF,Government of Yemen (North Yemen),Government of South Yemen,680.0,678,N. Yemen-S. Yemen,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1981,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1981,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1981,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1981,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1981,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1981,406,Government of Iran - KDPI,205,Iran: Kurdistan,KDPI,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1981,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,1,0,0,3
+1981,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1981,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1981,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1981,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1981,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1981,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1981,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Mozambique,541.0,560,Mozambique-South Africa,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1981,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1981,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1981,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1981,458,Government of Yemen (North Yemen) - NDF,230,Yemen (North Yemen): Government,NDF,Government of Yemen (North Yemen),Government of South Yemen,680.0,678,N. Yemen-S. Yemen,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1982,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1982,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1982,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,1,1,0,0,2
+1982,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1982,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1982,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,1,0,0,3
+1982,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1982,472,Government of Israel - PLO,234,Israel: Palestine,PLO,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,1,0,1,1,0,0,0,0,0,0,0,2
+1982,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1982,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1982,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1982,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1982,742,Government of Nicaragua - Contras,336,Nicaragua: Government,Contras,Government of Nicaragua,Government of Honduras,91.0,93,Honduras-Nicaragua 2,0,0.0,1,0,0,0,0,0,0,0,0,1,1,0,2
+1982,743,Government of Somalia - SSDF,337,Somalia: Government,SSDF,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1982,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1982,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Mozambique,541.0,560,Mozambique-South Africa,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1982,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1982,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1982,458,Government of Yemen (North Yemen) - NDF,230,Yemen (North Yemen): Government,NDF,Government of Yemen (North Yemen),Government of South Yemen,680.0,678,N. Yemen-S. Yemen,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1983,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1983,604,Government of Chad - GUNT,288,Chad: Government,GUNT,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,1,0,0,1,1,0,0,0,1,0,0,4
+1983,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1983,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,1,1,0,0,2
+1983,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,717,Government of Ethiopia - WSLF,329,Ethiopia: Ogaden,WSLF,Government of Ethiopia,Government of Somalia,520.0,530,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1983,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1983,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1983,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1983,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1983,527,Government of Lebanon - NSF,260,Lebanon: Government,NSF,Government of Lebanon,Government of Syria,652.0,660,Lebanon-Syria,0,0.0,1,1,0,0,1,1,0,0,0,0,0,0,3
+1983,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1983,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1983,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1983,742,Government of Nicaragua - Contras,336,Nicaragua: Government,Contras,Government of Nicaragua,Government of Honduras,91.0,93,Honduras-Nicaragua 2,0,0.0,1,0,0,0,0,0,0,0,0,1,1,0,2
+1983,743,Government of Somalia - SSDF,337,Somalia: Government,SSDF,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,744,Government of Somalia - SNM,337,Somalia: Government,SNM,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1983,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1983,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Mozambique,541.0,560,Mozambique-South Africa,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1983,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1983,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1983,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1983,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Libya,620.0,625,Libya-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1984,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1984,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1984,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1984,604,Government of Chad - GUNT,288,Chad: Government,GUNT,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,1,0,0,1,1,0,0,0,1,0,0,4
+1984,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1984,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,1,1,0,0,2
+1984,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,1,0,0,0,0,0,0,0,0,1
+1984,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1984,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1984,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1984,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1984,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1984,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1984,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1984,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1984,742,Government of Nicaragua - Contras,336,Nicaragua: Government,Contras,Government of Nicaragua,Government of Honduras,91.0,93,Honduras-Nicaragua 2,0,0.0,1,0,0,0,0,0,0,0,0,1,1,0,2
+1984,743,Government of Somalia - SSDF,337,Somalia: Government,SSDF,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1984,744,Government of Somalia - SNM,337,Somalia: Government,SNM,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1984,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1984,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1984,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1984,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Libya,620.0,625,Libya-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1984,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1985,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1985,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1985,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1985,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1985,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,1,1,0,0,2
+1985,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1985,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1985,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,1,0,0,0,0,0,2
+1985,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1985,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1985,530,Government of Lebanon - NUF,260,Lebanon: Government,NUF,Government of Lebanon,Government of Syria,652.0,660,Lebanon-Syria,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1985,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1985,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1985,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1985,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1985,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1985,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1985,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1985,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1985,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1985,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1986,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1986,604,Government of Chad - GUNT,288,Chad: Government,GUNT,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,1,0,0,1,1,0,0,0,1,0,0,4
+1986,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1986,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1986,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1986,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1986,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+1986,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1986,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1986,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1986,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1986,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1986,744,Government of Somalia - SNM,337,Somalia: Government,SNM,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1986,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1986,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1986,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1986,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Zimbabwe (Rhodesia),552.0,560,South Africa-Zimbabwe,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+1986,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1986,785,Government of Togo - MTD,358,Togo: Government,MTD,Government of Togo,Government of Ghana,452.0,461,Ghana-Togo,1,0.0,0,0,0,0,1,0,1,0,0,0,0,0,2
+1986,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1986,685,Government of Uganda - UPDA,314,Uganda: Government,UPDA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1987,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1987,605,Government of Chad - CDR,288,Chad: Government,CDR,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,1,0,0,1,1,0,0,0,0,0,0,3
+1987,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,1,1,0,0,2
+1987,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1987,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1987,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1987,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1987,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+1987,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1987,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1987,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1987,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1987,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1987,744,Government of Somalia - SNM,337,Somalia: Government,SNM,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1987,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1987,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1987,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1987,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1987,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1987,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,725,Government of Afghanistan - Harakat-i Inqilab-i Islami-yi Afghanistan ,333,Afghanistan: Government,Harakat-i Inqilab-i Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,728,Government of Afghanistan - Jabha-yi Nijat-i Milli-yi Afghanistan ,333,Afghanistan: Government,Jabha-yi Nijat-i Milli-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,730,Government of Afghanistan - Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,333,Afghanistan: Government,Ittihad-i Islami Bara-yi Azadi-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1988,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of South Africa,560.0,540,Angola-South Africa,0,0.0,1,1,0,0,1,1,1,1,0,1,0,0,6
+1988,625,Government of Colombia - M-19,289,Colombia: Government,M-19,Government of Colombia,Government of Nicaragua,93.0,100,Colombia-Nicaragua,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1988,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,555,Government of Ethiopia - TPLF,267,Ethiopia: Government,TPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1988,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1988,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,1,0,0,1,0,1,0,0,0,0,3
+1988,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,1,0,1,1,0,1,0,0,0,0,4
+1988,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1988,473,Government of Israel - Rejectionist Front,234,Israel: Palestine,Rejectionist Front,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1988,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1988,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1988,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,Government of South Africa,560.0,541,Mozambique-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1988,744,Government of Somalia - SNM,337,Somalia: Government,SNM,Government of Somalia,Government of Ethiopia,530.0,520,Ethiopia-Somalia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+1988,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1988,766,Government of South Africa - ANC,345,South Africa: Government,ANC,Government of South Africa,Government of Zambia,551.0,560,South Africa-Zambia,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1988,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Angola,540.0,560,Angola-South Africa,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1988,641,Government of South Africa - SWAPO,298,South Africa: Namibia,SWAPO,Government of South Africa,Government of Cuba,40.0,560,Cuba-South Africa,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1988,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1988,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1989,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1989,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1989,729,Government of Afghanistan - Mahaz-i Milli-yi Islami-yi Afghanistan ,333,Afghanistan: Government,Mahaz-i Milli-yi Islami-yi Afghanistan ,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1989,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1989,606,Government of Chad - Islamic Legion,288,Chad: Government,Islamic Legion,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,558,Government of Ethiopia - EPRDF,267,Ethiopia: Government,EPRDF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1989,564,Government of Iraq - KDP,271,Iraq: Kurdistan,KDP,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1989,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1989,475,Government of Israel - PFLP-GC,234,Israel: Palestine,PFLP-GC,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1989,759,Government of Liberia - NPFL,341,Liberia: Government,NPFL,Government of Liberia,Government of Burkina Faso,439.0,450,Burkina Faso-Liberia,0,0.0,1,0,1,0,1,0,1,1,0,0,1,0,5
+1989,759,Government of Liberia - NPFL,341,Liberia: Government,NPFL,Government of Liberia,Government of Ivory Coast,437.0,450,Ivory Coast-Liberia,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1989,759,Government of Liberia - NPFL,341,Liberia: Government,NPFL,Government of Liberia,Government of Libya,620.0,450,Liberia-Libya,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1989,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Algeria,615.0,600,Algeria-Morocco,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1989,721,Government of Morocco - POLISARIO,331,Morocco: Sahrawi Arab Democratic Republic (Western Sahara),POLISARIO,Government of Morocco,Government of Libya,620.0,600,Libya-Morocco,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1989,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,South African elements,560.0,541,Mozambique-South Africa,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1989,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1989,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1990,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1990,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1990,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1990,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1990,606,Government of Chad - Islamic Legion,288,Chad: Government,Islamic Legion,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1990,609,Government of Chad - MPS,288,Chad: Government,MPS,Government of Chad,Government of Libya,620.0,483,Chad-Libya,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+1990,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1990,558,Government of Ethiopia - EPRDF,267,Ethiopia: Government,EPRDF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1990,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1990,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1990,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+1990,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1990,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1990,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1990,759,Government of Liberia - NPFL,341,Liberia: Government,NPFL,Government of Liberia,Government of Burkina Faso,439.0,450,Burkina Faso-Liberia,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1990,759,Government of Liberia - NPFL,341,Liberia: Government,NPFL,Government of Liberia,Government of Ivory Coast,437.0,450,Ivory Coast-Liberia,0,0.0,1,0,0,0,0,0,0,0,0,1,1,0,2
+1990,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,South African elements,560.0,541,Mozambique-South Africa,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1990,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1990,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1991,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1991,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1991,727,Government of Afghanistan - Hizb-i Islami-yi Afghanistan - Khalis faction,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan - Khalis faction,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1991,831,Government of Angola - FLEC-R,387,Angola: Cabinda,FLEC-R,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1991,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1991,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1991,571,Government of Ethiopia - EPLF,275,Ethiopia: Eritrea,EPLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1991,558,Government of Ethiopia - EPRDF,267,Ethiopia: Government,EPRDF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,1,0,0,0,1,0,0,2
+1991,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+1991,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1991,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1991,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1991,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1991,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1991,722,Government of Mozambique - Renamo,332,Mozambique: Government,Renamo,Government of Mozambique,South African elements,560.0,541,Mozambique-South Africa,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1991,818,Government of Sierra Leone - RUF,382,Sierra Leone: Government,RUF,Government of Sierra Leone,Government of Libya,620.0,451,Libya-Sierra Leone,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1991,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1991,822,Government of Turkey - DHKP-C,383,Turkey: Government,DHKP-C,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1991,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1992,724,Government of Afghanistan - Jam'iyyat-i Islami-yi Afghanistan,333,Afghanistan: Government,Jam'iyyat-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1992,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+1992,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1992,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1992,834,Government of Bosnia-Herzegovina - Serbian irregulars,389,Bosnia-Herzegovina: Serb,Serbian irregulars,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1992,835,Government of Bosnia-Herzegovina - Serbian Republic of Bosnia-Herzegovina,389,Bosnia-Herzegovina: Serb,Serbian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1992,836,Government of Croatia - Serbian irregulars,390,Croatia: Serb,Serbian irregulars,Government of Croatia,Government of Serbia (Yugoslavia),345.0,344,Croatia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1992,837,Government of Croatia - Serbian Republic of Krajina,390,Croatia: Serb,Serbian Republic of Krajina,Government of Croatia,Government of Serbia (Yugoslavia),345.0,344,Croatia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1992,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+1992,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1992,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1992,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1992,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1992,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1992,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1993,734,Government of Afghanistan - Junbish-i Milli-yi Islami,333,Afghanistan: Government,Junbish-i Milli-yi Islami,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+1993,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1993,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1993,847,Government of Bosnia-Herzegovina - Croatian irregulars,398,Bosnia-Herzegovina: Croat,Croatian irregulars,Government of Bosnia-Herzegovina,Government of Croatia,344.0,346,Bosnia-Croatia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1993,848,Government of Bosnia-Herzegovina - Croatian Republic of Bosnia-Herzegovina,398,Bosnia-Herzegovina: Croat,Croatian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Croatia,344.0,346,Bosnia-Croatia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1993,834,Government of Bosnia-Herzegovina - Serbian irregulars,389,Bosnia-Herzegovina: Serb,Serbian irregulars,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1993,835,Government of Bosnia-Herzegovina - Serbian Republic of Bosnia-Herzegovina,389,Bosnia-Herzegovina: Serb,Serbian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1993,837,Government of Croatia - Serbian Republic of Krajina,390,Croatia: Serb,Serbian Republic of Krajina,Government of Croatia,Government of Serbia (Yugoslavia),345.0,344,Croatia-Serbia,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1993,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Iran,630.0,651,Egypt-Iran 2,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1993,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1993,718,Government of Ethiopia - AIAI,329,Ethiopia: Ogaden,AIAI,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1993,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1993,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1993,775,Government of India - Sikh insurgents,351,India: Punjab/Khalistan,Sikh insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1993,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1993,406,Government of Iran - KDPI,205,Iran: Kurdistan,KDPI,Government of Iran,Government of Israel,666.0,630,Iran-Israel,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+1993,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1993,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1993,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1993,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1993,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1993,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Egypt,651.0,625,Egypt-Sudan,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+1993,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1993,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1994,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1994,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1994,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+1994,848,Government of Bosnia-Herzegovina - Croatian Republic of Bosnia-Herzegovina,398,Bosnia-Herzegovina: Croat,Croatian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Croatia,344.0,346,Bosnia-Croatia,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+1994,834,Government of Bosnia-Herzegovina - Serbian irregulars,389,Bosnia-Herzegovina: Serb,Serbian irregulars,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1994,835,Government of Bosnia-Herzegovina - Serbian Republic of Bosnia-Herzegovina,389,Bosnia-Herzegovina: Serb,Serbian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1994,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1994,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1994,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1994,769,Government of India - UNLF,347,India: Manipur,UNLF,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1994,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1994,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1994,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1994,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1994,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1994,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Egypt,651.0,625,Egypt-Sudan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+1994,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1994,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1994,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1994,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1994,853,Government of Yemen (North Yemen) - Democratic Republic of Yemen,402,Yemen (North Yemen): South Yemen,Democratic Republic of Yemen,Government of Yemen (North Yemen),Government of Saudi Arabia,670.0,679,Saudi Arabia-Yemen 3,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1995,734,Government of Afghanistan - Junbish-i Milli-yi Islami,333,Afghanistan: Government,Junbish-i Milli-yi Islami,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1995,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,0,1,0,0,0,0,0,2
+1995,714,Government of Angola - UNITA,327,Angola: Government,UNITA,Government of Angola,Government of DR Congo (Zaire),490.0,540,Angola-DRC,0,0.0,1,0,0,0,1,1,0,0,0,1,1,0,4
+1995,834,Government of Bosnia-Herzegovina - Serbian irregulars,389,Bosnia-Herzegovina: Serb,Serbian irregulars,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1995,835,Government of Bosnia-Herzegovina - Serbian Republic of Bosnia-Herzegovina,389,Bosnia-Herzegovina: Serb,Serbian Republic of Bosnia-Herzegovina,Government of Bosnia-Herzegovina,Government of Serbia (Yugoslavia),345.0,346,Bosnia-Serbia,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+1995,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1995,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1995,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+1995,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1995,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1995,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of China,710.0,750,China-India,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1995,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+1995,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1995,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1995,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1995,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1995,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1995,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1995,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1995,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1995,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1995,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1996,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1996,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+1996,584,Government of DR Congo (Zaire) - AFDL,283,DR Congo (Zaire): Government,AFDL,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1996,584,Government of DR Congo (Zaire) - AFDL,283,DR Congo (Zaire): Government,AFDL,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1996,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1996,718,Government of Ethiopia - AIAI,329,Ethiopia: Ogaden,AIAI,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1996,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1996,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1996,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1996,406,Government of Iran - KDPI,205,Iran: Kurdistan,KDPI,Government of Iran,Government of Israel,666.0,630,Iran-Israel,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+1996,521,Government of Iraq - SCIRI,259,Iraq: Government,SCIRI,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+1996,565,Government of Iraq - PUK,271,Iraq: Kurdistan,PUK,Government of Iraq,Government of Iran,630.0,645,Iran-Iraq 2,0,0.0,1,0,0,1,0,0,0,0,0,0,0,1,2
+1996,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1996,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1996,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1996,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1996,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1996,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1996,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1996,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1996,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1996,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1996,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1996,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1996,690,Government of Uganda - WNBF,314,Uganda: Government,WNBF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1996,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1996,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1996,690,Government of Uganda - WNBF,314,Uganda: Government,WNBF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1997,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1997,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1997,584,Government of DR Congo (Zaire) - AFDL,283,DR Congo (Zaire): Government,AFDL,Government of DR Congo (Zaire),Government of Angola,540.0,490,Angola-DRC,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1997,584,Government of DR Congo (Zaire) - AFDL,283,DR Congo (Zaire): Government,AFDL,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1997,584,Government of DR Congo (Zaire) - AFDL,283,DR Congo (Zaire): Government,AFDL,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,0,0,0,0,0,4
+1997,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1997,712,Government of Eritrea - EIJM - AS,326,Eritrea: Government,EIJM - AS,Government of Eritrea,Government of Sudan,625.0,531,Eritrea-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1997,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+1997,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1997,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1997,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of China,710.0,750,China-India,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1997,740,Government of India - NLFT,335,India: Tripura,NLFT,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,0,0,0,0,0,2
+1997,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1997,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1997,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1997,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1997,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1997,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1997,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1997,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1997,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1997,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1997,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1997,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1997,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1997,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+1997,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1997,691,Government of Uganda - UNRF II,314,Uganda: Government,UNRF II,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+1998,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1998,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1998,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1998,585,Government of DR Congo (Zaire) - MLC,283,DR Congo (Zaire): Government,MLC,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1998,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1998,838,Government of Egypt - al-Gama'a al-Islamiyya,391,Egypt: Government,al-Gama'a al-Islamiyya,Government of Egypt,Government of Sudan,625.0,651,Egypt-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1998,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1998,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Sudan,625.0,530,Ethiopia-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1998,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1998,451,Government of India - PWG,227,India: Government,PWG,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1998,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,1,0,1,1,1,1,1,1,0,0,7
+1998,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1998,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1998,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1998,820,Government of Sierra Leone - Kamajors,382,Sierra Leone: Government,Kamajors,Government of Sierra Leone,Government of Guinea,438.0,451,Guinea-Sierra Leone,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1998,818,Government of Sierra Leone - RUF,382,Sierra Leone: Government,RUF,Government of Sierra Leone,Government of Libya,620.0,451,Libya-Sierra Leone,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+1998,820,Government of Sierra Leone - Kamajors,382,Sierra Leone: Government,Kamajors,Government of Sierra Leone,Government of Nigeria,475.0,451,Nigeria-Sierra Leone,0,0.0,1,1,0,0,0,0,0,0,0,0,0,0,1
+1998,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1998,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1998,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1998,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1998,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1998,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1998,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1998,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Syria,652.0,640,Syria-Turkey 1,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1998,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1998,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1999,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1999,597,Government of Burundi - CNDD-FDD ,287,Burundi: Government,CNDD-FDD ,Government of Burundi,Government of Zimbabwe (Rhodesia),552.0,516,Burundi-Zimbabwe,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1999,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+1999,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1999,585,Government of DR Congo (Zaire) - MLC,283,DR Congo (Zaire): Government,MLC,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1999,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+1999,811,Government of Djibouti - FRUD-C,379,Djibouti: Government,FRUD-C,Government of Djibouti,Government of Eritrea,531.0,522,Djibouti-Eritrea,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1999,712,Government of Eritrea - EIJM - AS,326,Eritrea: Government,EIJM - AS,Government of Eritrea,Government of Ethiopia,530.0,531,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+1999,712,Government of Eritrea - EIJM - AS,326,Eritrea: Government,EIJM - AS,Government of Eritrea,Government of Sudan,625.0,531,Eritrea-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1999,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+1999,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+1999,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+1999,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+1999,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+1999,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+1999,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1999,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+1999,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+1999,818,Government of Sierra Leone - RUF,382,Sierra Leone: Government,RUF,Government of Sierra Leone,Government of Libya,620.0,451,Libya-Sierra Leone,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+1999,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1999,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1999,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1999,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1999,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+1999,664,Government of Sudan - NDA,309,Sudan: Government,NDA,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+1999,781,Government of Turkey - PKK,354,Turkey: Kurdistan,PKK,Government of Turkey,Government of Greece,350.0,640,Greece-Turkey 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+1999,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+1999,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2000,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2000,597,Government of Burundi - CNDD-FDD ,287,Burundi: Government,CNDD-FDD ,Government of Burundi,Government of Zimbabwe (Rhodesia),552.0,516,Burundi-Zimbabwe,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2000,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+2000,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2000,585,Government of DR Congo (Zaire) - MLC,283,DR Congo (Zaire): Government,MLC,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2000,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2000,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+2000,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,1,1,0,0,0,1,0,4
+2000,451,Government of India - PWG,227,India: Government,PWG,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2000,452,Government of India - MCC,227,India: Government,MCC,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2000,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+2000,768,Government of India - PLA,347,India: Manipur,PLA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2000,508,Government of India - NSCN-IM,251,India: Nagaland,NSCN-IM,Government of India,Government of China,710.0,750,China-India,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+2000,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2000,761,Government of Liberia - LURD,341,Liberia: Government,LURD,Government of Liberia,Government of Guinea,438.0,450,Guinea-Liberia,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2000,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2000,805,Government of Rwanda - ALiR,374,Rwanda: Government,ALiR,Government of Rwanda,Government of Uganda,500.0,517,Rwanda-Uganda,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2000,818,Government of Sierra Leone - RUF,382,Sierra Leone: Government,RUF,Government of Sierra Leone,Government of Liberia,450.0,451,Liberia-Sierra Leone,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+2000,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2000,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2001,736,Government of Afghanistan - UIFSA,333,Afghanistan: Government,UIFSA,Government of Afghanistan,Government of Iran,630.0,700,Afghanistan-Iran 2,0,0.0,1,1,0,0,1,1,0,1,0,1,0,0,5
+2001,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+2001,586,Government of DR Congo (Zaire) - RCD,283,DR Congo (Zaire): Government,RCD,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2001,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2001,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2001,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+2001,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,1,0,2
+2001,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,1,1,0,0,6
+2001,753,Government of Iran - MEK,338,Iran: Government,MEK,Government of Iran,Government of Iraq,645.0,630,Iran-Iraq 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2001,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+2001,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2001,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2001,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,1,0,0,0,1,0,0,2
+2001,761,Government of Liberia - LURD,341,Liberia: Government,LURD,Government of Liberia,Government of Guinea,438.0,450,Guinea-Liberia,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2001,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2001,818,Government of Sierra Leone - RUF,382,Sierra Leone: Government,RUF,Government of Sierra Leone,Government of Liberia,450.0,451,Liberia-Sierra Leone,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2001,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2001,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,1,0,0,0,1,0,0,2
+2002,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2002,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+2002,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2002,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2002,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2002,451,Government of India - PWG,227,India: Government,PWG,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2002,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2002,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+2002,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2002,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2002,879,Government of Ivory Coast - MPCI,419,Ivory Coast: Government,MPCI,Government of Ivory Coast,Government of Burkina Faso,439.0,437,Burkina Faso-Ivory Coast,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2002,880,Government of Ivory Coast - MPIGO,419,Ivory Coast: Government,MPIGO,Government of Ivory Coast,Government of Liberia,450.0,437,Ivory Coast-Liberia,0,0.0,1,0,0,0,1,1,1,0,0,1,0,0,4
+2002,761,Government of Liberia - LURD,341,Liberia: Government,LURD,Government of Liberia,Government of Guinea,438.0,450,Guinea-Liberia,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2002,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Government of DR Congo (Zaire),490.0,517,DRC-Rwanda,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2002,663,Government of Sudan - SPLM/A,309,Sudan: Government,SPLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2002,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,1,1,0,1,0,1,1,0,5
+2003,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2003,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,1,0,7
+2003,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+2003,712,Government of Eritrea - EIJM - AS,326,Eritrea: Government,EIJM - AS,Government of Eritrea,Government of Ethiopia,530.0,531,Eritrea-Ethiopia,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2003,712,Government of Eritrea - EIJM - AS,326,Eritrea: Government,EIJM - AS,Government of Eritrea,Government of Sudan,625.0,531,Eritrea-Sudan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2003,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2003,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2003,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2003,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2003,740,Government of India - NLFT,335,India: Tripura,NLFT,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2003,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2003,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2003,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2003,880,Government of Ivory Coast - MPIGO,419,Ivory Coast: Government,MPIGO,Government of Ivory Coast,Government of Liberia,450.0,437,Ivory Coast-Liberia,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2003,881,Government of Ivory Coast - MJP,419,Ivory Coast: Government,MJP,Government of Ivory Coast,Government of Liberia,450.0,437,Ivory Coast-Liberia,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2003,761,Government of Liberia - LURD,341,Liberia: Government,LURD,Government of Liberia,Government of Guinea,438.0,450,Guinea-Liberia,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2003,762,Government of Liberia - MODEL,341,Liberia: Government,MODEL,Government of Liberia,Government of Ivory Coast,437.0,450,Ivory Coast-Liberia,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2003,761,Government of Liberia - LURD,341,Liberia: Government,LURD,Government of Liberia,Government of Sierra Leone,451.0,450,Liberia-Sierra Leone,1,0.0,0,0,0,0,0,0,0,0,0,0,0,1,1
+2003,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+2003,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+2003,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2004,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,1,0,7
+2004,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,1,0,1,0,0,2
+2004,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2004,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2004,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2004,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2004,11299,Government of India - NLFT-B,335,India: Tripura,NLFT-B,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,0,1,1
+2004,523,Government of Iraq - Ansar al-Islam,259,Iraq: Government,Ansar al-Islam,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2004,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2004,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2004,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2004,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2004,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2004,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2004,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2004,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2005,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,1,0,7
+2005,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2005,617,Government of Chad - FUCD,288,Chad: Government,FUCD,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2005,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,1,0,0,0,0,1,0,0,2
+2005,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2005,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2005,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2005,453,Government of India - CPI-Maoist,227,India: Government,CPI-Maoist,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2005,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2005,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2005,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2005,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2005,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2005,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Eritrea,531.0,625,Eritrea-Sudan,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2005,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Sudanese elements,625.0,500,Sudan-Uganda 3,0,1.0,0,0,0,0,0,0,0,0,1,0,0,0,1
+2005,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2006,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2006,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,1,0,7
+2006,617,Government of Chad - FUCD,288,Chad: Government,FUCD,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2006,618,Government of Chad - RAFD,288,Chad: Government,RAFD,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2006,619,Government of Chad - UFDD,288,Chad: Government,UFDD,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2006,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,1,0,0,0,0,1,0,0,2
+2006,588,Government of DR Congo (Zaire) - CNDP,283,DR Congo (Zaire): Government,CNDP,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,0,0,1,0,1,1,0,0,1,0,0,4
+2006,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2006,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2006,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2006,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,1,1,1,1,0,0,4
+2006,754,Government of Iran - PJAK,338,Iran: Government,PJAK,Government of Iran,Government of Israel,666.0,630,Iran-Israel,0,0.0,1,0,0,0,0,1,1,0,0,0,0,0,2
+2006,754,Government of Iran - PJAK,338,Iran: Government,PJAK,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,0,0,0,0,0,1,1
+2006,755,Government of Iran - Jondullah,338,Iran: Government,Jondullah,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,1,1,0,0,0,0,2
+2006,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+2006,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2006,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2006,891,Government of Israel - Hezbollah,426,Israel: Southern Lebanon,Hezbollah,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+2006,749,Government of Somalia - ARS/UIC,337,Somalia: Government,ARS/UIC,Government of Somalia,Government of Eritrea,531.0,520,Eritrea-Somalia,0,0.0,1,1,0,0,1,1,1,1,0,0,1,0,6
+2006,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,1,2
+2006,667,Government of Sudan - NRF,309,Sudan: Government,NRF,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+2006,668,Government of Sudan - SLM/A - MM,309,Sudan: Government,SLM/A - MM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+2006,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2007,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2007,619,Government of Chad - UFDD,288,Chad: Government,UFDD,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2007,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,1,0,0,0,0,1,0,0,2
+2007,588,Government of DR Congo (Zaire) - CNDP,283,DR Congo (Zaire): Government,CNDP,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,0,0,1,0,1,1,0,0,1,0,0,4
+2007,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,0,0,0,2
+2007,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2007,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2007,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,1,1,1,1,0,0,4
+2007,755,Government of Iran - Jondullah,338,Iran: Government,Jondullah,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,1,1,0,0,0,0,2
+2007,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+2007,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,0,1,0,0,0,0,1
+2007,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2007,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2007,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2007,749,Government of Somalia - ARS/UIC,337,Somalia: Government,ARS/UIC,Government of Somalia,Government of Eritrea,531.0,520,Eritrea-Somalia,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2007,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+2007,669,Government of Sudan - SLFA,309,Sudan: Government,SLFA,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2007,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2007,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2008,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,1,5
+2008,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2008,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2008,620,Government of Chad - AN ,288,Chad: Government,AN ,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+2008,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,1,0,0,1,0,1,0,0,3
+2008,588,Government of DR Congo (Zaire) - CNDP,283,DR Congo (Zaire): Government,CNDP,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,0,0,1,0,1,1,0,0,1,0,0,4
+2008,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2008,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2008,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2008,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,1,1,1,1,0,0,4
+2008,755,Government of Iran - Jondullah,338,Iran: Government,Jondullah,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,1,1,0,0,0,0,2
+2008,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,1,0,1,0,0,0,0,3
+2008,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2008,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2008,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2008,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2008,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2008,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2008,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2008,749,Government of Somalia - ARS/UIC,337,Somalia: Government,ARS/UIC,Government of Somalia,Government of Eritrea,531.0,520,Eritrea-Somalia,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2008,750,Government of Somalia - Al-Shabaab,337,Somalia: Government,Al-Shabaab,Government of Somalia,Government of Eritrea,531.0,520,Eritrea-Somalia,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2008,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,1,0,1,0,0,4
+2008,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,1,2
+2008,669,Government of Sudan - SLFA,309,Sudan: Government,SLFA,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,0,0,1,1
+2008,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,1,0,0,0,0,1,1,0,0,3
+2009,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,1,5
+2009,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2009,621,Government of Chad - UFR,288,Chad: Government,UFR,Government of Chad,Government of Sudan,625.0,483,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2009,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,1,1,0,1,0,1,0,0,4
+2009,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,1,0.0,0,0,0,0,1,0,0,0,0,1,0,0,2
+2009,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2009,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2009,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2009,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2009,755,Government of Iran - Jondullah,338,Iran: Government,Jondullah,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,1,1,0,0,0,0,2
+2009,524,Government of Iraq - IS,259,Iraq: Government,IS,Government of Iraq,Government of Syria,652.0,645,Iraq-Syria,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2009,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2009,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2009,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2009,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2009,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2009,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2009,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2009,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2009,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Congolese elements,490.0,517,DRC-Rwanda,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2009,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,1,1,1,1,0,1,0,0,5
+2009,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2009,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Sudanese elements,625.0,500,Sudan-Uganda 3,0,1.0,0,0,0,0,1,1,0,0,0,1,0,0,3
+2009,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2010,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2010,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2010,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2010,624,Government of Colombia - ELN,289,Colombia: Government,ELN,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2010,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2010,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2010,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,0,1,0,0,0,0,0,2
+2010,793,Government of India - ULFA,365,India: Assam,ULFA,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2010,886,Government of India - NDFB - RD,421,India: Bodoland,NDFB - RD,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+2010,453,Government of India - CPI-Maoist,227,India: Government,CPI-Maoist,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2010,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,1,1,0,0,3
+2010,755,Government of Iran - Jondullah,338,Iran: Government,Jondullah,Government of Iran,Government of United States of America,2.0,630,Iran-United States,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2010,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2010,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2010,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Congolese elements,490.0,517,DRC-Rwanda,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2010,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2010,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Chad,483.0,625,Chad-Sudan 2,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2010,689,Government of Uganda - ADF,314,Uganda: Government,ADF,Government of Uganda,Government of DR Congo (Zaire),490.0,500,DRC-Uganda,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2010,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2010,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2011,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2011,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,1,1,1,1,1,1,1,0,0,7
+2011,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2011,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2011,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2011,453,Government of India - CPI-Maoist,227,India: Government,CPI-Maoist,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,1,0,0,1,0,0,0,0,2
+2011,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2011,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2011,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2011,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2011,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2011,11980,Government of Libya - NTC,11346,Libya: Government,NTC,Government of Libya,Government of Qatar,694.0,620,Libya-Qatar,0,0.0,1,0,1,0,1,1,1,1,0,1,1,0,7
+2011,11980,Government of Libya - NTC,11346,Libya: Government,NTC,Government of Libya,Government of United Arab Emirates,696.0,620,Libya-UAE,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2011,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2011,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2011,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Congolese elements,490.0,517,DRC-Rwanda,0,1.0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2011,11978,Government of South Sudan - SSDM/A,11345,South Sudan: Government,SSDM/A,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2011,11979,Government of South Sudan - SSLM/A,11345,South Sudan: Government,SSLM/A,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,1,0.0,0,0,0,0,1,0,0,1,0,0,0,0,2
+2011,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,1,0,5
+2011,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,0,1,0,4
+2011,11975,Government of Sudan - SPLM/A-North,309,Sudan: Government,SPLM/A-North,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,1,0,0,1,1,0,1,0,1,0,0,5
+2011,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,1,0,6
+2011,665,Government of Sudan - JEM,309,Sudan: Government,JEM,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,1,0.0,0,0,0,0,0,0,1,0,0,0,0,0,1
+2011,666,Government of Sudan - SLM/A,309,Sudan: Government,SLM/A,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+2011,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2011,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2011,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+2011,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2011,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,1,0,1,0,0,3
+2011,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2012,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2012,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2012,12088,Government of Central African Republic - Seleka,387,Central African Republic: Government,Seleka,Government of Central African Republic,Government of Chad,483.0,482,Central African Republic-Chad,0,0.0,1,0,0,0,0,0,1,0,0,0,0,0,1
+2012,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2012,11982,Government of DR Congo (Zaire) - M23,283,DR Congo (Zaire): Government,M23,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,1,1,0,1,1,1,0,7
+2012,11982,Government of DR Congo (Zaire) - M23,283,DR Congo (Zaire): Government,M23,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,0,0.0,1,1,0,0,1,0,1,0,0,0,1,0,4
+2012,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2012,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2012,453,Government of India - CPI-Maoist,227,India: Government,CPI-Maoist,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2012,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2012,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2012,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2012,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,1,0,0,1,0,1,0,0,3
+2012,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Syria,652.0,666,Israel-Syria,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2012,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2012,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2012,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2012,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2012,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2012,12102,Government of Rwanda - FDLR,374,Rwanda: Government,FDLR,Government of Rwanda,Congolese elements,490.0,517,DRC-Rwanda,0,1.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+2012,11979,Government of South Sudan - SSLM/A,11345,South Sudan: Government,SSLM/A,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+2012,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Ethiopia,530.0,625,Ethiopia-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2012,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,1,0,1,1,1,1,0,1,1,0,7
+2012,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2012,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Jordan,663.0,652,Jordan-Syria,0,0.0,1,0,0,0,0,0,0,0,0,0,1,0,1
+2012,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2012,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2012,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,0,1,1,0,1,1,0,5
+2012,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2013,726,Government of Afghanistan - Hizb-i Islami-yi Afghanistan,333,Afghanistan: Government,Hizb-i Islami-yi Afghanistan,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2013,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2013,12088,Government of Central African Republic - Seleka,387,Central African Republic: Government,Seleka,Government of Central African Republic,Government of Chad,483.0,482,Central African Republic-Chad,0,0.0,1,0,1,0,1,0,1,0,1,0,0,0,4
+2013,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2013,624,Government of Colombia - ELN,289,Colombia: Government,ELN,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2013,11982,Government of DR Congo (Zaire) - M23,283,DR Congo (Zaire): Government,M23,Government of DR Congo (Zaire),Government of Rwanda,517.0,490,DRC-Rwanda,0,0.0,1,1,0,0,1,0,0,0,0,1,0,0,3
+2013,719,Government of Ethiopia - ONLF,329,Ethiopia: Ogaden,ONLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,0,1,0,1,0,0,0,0,2
+2013,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2013,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,1,0,1,0,1,0,0,3
+2013,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2013,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2013,11805,Government of South Sudan - SSDM/A - Cobra Faction,11345,South Sudan: Government,SSDM/A - Cobra Faction,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+2013,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,1,0,1,1,0,6
+2013,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2013,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Jordan,663.0,652,Jordan-Syria,0,0.0,1,0,0,0,0,0,1,0,0,0,1,0,2
+2013,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2013,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,1,1,1,0,0,0,0,4
+2013,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,1,1,1,0,1,1,0,6
+2013,14620,Government of Syria - IS,13604,Syria: Islamic State,IS,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2013,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2013,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2014,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,1,1,1,1,1,0,0,6
+2014,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2014,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2014,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2014,477,Government of Israel - Hamas,234,Israel: Palestine,Hamas,Government of Israel,Government of Iran,630.0,666,Iran-Israel,1,0.0,0,0,0,0,1,0,0,1,0,0,0,0,2
+2014,478,Government of Israel - PIJ,234,Israel: Palestine,PIJ,Government of Israel,Government of Iran,630.0,666,Iran-Israel,0,0.0,1,0,0,0,0,0,1,1,0,0,0,0,2
+2014,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2014,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2014,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2014,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2014,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,1,0,0,3
+2014,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,0,0,0,2
+2014,12413,Government of South Sudan - SPLM/A - IO,11345,South Sudan: Government,SPLM/A - IO,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,0,0.0,1,0,0,0,1,0,0,0,0,1,0,0,2
+2014,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,1,0,5
+2014,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2014,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Jordan,663.0,652,Jordan-Syria,0,0.0,1,0,0,0,0,0,1,0,0,0,1,0,2
+2014,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,1,1,0,0,0,0,0,3
+2014,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2014,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,1,0,3
+2014,14620,Government of Syria - IS,13604,Syria: Islamic State,IS,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,1,0.0,0,0,0,0,1,1,1,0,0,1,0,0,4
+2014,688,Government of Uganda - LRA,314,Uganda: Government,LRA,Government of Uganda,Government of Sudan,625.0,500,Sudan-Uganda 3,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2014,14124,Government of Ukraine - DPR,13246,Ukraine: Donetsk,DPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,0,1,1,0,0,1,0,5
+2014,14184,Government of Ukraine - LPR,13247,Ukraine: Lugansk,LPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,0,1,1,0,0,1,0,5
+2014,14210,Government of Ukraine - United Armed Forces of Novorossiya,13306,Ukraine: Novorossiya,United Armed Forces of Novorossiya,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,0,1,1,0,0,0,0,4
+2014,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2014,10855,Government of Yemen (North Yemen) - Ansarallah,230,Yemen (North Yemen): Government,Ansarallah,Government of Yemen (North Yemen),Government of Iran,630.0,679,Iran-Yemen,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2015,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,0,1,1,1,0,0,4
+2015,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2015,14528,Government of Burundi - Military faction (forces of Godefroid Niyombare),287,Burundi: Government,Military faction (forces of Godefroid Niyombare),Government of Burundi,Government of Rwanda,517.0,516,Burundi-Rwanda 2,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2015,623,Government of Colombia - FARC,289,Colombia: Government,FARC,Government of Colombia,Government of Venezuela,101.0,100,Colombia-Venezuela,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2015,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,0,0,1,0,0,3
+2015,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2015,14685,Government of India - UNLFW,13653,India: Western South East Asia,UNLFW,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,0,1,0,0,0,1,0,0,2
+2015,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2015,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2015,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2015,708,Government of Pakistan - BLF,325,Pakistan: Balochistan,BLF,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2015,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2015,711,Government of Pakistan - BRA,325,Pakistan: Balochistan,BRA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2015,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,1,0,0,3
+2015,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,0,0,0,2
+2015,12413,Government of South Sudan - SPLM/A - IO,11345,South Sudan: Government,SPLM/A - IO,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,0,0,0,2
+2015,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,1,0,0,1,1,0,5
+2015,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of Uganda,500.0,625,Sudan-Uganda 3,0,0.0,1,0,0,0,0,0,1,0,0,1,0,0,2
+2015,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Jordan,663.0,652,Jordan-Syria,0,0.0,1,0,0,0,0,1,1,0,0,0,1,0,3
+2015,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2015,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2015,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,1,0,0,1,0,1,0,4
+2015,14620,Government of Syria - IS,13604,Syria: Islamic State,IS,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,1,0.0,0,0,0,0,1,1,0,0,0,0,0,0,2
+2015,14210,Government of Ukraine - United Armed Forces of Novorossiya,13306,Ukraine: Novorossiya,United Armed Forces of Novorossiya,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2015,15100,Government of Ukraine - DPR,13306,Ukraine: Novorossiya,DPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2015,15101,Government of Ukraine - LPR,13306,Ukraine: Novorossiya,LPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2015,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2015,10855,Government of Yemen (North Yemen) - Ansarallah,230,Yemen (North Yemen): Government,Ansarallah,Government of Yemen (North Yemen),Government of Iran,630.0,679,Iran-Yemen,0,0.0,1,0,0,0,1,0,1,1,0,0,0,0,3
+2016,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,1,1,1,1,1,0,0,5
+2016,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2016,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Egypt,651.0,530,Egypt-Ethiopia 2,1,0.0,0,0,0,0,0,0,1,1,0,0,0,0,2
+2016,869,Government of Ethiopia - OLF,413,Ethiopia: Oromiya,OLF,Government of Ethiopia,Government of Eritrea,531.0,530,Eritrea-Ethiopia,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2016,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,1,0,1,1,0,1,0,0,4
+2016,14685,Government of India - UNLFW,13653,India: Western South East Asia,UNLFW,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,0,1,0,0,0,1,0,0,2
+2016,406,Government of Iran - KDPI,205,Iran: Kurdistan,KDPI,Government of Iran,Government of Saudi Arabia,670.0,630,Iran-Saudi Arabia,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2016,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,1,0,0,0,0,0,1,0,2
+2016,11521,Government of Pakistan - UBA,325,Pakistan: Balochistan,UBA,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,0,0,0,1,0,1
+2016,709,Government of Pakistan - BLA,325,Pakistan: Balochistan,BLA,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,1,0,1,1,0,0,0,0,3
+2016,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,1,0,0,3
+2016,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,0,0,0,2
+2016,12413,Government of South Sudan - SPLM/A - IO,11345,South Sudan: Government,SPLM/A - IO,Government of South Sudan,Government of Sudan,625.0,626,South Sudan-Sudan,0,0.0,1,0,0,0,0,1,0,0,0,0,0,0,1
+2016,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2016,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Jordan,663.0,652,Jordan-Syria,0,0.0,1,0,0,0,0,0,0,0,0,0,1,0,1
+2016,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Qatar,694.0,652,Qatar-Syria,0,0.0,1,0,0,0,1,0,0,0,0,0,0,0,1
+2016,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2016,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,0,0,0,0,0,0,1,2
+2016,15100,Government of Ukraine - DPR,13306,Ukraine: Novorossiya,DPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2016,15101,Government of Ukraine - LPR,13306,Ukraine: Novorossiya,LPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2016,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1
+2017,735,Government of Afghanistan - Taleban,333,Afghanistan: Government,Taleban,Government of Afghanistan,Government of Pakistan,770.0,700,Afghanistan-Pakistan,1,0.0,0,0,0,1,0,0,1,0,0,1,0,0,3
+2017,833,Government of Azerbaijan - Republic of Artsakh,388,Azerbaijan: Artsakh (Nagorno-Karabakh),Republic of Artsakh,Government of Azerbaijan,Government of Armenia,371.0,373,Armenia-Azerbaijan,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2017,11982,Government of DR Congo (Zaire) - M23,283,DR Congo (Zaire): Government,M23,Government of DR Congo (Zaire),Government of Uganda,500.0,490,DRC-Uganda,1,0.0,0,0,0,0,0,0,0,0,0,1,0,0,1
+2017,453,Government of India - CPI-Maoist,227,India: Government,CPI-Maoist,Government of India,Government of Pakistan,770.0,750,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2017,792,Government of India - Kashmir insurgents,364,India: Kashmir,Kashmir insurgents,Government of India,Government of Pakistan,770.0,750,India-Pakistan,0,0.0,1,0,0,0,0,0,0,1,0,1,0,0,2
+2017,14685,Government of India - UNLFW,13653,India: Western South East Asia,UNLFW,Government of India,Government of China,710.0,750,China-India,1,0.0,0,0,0,0,0,1,0,0,0,1,0,0,2
+2017,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of Afghanistan,700.0,770,Afghanistan-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,1,0,0,3
+2017,857,Government of Pakistan - TTP,404,Pakistan: Government,TTP,Government of Pakistan,Government of India,750.0,770,India-Pakistan,1,0.0,0,0,0,0,0,0,0,1,1,0,0,0,2
+2017,11988,Government of Sudan - SRF,309,Sudan: Government,SRF,Government of Sudan,Government of South Sudan,626.0,625,South Sudan-Sudan,0,0.0,1,0,0,0,1,1,0,0,0,1,0,0,3
+2017,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Saudi Arabia,670.0,652,Saudi Arabia-Syria 2,0,0.0,1,0,0,0,1,0,0,1,0,0,0,0,2
+2017,11973,Government of Syria - Syrian insurgents,299,Syria: Government,Syrian insurgents,Government of Syria,Government of Turkey,640.0,652,Turkey-Syria 2,0,0.0,1,0,0,0,1,0,0,0,0,0,0,1,2
+2017,15100,Government of Ukraine - DPR,13306,Ukraine: Novorossiya,DPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2017,15101,Government of Ukraine - LPR,13306,Ukraine: Novorossiya,LPR,Government of Ukraine,Government of Russia (Soviet Union),365.0,369,Russia-Ukraine,0,0.0,1,1,0,0,1,1,1,1,0,0,0,0,5
+2017,878,Government of United States of America - al-Qaida ,418,United States of America: Government,al-Qaida ,Government of United States of America,Government of Iran,630.0,2,Iran-United States,0,0.0,1,0,0,0,0,0,0,0,0,1,0,0,1

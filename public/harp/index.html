@@ -1,0 +1,780 @@
+<!doctype html><html><head><meta charset=utf8><script src="en.js"></script><script src="../i18n.js"></script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>HİBRİT-SİM Harekât Masası</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Düzen: harekât masası — solda büyük durum haritası, sağda karargâh panoları; telefonda tek sütun */
+:root {
+  --bg: #ECEEE8; --surface: #F7F8F4; --sunken: #E3E6DE; --ink: #1B221E; --muted: #58655D; --line: #C9CFC4; --grid: #D7DCD2;
+  --accent: #2E6A4E; --accent-ink: #FFFFFF; --blue: #1D5DA6; --red: #B3302A; --civ: #7C6A2B; --warn: #A86A12;
+  --display: "IBM Plex Sans Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #111513; --surface: #181D1A; --sunken: #0D100E; --ink: #E2E8E2; --muted: #93A198; --line: #2B342F; --grid: #1F2723;
+  --accent: #6CB08C; --accent-ink: #0D1410; --blue: #5E9DE3; --red: #E4695E; --civ: #C9B26A; --warn: #E0A548; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #111513; --surface: #181D1A; --sunken: #0D100E; --ink: #E2E8E2; --muted: #93A198; --line: #2B342F; --grid: #1F2723;
+  --accent: #6CB08C; --accent-ink: #0D1410; --blue: #5E9DE3; --red: #E4695E; --civ: #C9B26A; --warn: #E0A548; color-scheme: dark }
+
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--body); margin: 0 }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 18px 40px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 16px }
+h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; letter-spacing: .01em }
+h1 { font-size: 26px; font-weight: 700; line-height: 1.15 }
+h2 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted) }
+.mono, .num { font-family: var(--mono); font-variant-numeric: tabular-nums }
+.eyebrow { font: 500 11px var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent) }
+
+header.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: end; justify-content: space-between }
+header.top .title { display: grid; gap: 4px; min-width: 0; max-width: 680px }
+header.top p { margin: 0; color: var(--muted) }
+select, input[type=number] { font: 500 14px var(--body); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; min-height: 36px }
+select:focus-visible, input:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+label.field { display: grid; gap: 4px; font: 500 11px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 10px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px }
+button { font: 600 13px var(--body); border-radius: 6px; padding: 8px 14px; min-height: 36px; cursor: pointer; border: 1px solid var(--line); background: var(--surface); color: var(--ink) }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); min-width: 96px }
+button:hover { filter: brightness(1.05) }
+button:disabled { opacity: .45; cursor: default }
+.toolbar .spacer { flex: 1 }
+.clock { font: 500 15px var(--mono); font-variant-numeric: tabular-nums; padding: 0 4px }
+.clock small { color: var(--muted); font-size: 12px }
+.progress { height: 3px; background: var(--grid); border-radius: 2px; overflow: hidden; flex-basis: 100% }
+.progress i { display: block; height: 100%; background: var(--accent); width: 0 }
+
+.main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; align-items: start }
+@media (max-width: 860px) { .main { grid-template-columns: 1fr } }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: grid; gap: 10px; min-width: 0 }
+.panel-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap }
+.stack { display: grid; gap: 16px; min-width: 0 }
+
+.mapbox { position: relative; width: 100%; aspect-ratio: 1; max-width: 100%; background: var(--sunken); border-radius: 6px; overflow: hidden }
+#map { width: 100%; height: 100%; display: block; touch-action: manipulation }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--muted) }
+.legend span { display: inline-flex; align-items: center; gap: 6px }
+.sw { width: 14px; height: 10px; display: inline-block; border: 2px solid currentColor }
+.sw.b { color: var(--blue) } .sw.r { color: var(--red); transform: rotate(45deg) scale(.8); width: 11px; height: 11px }
+.sw.c { color: var(--civ); border-radius: 50%; width: 11px; height: 11px }
+.sw.o { color: var(--muted); border-style: dashed; border-radius: 50%; width: 12px; height: 12px }
+
+.status { display: flex; align-items: center; gap: 10px; flex-wrap: wrap }
+.pill { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted) }
+.pill.run { color: var(--accent); border-color: var(--accent) }
+.pill.blue { background: var(--blue); color: #fff; border-color: var(--blue) }
+.pill.red { background: var(--red); color: #fff; border-color: var(--red) }
+.pill.draw { background: var(--warn); color: #fff; border-color: var(--warn) }
+
+table.pm { width: 100%; border-collapse: collapse; font-size: 13px }
+table.pm th { font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); text-align: left; padding: 0 0 6px }
+table.pm td { padding: 5px 0; border-top: 1px solid var(--grid); vertical-align: middle }
+table.pm td.k { width: 38%; padding-right: 8px }
+table.pm td.k b { font: 600 12px var(--mono); color: var(--accent); margin-right: 6px }
+.bar { position: relative; height: 8px; background: var(--grid); border-radius: 4px; overflow: hidden; margin-right: 8px }
+.bar i { position: absolute; inset: 0 auto 0 0; border-radius: 4px; transition: width .25s }
+.bar.b i { background: var(--blue) } .bar.r i { background: var(--red) }
+td.v { width: 31% } td.v .row { display: grid; grid-template-columns: 1fr 34px; align-items: center }
+td.v .n { font: 500 12px var(--mono); text-align: right; font-variant-numeric: tabular-nums }
+
+#chart { width: 100%; height: 150px; display: block }
+.nk { display: grid; gap: 6px; font-size: 13px }
+.nk div { display: flex; justify-content: space-between; gap: 8px; padding: 6px 8px; background: var(--sunken); border-radius: 5px; border-left: 3px solid var(--blue) }
+.nk div.red { border-left-color: var(--red) }
+.nk em { font: 500 12px var(--mono); font-style: normal; color: var(--muted); white-space: nowrap }
+
+.lower { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start }
+@media (max-width: 860px) { .lower { grid-template-columns: 1fr } }
+#log { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; max-height: 300px; overflow-y: auto; font-size: 13px }
+#log li { display: grid; grid-template-columns: 58px 1fr; gap: 8px; padding: 5px 6px; border-radius: 4px }
+#log li .t { font: 500 12px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums }
+#log li.s2 { background: color-mix(in srgb, var(--warn) 9%, transparent) }
+#log li.s3 { background: color-mix(in srgb, var(--red) 12%, transparent); font-weight: 600 }
+#log li.blue .x { color: var(--blue) } #log li.red .x { color: var(--red) }
+
+.params { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 16px }
+@media (max-width: 480px) { .params { grid-template-columns: 1fr } }
+.slider { display: grid; gap: 4px }
+.slider .lab { display: flex; justify-content: space-between; font: 500 11px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+.slider .lab b { color: var(--ink); font-weight: 500 }
+input[type=range] { width: 100%; accent-color: var(--accent) }
+.hint { font-size: 12px; color: var(--muted); margin: 0 }
+
+.mc-bar { display: flex; height: 26px; border-radius: 5px; overflow: hidden; background: var(--grid) }
+.mc-bar i { display: grid; place-items: center; font: 600 11px var(--mono); color: #fff; min-width: 0; overflow: hidden; white-space: nowrap }
+.mc-bar .b { background: var(--blue) } .mc-bar .d { background: var(--warn) } .mc-bar .r { background: var(--red) }
+.kv { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px }
+.kv div { background: var(--sunken); border-radius: 5px; padding: 8px }
+.kv small { display: block; font: 500 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+.kv b { font: 600 17px var(--mono); font-variant-numeric: tabular-nums }
+
+#aar[hidden] { display: none }
+#aar ul { margin: 0; padding-left: 18px; display: grid; gap: 4px }
+.unit-card { position: absolute; left: 8px; bottom: 8px; right: 8px; max-width: 320px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12px; display: grid; gap: 2px; box-shadow: 0 4px 14px rgb(0 0 0 / .12) }
+.unit-card b { font: 600 13px var(--body) }
+footer { font-size: 12px; color: var(--muted) }
+@media (prefers-reduced-motion: reduce) { .bar i { transition: none } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="title">
+      <span class="eyebrow">HİBRİT-SİM · v0.1 · Harekât Masası</span>
+      <h1 id="scTitle">Senaryo</h1>
+      <p id="scDesc"></p>
+    </div>
+    <label class="field" for="scenario">Senaryo
+      <select id="scenario"></select>
+    </label>
+  </header>
+
+  <div class="toolbar" role="toolbar" aria-label="Simülasyon kontrolleri">
+    <button id="play" class="primary">▶ Oynat</button>
+    <button id="stepBtn">Adım</button>
+    <button id="reset">Sıfırla</button>
+    <label class="field" for="speed" style="grid-auto-flow:column;align-items:center;gap:6px">Hız
+      <select id="speed"><option value="2">2×</option><option value="6" selected>6×</option><option value="15">15×</option><option value="40">40×</option></select>
+    </label>
+    <label class="field" for="seed" style="grid-auto-flow:column;align-items:center;gap:6px">Tohum
+      <input id="seed" type="number" value="42" min="1" style="width:84px">
+    </label>
+    <span class="spacer"></span>
+    <span class="clock" id="clock">T+0 <small>/ 72 saat</small></span>
+    <div class="progress"><i id="prog"></i></div>
+  </div>
+
+  <div class="main">
+    <section class="panel" aria-label="Durum haritası">
+      <div class="panel-head"><h2>Durum haritası</h2><span class="hint mono" id="mapMeta"></span></div>
+      <div class="mapbox"><canvas id="map"></canvas><div class="unit-card" id="unitCard" hidden></div></div>
+      <div class="legend">
+        <span><i class="sw b"></i>Mavi (dost)</span><span><i class="sw r"></i>Kırmızı (düşman)</span>
+        <span><i class="sw c"></i>Sivil yerleşim</span><span><i class="sw o"></i>Kilit arazi (6 km)</span>
+        <span>Birime dokunun: ayrıntı</span>
+      </div>
+    </section>
+
+    <div class="stack">
+      <section class="panel">
+        <div class="panel-head"><h2>Durum</h2><div class="status"><span class="pill" id="pill">Hazır</span></div></div>
+        <div class="kv">
+          <div><small>Mavi kuvvet</small><b id="kBlue">100%</b></div>
+          <div><small>Kırmızı kuvvet</small><b id="kRed">100%</b></div>
+          <div><small>Sivil etki</small><b id="kCiv">0</b></div>
+        </div>
+        <canvas id="chart" aria-label="Kuvvet oranı grafiği"></canvas>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><h2>PMESII durumu</h2><span class="hint">0–100, Mavi | Kırmızı</span></div>
+        <table class="pm"><thead><tr><th>Boyut</th><th>Mavi</th><th>Kırmızı</th></tr></thead><tbody id="pmBody"></tbody></table>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><h2>Kinetik olmayan unsurlar</h2></div>
+        <div class="nk" id="nk"></div>
+      </section>
+    </div>
+  </div>
+
+  <section class="panel" id="aar" hidden>
+    <div class="panel-head"><h2>Tatbikat sonrası değerlendirme (AAR)</h2><span class="hint mono" id="aarMeta"></span></div>
+    <div class="kv" id="aarKv"></div>
+    <ul id="aarObs"></ul>
+  </section>
+
+  <div class="lower">
+    <section class="panel">
+      <div class="panel-head"><h2>Olay günlüğü</h2><span class="hint" id="logCount"></span></div>
+      <ol id="log" aria-live="polite"></ol>
+    </section>
+    <div class="stack">
+      <section class="panel">
+        <div class="panel-head"><h2>Senaryo parametreleri</h2><button id="resetParams" style="min-height:30px;padding:4px 10px">Varsayılan</button></div>
+        <div class="params" id="params"></div>
+        <p class="hint">Bir parametre değiştiğinde simülasyon yeni değerlerle baştan başlar.</p>
+      </section>
+      <section class="panel">
+        <div class="panel-head"><h2>Monte Carlo analizi</h2><button id="mcBtn">200 koşu çalıştır</button></div>
+        <div class="mc-bar" id="mcBar"><i class="d" style="flex:1">Henüz çalıştırılmadı</i></div>
+        <div class="kv" id="mcKv"></div>
+        <p class="hint">Aynı senaryo farklı tohumlarla koşturulur; birim performansı ve muharebe sürtünmesi her koşuda değişir.</p>
+      </section>
+    </div>
+  </div>
+
+  <footer>HİBRİT-SİM MVP. Senaryolar ve birimler kurgusaldır; katsayılar kalibre edilmemiş soyut değerlerdir. Python çekirdeği ile aynı model (BDI ajanlar, bulanık savaş sisi, Lanchester yıpratma, PMESII dinamikleri).</footer>
+</div>
+
+<script>// HİBRİT-SİM tarayıcı motoru — hibrit_sim (Python) çekirdeğinin birebir mantık portu.
+// Rastgele sayı üreteci farklı olduğundan tek koşular birebir aynı değildir;
+// Monte Carlo dağılımları aynı davranışı gösterir (bkz. tests/test_parity.py).
+(function (root) {
+  const SIDE_MAP = { "Mavi (Dost)": "blue", "Kırmızı (Düşman)": "red", "Tarafsız": "neutral", "Sivil": "civilian", blue: "blue", red: "red", neutral: "neutral", civilian: "civilian" };
+  const KIND_MAP = { "Kara Kuvveti": "land", "Hava Kuvveti": "air", "Deniz Kuvveti": "naval", "Düzensiz Kuvvet": "irregular", "Siber Birlik": "cyber", "Medya/Bilgi": "info", "Sivil Nüfus": "civilian", "Politik Aktör": "political" };
+  ["land", "air", "naval", "irregular", "cyber", "info", "civilian", "political"].forEach(k => KIND_MAP[k] = k);
+  const KINETIC = new Set(["land", "air", "naval", "irregular"]);
+  const BASE_EFF = { land: 0.018, air: 0.022, naval: 0.020, irregular: 0.014 };
+  const RANGE = { land: 4.0, air: 25.0, naval: 18.0, irregular: 2.5 };
+  const T_MOVE = { "Kentsel": 0.7, "Ormanlık": 0.6, "Açık Alan": 1.0, "Dağlık": 0.4, "Kıyı/Deniz": 0.9, "Karma": 0.8 };
+  const T_COVER = { "Kentsel": 0.8, "Ormanlık": 0.7, "Açık Alan": 0.1, "Dağlık": 0.6, "Kıyı/Deniz": 0.2, "Karma": 0.45 };
+  const W_VIS = { "Açık": 1.0, "Sisli": 0.3, "Yağmurlu": 0.6, "Fırtına": 0.2, "Kar": 0.5 };
+  const LEVEL = { "Yok": 0, "Düşük": 0.25, "Orta": 0.5, "Yüksek": 0.75, "Kritik": 1 };
+  const SUPPORT = { "Yüksek": 0.85, "Orta": 0.55, "Düşük": 0.3, "Yok": 0.05 };
+  const MEDIA = { "Özgür": 0.2, "Kısmi": 0.45, "Kontrollü": 0.7, "Tam Kontrol": 0.9 };
+  const ROE = { "Kısıtlı": 0.6, "Normal": 0.8, "Serbest": 1.0, "Minimum Güç": 0.45 };
+  const OPP = { blue: "red", red: "blue" };
+  const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
+
+  function rngFrom(seed) {
+    let s = seed >>> 0 || 1;
+    const next = () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    let spare = null;
+    next.gauss = (mu, sd) => {
+      if (spare !== null) { const v = spare; spare = null; return mu + sd * v; }
+      let u = 0, v = 0; while (u === 0) u = next(); v = next();
+      const r = Math.sqrt(-2 * Math.log(u)); spare = r * Math.sin(2 * Math.PI * v);
+      return mu + sd * r * Math.cos(2 * Math.PI * v);
+    };
+    return next;
+  }
+
+  // ---------------------------------------------------------- bulanık savaş sisi
+  const tri = (x, a, b, c) => (x <= a || x >= c) ? (x === b ? 1 : 0) : (x < b ? (x - a) / (b - a) : (c - x) / (c - b));
+  const sl = (x, a, b) => x <= a ? 1 : x >= b ? 0 : (b - x) / (b - a);
+  const sr = (x, a, b) => x <= a ? 0 : x >= b ? 1 : (x - a) / (b - a);
+  const QC = { very_low: 0.05, low: 0.3, medium: 0.55, high: 0.8, very_high: 0.97 };
+  function observationQuality(d, cover, vis, comms) {
+    const near = sl(d, 0.2, 0.5), mid = tri(d, 0.3, 0.6, 0.9), far = sr(d, 0.7, 1.0);
+    const open = sl(cover, 0.2, 0.5), cov = sr(cover, 0.4, 0.8);
+    const clear = sr(vis, 0.5, 0.9), poor = sl(vis, 0.3, 0.7);
+    const good = sr(comms, 0.5, 0.8), bad = sl(comms, 0.3, 0.6);
+    const rules = [[Math.min(near, clear), "very_high"], [Math.min(near, poor), "medium"], [Math.min(mid, open, clear), "high"],
+      [Math.min(mid, cov), "low"], [Math.min(mid, poor), "low"], [Math.min(far, clear, good), "medium"], [Math.min(far, cov), "very_low"],
+      [Math.min(far, poor), "very_low"], [Math.min(near, cov), "high"], [bad, "low"], [Math.min(mid, open, good), "high"]];
+    let num = 0, den = 0; for (const [w, l] of rules) { num += w * QC[l]; den += w; }
+    let q = den > 0 ? num / den : 0;
+    if (d > 1) q *= Math.max(0, 1.5 - d) * comms;
+    return clamp(q);
+  }
+
+  // ---------------------------------------------------------- senaryo yükleme
+  function loadScenario(d) {
+    const terrain = Object.assign({ type: "Karma", weather: "Açık", area_km2: 2500, urban_ratio: 30 }, d.terrain || {});
+    const size = Math.sqrt(terrain.area_km2);
+    const per = {}, cnt = {};
+    (d.actors || []).forEach(a => { const s = SIDE_MAP[a.side] || "blue"; per[s] = (per[s] || 0) + 1; });
+    const actors = (d.actors || []).map((a, i) => {
+      const side = SIDE_MAP[a.side] || a.side || "blue";
+      const idx = cnt[side] || 0; cnt[side] = idx + 1;
+      const lane = (idx + 1) / ((per[side] || 1) + 1);
+      let x = a.x, y = a.y;
+      if (x == null || y == null) {
+        x = ({ blue: 0.12, red: 0.88 }[side] ?? (0.4 + 0.2 * lane)) * size; y = lane * size;
+      }
+      let obj = a.objective; if (!obj && (side === "blue" || side === "red")) obj = [size / 2, size / 2];
+      const kind = KIND_MAP[a.type || a.kind] || "land";
+      return { id: String(a.id ?? i), name: a.name || `Aktör ${i + 1}`, side, kind, strength: +a.strength || 1000,
+        initial: +a.strength || 1000, x: +x, y: +y, fog: +(a.fog_radius ?? 15), mobility: +(a.mobility ?? 40),
+        eff: a.effectiveness ?? (BASE_EFF[kind] || 0), objective: obj || null, posture: a.posture || "advance" };
+    });
+    const p = d.pmesii || {}; const g = (s, k, def) => (p[s] && p[s][k] != null) ? p[s][k] : def;
+    return { name: d.name || "Adsız", description: d.description || "", terrain, size, actors, pmesii: p,
+      durationH: +(d.duration ?? 72), stepMin: +(d.step_size ?? 60),
+      civTol: g("social", "civilian_tolerance", 40) / 100, irregular: g("military", "irregular_threat", 30) / 100,
+      disinfo: g("information", "disinformation", 35) / 100, psyop: g("information", "psyop_effectiveness", 40) / 100,
+      cyberVuln: g("infrastructure", "cyber_vulnerability", 45) / 100, sanctions: g("economic", "sanctions_impact", 20) / 100, g };
+  }
+
+  function initialStates(sc) {
+    const g = sc.g;
+    const intl = SUPPORT[g("political", "international_support", "Orta")] ?? 0.55;
+    const econ = LEVEL[g("economic", "economic_pressure", "Düşük")] ?? 0.25;
+    const media = MEDIA[g("information", "media_control", "Kısmi")] ?? 0.45;
+    const blue = { legitimacy: 0.6 * g("political", "legitimacy", 50) / 100 + 0.4 * intl, roe: ROE[g("military", "roe", "Normal")] ?? 0.8,
+      resources: g("economic", "resource_level", 70) / 100 * (1 - 0.3 * sc.sanctions), support: g("social", "popular_support", 55) / 100,
+      comms: g("infrastructure", "comms_integrity", 75) / 100 * (0.6 + 0.4 * g("infrastructure", "critical_nodes", 65) / 100),
+      info: 0.5 + 0.3 * (media - sc.disinfo) };
+    const red = { legitimacy: 0.4, roe: 1.0, resources: 0.6 * (1 - 0.5 * econ) + 0.2, support: 0.5 + 0.3 * sc.irregular, comms: 0.6, info: 0.4 + 0.4 * sc.disinfo };
+    [blue, red].forEach(s => Object.keys(s).forEach(k => s[k] = clamp(s[k])));
+    return { blue, red };
+  }
+  const morale = s => clamp(0.35 * s.support + 0.25 * s.legitimacy + 0.25 * s.resources + 0.15 * s.info, 0.1, 1);
+  const dist = (a, b) => Math.hypot(a.x - (b.x ?? b[0]), a.y - (b.y ?? b[1]));
+  const combatMult = (m, c, r, v) => (0.5 + 0.5 * m) * (0.6 + 0.4 * c) * (0.5 + 0.5 * r) * (0.55 + 0.45 * v);
+  const defense = (cover, posture) => (1 - 0.35 * cover) * (posture === "hold" ? 0.75 : 1);
+
+  // ---------------------------------------------------------- simülasyon
+  class Simulation {
+    constructor(sc, seed = 42) {
+      this.sc = sc; this.seed = seed; this.rng = rngFrom(seed);
+      this.dt = sc.stepMin / 60; this.steps = Math.max(1, Math.round(sc.durationH * 60 / sc.stepMin));
+      this.actors = sc.actors.map(a => ({ ...a, objective: a.objective ? [...a.objective] : null })).sort((a, b) => a.id < b.id ? -1 : 1);
+      this.states = initialStates(sc);
+      this.agents = {};
+      for (const a of this.actors) if (a.side === "blue" || a.side === "red") {
+        let aggr = a.side === "blue" ? 0.55 : 0.65; if (a.kind === "irregular") aggr = 0.45 + 0.4 * sc.irregular;
+        this.agents[a.id] = { actor: a, home: [a.x, a.y], aggr, beliefs: new Map(), intention: "advance", target: null };
+      }
+      this.perf = {}; for (const a of this.actors) this.perf[a.id] = Math.exp(this.rng.gauss(0, 0.22));
+      this.known = { blue: new Set(), red: new Set() }; this.pairs = new Set(); this.broken = new Set(); this.logged = new Set();
+      this.init = this.totals(); this.step_ = 0; this.done = false; this.outcome = null; this.civ = 0;
+      this.events = []; this.fights = []; this.history = [];
+      this.log("start", null, `Senaryo başladı: ${sc.name}`, 2); this.snap();
+    }
+    get t() { return this.step_ * this.dt; }
+    log(kind, side, text, sev = 1) { this.events.push({ step: this.step_, t: +(this.step_ * this.dt).toFixed(1), kind, side, text, sev }); }
+    alive(side, kinetic) { return this.actors.filter(a => a.strength > 0.5 && (!side || a.side === side) && (kinetic == null || KINETIC.has(a.kind) === kinetic)); }
+    totals() { const t = { blue: 0, red: 0 }; for (const a of this.actors) if (KINETIC.has(a.kind) && t[a.side] != null) t[a.side] += a.strength; return t; }
+    cover(a) { let c = T_COVER[this.sc.terrain.type] ?? 0.45; if (a.kind === "irregular") c = Math.min(1, c + 0.25 * this.sc.terrain.urban_ratio / 100 + 0.15); return c; }
+
+    step() {
+      if (this.done) return;
+      this.step_++; this.fights = [];
+      const dec = this.decide(); this.move(dec); const losses = this.combat(); this.nonkinetic(dec); this.dynamics(losses);
+      this.checkBreaks(); this.checkEnd(); this.snap();
+    }
+    run() { while (!this.done) this.step(); return this.outcome; }
+
+    decide() {
+      const vis = W_VIS[this.sc.terrain.weather] ?? 1; const picture = { blue: new Map(), red: new Map() };
+      for (const ag of Object.values(this.agents)) {
+        const me = ag.actor; if (me.strength <= 0.5 || !KINETIC.has(me.kind)) continue;
+        const st = this.states[me.side]; const obs = [];
+        for (const en of this.alive(OPP[me.side], true)) {
+          const d = dist(me, en); if (d > 1.5 * me.fog) continue;
+          const q = observationQuality(d / me.fog, this.cover(en), vis, st.comms);
+          if (this.rng() > q) continue;
+          const pe = (1 - q) * me.fog * 0.5, se = (1 - q) * 0.6;
+          const c = { id: en.id, x: en.x + this.rng.gauss(0, pe), y: en.y + this.rng.gauss(0, pe), est: Math.max(0, en.strength * (1 + this.rng.gauss(0, se))), conf: q, age: 0 };
+          obs.push(c);
+          if (!this.known[me.side].has(en.id)) { this.known[me.side].add(en.id); this.log("contact", me.side, `${me.name} → ${en.name} ile temas (güven %${Math.round(q * 100)})`); }
+        }
+        this.updateBeliefs(ag, obs);
+        for (const c of obs) { const p = picture[me.side].get(c.id); if (!p || c.conf > p.conf) picture[me.side].set(c.id, c); }
+      }
+      for (const ag of Object.values(this.agents)) {
+        const me = ag.actor; if (!KINETIC.has(me.kind) || me.strength <= 0.5) continue;
+        const comms = this.states[me.side].comms; if (comms < 0.35) continue;
+        const shared = []; for (const c of picture[me.side].values()) if (!ag.beliefs.has(c.id)) shared.push({ ...c, conf: c.conf * comms * 0.8 });
+        this.updateBeliefs(ag, shared);
+      }
+      const dead = new Set(this.actors.filter(a => a.strength <= 0.5).map(a => a.id)); const out = {};
+      for (const [id, ag] of Object.entries(this.agents)) {
+        if (ag.actor.strength <= 0.5) continue;
+        for (const d of dead) ag.beliefs.delete(d);
+        if (this.broken.has(id)) { ag.intention = "withdraw"; out[id] = { intent: "withdraw", target: ag.home }; continue; }
+        out[id] = this.deliberate(ag, this.states[ag.actor.side]);
+      }
+      return out;
+    }
+    updateBeliefs(ag, obs) {
+      for (const c of ag.beliefs.values()) { c.age++; c.conf *= 0.8; }
+      for (const o of obs) { const p = ag.beliefs.get(o.id); if (!p || o.conf >= p.conf) ag.beliefs.set(o.id, o); }
+      for (const [k, v] of ag.beliefs) if (v.age > 6) ag.beliefs.delete(k);
+    }
+    deliberate(ag, st) {
+      const a = ag.actor;
+      if (!KINETIC.has(a.kind)) {
+        const intent = a.kind === "cyber" ? (st.comms < 0.5 ? "cyber_defend" : "cyber_attack")
+          : a.kind === "info" ? (st.info < 0.85 ? "info_campaign" : "counter_info") : a.kind === "political" ? "diplomacy" : "idle";
+        ag.intention = intent; return { intent };
+      }
+      const m = morale(st); const range = RANGE[a.kind] || 0; const radius = Math.max(2 * range, a.fog);
+      let threat = 0, nearest = null, nd = Infinity;
+      for (const c of ag.beliefs.values()) { const d = Math.hypot(c.x - a.x, c.y - a.y); if (d <= radius) threat += c.est; if (d < nd) { nd = d; nearest = c; } }
+      const ratio = threat > 0 ? a.strength / threat : 5;
+      const dObj = a.objective ? dist(a, a.objective) : 0;
+      const u = {
+        engage: nearest ? ag.aggr * Math.min(1.5, ratio) / 1.5 * (0.4 + 0.6 * m) * st.roe : 0,
+        advance: a.objective && a.posture === "advance" ? 0.55 * (0.5 + 0.5 * m) * Math.min(1, dObj / 3) : 0,
+        hold: 0.35 + (a.posture === "hold" ? 0.25 : 0) + (a.objective && dObj < 3 ? 0.2 : 0),
+        withdraw: (Math.max(0, 0.5 - a.strength / a.initial) * 2 + Math.max(0, 0.6 - Math.min(ratio, 0.6))) * (1.2 - m),
+      };
+      if (u[ag.intention] != null) u[ag.intention] += 0.12;
+      let intent = "hold", best = -1; for (const k of ["engage", "advance", "hold", "withdraw"]) if (u[k] > best) { best = u[k]; intent = k; }
+      ag.intention = intent;
+      if (intent === "engage") return { intent, target: [nearest.x, nearest.y], targetId: nearest.id, u };
+      if (intent === "advance") return { intent, target: a.objective, u };
+      if (intent === "withdraw") return { intent, target: ag.home, u };
+      return { intent: "hold", target: null, u };
+    }
+    move(dec) {
+      const size = this.sc.size;
+      for (const [id, d] of Object.entries(dec)) {
+        const a = this.agents[id].actor; this.agents[id].target = d.target || null;
+        if (!d.target || d.intent === "hold") continue;
+        const f = (a.kind === "air" || a.kind === "naval") ? 1 : (T_MOVE[this.sc.terrain.type] ?? 0.8);
+        const speed = a.mobility * f * this.dt * (d.intent === "engage" ? 0.6 : 1);
+        const dx = d.target[0] - a.x, dy = d.target[1] - a.y, dd = Math.hypot(dx, dy);
+        const stop = d.intent === "engage" ? 0.7 * (RANGE[a.kind] || 0) : 1.5;
+        const tr = Math.min(speed, Math.max(0, dd - stop));
+        if (dd > 1e-6 && tr > 0) { a.x = clamp(a.x + dx / dd * tr, 0, size); a.y = clamp(a.y + dy / dd * tr, 0, size); }
+        if (d.intent === "hold") a.posture = "hold";
+      }
+    }
+    combat() {
+      const vis = W_VIS[this.sc.terrain.weather] ?? 1, dt = this.dt;
+      const blues = this.alive("blue", true), reds = this.alive("red", true); const tg = {};
+      for (const a of [...blues, ...reds]) {
+        const foes = a.side === "blue" ? reds : blues; const known = this.agents[a.id] ? this.agents[a.id].beliefs : new Map();
+        tg[a.id] = foes.filter(f => dist(a, f) <= (RANGE[a.kind] || 0) && known.has(f.id));
+      }
+      const pending = {}; let engaged = false;
+      for (const b of blues) for (const r of reds) {
+        const bf = tg[b.id].includes(r), rf = tg[r.id].includes(b); if (!bf && !rf) continue;
+        engaged = true; const sb = this.states.blue, sr2 = this.states.red;
+        let al = bf ? b.eff * this.perf[b.id] * combatMult(morale(sb), sb.comms, sb.roe, vis) / Math.max(1, tg[b.id].length) : 0;
+        let be = rf ? r.eff * this.perf[r.id] * combatMult(morale(sr2), sr2.comms, sr2.roe, vis) / Math.max(1, tg[r.id].length) : 0;
+        al *= defense(this.cover(r), r.posture); be *= defense(this.cover(b), b.posture);
+        const linear = b.kind === "irregular" || r.kind === "irregular";
+        let lb, lr;
+        if (linear) { lb = Math.min(b.strength, be * b.strength * r.strength / 1500 * dt); lr = Math.min(r.strength, al * b.strength * r.strength / 1500 * dt); }
+        else { lb = Math.min(b.strength, be * r.strength * dt); lr = Math.min(r.strength, al * b.strength * dt); }
+        lb *= Math.exp(this.rng.gauss(0, 0.35)); lr *= Math.exp(this.rng.gauss(0, 0.35));
+        pending[b.id] = (pending[b.id] || 0) + lb; pending[r.id] = (pending[r.id] || 0) + lr;
+        this.fights.push([b.x, b.y, r.x, r.y]);
+        const key = b.id + "|" + r.id;
+        if (!this.pairs.has(key)) { this.pairs.add(key); this.log("engagement", null, `Çatışma: ${b.name} ⟷ ${r.name} (${dist(b, r).toFixed(1)} km, ${linear ? "doğrusal" : "kareli"} yasa)`, 2); }
+        this.civEffect(b, r, lb + lr);
+      }
+      const losses = { blue: 0, red: 0 };
+      for (const [id, l] of Object.entries(pending)) {
+        const a = this.actors.find(x => x.id === id); const before = a.strength; a.strength = Math.max(0, a.strength - l);
+        losses[a.side] += before - a.strength;
+        if (before > 0.5 && a.strength <= 0.5) this.log("destroyed", a.side, `${a.name} muharebe dışı kaldı`, 3);
+      }
+      if (engaged) for (const s of ["blue", "red"]) this.states[s].resources -= 0.002 * dt;
+      return losses;
+    }
+    civEffect(b, r, loss) {
+      const urban = this.sc.terrain.urban_ratio / 100;
+      const nearCiv = this.alive().some(c => c.kind === "civilian" && Math.min(dist(c, b), dist(c, r)) < 8);
+      const harm = loss * urban * (nearCiv ? 1.5 : 1) * 0.01; if (harm <= 0) return;
+      const before = this.civ; this.civ += harm; const sens = 1 - this.sc.civTol;
+      this.states.blue.legitimacy -= harm * 0.004 * sens * this.states.blue.roe;
+      this.states.blue.support -= harm * 0.002 * sens; this.states.red.legitimacy -= harm * 0.0015;
+      for (const th of [10, 50, 150]) if (before < th && th <= this.civ) this.log("civilian", null, `Sivil etki eşiği aşıldı (endeks ${th}), meşruiyet baskısı artıyor`, th < 150 ? 2 : 3);
+    }
+    nonkinetic(dec) {
+      const dt = this.dt;
+      for (const [id, d] of Object.entries(dec)) {
+        const a = this.agents[id].actor; if (KINETIC.has(a.kind)) continue;
+        const own = this.states[a.side], foe = this.states[OPP[a.side]];
+        const power = Math.min(1, a.strength / 500) * (0.5 + 0.5 * own.comms);
+        if (d.intent === "cyber_attack") {
+          const vuln = a.side === "red" ? this.sc.cyberVuln : 0.5; const before = foe.comms;
+          foe.comms -= 0.012 * dt * power * (0.4 + vuln);
+          if (before >= 0.5 && foe.comms < 0.5 && !this.logged.has("c2-" + a.side)) { this.logged.add("c2-" + a.side); this.log("cyber", a.side, `${a.name}: karşı tarafın C2/iletişim bütünlüğü %50 altına düştü`, 3); }
+        } else if (d.intent === "cyber_defend") own.comms += 0.015 * dt * power;
+        else if (d.intent === "info_campaign") { const lever = a.side === "red" ? this.sc.disinfo : this.sc.psyop; own.info += 0.012 * dt * power; foe.support -= 0.008 * dt * power * (0.4 + lever); foe.legitimacy -= 0.004 * dt * power * lever; }
+        else if (d.intent === "counter_info") foe.info -= 0.01 * dt * power;
+        else if (d.intent === "diplomacy") own.legitimacy += 0.005 * dt * power;
+        if (this.step_ === 1) {
+          const L = { cyber_attack: "siber harekât başlattı", info_campaign: "bilgi kampanyası başlattı", diplomacy: "diplomatik girişim başlattı", cyber_defend: "siber savunmaya geçti", counter_info: "karşı-bilgi faaliyeti başlattı" };
+          if (L[d.intent]) this.log("nonkinetic", a.side, `${a.name} ${L[d.intent]}`);
+        }
+      }
+    }
+    dynamics(losses) {
+      const dt = this.dt;
+      for (const s of ["blue", "red"]) {
+        const st = this.states[s]; const lr = losses[s] / Math.max(1, this.init[s]);
+        st.resources -= 0.0008 * dt + (s === "blue" ? 0.003 * this.sc.sanctions * dt : 0);
+        st.support += 0.02 * dt * (st.legitimacy - st.support) - lr * 0.8;
+        st.info += 0.01 * dt * (0.5 - st.info); st.comms += 0.01 * dt * (0.8 - st.comms);
+        for (const k of Object.keys(st)) st[k] = clamp(st[k]);
+      }
+    }
+    checkBreaks() {
+      for (const [id, ag] of Object.entries(this.agents)) {
+        const a = ag.actor; if (this.broken.has(id) || !KINETIC.has(a.kind) || a.strength <= 0.5) continue;
+        if (a.strength / a.initial < 0.35 + 0.2 * (1 - morale(this.states[a.side]))) {
+          this.broken.add(id); this.log("break", a.side, `${a.name} muharebe etkinliğini yitirdi (%${Math.round(a.strength / a.initial * 100)}), geri çekiliyor`, 2);
+        }
+      }
+    }
+    checkEnd() {
+      const t = this.totals();
+      for (const s of ["blue", "red"]) if (this.init[s] > 0 && t[s] / this.init[s] < 0.3) {
+        this.log("collapse", s, `${s === "blue" ? "Mavi" : "Kırmızı"} kuvvetler çöktü (%${Math.round(t[s] / this.init[s] * 100)})`, 3); return this.finish("collapse");
+      }
+      if (this.step_ >= this.steps) this.finish("time");
+    }
+    objectiveControl() {
+      const c = [this.sc.size / 2, this.sc.size / 2]; const keys = new Map();
+      for (const a of this.actors) if (a.objective) keys.set(a.objective.join(","), a.objective);
+      const objs = keys.size ? [...keys.values()] : [c]; const ctl = { blue: 0, red: 0 };
+      for (const o of objs) {
+        const n = { blue: 0, red: 0 }; for (const s of ["blue", "red"]) for (const a of this.alive(s, true)) if (dist(a, o) <= 6) n[s] += a.strength;
+        const tot = n.blue + n.red; for (const s of ["blue", "red"]) ctl[s] += (tot ? n[s] / tot : 0.5) / objs.length;
+      }
+      return ctl;
+    }
+    finish(reason) {
+      this.done = true; const t = this.totals(), ctl = this.objectiveControl(), sc = {};
+      for (const s of ["blue", "red"]) { const st = this.states[s]; sc[s] = 0.4 * t[s] / Math.max(1, this.init[s]) + 0.3 * ctl[s] + 0.3 * (st.legitimacy + st.support) / 2; }
+      const margin = sc.blue - sc.red; const result = margin > 0.06 ? "blue" : margin < -0.06 ? "red" : "stalemate";
+      this.outcome = { result, reason, margin, scores: sc, control: ctl, remaining: { blue: t.blue / Math.max(1, this.init.blue), red: t.red / Math.max(1, this.init.red) }, civ: this.civ, steps: this.step_, t: this.t, seed: this.seed };
+      const L = { blue: "Mavi üstünlüğü", red: "Kırmızı üstünlüğü", stalemate: "Belirsiz / çıkmaz" };
+      this.log("end", null, `Simülasyon sona erdi: ${L[result]} (fark ${margin >= 0 ? "+" : ""}${margin.toFixed(2)})`, 3);
+    }
+    snap() {
+      const st = {}; for (const s of ["blue", "red"]) st[s] = { ...this.states[s], morale: morale(this.states[s]) };
+      const t = this.totals(); this.history.push({ step: this.step_, t: this.t, states: st, ratio: { blue: t.blue / Math.max(1, this.init.blue), red: t.red / Math.max(1, this.init.red) }, civ: this.civ });
+    }
+    observations() {
+      const a = this.history[0].states, z = this.history[this.history.length - 1].states, o = this.outcome || {}, out = [];
+      if (z.blue.comms - a.blue.comms < -0.15) out.push("Mavi C2/iletişim belirgin biçimde zayıfladı; siber dayanıklılık ve yedek muhabere planı gözden geçirilmeli.");
+      if (z.blue.support - a.blue.support < -0.1) out.push("Mavi halk desteği düştü; bilgi ortamındaki etki kinetik sonuçtan ayrı ele alınmalı.");
+      if (z.blue.legitimacy - a.blue.legitimacy < -0.08) out.push("Mavi meşruiyeti sivil etki nedeniyle aşındı; ROE ve kentsel harekât usulleri değerlendirilmeli.");
+      if ((o.remaining?.blue ?? 1) > 0.6 && o.result !== "blue") out.push("Mavi kuvvetler büyük ölçüde korunmasına rağmen üstünlük sağlanamadı; hibrit boyutlar kinetik avantajı dengeledi.");
+      if ((o.control?.blue ?? 1) < 0.4) out.push("Kilit arazi kontrolü zayıf kaldı; manevra ve kuvvet yoğunlaştırma kararları incelenmeli.");
+      if ((o.civ ?? 0) > 50) out.push("Sivil etki endeksi yüksek; kentsel bölgelerde dolaylı ateş kısıtları test edilmeli.");
+      if (z.red.info > z.blue.info + 0.15) out.push("Bilgi üstünlüğü karşı tarafta; karşı-bilgi ve stratejik iletişim kapasitesi artırılmalı.");
+      if (!out.length) out.push("Belirgin zafiyet sinyali yok; parametreleri değiştirip Monte Carlo ile duyarlılık analizi yapın.");
+      return out;
+    }
+  }
+
+  function monteCarlo(scData, runs = 100, seed0 = 1) {
+    const r = { blue: 0, red: 0, stalemate: 0 }; const margins = [];
+    for (let i = 0; i < runs; i++) { const sim = new Simulation(loadScenario(scData), seed0 + i); const o = sim.run(); r[o.result]++; margins.push(o.margin); }
+    const mean = margins.reduce((x, y) => x + y, 0) / runs;
+    const sd = Math.sqrt(margins.reduce((x, y) => x + (y - mean) ** 2, 0) / Math.max(1, runs - 1));
+    return { runs, p: { blue: r.blue / runs, red: r.red / runs, stalemate: r.stalemate / runs }, mean, sd };
+  }
+
+  root.HibritSim = { loadScenario, Simulation, monteCarlo, observationQuality, KINETIC, RANGE };
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+<script>
+const SCENARIOS = [{"name": "Sınır Bölgesi Kriz Senaryosu", "description": "Kurgusal sınır bölgesinde düzensiz kuvvet yoğunlaşması; konvansiyonel destek, siber ve bilgi harekâtıyla birleşik hibrit tehdit.", "duration": 72, "step_size": 60, "terrain": {"type": "Karma", "weather": "Açık", "area_km2": 1600, "urban_ratio": 25}, "pmesii": {"political": {"legitimacy": 65, "coalition_stability": 60, "international_support": "Orta"}, "military": {"force_ratio": 1.3, "roe": "Normal", "irregular_threat": 55}, "economic": {"resource_level": 70, "sanctions_impact": 15, "economic_pressure": "Düşük"}, "social": {"popular_support": 60, "civilian_tolerance": 35, "displacement": "Orta"}, "infrastructure": {"critical_nodes": 65, "cyber_vulnerability": 50, "comms_integrity": 75}, "information": {"disinformation": 55, "psyop_effectiveness": 40, "media_control": "Kısmi"}}, "actors": [{"id": "b1", "name": "1. Mekanize Tugay", "side": "Mavi (Dost)", "type": "Kara Kuvveti", "strength": 3000, "fog_radius": 12, "mobility": 18, "x": 4, "y": 12}, {"id": "b2", "name": "2. Komando Tugayı", "side": "Mavi (Dost)", "type": "Kara Kuvveti", "strength": 2200, "fog_radius": 15, "mobility": 14, "x": 4, "y": 28}, {"id": "b3", "name": "Hava Destek Grubu", "side": "Mavi (Dost)", "type": "Hava Kuvveti", "strength": 400, "fog_radius": 30, "mobility": 60, "x": 2, "y": 20}, {"id": "b4", "name": "Siber Savunma Tim", "side": "Mavi (Dost)", "type": "Siber Birlik", "strength": 300, "x": 1, "y": 2}, {"id": "b5", "name": "Stratejik İletişim", "side": "Mavi (Dost)", "type": "Medya/Bilgi", "strength": 250, "x": 1, "y": 4}, {"id": "r1", "name": "Düzensiz Grup Alfa", "side": "Kırmızı (Düşman)", "type": "Düzensiz Kuvvet", "strength": 2200, "fog_radius": 10, "mobility": 10, "x": 30, "y": 14}, {"id": "r2", "name": "Düzensiz Grup Bravo", "side": "Kırmızı (Düşman)", "type": "Düzensiz Kuvvet", "strength": 2000, "fog_radius": 10, "mobility": 10, "x": 31, "y": 27}, {"id": "r3", "name": "Vekil Mekanize Kuvvet", "side": "Kırmızı (Düşman)", "type": "Kara Kuvveti", "strength": 2800, "fog_radius": 12, "mobility": 16, "x": 37, "y": 20}, {"id": "r4", "name": "Siber Saldırı Grubu", "side": "Kırmızı (Düşman)", "type": "Siber Birlik", "strength": 450, "x": 39, "y": 2}, {"id": "r5", "name": "Dezenformasyon Ağı", "side": "Kırmızı (Düşman)", "type": "Medya/Bilgi", "strength": 600, "x": 39, "y": 4}, {"id": "c1", "name": "Sınır Kasabası", "side": "Sivil", "type": "Sivil Nüfus", "strength": 12000, "x": 21, "y": 20}]}, {"name": "Deniz Hibrit Senaryosu (Gri Alan)", "description": "Kurgusal münhasır ekonomik bölgede gri alan faaliyeti: konvansiyonel deniz gücü, düzensiz deniz unsurları ve yoğun bilgi harekâtı.", "duration": 96, "step_size": 60, "terrain": {"type": "Kıyı/Deniz", "weather": "Yağmurlu", "area_km2": 10000, "urban_ratio": 5}, "pmesii": {"political": {"legitimacy": 70, "coalition_stability": 55, "international_support": "Orta"}, "military": {"force_ratio": 1.2, "roe": "Kısıtlı", "irregular_threat": 45}, "economic": {"resource_level": 65, "sanctions_impact": 10, "economic_pressure": "Orta"}, "social": {"popular_support": 65, "civilian_tolerance": 50, "displacement": "Düşük"}, "infrastructure": {"critical_nodes": 70, "cyber_vulnerability": 40, "comms_integrity": 80}, "information": {"disinformation": 70, "psyop_effectiveness": 45, "media_control": "Kısmi"}}, "actors": [{"id": "b1", "name": "Deniz Görev Grubu-1", "side": "Mavi (Dost)", "type": "Deniz Kuvveti", "strength": 1200, "fog_radius": 40, "mobility": 30, "x": 10, "y": 30}, {"id": "b2", "name": "Deniz Görev Grubu-2", "side": "Mavi (Dost)", "type": "Deniz Kuvveti", "strength": 900, "fog_radius": 40, "mobility": 30, "x": 10, "y": 70}, {"id": "b3", "name": "Deniz Karakol Uçağı", "side": "Mavi (Dost)", "type": "Hava Kuvveti", "strength": 200, "fog_radius": 80, "mobility": 120, "x": 5, "y": 50}, {"id": "b4", "name": "Diplomatik Heyet", "side": "Mavi (Dost)", "type": "Politik Aktör", "strength": 100, "x": 1, "y": 1}, {"id": "b5", "name": "Stratejik İletişim", "side": "Mavi (Dost)", "type": "Medya/Bilgi", "strength": 300, "x": 1, "y": 3}, {"id": "r1", "name": "Karşı Deniz Grubu", "side": "Kırmızı (Düşman)", "type": "Deniz Kuvveti", "strength": 1400, "fog_radius": 40, "mobility": 28, "x": 90, "y": 50}, {"id": "r2", "name": "Düzensiz Deniz Unsurları", "side": "Kırmızı (Düşman)", "type": "Düzensiz Kuvvet", "strength": 900, "fog_radius": 15, "mobility": 35, "x": 75, "y": 35}, {"id": "r3", "name": "Bilgi Operasyonu Merkezi", "side": "Kırmızı (Düşman)", "type": "Medya/Bilgi", "strength": 800, "x": 99, "y": 1}, {"id": "r4", "name": "Siber Grup", "side": "Kırmızı (Düşman)", "type": "Siber Birlik", "strength": 400, "x": 99, "y": 3}]}, {"name": "Kentsel Bilgi Operasyonu", "description": "Kurgusal büyükşehirde dezenformasyon kampanyası ve küçük düzensiz hücreler; kinetik olmayan boyutun belirleyici olduğu senaryo.", "duration": 120, "step_size": 120, "terrain": {"type": "Kentsel", "weather": "Açık", "area_km2": 400, "urban_ratio": 85}, "pmesii": {"political": {"legitimacy": 55, "coalition_stability": 50, "international_support": "Orta"}, "military": {"force_ratio": 3, "roe": "Kısıtlı", "irregular_threat": 40}, "economic": {"resource_level": 75, "sanctions_impact": 10, "economic_pressure": "Düşük"}, "social": {"popular_support": 50, "civilian_tolerance": 15, "displacement": "Yüksek"}, "infrastructure": {"critical_nodes": 60, "cyber_vulnerability": 65, "comms_integrity": 70}, "information": {"disinformation": 80, "psyop_effectiveness": 35, "media_control": "Özgür"}}, "actors": [{"id": "b1", "name": "Güvenlik Kuvveti", "side": "Mavi (Dost)", "type": "Kara Kuvveti", "strength": 1800, "fog_radius": 5, "mobility": 8, "x": 3, "y": 10, "posture": "advance"}, {"id": "b2", "name": "Kriz İletişim Merkezi", "side": "Mavi (Dost)", "type": "Medya/Bilgi", "strength": 300, "x": 1, "y": 1}, {"id": "b3", "name": "Siber Olay Müdahale", "side": "Mavi (Dost)", "type": "Siber Birlik", "strength": 250, "x": 1, "y": 3}, {"id": "b4", "name": "Yerel Yönetim", "side": "Mavi (Dost)", "type": "Politik Aktör", "strength": 150, "x": 1, "y": 5}, {"id": "r1", "name": "Hücre Ağı", "side": "Kırmızı (Düşman)", "type": "Düzensiz Kuvvet", "strength": 500, "fog_radius": 4, "mobility": 6, "x": 12, "y": 11, "posture": "hold"}, {"id": "r2", "name": "Trol/Bot Ağı", "side": "Kırmızı (Düşman)", "type": "Medya/Bilgi", "strength": 1000, "x": 19, "y": 1}, {"id": "r3", "name": "Altyapı Saldırı Grubu", "side": "Kırmızı (Düşman)", "type": "Siber Birlik", "strength": 500, "x": 19, "y": 3}, {"id": "c1", "name": "Merkez İlçe Nüfusu", "side": "Sivil", "type": "Sivil Nüfus", "strength": 400000, "x": 11, "y": 10}]}];
+const $ = id => document.getElementById(id);
+const H = window.HibritSim;
+const PM = [["legitimacy", "P", "Meşruiyet"], ["roe", "M", "ROE serbestliği"], ["resources", "E", "Kaynak"], ["support", "S", "Halk desteği"], ["comms", "I", "İletişim / C2"], ["info", "Ic", "Bilgi üstünlüğü"], ["morale", "—", "Moral"]];
+const INTENT_TR = { advance: "ilerliyor", engage: "angaje", hold: "mevzide", withdraw: "geri çekiliyor", cyber_attack: "siber taarruz", cyber_defend: "siber savunma", info_campaign: "bilgi kampanyası", counter_info: "karşı-bilgi", diplomacy: "diplomasi", idle: "beklemede" };
+const KIND_TR = { land: "Kara", air: "Hava", naval: "Deniz", irregular: "Düzensiz", cyber: "Siber", info: "Bilgi", political: "Politik", civilian: "Sivil" };
+const PARAMS = [
+  { key: "disinfo", label: "Dezenformasyon", sec: "information", f: "disinformation" },
+  { key: "psyop", label: "Mavi PSYOP etkinliği", sec: "information", f: "psyop_effectiveness" },
+  { key: "cyber", label: "Siber zafiyet", sec: "infrastructure", f: "cyber_vulnerability" },
+  { key: "civtol", label: "Sivil kayıp toleransı", sec: "social", f: "civilian_tolerance" },
+  { key: "irreg", label: "Düzensiz tehdit", sec: "military", f: "irregular_threat" },
+  { key: "legit", label: "Mavi meşruiyeti", sec: "political", f: "legitimacy" },
+];
+const SELECTS = [
+  { key: "roe", label: "ROE", sec: "military", f: "roe", opts: ["Minimum Güç", "Kısıtlı", "Normal", "Serbest"] },
+  { key: "weather", label: "Hava durumu", sec: "terrain", f: "weather", opts: ["Açık", "Yağmurlu", "Kar", "Sisli", "Fırtına"] },
+];
+
+let current = 0, data = null, sim = null, timer = null, selected = null;
+
+function cloneScenario(i) { return JSON.parse(JSON.stringify(SCENARIOS[i])); }
+function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+
+function buildParams() {
+  const box = $("params"); box.innerHTML = "";
+  for (const p of PARAMS) {
+    const v = data.pmesii?.[p.sec]?.[p.f] ?? 50;
+    const el = document.createElement("div"); el.className = "slider";
+    el.innerHTML = `<label class="lab" for="p_${p.key}">${p.label}<b id="pv_${p.key}">${v}</b></label><input type="range" id="p_${p.key}" min="0" max="100" value="${v}">`;
+    box.appendChild(el);
+    el.querySelector("input").addEventListener("input", e => { $("pv_" + p.key).textContent = e.target.value; });
+    el.querySelector("input").addEventListener("change", e => { (data.pmesii[p.sec] ||= {})[p.f] = +e.target.value; restart(); });
+  }
+  for (const s of SELECTS) {
+    const v = s.sec === "terrain" ? data.terrain[s.f] : data.pmesii?.[s.sec]?.[s.f];
+    const el = document.createElement("label"); el.className = "field"; el.htmlFor = "p_" + s.key;
+    el.innerHTML = `${s.label}<select id="p_${s.key}">${s.opts.map(o => `<option value="${o}" ${o === v ? "selected" : ""}>${o}</option>`).join("")}</select>`;
+    box.appendChild(el);
+    el.querySelector("select").addEventListener("change", e => { if (s.sec === "terrain") data.terrain[s.f] = e.target.value; else (data.pmesii[s.sec] ||= {})[s.f] = e.target.value; restart(); });
+  }
+}
+
+function loadScenario(i) {
+  current = i; data = cloneScenario(i);
+  $("scTitle").textContent = data.name; $("scDesc").textContent = data.description;
+  buildParams(); resetMC(); restart();
+}
+
+function restart() {
+  stop(); selected = null; $("unitCard").hidden = true;
+  sim = new H.Simulation(H.loadScenario(data), Math.max(1, +$("seed").value || 42));
+  const t = data.terrain; $("mapMeta").textContent = `${Math.round(sim.sc.size)}×${Math.round(sim.sc.size)} km · ${t.type} · ${t.weather} · kentsel %${t.urban_ratio}`;
+  $("aar").hidden = true; render();
+}
+
+function play() {
+  if (sim.done) restart();
+  if (timer) return stop();
+  const sps = +$("speed").value; $("play").textContent = "❚❚ Duraklat";
+  timer = setInterval(() => { sim.step(); render(); if (sim.done) stop(); }, 1000 / sps);
+}
+function stop() { if (timer) clearInterval(timer); timer = null; $("play").textContent = sim && sim.done ? "↻ Yeniden" : "▶ Oynat"; }
+
+// ------------------------------------------------------------------ çizim
+function setupCanvas(c) {
+  const r = c.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  const w = Math.max(1, Math.round(r.width * dpr)), h = Math.max(1, Math.round(r.height * dpr));
+  if (c.width !== w || c.height !== h) { c.width = w; c.height = h; }
+  const ctx = c.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); return [ctx, r.width, r.height];
+}
+
+function drawMap() {
+  const [ctx, W, Hh] = setupCanvas($("map")); const size = sim.sc.size, pad = 26, S = (Math.min(W, Hh) - pad * 1.5) / size;
+  const X = x => pad + x * S, Y = y => pad * 0.5 + y * S;
+  const C = { bg: css("--sunken"), grid: css("--grid"), line: css("--line"), ink: css("--ink"), muted: css("--muted"), blue: css("--blue"), red: css("--red"), civ: css("--civ"), warn: css("--warn"), surface: css("--surface") };
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, Hh);
+  // km ızgarası
+  const stepKm = size > 60 ? 20 : size > 25 ? 10 : 5;
+  ctx.font = "10px 'IBM Plex Mono', monospace"; ctx.fillStyle = C.muted; ctx.strokeStyle = C.grid; ctx.lineWidth = 1;
+  for (let k = 0; k <= size + 0.01; k += stepKm) {
+    ctx.beginPath(); ctx.moveTo(X(k), Y(0)); ctx.lineTo(X(k), Y(size)); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(X(0), Y(k)); ctx.lineTo(X(size), Y(k)); ctx.stroke();
+    ctx.textAlign = "center"; ctx.fillText(k, X(k), Y(size) + 12);
+    ctx.textAlign = "right"; if (k > 0) ctx.fillText(k, X(0) - 4, Y(k) + 3);
+  }
+  ctx.strokeStyle = C.line; ctx.strokeRect(X(0), Y(0), size * S, size * S);
+  // kilit arazi
+  const objs = new Map(); for (const a of sim.actors) if (a.objective) objs.set(a.objective.join(), a.objective);
+  for (const o of objs.values()) {
+    ctx.setLineDash([5, 4]); ctx.strokeStyle = C.muted; ctx.beginPath(); ctx.arc(X(o[0]), Y(o[1]), 6 * S, 0, Math.PI * 2); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = C.muted; ctx.textAlign = "center"; ctx.fillText("KİLİT ARAZİ", X(o[0]), Y(o[1]) - 6 * S - 4);
+  }
+  // siviller
+  for (const a of sim.actors.filter(a => a.kind === "civilian")) {
+    const r = Math.max(10, 4 * S);
+    ctx.fillStyle = C.civ; ctx.globalAlpha = 0.14; ctx.beginPath(); ctx.arc(X(a.x), Y(a.y), r, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = 1; ctx.strokeStyle = C.civ; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = C.civ; ctx.textAlign = "center"; ctx.font = "600 10px 'IBM Plex Sans Condensed', sans-serif"; ctx.fillText(a.name.toUpperCase(), X(a.x), Y(a.y) + r + 11);
+  }
+  // niyet çizgileri
+  for (const ag of Object.values(sim.agents)) {
+    const a = ag.actor; if (!H.KINETIC.has(a.kind) || a.strength <= 0.5 || !ag.target) continue;
+    ctx.strokeStyle = a.side === "blue" ? C.blue : C.red; ctx.globalAlpha = 0.35; ctx.setLineDash([3, 4]); ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.moveTo(X(a.x), Y(a.y)); ctx.lineTo(X(ag.target[0]), Y(ag.target[1])); ctx.stroke();
+  }
+  ctx.setLineDash([]); ctx.globalAlpha = 1;
+  // çatışmalar
+  ctx.strokeStyle = C.warn; ctx.lineWidth = 2;
+  for (const f of sim.fights) { ctx.beginPath(); ctx.moveTo(X(f[0]), Y(f[1])); ctx.lineTo(X(f[2]), Y(f[3])); ctx.stroke(); }
+  // birimler (APP-6 benzeri basitleştirilmiş semboller)
+  for (const a of sim.actors) {
+    if (!H.KINETIC.has(a.kind)) continue;
+    const dead = a.strength <= 0.5, broken = sim.broken.has(a.id);
+    const x = X(a.x), y = Y(a.y), col = a.side === "blue" ? C.blue : C.red;
+    ctx.globalAlpha = dead ? 0.25 : broken ? 0.6 : 1; ctx.lineWidth = 2; ctx.strokeStyle = col; ctx.fillStyle = C.surface;
+    if (a.side === "blue") { ctx.beginPath(); ctx.rect(x - 13, y - 9, 26, 18); ctx.fill(); ctx.stroke(); }
+    else { ctx.beginPath(); ctx.moveTo(x, y - 13); ctx.lineTo(x + 13, y); ctx.lineTo(x, y + 13); ctx.lineTo(x - 13, y); ctx.closePath(); ctx.fill(); ctx.stroke(); }
+    glyph(ctx, a.kind, x, y, col);
+    if (selected === a.id) { ctx.strokeStyle = C.ink; ctx.lineWidth = 1; ctx.strokeRect(x - 17, y - 17, 34, 34); }
+    // güç çubuğu
+    const ratio = a.strength / a.initial; ctx.fillStyle = C.grid; ctx.fillRect(x - 13, y + 16, 26, 3);
+    ctx.fillStyle = ratio > 0.6 ? col : ratio > 0.35 ? C.warn : C.red; ctx.fillRect(x - 13, y + 16, 26 * ratio, 3);
+    if (dead) { ctx.strokeStyle = C.ink; ctx.beginPath(); ctx.moveTo(x - 10, y - 10); ctx.lineTo(x + 10, y + 10); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+  }
+}
+function glyph(ctx, kind, x, y, col) {
+  ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 1.5; ctx.beginPath();
+  if (kind === "land") { ctx.moveTo(x - 8, y - 5); ctx.lineTo(x + 8, y + 5); ctx.moveTo(x + 8, y - 5); ctx.lineTo(x - 8, y + 5); ctx.stroke(); }
+  else if (kind === "air") { ctx.moveTo(x - 7, y - 4); ctx.lineTo(x, y); ctx.lineTo(x - 7, y + 4); ctx.closePath(); ctx.moveTo(x + 7, y - 4); ctx.lineTo(x, y); ctx.lineTo(x + 7, y + 4); ctx.closePath(); ctx.fill(); }
+  else if (kind === "naval") { ctx.moveTo(x, y - 5); ctx.lineTo(x, y + 5); ctx.moveTo(x - 5, y + 1); ctx.quadraticCurveTo(x, y + 8, x + 5, y + 1); ctx.moveTo(x - 3, y - 3); ctx.lineTo(x + 3, y - 3); ctx.stroke(); }
+  else { ctx.font = "700 11px 'IBM Plex Sans Condensed', sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText("G", x, y + 1); ctx.textBaseline = "alphabetic"; }
+}
+
+function drawChart() {
+  const [ctx, W, Hh] = setupCanvas($("chart")); const h = sim.history, n = Math.max(sim.steps, 1);
+  const L = 30, R = 8, T = 8, B = 18, w = W - L - R, hh = Hh - T - B;
+  ctx.clearRect(0, 0, W, Hh); ctx.font = "10px 'IBM Plex Mono', monospace"; ctx.fillStyle = css("--muted"); ctx.strokeStyle = css("--grid"); ctx.lineWidth = 1;
+  for (const v of [0, 0.3, 0.5, 1]) {
+    const y = T + hh * (1 - v); ctx.setLineDash(v === 0.3 ? [3, 3] : []); ctx.beginPath(); ctx.moveTo(L, y); ctx.lineTo(L + w, y); ctx.stroke();
+    ctx.textAlign = "right"; ctx.fillText(Math.round(v * 100) + "%", L - 4, y + 3);
+  }
+  ctx.setLineDash([]); ctx.textAlign = "left"; ctx.fillText("çöküş eşiği", L + 4, T + hh * 0.7 - 3);
+  ctx.textAlign = "right"; ctx.fillText(`${sim.sc.durationH} s`, L + w, Hh - 4); ctx.textAlign = "left"; ctx.fillText("0", L, Hh - 4);
+  for (const [s, c] of [["blue", css("--blue")], ["red", css("--red")]]) {
+    ctx.strokeStyle = c; ctx.lineWidth = 2; ctx.beginPath();
+    h.forEach((p, i) => { const x = L + w * p.step / n, y = T + hh * (1 - p.ratio[s]); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
+    const last = h[h.length - 1]; ctx.fillStyle = c; ctx.beginPath(); ctx.arc(L + w * last.step / n, T + hh * (1 - last.ratio[s]), 3, 0, Math.PI * 2); ctx.fill();
+  }
+}
+
+function render() {
+  drawMap(); drawChart();
+  const last = sim.history[sim.history.length - 1];
+  $("clock").innerHTML = `T+${Math.round(sim.t)} <small>/ ${sim.sc.durationH} saat</small>`;
+  $("prog").style.width = (100 * sim.step_ / sim.steps) + "%";
+  $("kBlue").textContent = Math.round(last.ratio.blue * 100) + "%"; $("kRed").textContent = Math.round(last.ratio.red * 100) + "%"; $("kCiv").textContent = last.civ.toFixed(1);
+  $("pmBody").innerHTML = PM.map(([k, code, name]) => {
+    const b = last.states.blue[k], r = last.states.red[k];
+    return `<tr><td class="k"><b>${code}</b>${name}</td><td class="v"><div class="row"><div class="bar b"><i style="width:${b * 100}%"></i></div><span class="n">${Math.round(b * 100)}</span></div></td><td class="v"><div class="row"><div class="bar r"><i style="width:${r * 100}%"></i></div><span class="n">${Math.round(r * 100)}</span></div></td></tr>`;
+  }).join("");
+  $("nk").innerHTML = sim.actors.filter(a => !H.KINETIC.has(a.kind) && a.kind !== "civilian").map(a =>
+    `<div class="${a.side}"><span>${a.name} <span class="hint">· ${KIND_TR[a.kind]}</span></span><em>${INTENT_TR[sim.agents[a.id]?.intention] || "—"}</em></div>`).join("") || `<p class="hint">Bu senaryoda kinetik olmayan unsur yok.</p>`;
+  const pill = $("pill");
+  if (sim.done) { const o = sim.outcome; pill.className = "pill " + (o.result === "blue" ? "blue" : o.result === "red" ? "red" : "draw"); pill.textContent = { blue: "Mavi üstünlüğü", red: "Kırmızı üstünlüğü", stalemate: "Çıkmaz" }[o.result]; showAAR(); }
+  else { pill.className = "pill" + (timer ? " run" : ""); pill.textContent = sim.step_ ? (timer ? "Koşuyor" : "Duraklatıldı") : "Hazır"; }
+  const log = $("log"); const ev = sim.events.slice().reverse();
+  log.innerHTML = ev.map(e => `<li class="s${e.sev} ${e.side || ""}"><span class="t">T+${e.t}</span><span class="x">${e.text}</span></li>`).join("");
+  $("logCount").textContent = `${sim.events.length} kayıt`;
+  if (selected) showUnit(selected);
+}
+
+function showAAR() {
+  const o = sim.outcome; $("aar").hidden = false;
+  $("aarMeta").textContent = `tohum ${o.seed} · ${o.steps} adım · ${o.reason === "collapse" ? "çöküşle bitti" : "süre doldu"}`;
+  $("aarKv").innerHTML = `<div><small>Fark (Mavi−Kırmızı)</small><b>${o.margin >= 0 ? "+" : ""}${o.margin.toFixed(2)}</b></div><div><small>Kilit arazi · Mavi</small><b>${Math.round(o.control.blue * 100)}%</b></div><div><small>Kalan · Mavi / Kırmızı</small><b>${Math.round(o.remaining.blue * 100)} / ${Math.round(o.remaining.red * 100)}</b></div>`;
+  $("aarObs").innerHTML = sim.observations().map(x => `<li>${x}</li>`).join("");
+}
+
+function showUnit(id) {
+  const a = sim.actors.find(x => x.id === id); const ag = sim.agents[id]; if (!a) return;
+  const c = $("unitCard"); c.hidden = false;
+  c.innerHTML = `<b>${a.name}</b><span>${a.side === "blue" ? "Mavi" : "Kırmızı"} · ${KIND_TR[a.kind]} · menzil ${H.RANGE[a.kind]} km · görüş ${a.fog} km</span>
+    <span class="mono">Güç ${Math.round(a.strength)} / ${a.initial} (${Math.round(a.strength / a.initial * 100)}%)</span>
+    <span>Niyet: <b style="font-size:12px">${INTENT_TR[ag?.intention] || "—"}</b>${sim.broken.has(id) ? " · muharebe etkinliği kayıp" : ""} · bilinen düşman: ${ag ? ag.beliefs.size : 0}</span>`;
+}
+
+$("map").addEventListener("click", e => {
+  const r = e.currentTarget.getBoundingClientRect(); const size = sim.sc.size, pad = 26, S = (Math.min(r.width, r.height) - pad * 1.5) / size;
+  const mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = 22;
+  for (const a of sim.actors) { if (!H.KINETIC.has(a.kind)) continue; const d = Math.hypot(pad + a.x * S - mx, pad * 0.5 + a.y * S - my); if (d < bd) { bd = d; best = a.id; } }
+  selected = best; $("unitCard").hidden = !best; render();
+});
+
+// ------------------------------------------------------------------ Monte Carlo
+function resetMC() { $("mcBar").innerHTML = `<i class="d" style="flex:1;background:var(--grid);color:var(--muted)">Henüz çalıştırılmadı</i>`; $("mcKv").innerHTML = ""; }
+$("mcBtn").addEventListener("click", () => {
+  const btn = $("mcBtn"); btn.disabled = true; btn.textContent = "Çalışıyor…";
+  setTimeout(() => {
+    const r = H.monteCarlo(data, 200, 1); const pct = v => Math.round(v * 100);
+    $("mcBar").innerHTML = [["b", r.p.blue, "Mavi"], ["d", r.p.stalemate, "Çıkmaz"], ["r", r.p.red, "Kırmızı"]].filter(x => x[1] > 0)
+      .map(([c, v, l]) => `<i class="${c}" style="flex:${v}" title="${l} %${pct(v)}">${v >= 0.12 ? `${l} %${pct(v)}` : ""}</i>`).join("");
+    $("mcKv").innerHTML = `<div><small>Mavi üstünlüğü</small><b>${pct(r.p.blue)}%</b></div><div><small>Çıkmaz</small><b>${pct(r.p.stalemate)}%</b></div><div><small>Kırmızı üstünlüğü</small><b>${pct(r.p.red)}%</b></div><div><small>Ortalama fark</small><b>${r.mean >= 0 ? "+" : ""}${r.mean.toFixed(2)}</b></div><div><small>Std. sapma</small><b>${r.sd.toFixed(2)}</b></div><div><small>Koşu</small><b>${r.runs}</b></div>`;
+    btn.disabled = false; btn.textContent = "200 koşu çalıştır";
+  }, 30);
+});
+
+// ------------------------------------------------------------------ bağlantılar
+$("scenario").innerHTML = SCENARIOS.map((s, i) => `<option value="${i}">${s.name}</option>`).join("");
+$("scenario").addEventListener("change", e => loadScenario(+e.target.value));
+$("play").addEventListener("click", () => { play(); render(); });
+$("stepBtn").addEventListener("click", () => { stop(); if (sim.done) restart(); sim.step(); render(); });
+$("reset").addEventListener("click", restart);
+$("seed").addEventListener("change", restart);
+$("speed").addEventListener("change", () => { if (timer) { stop(); play(); } });
+$("resetParams").addEventListener("click", () => { data = cloneScenario(current); buildParams(); resetMC(); restart(); });
+window.addEventListener("resize", () => sim && render());
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", () => sim && render());
+new MutationObserver(() => sim && render()).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+loadScenario(0);
+// Açılışta dolu bir tablo: ilk 12 saati oynat
+for (let i = 0; i < 12 && !sim.done; i++) sim.step();
+render();
+document.fonts?.ready.then(() => render());
+</script>
+
+</body></html>

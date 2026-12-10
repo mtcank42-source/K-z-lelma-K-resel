@@ -39,7 +39,7 @@
       [fmt(m.dyad_yil), "isyancı–hükümet yılı"],
       ["%" + fmt(m.vekalet_orani, 1), "vekalet görülen dyad-yıl"],
       ["%" + fmt(m.rakip_payi, 1), "devlet desteğinin hükümetin rakibinden gelen payı"],
-      ["5 yıl", "rekabetçi müdahalede medyan süre (diğerlerinde 1–2)"],
+      ["6 yıl", "rekabetçi müdahalede medyan süre (diğerlerinde 1–2)"],
     ].map(([v, l]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
     const sel = document.getElementById("region");
     Object.keys(d.yearly).sort((a, b) => a.localeCompare(b, "tr")).forEach((b) => sel.add(new Option(b, b)));
@@ -76,7 +76,7 @@
     const iw = W - M.l - M.r, ih = H - M.t - M.b;
     const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
       "aria-label": "Yıllara göre dış destek, vekalet ve rekabetçi müdahale oranları" }, box);
-    const x0 = 1975, x1 = 2017;
+    const x0 = 1946, x1 = 2017;
     const X = (y) => M.l + (y - x0) / (x1 - x0) * iw;
     const Y = (v) => M.t + ih - v / 100 * ih;
     const g = el("g", {}, svg);
@@ -84,9 +84,13 @@
       el("line", { x1: M.l, x2: M.l + iw, y1: Y(v), y2: Y(v), stroke: v ? css("--grid") : css("--axis"), "stroke-width": 1 }, g);
       el("text", { x: M.l - 8, y: Y(v) + 4, "text-anchor": "end", "font-size": 12, fill: css("--ink-2") }, g).textContent = v + "%";
     });
-    for (let y = 1975; y <= 2015; y += (W < 560 ? 10 : 5)) {
+    for (let y = 1950; y <= 2015; y += (W < 560 ? 20 : 10)) {
       el("text", { x: X(y), y: H - 8, "text-anchor": "middle", "font-size": 12, fill: css("--ink-2") }, g).textContent = y;
     }
+    // kaynak değişimi işareti: 1946–74 NSA, 1975+ ESD
+    el("line", { x1: X(1974.5), x2: X(1974.5), y1: M.t, y2: M.t + ih, stroke: css("--axis"), "stroke-width": 1, "stroke-dasharray": "3 3" }, g);
+    el("text", { x: X(1974.5) - 6, y: M.t + 12, "text-anchor": "end", "font-size": 11, fill: css("--ink-2") }, g).textContent = "NSA";
+    el("text", { x: X(1974.5) + 6, y: M.t + 12, "font-size": 11, fill: css("--ink-2") }, g).textContent = "ESD";
     const ends = [];
     SERIES.forEach((s) => {
       const d = rows.map((r, i) => `${i ? "L" : "M"}${X(r.year).toFixed(1)},${Y(r.p[s.key]).toFixed(1)}`).join("");

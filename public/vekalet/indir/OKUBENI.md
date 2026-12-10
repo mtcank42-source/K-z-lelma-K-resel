@@ -1,4 +1,4 @@
-# Vekalet Savaşları Veri Seti — v0.4 (1975–2017)
+# Vekalet Savaşları Veri Seti — v0.5 (1946–2017)
 
 ## Kaynaklar
 - UCDP External Support Dataset (ESD) TY v18.1 — Meier ve ark. (2022)
@@ -66,6 +66,16 @@ Uzaklıklar Natural Earth 1:110m sınırları üzerinden, enleme göre düzeltil
 
 Kullanılmayanlar:
 EPR-ER (etnik mülteci akışları), EPR-ED (din/dil/fenotip bileşimi).
+
+## 1946–1974 uzantısı (v0.5 — NSA v3.4)
+Dosyalar: `dyad_yil_vekalet_1946_2017.csv` (birleşik, `kaynak` = NSA/ESD), `proxy_triadlari_nsa_1946_1974.csv`,
+`dyad_epizotlari_1946_2017.csv`, `nsa_dyad_eslesme.csv` (NSA satırı → güncel UCDP dyad_id, benzerlik puanıyla).
+- NSA dyad dönemleri yıllara açıldı; destek dönem boyunca sürüyor varsayıldı.
+- Destek: `rebel.support` explicit/alleged ve `rtypesup` military/troops. `proxy_strict` yalnız explicit; askerî olmayan destek hariç.
+- `rsupname`/`gsupname` serbest metni ülke kodlarına çevrildi; "Arab states", "OAU", "NATO" gibi grup adları atlandı.
+- `nsa_kapsam` = 0 olan erken dyad-yıllar (eşleşmeyen isyancılar, ~%20) analizlerden çıkarıldı.
+- Uyum (1975–2011, 1.601 dyad-yıl): vekalet kodlamasında %86 örtüşme, κ=0,68; dış destekte κ=0,50.
+- Etnik (EPR) ve coğrafi değişkenler 1946–1974 satırlarında boş.
 
 ## Bilinen sınırlamalar
 - ESD 2017'de bitiyor; sonrası için veri yok.

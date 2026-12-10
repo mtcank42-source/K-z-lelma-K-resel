@@ -2,7 +2,7 @@
   const BINS = [1, 3, 6, 11, 21];
   const COLORS = ["#0f4a96", "#1b64be", "#338ced", "#6aabf1", "#b6d5f8"];
   const ZERO = "#22313a", NODATA = "#1a252b";
-  const state = { mode: "hedef", y0: 1975, y1: 2017, arcs: true, heavy: false, yurt: true, sel: null };
+  const state = { mode: "hedef", y0: 1946, y1: 2017, arcs: true, heavy: false, yurt: true, sel: null };
   const tip = document.getElementById("tip");
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const showTip = (h, ev) => {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vekalet Savaşları Atlası · Kızılelma</title>
-<meta name="description" content="1975–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: interaktif pano, bulgular ve veri.">
+<meta name="description" content="1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: interaktif pano, bulgular ve veri.">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
@@ -20,14 +20,14 @@
 
 <main class="wrap">
   <h1>Vekalet Savaşları Atlası</h1>
-  <p class="lede">1975–2017 arasındaki iç savaşlarda devletlerin isyancılara verdiği dış destek. Destekçi devlet, hükümetin stratejik rakibiyse o yıl <b>vekalet</b> olarak kodlandı.</p>
-  <p class="muted small">Sürüm 0.4 · UCDP ESD, Dyadic, Termination · Thompson stratejik rekabetler · EPR · GeoEPR · EOSV</p>
+  <p class="lede">1946–2017 arasındaki iç savaşlarda devletlerin isyancılara verdiği dış destek. Destekçi devlet, hükümetin stratejik rakibiyse o yıl <b>vekalet</b> olarak kodlandı.</p>
+  <p class="muted small">Sürüm 0.5 · UCDP ESD (1975–2017), NSA (1946–1974), Dyadic, Termination · Thompson stratejik rekabetler · EPR · GeoEPR · EOSV</p>
 
   <p><a class="cta" href="harita/">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
 
   <h2>Zaman içinde dış destek ve vekalet</h2>
-  <p class="muted small">Aktif isyancı–hükümet çiftlerinin (dyad-yıl) yüzdesi.</p>
+  <p class="muted small">Aktif isyancı–hükümet çiftlerinin (dyad-yıl) yüzdesi. Kesikli çizginin solu NSA, sağı UCDP ESD verisinden; iki kaynak 1975–2011 döneminde vekalet kodlamasında %86 örtüşüyor (κ=0,68).</p>
   <div class="filters">
     <label for="region" class="small muted">Bölge</label>
     <select id="region"><option value="">Tümü</option></select>
@@ -54,6 +54,8 @@
 
   <h2>Öne çıkan bulgular</h2>
   <ul class="findings">
+    <li><b>1946'ya uzatınca bulgular korunuyor.</b> 732 epizodun tamamında da dış destek hükümet zaferini yavaşlatıyor (HR 0,48, p=0,004), vekalet ise isyancı zaferini değiştirmiyor (p=0,98). Rekabetçi müdahalede medyan süre 6 yıl. Erken Soğuk Savaş'ta (1946–74) dyad-yılların %16'sı vekalet.</li>
+    <li class="muted small" style="list-style:none;margin-left:-20px">Aşağıdakiler 1975–2017 (ESD) analizinden:</li>
     <li><b>Dış destek hükümet zaferini engelliyor, isyancı zaferini getirmiyor.</b> İsyancıya devlet desteği varsa hükümetin kazanma hızı yaklaşık %70 düşüyor (HR 0,31, p=0,001). Vekaletin isyancı zaferine ek bir etkisi görülmüyor (p=0,86).</li>
     <li><b>Vekalet savaşları çoğunlukla sönerek bitiyor.</b> Vekalet epizotlarının %55'i "düşük aktivite" ile sona eriyor. Hükümet zaferi yalnızca %4,5 (desteksiz epizotlarda %19).</li>
     <li><b>Rekabetçi müdahale en uzun savaşları üretiyor.</b> Her iki tarafı da birbirine rakip devletlerin desteklediği epizotlarda medyan süre 5 yıl, isyancı zaferi %12,5.</li>
@@ -80,11 +82,13 @@
 
   <h2>Yöntem</h2>
   <p>Birim: isyancı–hükümet çifti ve yıl (UCDP dyad-yıl), yalnızca aktif iç çatışmalar. Bir dyad-yıl şu koşullarda <b>vekalet</b> sayılır: isyancıya <b>teyitli</b> ve <b>resmî</b> destek veren bir devlet var (UCDP ESD; iddia edilen destek ve devlet unsurları hariç) ve bu devlet o yıl hükümetin <b>stratejik rakibi</b> (Thompson ve ark. 2021). <b>Rekabetçi müdahale:</b> isyancıyı destekleyen devlet ile hükümeti destekleyen devlet birbirinin rakibi. Sonuçlar UCDP Conflict Termination (dyad) verisinden, etnik bağlar ACD2EPR ve EPR Core/TEK'ten alındı.</p>
+  <p><b>1946–1974:</b> ESD bu dönemi kapsamadığı için dış destek Non-State Actor (NSA v3.4) verisinden alındı. NSA dyad dönemleri yıllara açıldı, destekçi adları ülke kodlarına çevrildi ve isyancılar güncel UCDP dyad kimlikleriyle ad üzerinden eşleştirildi (erken dönemde %80 kapsam). NSA yalnızca asker / askerî / askerî olmayan destek ayrımı yaptığı için askerî olmayan destek sayılmadı. Etnik ve coğrafi değişkenler şimdilik yalnızca 1975 sonrası için var.</p>
   <p class="muted small">Sınırlılıklar: ESD 2017'de bitiyor. Rekabet listesi devletlerarası rekabetlerle sınırlı. Rakip olmayan büyük güç müdahaleleri vekalet sayılmıyor.</p>
 
   <h2>Veriyi indir</h2>
   <div class="downloads">
-    <a href="indir/vekalet_veri_seti_v04.zip" download>vekalet_veri_seti_v04.zip <span>tüm dosyalar, kod kitabı ve betikler</span></a>
+    <a href="indir/vekalet_veri_seti_v05.zip" download>vekalet_veri_seti_v05.zip <span>tüm dosyalar, kod kitabı ve betikler</span></a>
+    <a href="indir/dyad_yil_vekalet_1946_2017.csv" download>dyad_yil_vekalet_1946_2017.csv <span>NSA + ESD birleşik, `kaynak` sütunuyla</span></a>
     <a href="indir/dyad_yil_vekalet.csv" download>dyad_yil_vekalet.csv <span>dyad-yıl, 2.164 satır</span></a>
     <a href="indir/dyad_epizotlari.csv" download>dyad_epizotlari.csv <span>isyancı–hükümet epizodu, 606 satır</span></a>
     <a href="indir/proxy_triadlari.csv" download>proxy_triadlari.csv <span>destekçi–isyancı–hükümet–yıl</span></a>
@@ -98,9 +102,9 @@
   Harbom, Melander &amp; Wallensteen (2008), UCDP Dyadic Dataset · Kreutz (2010), UCDP Conflict Termination, <i>JPR</i> 47(2) ·
   Thompson, Sakuwa &amp; Suhas (2021), Strategic Rivalries, <code>peacesciencer</code> üzerinden ·
   Vogt ve ark. (2015), EPR Dataset Family, <i>JCR</i> 59(7) · Wucherpfennig ve ark. (2012), ACD2EPR, <i>World Politics</i> 64(1) ·
-  Fjelde ve ark. (2019), Ethnic One-Sided Violence, <i>CMPS</i> · GeoEPR 2021 · Natural Earth.</p>
+  Fjelde ve ark. (2019), Ethnic One-Sided Violence, <i>CMPS</i> · Cunningham, Gleditsch &amp; Salehyan (2013), Non-State Actor Data v3.4, <i>CMPS</i> 30(5) · GeoEPR 2021 · Natural Earth.</p>
 </main>
-<footer class="wrap">Vekalet Savaşları Atlası · veri seti v0.4 · Kızılelma · 2026</footer>
+<footer class="wrap">Vekalet Savaşları Atlası · veri seti v0.5 · Kızılelma · 2026</footer>
 
 <div class="tip" id="tip" role="status"></div>
 <script src="app.js" defer></script>

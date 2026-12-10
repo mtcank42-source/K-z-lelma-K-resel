@@ -6,6 +6,7 @@
 <title>Vekalet Savaşları Atlası · Kızılelma</title>
 <meta name="description" content="1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: interaktif pano, bulgular ve veri.">
 <link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/shell.js" defer></script>
 </head>
 <body>
 <header class="site"><div class="wrap">
@@ -31,6 +32,13 @@
   <div class="filters">
     <label for="region" class="small muted">Bölge</label>
     <select id="region"><option value="">Tümü</option></select>
+    <label for="period" class="small muted">Dönem</label>
+    <select id="period">
+      <option value="all">Tümü (1946–2017)</option>
+      <option value="cold">Soğuk Savaş (1946–1989)</option>
+      <option value="post">1990 sonrası (1990–2017)</option>
+    </select>
+    <span class="small muted" id="liveSummary"></span>
   </div>
   <div class="card chart-card">
     <div class="chart-head">
@@ -39,6 +47,15 @@
     </div>
     <div id="chart1"></div>
     <div class="table-scroll" id="table1" hidden></div>
+  </div>
+
+  <h2>Kendi CSV verini keşfet</h2>
+  <p class="muted small">Tarayıcı içinde çalışır; dosyanız sunucuya yüklenmez. <code>year,n,sup,proxy,comp</code> sütunlarını içeren bir CSV yükleyerek aynı grafik üzerinde inceleyebilirsiniz.</p>
+  <div class="card" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px">
+    <input type="file" id="csvUpload" accept=".csv,text/csv" aria-label="CSV dosyası seç">
+    <button class="ghost" type="button" id="csvSample">Örnek CSV indir</button>
+    <button class="ghost" type="button" id="csvReset" hidden>Varsayılan veriye dön</button>
+    <span class="small muted" id="csvStatus"></span>
   </div>
 
   <h2>Çatışmalar nasıl bitiyor?</h2>

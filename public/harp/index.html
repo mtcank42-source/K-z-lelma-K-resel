@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><script src="en.js"></script><script src="../i18n.js"></script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><script src="en.js"></script><script src="../i18n.js"></script><script src="/assets/shell.js" defer></script><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>HİBRİT-SİM Harekât Masası</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -141,6 +141,8 @@ footer { font-size: 12px; color: var(--muted) }
     <label class="field" for="seed" style="grid-auto-flow:column;align-items:center;gap:6px">Tohum
       <input id="seed" type="number" value="42" min="1" style="width:84px">
     </label>
+    <button id="wargameBtn" type="button" aria-pressed="false" title="Kritik saatlerde karar için duraklat">Karar Modu: Kapalı</button>
+    <button id="editBtn" type="button" aria-pressed="false">Editör Modu</button>
     <span class="spacer"></span>
     <span class="clock" id="clock">T+0 <small>/ 72 saat</small></span>
     <div class="progress"><i id="prog"></i></div>
@@ -155,9 +157,40 @@ footer { font-size: 12px; color: var(--muted) }
         <span><i class="sw c"></i>Sivil yerleşim</span><span><i class="sw o"></i>Kilit arazi (6 km)</span>
         <span>Birime dokunun: ayrıntı</span>
       </div>
+      <div id="editorPanel" hidden style="border-top:1px solid var(--grid);padding-top:10px;display:grid;gap:10px">
+        <div class="panel-head"><h2>Senaryo editörü</h2><span class="hint" id="editHint">Haritaya dokunarak seçili unsuru yerleştirin veya mevcut birimi silin.</span></div>
+        <div class="params" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px">
+          <label class="field">Taraf
+            <select id="edSide"><option value="Mavi (Dost)">Mavi</option><option value="Kırmızı (Düşman)">Kırmızı</option><option value="Sivil">Sivil</option></select>
+          </label>
+          <label class="field">Birim türü
+            <select id="edType"><option value="Kara Kuvveti">Kara</option><option value="Hava Kuvveti">Hava</option><option value="Deniz Kuvveti">Deniz</option><option value="Düzensiz Kuvvet">Düzensiz</option><option value="Siber Birlik">Siber</option><option value="Medya/Bilgi">Bilgi</option><option value="Sivil Nüfus">Sivil</option></select>
+          </label>
+          <label class="field">Güç
+            <input id="edStr" type="number" value="1800" min="100" max="50000" step="100">
+          </label>
+          <label class="field">Ad
+            <input id="edName" type="text" value="Yeni Birim" style="font:500 13px var(--body);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:7px 10px;min-height:36px">
+          </label>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+          <button type="button" id="edDelUnit" disabled>Seçili birimi sil</button>
+          <button type="button" id="edNewScen">Yeni senaryo</button>
+          <button type="button" id="edExport">JSON dışa aktar</button>
+          <label class="field" style="grid-auto-flow:column;align-items:center;gap:6px;cursor:pointer">
+            <span style="padding:7px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:600 13px var(--body);text-transform:none;letter-spacing:0">JSON içe aktar</span>
+            <input id="edImport" type="file" accept=".json,application/json" hidden>
+          </label>
+        </div>
+      </div>
     </section>
 
     <div class="stack">
+      <section class="panel" id="decisionBox" hidden style="border-color:var(--accent)">
+        <div class="panel-head"><h2>Karargâh karar anı</h2><span class="hint mono" id="decMeta"></span></div>
+        <p id="decPrompt" style="margin:0;font-size:13.5px"></p>
+        <div id="decChoices" style="display:grid;gap:6px"></div>
+      </section>
       <section class="panel">
         <div class="panel-head"><h2>Durum</h2><div class="status"><span class="pill" id="pill">Hazır</span></div></div>
         <div class="kv">
@@ -179,7 +212,7 @@ footer { font-size: 12px; color: var(--muted) }
   </div>
 
   <section class="panel" id="aar" hidden>
-    <div class="panel-head"><h2>Tatbikat sonrası değerlendirme (AAR)</h2><span class="hint mono" id="aarMeta"></span></div>
+    <div class="panel-head"><h2>Tatbikat sonrası değerlendirme (AAR)</h2><div style="display:flex;gap:10px;align-items:center"><span class="hint mono" id="aarMeta"></span><button type="button" id="aarExport" style="min-height:30px;padding:4px 10px">AAR indir (.md)</button></div></div>
     <div class="kv" id="aarKv"></div>
     <ul id="aarObs"></ul>
   </section>
@@ -196,9 +229,10 @@ footer { font-size: 12px; color: var(--muted) }
         <p class="hint">Bir parametre değiştiğinde simülasyon yeni değerlerle baştan başlar.</p>
       </section>
       <section class="panel">
-        <div class="panel-head"><h2>Monte Carlo analizi</h2><button id="mcBtn">200 koşu çalıştır</button></div>
+        <div class="panel-head"><h2>Monte Carlo analizi</h2><div style="display:flex;gap:6px"><button id="mcSaveRef" type="button" disabled style="min-height:30px;padding:4px 10px">Referans kaydet</button><button id="mcBtn">200 koşu çalıştır</button></div></div>
         <div class="mc-bar" id="mcBar"><i class="d" style="flex:1">Henüz çalıştırılmadı</i></div>
         <div class="kv" id="mcKv"></div>
+        <div id="mcDiff" class="hint" hidden></div>
         <p class="hint">Aynı senaryo farklı tohumlarla koşturulur; birim performansı ve muharebe sürtünmesi her koşuda değişir.</p>
       </section>
     </div>
@@ -570,9 +604,21 @@ const SELECTS = [
 ];
 
 let current = 0, data = null, sim = null, timer = null, selected = null;
+let editMode = false, wargameMode = false, mcRef = null, mcLast = null, triggeredDecisions = new Set();
+
+try {
+  const saved = JSON.parse(localStorage.getItem("hibrit_custom_scenarios") || "[]");
+  if (Array.isArray(saved)) saved.forEach(s => { if (s && s.name && Array.isArray(s.actors)) SCENARIOS.push(s); });
+} catch (e) {}
 
 function cloneScenario(i) { return JSON.parse(JSON.stringify(SCENARIOS[i])); }
 function css(name) { return getComputedStyle(document.documentElement).getPropertyValue(name).trim(); }
+function saveCustomScenarios() {
+  try { localStorage.setItem("hibrit_custom_scenarios", JSON.stringify(SCENARIOS.slice(3))); } catch (e) {}
+}
+function refreshScenarioSelect() {
+  $("scenario").innerHTML = SCENARIOS.map((s, i) => `<option value="${i}" ${i === current ? "selected" : ""}>${s.name}</option>`).join("");
+}
 
 function buildParams() {
   const box = $("params"); box.innerHTML = "";
@@ -596,21 +642,81 @@ function buildParams() {
 function loadScenario(i) {
   current = i; data = cloneScenario(i);
   $("scTitle").textContent = data.name; $("scDesc").textContent = data.description;
+  refreshScenarioSelect();
   buildParams(); resetMC(); restart();
 }
 
 function restart() {
   stop(); selected = null; $("unitCard").hidden = true;
+  triggeredDecisions = new Set(); $("decisionBox").hidden = true;
+  if ($("edDelUnit")) $("edDelUnit").disabled = true;
   sim = new H.Simulation(H.loadScenario(data), Math.max(1, +$("seed").value || 42));
   const t = data.terrain; $("mapMeta").textContent = `${Math.round(sim.sc.size)}×${Math.round(sim.sc.size)} km · ${t.type} · ${t.weather} · kentsel %${t.urban_ratio}`;
   $("aar").hidden = true; render();
 }
 
+function checkWargameDecision() {
+  if (!wargameMode || sim.done) return false;
+  const st = sim.states.blue;
+  let key = null, prompt = "", choices = [];
+  if (sim.t >= 18 && !triggeredDecisions.has("t18")) {
+    key = "t18";
+    prompt = "T+18 saat harekât değerlendirmesi: sahadaki önceliği nasıl güncelliyorsunuz?";
+    choices = [
+      { label: "ROE sıkılaştır (Meşruiyet +10, Sivil etki baskısı ↓)", fn: () => { st.roe = Math.max(0.4, st.roe - 0.15); st.legitimacy = Math.min(1, st.legitimacy + 0.10); sim.log("decision", "blue", "Karar: ROE sıkılaştırıldı, meşruiyet güçlendirildi", 2); } },
+      { label: "Taarruz temposunu artır (ROE +12, Halk desteği -4)", fn: () => { st.roe = Math.min(1, st.roe + 0.12); st.support = Math.max(0, st.support - 0.04); sim.log("decision", "blue", "Karar: Taarruz temposu artırıldı", 2); } },
+      { label: "Stratejik iletişim ve siber savunma önceliği (C2 +10, Bilgi +10)", fn: () => { st.comms = Math.min(1, st.comms + 0.10); st.info = Math.min(1, st.info + 0.10); sim.log("decision", "blue", "Karar: Siber savunma ve karşı-bilgi önceliklendirildi", 2); } },
+    ];
+  } else if (st.comms < 0.55 && !triggeredDecisions.has("c2")) {
+    key = "c2";
+    prompt = "Mavi C2/iletişim bütünlüğü %55 altına geriledi. Acil müdahale seçin:";
+    choices = [
+      { label: "Yedek uydu/HF ağına geç (C2 +18, Kaynak -5)", fn: () => { st.comms = Math.min(1, st.comms + 0.18); st.resources = Math.max(0, st.resources - 0.05); sim.log("decision", "blue", "Karar: Yedek muhabere ağı devreye alındı", 2); } },
+      { label: "Yerel inisiyatif yetkisi ver (ROE +10, C2 +6)", fn: () => { st.roe = Math.min(1, st.roe + 0.10); st.comms = Math.min(1, st.comms + 0.06); sim.log("decision", "blue", "Karar: Görev tipi komuta (yerel inisiyatif) uygulandı", 2); } },
+      { label: "Diplomatik ateşkes çağrısı yap (Meşruiyet +8)", fn: () => { st.legitimacy = Math.min(1, st.legitimacy + 0.08); sim.log("decision", "blue", "Karar: Diplomatik gerilim düşürme çağrısı yapıldı", 2); } },
+    ];
+  } else if (sim.t >= 36 && !triggeredDecisions.has("t36")) {
+    key = "t36";
+    prompt = "T+36 saat: İkinci aşama kuvvet ve bilgi ortamı yönlendirmesi:";
+    choices = [
+      { label: "İhtiyat unsurlarını takviye et (Mavi birlik gücü +%12)", fn: () => { sim.actors.filter(a => a.side === "blue" && H.KINETIC.has(a.kind) && a.strength > 0).forEach(a => a.strength = Math.min(a.initial * 1.15, a.strength * 1.12)); st.resources = Math.max(0, st.resources - 0.06); sim.log("decision", "blue", "Karar: İhtiyat kuvvetleri muharebe sahasına sürüldü", 2); } },
+      { label: "Kapsamlı karşı-dezenformasyon dalgası (Bilgi +15, Halk desteği +8)", fn: () => { st.info = Math.min(1, st.info + 0.15); st.support = Math.min(1, st.support + 0.08); sim.log("decision", "blue", "Karar: Karşı-dezenformasyon harekâtı başlatıldı", 2); } },
+      { label: "Mevziyi koru ve ikmal toparla (Kaynak +10)", fn: () => { st.resources = Math.min(1, st.resources + 0.10); sim.log("decision", "blue", "Karar: Lojistik ikmal ve toparlanma önceliklendirildi", 2); } },
+    ];
+  }
+  if (!key) return false;
+  triggeredDecisions.add(key);
+  stop();
+  $("decMeta").textContent = `T+${Math.round(sim.t)} saat`;
+  $("decPrompt").textContent = prompt;
+  const box = $("decChoices"); box.innerHTML = "";
+  choices.forEach(c => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.style.textAlign = "left";
+    b.textContent = c.label;
+    b.onclick = () => {
+      c.fn();
+      $("decisionBox").hidden = true;
+      render();
+      play();
+    };
+    box.appendChild(b);
+  });
+  $("decisionBox").hidden = false;
+  return true;
+}
+
 function play() {
   if (sim.done) restart();
   if (timer) return stop();
+  if (!$("decisionBox").hidden) return;
   const sps = +$("speed").value; $("play").textContent = "❚❚ Duraklat";
-  timer = setInterval(() => { sim.step(); render(); if (sim.done) stop(); }, 1000 / sps);
+  timer = setInterval(() => {
+    sim.step();
+    render();
+    if (sim.done || checkWargameDecision()) stop();
+  }, 1000 / sps);
 }
 function stop() { if (timer) clearInterval(timer); timer = null; $("play").textContent = sim && sim.done ? "↻ Yeniden" : "▶ Oynat"; }
 
@@ -733,36 +839,170 @@ function showAAR() {
 function showUnit(id) {
   const a = sim.actors.find(x => x.id === id); const ag = sim.agents[id]; if (!a) return;
   const c = $("unitCard"); c.hidden = false;
-  c.innerHTML = `<b>${a.name}</b><span>${a.side === "blue" ? "Mavi" : "Kırmızı"} · ${KIND_TR[a.kind]} · menzil ${H.RANGE[a.kind]} km · görüş ${a.fog} km</span>
-    <span class="mono">Güç ${Math.round(a.strength)} / ${a.initial} (${Math.round(a.strength / a.initial * 100)}%)</span>
+  const sideLabel = a.side === "blue" ? "Mavi" : a.side === "red" ? "Kırmızı" : "Sivil";
+  const rangeLabel = H.RANGE[a.kind] ? ` · menzil ${H.RANGE[a.kind]} km` : "";
+  c.innerHTML = `<b>${a.name}</b><span>${sideLabel} · ${KIND_TR[a.kind] || a.kind}${rangeLabel} · görüş ${a.fog} km</span>
+    <span class="mono">Güç ${Math.round(a.strength)} / ${a.initial} (${Math.round(a.strength / Math.max(1, a.initial) * 100)}%)</span>
     <span>Niyet: <b style="font-size:12px">${INTENT_TR[ag?.intention] || "—"}</b>${sim.broken.has(id) ? " · muharebe etkinliği kayıp" : ""} · bilinen düşman: ${ag ? ag.beliefs.size : 0}</span>`;
 }
 
 $("map").addEventListener("click", e => {
   const r = e.currentTarget.getBoundingClientRect(); const size = sim.sc.size, pad = 26, S = (Math.min(r.width, r.height) - pad * 1.5) / size;
   const mx = e.clientX - r.left, my = e.clientY - r.top; let best = null, bd = 22;
-  for (const a of sim.actors) { if (!H.KINETIC.has(a.kind)) continue; const d = Math.hypot(pad + a.x * S - mx, pad * 0.5 + a.y * S - my); if (d < bd) { bd = d; best = a.id; } }
-  selected = best; $("unitCard").hidden = !best; render();
+  for (const a of sim.actors) { const d = Math.hypot(pad + a.x * S - mx, pad * 0.5 + a.y * S - my); if (d < bd) { bd = d; best = a.id; } }
+
+  if (editMode) {
+    if (best) {
+      selected = best;
+      $("edDelUnit").disabled = false;
+      showUnit(best);
+      render();
+      return;
+    }
+    const kx = Math.max(0, Math.min(size, (mx - pad) / S));
+    const ky = Math.max(0, Math.min(size, (my - pad * 0.5) / S));
+    const side = $("edSide").value;
+    const type = side === "Sivil" ? "Sivil Nüfus" : $("edType").value;
+    const id = "u" + Date.now().toString(36) + Math.floor(Math.random() * 100);
+    const name = ($("edName").value || "Birim").trim();
+    const strength = Math.max(100, +$("edStr").value || 1500);
+    data.actors.push({
+      id, name, side, type, strength,
+      fog_radius: type === "Hava Kuvveti" ? 30 : 12,
+      mobility: type === "Hava Kuvveti" ? 60 : type === "Deniz Kuvveti" ? 28 : 16,
+      x: +kx.toFixed(1), y: +ky.toFixed(1)
+    });
+    if (current >= 3) { SCENARIOS[current] = cloneScenarioFrom(data); saveCustomScenarios(); }
+    restart();
+    return;
+  }
+
+  const kineticBest = (() => {
+    let b = null, d0 = 22;
+    for (const a of sim.actors) { if (!H.KINETIC.has(a.kind)) continue; const d = Math.hypot(pad + a.x * S - mx, pad * 0.5 + a.y * S - my); if (d < d0) { d0 = d; b = a.id; } }
+    return b;
+  })();
+  selected = kineticBest; $("unitCard").hidden = !kineticBest; render();
+});
+
+function cloneScenarioFrom(obj) { return JSON.parse(JSON.stringify(obj)); }
+
+$("editBtn").addEventListener("click", () => {
+  editMode = !editMode;
+  $("editBtn").setAttribute("aria-pressed", editMode);
+  $("editorPanel").hidden = !editMode;
+  if (!editMode) $("edDelUnit").disabled = true;
+});
+
+$("wargameBtn").addEventListener("click", () => {
+  wargameMode = !wargameMode;
+  $("wargameBtn").setAttribute("aria-pressed", wargameMode);
+  $("wargameBtn").textContent = wargameMode ? "Karar Modu: Açık" : "Karar Modu: Kapalı";
+});
+
+$("edDelUnit").addEventListener("click", () => {
+  if (!selected) return;
+  data.actors = data.actors.filter(a => a.id !== selected);
+  if (current >= 3) { SCENARIOS[current] = cloneScenarioFrom(data); saveCustomScenarios(); }
+  restart();
+});
+
+$("edNewScen").addEventListener("click", () => {
+  const custom = cloneScenario(current);
+  custom.name = "Özel Senaryo " + (SCENARIOS.length - 2);
+  custom.description = "Editörle oluşturulmuş özel hibrit senaryo.";
+  SCENARIOS.push(custom);
+  saveCustomScenarios();
+  loadScenario(SCENARIOS.length - 1);
+  if (!editMode) $("editBtn").click();
+});
+
+$("edExport").addEventListener("click", () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: "application/json" }));
+  a.download = (data.name || "senaryo").toLowerCase().replace(/[^a-z0-9]+/gi, "_") + ".json";
+  a.click();
+});
+
+$("edImport").addEventListener("change", e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const obj = JSON.parse(String(r.result || ""));
+      if (!obj || !Array.isArray(obj.actors)) return;
+      if (!obj.name) obj.name = f.name.replace(/\.json$/i, "");
+      SCENARIOS.push(obj);
+      saveCustomScenarios();
+      loadScenario(SCENARIOS.length - 1);
+    } catch (err) {}
+  };
+  r.readAsText(f, "utf-8");
+});
+
+$("aarExport").addEventListener("click", () => {
+  if (!sim || !sim.done) return;
+  const o = sim.outcome, last = sim.history[sim.history.length - 1];
+  const md = [
+    `# HİBRİT-SİM Tatbikat Sonrası Değerlendirme (AAR)`,
+    `- **Senaryo:** ${data.name}`,
+    `- **Tohum:** ${o.seed} | **Süre:** T+${Math.round(o.t)} saat (${o.steps} adım)`,
+    `- **Sonuç:** ${o.result} (Fark: ${o.margin >= 0 ? "+" : ""}${o.margin.toFixed(2)})`,
+    `- **Kalan Kuvvet:** Mavi %${Math.round(o.remaining.blue * 100)} / Kırmızı %${Math.round(o.remaining.red * 100)}`,
+    `- **Kilit Arazi (Mavi):** %${Math.round(o.control.blue * 100)} | **Sivil Etki:** ${o.civ.toFixed(1)}`,
+    ``, `## PMESII Son Durumu (Mavi / Kırmızı)`,
+    ...PM.map(([k, code, name]) => `- **${code} (${name}):** ${Math.round(last.states.blue[k] * 100)} / ${Math.round(last.states.red[k] * 100)}`),
+    ``, `## Gözlemler`,
+    ...sim.observations().map(x => `- ${x}`),
+    ``, `## Olay Günlüğü`,
+    ...sim.events.map(ev => `- [T+${ev.t}] ${ev.text}`)
+  ].join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([md], { type: "text/markdown;charset=utf-8" }));
+  a.download = "hibrit_sim_aar.md";
+  a.click();
 });
 
 // ------------------------------------------------------------------ Monte Carlo
-function resetMC() { $("mcBar").innerHTML = `<i class="d" style="flex:1;background:var(--grid);color:var(--muted)">Henüz çalıştırılmadı</i>`; $("mcKv").innerHTML = ""; }
+function resetMC() {
+  mcLast = null;
+  $("mcBar").innerHTML = `<i class="d" style="flex:1;background:var(--grid);color:var(--muted)">Henüz çalıştırılmadı</i>`;
+  $("mcKv").innerHTML = "";
+  $("mcSaveRef").disabled = true;
+  renderMcDiff();
+}
+function renderMcDiff() {
+  const el = $("mcDiff");
+  if (!mcRef || !mcLast) { el.hidden = true; return; }
+  el.hidden = false;
+  const db = Math.round((mcLast.p.blue - mcRef.p.blue) * 100);
+  const dm = mcLast.mean - mcRef.mean;
+  el.textContent = `Referansla karşılaştırma: Mavi üstünlüğü ${db >= 0 ? "+" : ""}${db} puan · Ortalama fark ${dm >= 0 ? "+" : ""}${dm.toFixed(2)}`;
+}
+$("mcSaveRef").addEventListener("click", () => {
+  if (!mcLast) return;
+  mcRef = mcLast;
+  renderMcDiff();
+});
 $("mcBtn").addEventListener("click", () => {
   const btn = $("mcBtn"); btn.disabled = true; btn.textContent = "Çalışıyor…";
   setTimeout(() => {
     const r = H.monteCarlo(data, 200, 1); const pct = v => Math.round(v * 100);
+    mcLast = r;
     $("mcBar").innerHTML = [["b", r.p.blue, "Mavi"], ["d", r.p.stalemate, "Çıkmaz"], ["r", r.p.red, "Kırmızı"]].filter(x => x[1] > 0)
       .map(([c, v, l]) => `<i class="${c}" style="flex:${v}" title="${l} %${pct(v)}">${v >= 0.12 ? `${l} %${pct(v)}` : ""}</i>`).join("");
     $("mcKv").innerHTML = `<div><small>Mavi üstünlüğü</small><b>${pct(r.p.blue)}%</b></div><div><small>Çıkmaz</small><b>${pct(r.p.stalemate)}%</b></div><div><small>Kırmızı üstünlüğü</small><b>${pct(r.p.red)}%</b></div><div><small>Ortalama fark</small><b>${r.mean >= 0 ? "+" : ""}${r.mean.toFixed(2)}</b></div><div><small>Std. sapma</small><b>${r.sd.toFixed(2)}</b></div><div><small>Koşu</small><b>${r.runs}</b></div>`;
+    $("mcSaveRef").disabled = false;
+    renderMcDiff();
     btn.disabled = false; btn.textContent = "200 koşu çalıştır";
   }, 30);
 });
 
 // ------------------------------------------------------------------ bağlantılar
-$("scenario").innerHTML = SCENARIOS.map((s, i) => `<option value="${i}">${s.name}</option>`).join("");
+refreshScenarioSelect();
 $("scenario").addEventListener("change", e => loadScenario(+e.target.value));
 $("play").addEventListener("click", () => { play(); render(); });
-$("stepBtn").addEventListener("click", () => { stop(); if (sim.done) restart(); sim.step(); render(); });
+$("stepBtn").addEventListener("click", () => { stop(); if (sim.done) restart(); sim.step(); checkWargameDecision(); render(); });
 $("reset").addEventListener("click", restart);
 $("seed").addEventListener("change", restart);
 $("speed").addEventListener("change", () => { if (timer) { stop(); play(); } });

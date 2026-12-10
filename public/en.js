@@ -1,1 +1,26 @@
-window.I18N_EN=[["Kızılelma Küresel", "Kızılelma Global"], ["Kriz, seyahat ve ticaret riski haritası: dünyadaki kriz dosyaları, resmî seyahat uyarıları, gümrük vergileri, yaptırımlar ve kritik deniz yolları.", "A crisis, travel and trade risk map: world crisis files, official travel advisories, tariffs, sanctions and critical sea routes."], ["HİBRİT-SİM Harekât Masası", "HYBRID-SIM Operations Desk"], ["Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.", "An operations simulator that runs land, sea, cyber and information dimensions together in fictional hybrid scenarios: situation map, PMESII dashboard, after-action review and Monte Carlo analysis."], ["Aç →", "Open →"], ["Her bölüm kendi sayfasında açılır; tarayıcının geri tuşuyla bu sayfaya dönebilirsin.", "Each section opens on its own page; use your browser’s back button to return here."], ["Kriz, çatışma ve harekât: küresel risk haritası, vekalet savaşları atlası ve hibrit harekât simülatörü. Kurulum ya da hesap gerekmez; bir karta dokun.", "Crisis, conflict and operations: a global risk map, a proxy wars atlas and a hybrid operations simulator. No install or account needed; tap a card."], ["Vekalet Savaşları Atlası", "Proxy Wars Atlas"], ["1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.", "Support from rival states to rebels in civil wars, 1946–2017: interactive map, geographic analysis, findings and a downloadable dataset."]];
+window.I18N_EN=[
+  ["Kızılelma", "Kızılelma"],
+  ["Kriz, çatışma ve harekât analizi", "Crisis, conflict and operations analysis"],
+  ["Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve çok boyutlu hibrit harekât simülatörü tek çalışma masasında.", "Global risk map, 1946–2017 proxy wars atlas and multi-domain hybrid operations simulator on a single desk."],
+  ["Küresel haritayı aç →", "Open global map →"],
+  ["Risk analizi yap →", "Run risk analysis →"],
+  ["Kriz dosyası", "Crisis files"],
+  ["Ülke risk puanı", "Country risk scores"],
+  ["Vekalet dönemi", "Proxy war span"],
+  ["Harekât senaryosu", "Operation scenarios"],
+  ["Bölümler", "Sections"],
+  ["01 · Küresel Risk", "01 · Global Risk"],
+  ["02 · Puanlama ve Stres Testi", "02 · Scoring & Stress Test"],
+  ["03 · Tarihsel Atlas", "03 · Historical Atlas"],
+  ["04 · Harekât Masası", "04 · Operations Desk"],
+  ["Kızılelma Küresel", "Kızılelma Global"],
+  ["Kriz, seyahat ve ticaret riski haritası: dünyadaki kriz dosyaları, resmî seyahat uyarıları, gümrük vergileri, yaptırımlar ve kritik deniz yolları.", "A crisis, travel and trade risk map: world crisis files, official travel advisories, tariffs, sanctions and critical sea routes."],
+  ["Risk Analizi", "Risk Analysis"],
+  ["Seyahat, çatışma, gümrük/yaptırım ve boğaz darboğazlarını birleştiren portföy risk motoru: özelleştirilebilir ağırlıklar, şok simülasyonu ve raporlama.", "A portfolio risk engine combining travel, conflict, tariffs/sanctions and strait chokepoints: customizable weights, shock simulation and export."],
+  ["Vekalet Savaşları Atlası", "Proxy Wars Atlas"],
+  ["1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.", "Support from rival states to rebels in civil wars, 1946–2017: interactive map, geographic analysis, findings and a downloadable dataset."],
+  ["HİBRİT-SİM Harekât Masası", "HYBRID-SIM Operations Desk"],
+  ["Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.", "An operations simulator that runs land, sea, cyber and information dimensions together in fictional hybrid scenarios: situation map, PMESII dashboard, after-action review and Monte Carlo analysis."],
+  ["Aç →", "Open →"],
+  ["Her bölüm kendi sayfasında açılır; üst menüden modüller arasında geçiş yapabilirsiniz.", "Each section opens on its own page; use the top navigation bar to switch between modules."]
+];

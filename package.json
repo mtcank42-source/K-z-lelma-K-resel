@@ -1,0 +1,15 @@
+{
+  "name": "kizilelma-kuresel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node -e \"import('fs').then(fs => { if (!fs.existsSync('public/index.html')) process.exit(1); console.log('Static site verified.'); })\"",
+    "lint": "node --check server.js && node --check public/assets/shell.js && node --check public/risk/en.js && node --check public/vekalet/app.js && node --check public/vekalet/harita/harita.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

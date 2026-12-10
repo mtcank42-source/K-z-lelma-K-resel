@@ -30,23 +30,20 @@
     { k: "Barış anlaşması", c: "--s3" }, { k: "Ateşkes", c: "--s4" },
     { k: "Düşük aktivite", c: "--s5" }, { k: "Aktör sona erdi", c: "--s6" },
   ];
-  let DATA;
+  let DATA, CUSTOM_ROWS = null;
 
   fetch("data/vekalet.json").then((r) => r.json()).then((d) => {
     DATA = d;
-    const m = d.meta;
-    document.getElementById("tiles").innerHTML = [
-      [fmt(m.dyad_yil), "isyancı–hükümet yılı"],
-      ["%" + fmt(m.vekalet_orani, 1), "vekalet görülen dyad-yıl"],
-      ["%" + fmt(m.rakip_payi, 1), "devlet desteğinin hükümetin rakibinden gelen payı"],
-      ["6 yıl", "rekabetçi müdahalede medyan süre (diğerlerinde 1–2)"],
-    ].map(([v, l]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
     const sel = document.getElementById("region");
     Object.keys(d.yearly).sort((a, b) => a.localeCompare(b, "tr")).forEach((b) => sel.add(new Option(b, b)));
     sel.addEventListener("change", renderAll);
+    const per = document.getElementById("period");
+    if (per) per.addEventListener("change", renderAll);
+    wireCsvExplorer();
     renderAll();
     renderRelations();
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
+    new MutationObserver(renderAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
     let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderAll, 150); });
   });
 
@@ -55,13 +52,50 @@
     t.hidden = !t.hidden; b.textContent = t.hidden ? "Tablo olarak göster" : "Tabloyu gizle";
   }));
 
-  function renderAll() { const r = document.getElementById("region").value; renderTrend(r); renderOutcomes(r); }
+  function periodBounds() {
+    const p = document.getElementById("period")?.value || "all";
+    if (p === "cold") return [1946, 1989];
+    if (p === "post") return [1990, 2017];
+    return [1946, 2017];
+  }
+
+  function renderTiles(rows) {
+    const tot = rows.reduce((a, r) => ({ n: a.n + r.n, sup: a.sup + r.sup, proxy: a.proxy + r.proxy, comp: a.comp + r.comp }), { n: 0, sup: 0, proxy: 0, comp: 0 });
+    const proxyPct = tot.n ? (100 * tot.proxy / tot.n) : 0;
+    const rivalShare = tot.sup ? (100 * tot.proxy / tot.sup) : 0;
+    const compPct = tot.n ? (100 * tot.comp / tot.n) : 0;
+    const tilesEl = document.getElementById("tiles");
+    tilesEl.innerHTML = [
+      [fmt(tot.n), CUSTOM_ROWS ? "yüklenen dyad-yıl" : "isyancı–hükümet yılı"],
+      ["%" + fmt(proxyPct, 1), "vekalet görülen dyad-yıl"],
+      ["%" + fmt(rivalShare, 1), "devlet desteğinin hükümetin rakibinden gelen payı"],
+      ["%" + fmt(compPct, 1), "rekabetçi müdahale oranı"],
+    ].map(([v, l]) => `<div class="card tile"><div class="v">${v}</div><div class="l">${l}</div></div>`).join("");
+    const sum = document.getElementById("liveSummary");
+    if (sum && rows.length) {
+      sum.textContent = `${rows[0].year}–${rows[rows.length - 1].year} · ${fmt(tot.n)} dyad-yıl · ${fmt(tot.proxy)} vekalet`;
+    }
+  }
+
+  function renderAll() {
+    const r = document.getElementById("region").value;
+    const rows = trendRows(r);
+    renderTiles(rows);
+    renderTrend(r, rows);
+    renderOutcomes(r);
+  }
 
   // ---------- 1. Çizgi grafik ----------
   function trendRows(region) {
+    const [y0, y1] = periodBounds();
+    if (CUSTOM_ROWS) {
+      return CUSTOM_ROWS.filter((r) => r.year >= y0 && r.year <= y1)
+        .map((o) => ({ ...o, p: { sup: 100 * o.sup / o.n, proxy: 100 * o.proxy / o.n, comp: 100 * o.comp / o.n } }));
+    }
     const src = region ? [DATA.yearly[region]] : Object.values(DATA.yearly);
     const by = {};
     src.flat().forEach((r) => {
+      if (r.year < y0 || r.year > y1) return;
       const o = (by[r.year] ||= { year: r.year, n: 0, sup: 0, proxy: 0, comp: 0 });
       o.n += r.n; o.sup += r.sup; o.proxy += r.proxy; o.comp += r.comp;
     });
@@ -69,14 +103,15 @@
       .map((o) => ({ ...o, p: { sup: 100 * o.sup / o.n, proxy: 100 * o.proxy / o.n, comp: 100 * o.comp / o.n } }));
   }
 
-  function renderTrend(region) {
-    const rows = trendRows(region);
+  function renderTrend(region, preRows) {
+    const rows = preRows || trendRows(region);
     const box = document.getElementById("chart1"); box.innerHTML = "";
+    if (!rows.length) { box.innerHTML = `<p class="small muted">Seçilen aralıkta veri bulunamadı.</p>`; return; }
     const W = box.clientWidth || 800, H = 320, M = { t: 14, r: W < 560 ? 16 : 150, b: 30, l: 40 };
     const iw = W - M.l - M.r, ih = H - M.t - M.b;
     const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img",
       "aria-label": "Yıllara göre dış destek, vekalet ve rekabetçi müdahale oranları" }, box);
-    const x0 = 1946, x1 = 2017;
+    const x0 = rows[0].year, x1 = Math.max(rows[rows.length - 1].year, x0 + 1);
     const X = (y) => M.l + (y - x0) / (x1 - x0) * iw;
     const Y = (v) => M.t + ih - v / 100 * ih;
     const g = el("g", {}, svg);
@@ -84,13 +119,15 @@
       el("line", { x1: M.l, x2: M.l + iw, y1: Y(v), y2: Y(v), stroke: v ? css("--grid") : css("--axis"), "stroke-width": 1 }, g);
       el("text", { x: M.l - 8, y: Y(v) + 4, "text-anchor": "end", "font-size": 12, fill: css("--ink-2") }, g).textContent = v + "%";
     });
-    for (let y = 1950; y <= 2015; y += (W < 560 ? 20 : 10)) {
+    const step = Math.max(5, Math.ceil((x1 - x0) / (W < 560 ? 4 : 7) / 5) * 5);
+    for (let y = Math.ceil(x0 / 5) * 5; y <= x1; y += step) {
       el("text", { x: X(y), y: H - 8, "text-anchor": "middle", "font-size": 12, fill: css("--ink-2") }, g).textContent = y;
     }
-    // kaynak değişimi işareti: 1946–74 NSA, 1975+ ESD
-    el("line", { x1: X(1974.5), x2: X(1974.5), y1: M.t, y2: M.t + ih, stroke: css("--axis"), "stroke-width": 1, "stroke-dasharray": "3 3" }, g);
-    el("text", { x: X(1974.5) - 6, y: M.t + 12, "text-anchor": "end", "font-size": 11, fill: css("--ink-2") }, g).textContent = "NSA";
-    el("text", { x: X(1974.5) + 6, y: M.t + 12, "font-size": 11, fill: css("--ink-2") }, g).textContent = "ESD";
+    if (!CUSTOM_ROWS && x0 <= 1974 && x1 >= 1975) {
+      el("line", { x1: X(1974.5), x2: X(1974.5), y1: M.t, y2: M.t + ih, stroke: css("--axis"), "stroke-width": 1, "stroke-dasharray": "3 3" }, g);
+      el("text", { x: X(1974.5) - 6, y: M.t + 12, "text-anchor": "end", "font-size": 11, fill: css("--ink-2") }, g).textContent = "NSA";
+      el("text", { x: X(1974.5) + 6, y: M.t + 12, "font-size": 11, fill: css("--ink-2") }, g).textContent = "ESD";
+    }
     const ends = [];
     SERIES.forEach((s) => {
       const d = rows.map((r, i) => `${i ? "L" : "M"}${X(r.year).toFixed(1)},${Y(r.p[s.key]).toFixed(1)}`).join("");
@@ -180,5 +217,72 @@
         `<tr><td>${esc(r.destekci)}</td><td>${esc(r.location)}</td><td>${esc(r.isyancilar)}</td><td class="muted">${esc(r.rivalry_name)}</td><td class="num">${r.bas}–${r.son}</td><td class="num">${r.yil}</td></tr>`).join("")}</tbody></table>`;
     };
     q.addEventListener("input", draw); draw();
+  }
+
+  function wireCsvExplorer() {
+    const inp = document.getElementById("csvUpload");
+    const sampleBtn = document.getElementById("csvSample");
+    const resetBtn = document.getElementById("csvReset");
+    const status = document.getElementById("csvStatus");
+    if (!inp) return;
+
+    const parseCsv = (text) => {
+      const lines = text.trim().split(/\r?\n/).filter(Boolean);
+      if (lines.length < 2) return [];
+      const sep = lines[0].includes(";") ? ";" : ",";
+      const hdr = lines[0].split(sep).map((h) => h.trim().toLowerCase());
+      const yi = hdr.findIndex((h) => h === "year" || h === "yil");
+      if (yi < 0) return [];
+      const ni = hdr.findIndex((h) => h === "n" || h === "dyad");
+      const si = hdr.findIndex((h) => h === "sup" || h === "destek");
+      const pi = hdr.findIndex((h) => h === "proxy" || h === "vekalet");
+      const ci = hdr.findIndex((h) => h === "comp" || h === "rekabet");
+      const by = {};
+      for (let i = 1; i < lines.length; i++) {
+        const cols = lines[i].split(sep).map((c) => c.trim());
+        const yr = parseInt(cols[yi], 10);
+        if (!Number.isFinite(yr) || yr < 1800 || yr > 2100) continue;
+        const o = (by[yr] ||= { year: yr, n: 0, sup: 0, proxy: 0, comp: 0 });
+        o.n += ni >= 0 ? (parseFloat(cols[ni]) || 1) : 1;
+        o.sup += si >= 0 ? (parseFloat(cols[si]) || 0) : 0;
+        o.proxy += pi >= 0 ? (parseFloat(cols[pi]) || 0) : 0;
+        o.comp += ci >= 0 ? (parseFloat(cols[ci]) || 0) : 0;
+      }
+      return Object.values(by).sort((a, b) => a.year - b.year);
+    };
+
+    inp.addEventListener("change", () => {
+      const file = inp.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        const rows = parseCsv(String(reader.result || ""));
+        if (!rows.length) {
+          status.textContent = "Geçerli bir year/yil sütunu bulunamadı.";
+          return;
+        }
+        CUSTOM_ROWS = rows;
+        resetBtn.hidden = false;
+        status.textContent = `${file.name} yüklendi (${rows.length} yıl)`;
+        renderAll();
+      };
+      reader.readAsText(file, "utf-8");
+    });
+
+    sampleBtn?.addEventListener("click", () => {
+      const csv = "year,n,sup,proxy,comp\n2015,40,18,10,4\n2016,42,20,12,5\n2017,45,22,13,6\n2018,43,19,11,5\n2019,41,17,9,4\n2020,44,21,12,6\n";
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv;charset=utf-8" }));
+      a.download = "ornek_vekalet_verisi.csv";
+      a.click();
+    });
+
+    resetBtn?.addEventListener("click", () => {
+      CUSTOM_ROWS = null;
+      inp.value = "";
+      resetBtn.hidden = true;
+      status.textContent = "";
+      renderAll();
+    });
   }
 })();

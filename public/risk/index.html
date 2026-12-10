@@ -1,0 +1,1272 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kızılelma — Risk Analizi</title>
+<meta name="description" content="Çok boyutlu ülke, rota ve portföy risk analizi: seyahat uyarıları, kriz maruziyeti, ticaret yaptırımları, deniz boğazları ve stres testi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>
+var KLANG="tr";
+try{KLANG=localStorage.getItem("salon_lang")||"tr"}catch(e){}
+if(KLANG!=="en")KLANG="tr";
+document.documentElement.lang=KLANG;
+window.I18N_NOBTN=true;
+</script>
+<script src="en.js"></script>
+<script src="../i18n.js"></script>
+<script>
+window.setLang=function(l){try{localStorage.setItem("salon_lang",l)}catch(e){}location.reload()};
+</script>
+<script src="/assets/shell.js" defer></script>
+<style>
+:root{
+  color-scheme:light;
+  --bg:#edf0f3; --surface:#ffffff; --surface-2:#f5f7f9; --ink:#15212c; --muted:#56646f; --line:#d3dae0;
+  --accent:#9c1730; --acc-ink:#ffffff;
+  --r-crit:#c62828; --r-high:#d9730d; --r-med:#9e7700; --r-low:#2e7d32;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0e151b; --surface:#16202a; --surface-2:#1c2833; --ink:#e7edf2; --muted:#96a4b0; --line:#2b3844;
+    --accent:#e3b23c; --acc-ink:#10171a;
+    --r-crit:#ef5350; --r-high:#ffa726; --r-med:#e3b23c; --r-low:#66bb6a;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0e151b; --surface:#16202a; --surface-2:#1c2833; --ink:#e7edf2; --muted:#96a4b0; --line:#2b3844;
+  --accent:#e3b23c; --acc-ink:#10171a;
+  --r-crit:#ef5350; --r-high:#ffa726; --r-med:#e3b23c; --r-low:#66bb6a;
+}
+
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit;color:inherit}
+a{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+.wrap{max-width:1240px;margin:0 auto;padding:24px 16px 64px;display:grid;gap:18px}
+
+.page-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.page-head h1{font-family:var(--f-display);font-weight:700;font-size:clamp(30px,4vw,42px);line-height:1.02;margin:0;letter-spacing:.01em}
+.page-head .lead{margin:6px 0 0;color:var(--muted);max-width:68ch;font-size:15px}
+.page-meta{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;font:500 12.5px var(--f-mono);color:var(--muted)}
+.head-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+
+.btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:6px;padding:7px 13px;font-size:13.5px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px;white-space:nowrap}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--acc-ink);border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.06)}
+.btn.sm{padding:4px 9px;font-size:12.5px;min-height:28px}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;display:grid;gap:14px;min-width:0}
+.panel-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.panel-head h2{font-family:var(--f-display);font-weight:700;font-size:20px;letter-spacing:.02em;margin:0}
+.panel-sub{font-size:13px;color:var(--muted);margin:0}
+
+/* KPI Strip */
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:13px 15px;display:grid;gap:3px}
+.kpi .k{font-size:12.5px;color:var(--muted);font-weight:500}
+.kpi .v{font-family:var(--f-display);font-weight:700;font-size:34px;line-height:1.05;font-variant-numeric:tabular-nums}
+.kpi .s{font:500 12px var(--f-mono);color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* Workbench Grid */
+.workbench{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}
+.stack{display:grid;gap:16px;min-width:0}
+
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.chip-btn{border:1px solid var(--line);background:var(--surface-2);color:var(--ink);border-radius:6px;padding:5px 10px;font-size:13px;font-weight:500;cursor:pointer;white-space:nowrap}
+.chip-btn:hover{border-color:var(--accent)}
+.chip-btn[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+
+.add-row{display:flex;gap:8px;align-items:center}
+.add-row input{flex:1;min-width:0;border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:7px 10px;font-size:14px;min-height:36px}
+
+.watchlist{display:flex;flex-wrap:wrap;gap:6px;min-height:32px;align-items:center}
+.w-item{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:4px 8px;font-size:13px;font-weight:500}
+.w-item button.pick{background:none;border:0;padding:0;cursor:pointer;font-weight:600;display:inline-flex;align-items:center;gap:6px}
+.w-item button.pick:hover{color:var(--accent)}
+.w-item .sc{font:600 12px var(--f-mono);font-variant-numeric:tabular-nums}
+.w-item button.rm{background:none;border:0;padding:0 2px;cursor:pointer;color:var(--muted);font-size:15px;line-height:1}
+.w-item button.rm:hover{color:var(--r-crit)}
+.w-item[data-active="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+
+.straits-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:8px}
+.strait-opt{display:flex;align-items:center;justify-content:space-between;gap:8px;border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:7px 10px;cursor:pointer;font-size:13px}
+.strait-opt input{accent-color:var(--accent);margin:0;cursor:pointer}
+.strait-opt .st-name{display:flex;align-items:center;gap:7px;font-weight:500;min-width:0}
+.strait-opt .st-score{font:600 12px var(--f-mono);font-variant-numeric:tabular-nums}
+
+.weights-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.w-ctrl{display:grid;gap:4px}
+.w-ctrl label{display:flex;justify-content:space-between;font-size:13px;font-weight:500}
+.w-ctrl label span.mono{font:600 12.5px var(--f-mono);font-variant-numeric:tabular-nums}
+.w-ctrl input[type=range]{width:100%;accent-color:var(--accent);margin:0;cursor:pointer}
+
+.shock-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.shock-item{display:flex;align-items:flex-start;gap:8px;border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:9px 10px;cursor:pointer;font-size:13px}
+.shock-item input{accent-color:var(--accent);margin-top:3px;cursor:pointer}
+.shock-item strong{display:block;font-size:13px;line-height:1.3}
+.shock-item span{display:block;font-size:12px;color:var(--muted);line-height:1.35;margin-top:2px}
+.shock-item.on{border-color:var(--r-high);background:color-mix(in srgb,var(--r-high) 8%,var(--surface-2))}
+
+/* Matrix SVG & Detail */
+#matrixSvg{width:100%;display:block}
+.detail-box{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:10px}
+.detail-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px}
+.detail-head h3{font-family:var(--f-display);font-weight:700;font-size:24px;margin:0}
+.detail-meta{font:500 12.5px var(--f-mono);color:var(--muted)}
+.dim-bars{display:grid;gap:7px}
+.dim-row{display:grid;grid-template-columns:138px minmax(0,1fr) 54px;gap:10px;align-items:center;font-size:13px}
+.dim-track{height:10px;background:var(--surface-2);border:1px solid var(--line);border-radius:4px;overflow:hidden;position:relative}
+.dim-fill{height:100%;border-radius:3px;transition:width .25s ease}
+.dim-shock{position:absolute;top:0;bottom:0;opacity:.35;border-right:2px solid var(--ink)}
+.dim-val{text-align:right;font:600 12.5px var(--f-mono);font-variant-numeric:tabular-nums}
+
+.notes-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.notes-list li{border-left:3px solid var(--line);padding:4px 0 4px 10px;font-size:13.5px}
+.notes-list li.crit{border-left-color:var(--r-crit)}
+.notes-list li.high{border-left-color:var(--r-high)}
+.notes-list li.med{border-left-color:var(--r-med)}
+.notes-list li strong{display:block;font-size:13.5px}
+.notes-list li span{color:var(--muted);font-size:12.5px;display:block;margin-top:2px}
+
+/* Global Ranking Table */
+.table-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.table-controls input,.table-controls select{border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:6px 10px;font-size:13.5px;min-height:34px}
+.table-controls input{flex:1;min-width:200px}
+
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+table.rtbl{width:100%;border-collapse:collapse;font-size:13.5px;text-align:left}
+table.rtbl th{background:var(--surface-2);font:600 11.5px var(--f-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--muted);padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap;user-select:none}
+table.rtbl th button{background:none;border:0;padding:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:4px}
+table.rtbl th button:hover{color:var(--ink)}
+table.rtbl td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:middle}
+table.rtbl tr:last-child td{border-bottom:0}
+table.rtbl tr:hover td{background:color-mix(in srgb,var(--surface-2) 70%,transparent)}
+table.rtbl td.num{font:600 13px var(--f-mono);font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+table.rtbl th.num{text-align:right}
+
+.sc-crit{color:var(--r-crit)} .sc-high{color:var(--r-high)} .sc-med{color:var(--r-med)} .sc-low{color:var(--r-low)}
+
+.method-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;font-size:13px}
+.method-card{border:1px solid var(--line);background:var(--surface-2);border-radius:6px;padding:11px 12px}
+.method-card h3{font-family:var(--f-display);font-size:16px;margin:0 0 4px;font-weight:700}
+.method-card p{margin:0;color:var(--muted);font-size:12.5px;line-height:1.45}
+
+@media (max-width:960px){
+  .workbench{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .method-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px){
+  .kpis,.weights-grid,.shock-list,.method-grid{grid-template-columns:1fr}
+  .dim-row{grid-template-columns:110px minmax(0,1fr) 48px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="page-head">
+    <div>
+      <h1>Risk Analizi</h1>
+      <p class="lead">Seyahat uyarıları, aktif kriz dosyaları, gümrük tarifeleri, yaptırım rejimleri ve deniz boğazı darboğazlarından türetilen şeffaf puanlama ve stres testi.</p>
+      <div class="page-meta">
+        <span>Kriz dosyaları: <strong id="metaCrisisDate">—</strong></span>
+        <span>·</span>
+        <span>Seyahat ve ticaret: <strong id="metaRiskDate">—</strong></span>
+      </div>
+    </div>
+    <div class="head-actions">
+      <button type="button" class="btn" id="btnExportMd">Rapor İndir (.md)</button>
+      <button type="button" class="btn" id="btnExportCsv">Tablo İndir (.csv)</button>
+      <a class="btn primary" href="../kuresel/">Küresel haritada aç →</a>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpiGrid" aria-label="Portföy risk özeti"></section>
+
+  <div class="workbench">
+    <!-- Sol Sütun: Portföy, Boğazlar, Ağırlıklar, Stres Testi -->
+    <div class="stack">
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Portföy ve Rota Tanımı</h2>
+          <span class="panel-sub" id="watchlistCount">0 ülke seçili</span>
+        </div>
+
+        <div class="preset-row" role="group" aria-label="Hazır Portföy Şablonları">
+          <button type="button" class="chip-btn" data-preset="tr_energy">Türkiye İhracat ve Enerji Hattı</button>
+          <button type="button" class="chip-btn" data-preset="gulf_med">Doğu Akdeniz ve Körfez</button>
+          <button type="button" class="chip-btn" data-preset="asia_eu">Asya–Avrupa Tedarik Zinciri</button>
+          <button type="button" class="chip-btn" data-preset="crit_raw">Kritik Hammaddeler</button>
+          <button type="button" class="chip-btn" data-preset="clear">Temizle</button>
+        </div>
+
+        <div class="add-row">
+          <input id="countryAddInput" list="countryDatalist" placeholder="Ülke ekle (ör. Almanya, Irak, Çin)" autocomplete="off">
+          <datalist id="countryDatalist"></datalist>
+          <button type="button" class="btn primary" id="countryAddBtn">Ekle</button>
+        </div>
+
+        <div class="watchlist" id="watchlist"></div>
+
+        <div>
+          <h3 style="font-family:var(--f-display);font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:4px 0 8px">Deniz Yolu ve Boğaz Darboğazları</h3>
+          <div class="straits-grid" id="straitsGrid"></div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Analiz Profili ve Boyut Ağırlıkları</h2>
+          <span class="panel-sub" id="weightTotal">Normalize toplam: %100</span>
+        </div>
+
+        <div class="preset-row" role="group" aria-label="Analiz profili">
+          <button type="button" class="chip-btn" data-profile="balanced" aria-pressed="true">Dengeli Kurumsal</button>
+          <button type="button" class="chip-btn" data-profile="travel" aria-pressed="false">Seyahat ve Personel</button>
+          <button type="button" class="chip-btn" data-profile="trade" aria-pressed="false">Dış Ticaret ve Tedarik</button>
+          <button type="button" class="chip-btn" data-profile="maritime" aria-pressed="false">Lojistik ve Deniz Yolu</button>
+        </div>
+
+        <div class="weights-grid">
+          <div class="w-ctrl">
+            <label for="wTravel"><span>Seyahat güvenliği</span><span class="mono" id="wTravelPct">%25</span></label>
+            <input type="range" id="wTravel" min="0" max="100" step="5" value="25">
+          </div>
+          <div class="w-ctrl">
+            <label for="wCrisis"><span>Çatışma ve kriz</span><span class="mono" id="wCrisisPct">%25</span></label>
+            <input type="range" id="wCrisis" min="0" max="100" step="5" value="25">
+          </div>
+          <div class="w-ctrl">
+            <label for="wTrade"><span>Ticaret ve yaptırım</span><span class="mono" id="wTradePct">%25</span></label>
+            <input type="range" id="wTrade" min="0" max="100" step="5" value="25">
+          </div>
+          <div class="w-ctrl">
+            <label for="wMaritime"><span>Deniz yolu / boğaz</span><span class="mono" id="wMaritimePct">%25</span></label>
+            <input type="range" id="wMaritime" min="0" max="100" step="5" value="25">
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-family:var(--f-display);font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin:6px 0 8px">Stres Testi (Ne Olursa?)</h3>
+          <div class="shock-list" id="shockList"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Sağ Sütun: Matris Grafiği, Ülke Kırılımı, Eylem Notları -->
+    <div class="stack">
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Portföy Risk Matrisi</h2>
+            <p class="panel-sub">Ülke bazlı baz skor ve stres şoku sonrası bileşik etki (tıklayarak inceleyin)</p>
+          </div>
+        </div>
+        <div id="matrixWrap"></div>
+        <div class="detail-box" id="detailBox"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>Eylem Önerileri ve Türkiye Ticaret Etkisi</h2>
+          <span class="panel-sub" id="diagCount"></span>
+        </div>
+        <ul class="notes-list" id="diagList"></ul>
+        <details id="trNotesDetails">
+          <summary style="cursor:pointer;font-weight:600;font-size:13.5px;color:var(--accent)">Türkiye Ticaret ve Gümrük Notları (TR_NOTLAR)</summary>
+          <ul class="notes-list" id="trNotesList" style="margin-top:10px"></ul>
+        </details>
+      </section>
+    </div>
+  </div>
+
+  <!-- Alt Bölüm: Küresel Sıralama Tablosu -->
+  <section class="panel">
+    <div class="panel-head">
+      <div>
+        <h2>Küresel Risk Sıralaması (Tüm Ülkeler)</h2>
+        <p class="panel-sub" id="tableSummary"></p>
+      </div>
+      <div class="table-controls">
+        <input id="tblSearch" placeholder="Ülke ara..." autocomplete="off">
+        <select id="tblRegion" aria-label="Bölge filtresi"></select>
+        <select id="tblBand" aria-label="Risk düzeyi filtresi">
+          <option value="all">Tüm düzeyler</option>
+          <option value="crit">Kritik (70+)</option>
+          <option value="high">Yüksek (50–69)</option>
+          <option value="med">Orta (30–49)</option>
+          <option value="low">Düşük (&lt;30)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="tbl-wrap">
+      <table class="rtbl">
+        <thead>
+          <tr>
+            <th><button type="button" data-sort="name">Ülke</button></th>
+            <th><button type="button" data-sort="regionName">Bölge</button></th>
+            <th class="num"><button type="button" data-sort="travel">Seyahat</button></th>
+            <th class="num"><button type="button" data-sort="crisis">Kriz</button></th>
+            <th class="num"><button type="button" data-sort="trade">Ticaret</button></th>
+            <th class="num"><button type="button" data-sort="maritime">Deniz Yolu</button></th>
+            <th class="num"><button type="button" data-sort="composite">Bileşik</button></th>
+            <th>Baskın Etken</th>
+            <th>İşlem</th>
+          </tr>
+        </thead>
+        <tbody id="rankBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Metodoloji Şeffaflığı -->
+  <section class="panel">
+    <div class="panel-head">
+      <div>
+        <h2>Puanlama Yöntemi ve Şeffaflık</h2>
+        <p class="panel-sub">Tüm skorlar 0–100 ölçeğinde belirlenimci kurallarla hesaplanır; yapay tahmin veya gizli katsayı içermez.</p>
+      </div>
+    </div>
+    <div class="method-grid" id="methodGrid"></div>
+  </section>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script src="../kuresel/geo.js"></script>
+<script>document.write(KLANG==="en"?'<script src="../kuresel/data_en.js"><\/script><script src="../kuresel/risk_en.js"><\/script>':'<script src="../kuresel/data.js"><\/script><script src="../kuresel/risk.js"><\/script>')</script>
+<script>
+(function () {
+  var isEn = KLANG === 'en';
+  var L = function (tr, en) { return isEn ? en : tr; };
+  var esc = function (s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  };
+  var clamp = function (v, lo, hi) { return Math.max(lo, Math.min(hi, Math.round(v))); };
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Set meta dates
+  $('metaCrisisDate').textContent = typeof GUNCELLEME !== 'undefined' ? GUNCELLEME : '—';
+  $('metaRiskDate').textContent = typeof RISK_GUNCELLEME !== 'undefined' ? RISK_GUNCELLEME : '—';
+
+  // Build world features + approximate centroids for geographic spillover & region inference
+  var countriesGeo = topojson.feature(WORLD, WORLD.objects.countries).features.filter(function (f) { return f.id !== '010'; });
+  countriesGeo.forEach(function (f) {
+    if (!f.id) f.id = f.properties.name === 'Kosovo' ? '-99K' : 'X-' + f.properties.name;
+  });
+
+  function featureCentroid(feat) {
+    var coords = [];
+    function collect(arr) {
+      if (!Array.isArray(arr)) return;
+      if (typeof arr[0] === 'number' && typeof arr[1] === 'number') { coords.push(arr); return; }
+      for (var i = 0; i < arr.length; i++) collect(arr[i]);
+    }
+    collect(feat.geometry && feat.geometry.coordinates);
+    if (!coords.length) return null;
+    var sx = 0, sy = 0;
+    for (var j = 0; j < coords.length; j++) { sx += coords[j][0]; sy += coords[j][1]; }
+    return [sx / coords.length, sy / coords.length];
+  }
+
+  function haversineKm(lon1, lat1, lon2, lat2) {
+    var R = 6371;
+    var dLat = (lat2 - lat1) * Math.PI / 180;
+    var dLon = (lon2 - lon1) * Math.PI / 180;
+    var a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+            Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+            Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  }
+
+  // Country names dictionary matching kuresel/index.html
+  var AD = {};
+  Object.entries(SEYAHAT).forEach(function (kv) { AD[kv[0]] = kv[1].ad; });
+  Object.entries(TICARET).forEach(function (kv) { if (!AD[kv[0]]) AD[kv[0]] = kv[1].ad || kv[0]; });
+  try {
+    var dn = new Intl.DisplayNames([KLANG], { type: 'region' });
+    Object.entries(TICARET).forEach(function (kv) {
+      if (!SEYAHAT[kv[0]] && kv[1].a2) AD[kv[0]] = dn.of(kv[1].a2);
+    });
+  } catch (e) {}
+  var EXTRA_TR = {
+    'United States of America': 'Amerika Birleşik Devletleri', 'N. Cyprus': 'Kuzey Kıbrıs',
+    'Somaliland': 'Somaliland', 'W. Sahara': 'Batı Sahra', 'Puerto Rico': 'Porto Riko',
+    'Jamaica': 'Jamaika', 'Falkland Is.': 'Falkland Adaları',
+    'Fr. S. Antarctic Lands': 'Fransız Güney Toprakları', 'Antarctica': 'Antarktika'
+  };
+  var EXTRA_EN = {
+    'United States of America': 'United States', 'N. Cyprus': 'Northern Cyprus',
+    'W. Sahara': 'Western Sahara', 'Falkland Is.': 'Falkland Islands',
+    'Fr. S. Antarctic Lands': 'French Southern Lands'
+  };
+  var CENTROID = {};
+  countriesGeo.forEach(function (f) {
+    if (!AD[f.id]) AD[f.id] = isEn ? (EXTRA_EN[f.properties.name] || f.properties.name) : (EXTRA_TR[f.properties.name] || f.properties.name);
+    var c = featureCentroid(f);
+    if (c) CENTROID[f.id] = c;
+  });
+
+  // Infer region key aligned with BOLGE
+  function inferRegion(id) {
+    for (var i = 0; i < H.length; i++) {
+      if ((H[i].ulke || []).indexOf(id) !== -1 && H[i].reg && H[i].reg !== 'dunya') return H[i].reg;
+    }
+    var c = CENTROID[id];
+    if (!c) return 'avrupa';
+    var lon = c[0], lat = c[1];
+    if (lon < -28) return 'amerika';
+    if (lon >= 26 && lon <= 64 && lat >= 12 && lat <= 42) return 'ortadogu';
+    if (lon >= -20 && lon <= 52 && lat >= -36 && lat <= 37) return 'afrika';
+    if (lon >= 58 || (lon >= 42 && lat >= 37 && lat <= 44)) return 'asya';
+    return 'avrupa';
+  }
+
+  var REG_LABELS = {
+    all: L('Tüm bölgeler', 'All regions'),
+    ortadogu: BOLGE.ortadogu ? BOLGE.ortadogu.ad : L('Orta Doğu', 'Middle East'),
+    avrupa: BOLGE.avrupa ? BOLGE.avrupa.ad : L('Avrupa', 'Europe'),
+    afrika: BOLGE.afrika ? BOLGE.afrika.ad : L('Afrika', 'Africa'),
+    asya: BOLGE.asya ? BOLGE.asya.ad : L('Asya-Pasifik', 'Asia-Pacific'),
+    amerika: BOLGE.amerika ? BOLGE.amerika.ad : L('Amerika', 'Americas')
+  };
+
+  var BZ_SCORE_MAP = { kapali: 96, yuksek: 78, kisitli: 58, gerilim: 44, toparlaniyor: 28 };
+  var BZ_LABELS = {
+    kapali: L('Kapalı / ablukada', 'Closed / blockaded'),
+    yuksek: L('Yüksek risk', 'High risk'),
+    kisitli: L('Kısıtlı', 'Restricted'),
+    gerilim: L('Gerilim', 'Tension'),
+    toparlaniyor: L('Toparlanıyor', 'Recovering')
+  };
+
+  function defaultStraitsFor(id, reg) {
+    var middleEastBlackSea = {
+      '792': ['karadeniz', 'babulmendep', 'hurmuz'],
+      '804': ['karadeniz', 'kerc'],
+      '643': ['karadeniz', 'kerc'],
+      '268': ['karadeniz'],
+      '100': ['karadeniz'],
+      '642': ['karadeniz'],
+      '364': ['hurmuz', 'babulmendep'],
+      '368': ['hurmuz', 'babulmendep'],
+      '682': ['hurmuz', 'babulmendep', 'suveys'],
+      '784': ['hurmuz', 'babulmendep'],
+      '634': ['hurmuz'],
+      '414': ['hurmuz'],
+      '048': ['hurmuz'],
+      '512': ['hurmuz', 'babulmendep'],
+      '887': ['babulmendep'],
+      '818': ['suveys', 'babulmendep'],
+      '376': ['suveys', 'babulmendep'],
+      '400': ['babulmendep', 'suveys']
+    };
+    if (middleEastBlackSea[id]) return middleEastBlackSea[id];
+    if (reg === 'ortadogu') return ['hurmuz', 'babulmendep'];
+    if (reg === 'asya') return ['tayvanbogazi', 'babulmendep'];
+    if (reg === 'amerika') return ['panama'];
+    if (reg === 'afrika') return ['babulmendep', 'suveys'];
+    return ['suveys', 'karadeniz'];
+  }
+
+  // Stress shock definitions
+  var SHOCKS = [
+    {
+      id: 'hormuz_close',
+      title: L('Hürmüz tam kapanması', 'Full Hormuz closure'),
+      desc: L('Hürmüz Boğazı 100 puana çıkar; Körfez ve enerji hatlarına +16 taşma eklenir.', 'Hormuz rises to 100; +16 spillover added to Gulf and energy corridors.')
+    },
+    {
+      id: 'tariff_surge',
+      title: L('Küresel +%10 ek gümrük tarifesi', 'Global +10% extra tariff'),
+      desc: L('ABD ticaret ortağı tarifeleri ve koruma önlemlerinde +15 puan baskı artışı.', '+15 pts trade barrier pressure across tariff-exposed trading partners.')
+    },
+    {
+      id: 'red_black_esc',
+      title: L('Kızıldeniz ve Karadeniz tırmanışı', 'Red Sea & Black Sea escalation'),
+      desc: L('Babülmendep ve Türk Boğazları/Karadeniz darboğazları 95 puana yükselir.', 'Bab el-Mandeb and Turkish Straits/Black Sea elevate to 95.')
+    },
+    {
+      id: 'crisis_esc',
+      title: L('Bölgesel kriz tırmanışı', 'Regional crisis escalation'),
+      desc: L('Aktif kriz dosyalarındaki gerilim/kırılgan ülkeler bir üst basamağa taşınır (+18).', 'Tension/fragile crisis files escalate one severity tier (+18).')
+    }
+  ];
+
+  // State + Presets
+  var STORAGE_KEY = 'kizilelma_risk_v1';
+  var PRESETS = {
+    tr_energy: { countries: ['792', '276', '840', '368', '364', '643', '804'], straits: ['hurmuz', 'karadeniz', 'babulmendep'] },
+    gulf_med: { countries: ['792', '818', '682', '784', '634', '376', '400'], straits: ['suveys', 'babulmendep', 'hurmuz'] },
+    asia_eu: { countries: ['156', '158', '356', '276', '826', '840'], straits: ['tayvanbogazi', 'babulmendep', 'suveys', 'panama'] },
+    crit_raw: { countries: ['792', '840', '156', '180', '398', '036'], straits: ['tayvanbogazi', 'hurmuz', 'suveys'] },
+    clear: { countries: [], straits: ['hurmuz', 'karadeniz'] }
+  };
+  var PROFILES = {
+    balanced: [25, 25, 25, 25],
+    travel: [50, 30, 10, 10],
+    trade: [10, 20, 45, 25],
+    maritime: [10, 20, 20, 50]
+  };
+
+  var state = {
+    countries: PRESETS.tr_energy.countries.slice(),
+    straits: PRESETS.tr_energy.straits.slice(),
+    weights: { travel: 25, crisis: 25, trade: 25, maritime: 25 },
+    profile: 'balanced',
+    shocks: { hormuz_close: false, tariff_surge: false, red_black_esc: false, crisis_esc: false },
+    selectedId: '792',
+    search: '',
+    region: 'all',
+    band: 'all',
+    sortKey: 'composite',
+    sortDir: 'desc'
+  };
+
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    if (saved && Array.isArray(saved.countries)) state.countries = saved.countries.filter(function (id) { return !!AD[id]; });
+    if (saved && Array.isArray(saved.straits)) state.straits = saved.straits;
+    if (saved && saved.weights) state.weights = saved.weights;
+    if (saved && saved.profile) state.profile = saved.profile;
+    if (saved && saved.shocks) state.shocks = Object.assign(state.shocks, saved.shocks);
+    if (saved && saved.selectedId && AD[saved.selectedId]) state.selectedId = saved.selectedId;
+  } catch (e) {}
+
+  // Support deep link ?add=792 or #792
+  (function applyUrlParams() {
+    var q = new URLSearchParams(location.search);
+    var add = q.get('add') || (location.hash ? location.hash.slice(1) : '');
+    if (add && AD[add]) {
+      if (state.countries.indexOf(add) === -1) state.countries.unshift(add);
+      state.selectedId = add;
+    }
+  })();
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        countries: state.countries, straits: state.straits, weights: state.weights,
+        profile: state.profile, shocks: state.shocks, selectedId: state.selectedId
+      }));
+    } catch (e) {}
+  }
+
+  // Deterministic country risk computation
+  var SEV_SCORE = { savas: 92, kirilgan: 72, gerilim: 50, donusum: 30 };
+
+  function straitScore(b, useShock) {
+    var base = BZ_SCORE_MAP[b.d] || 30;
+    if (!useShock) return base;
+    if (state.shocks.hormuz_close && b.id === 'hurmuz') return 100;
+    if (state.shocks.red_black_esc && (b.id === 'babulmendep' || b.id === 'karadeniz')) return 95;
+    if (state.shocks.hormuz_close && b.id === 'suveys') return Math.min(100, base + 14);
+    return base;
+  }
+
+  function computeCountry(id, useShock, overridePortfolioStraits) {
+    var s = SEYAHAT[id] || null;
+    var t = TICARET[id] || null;
+    var reg = inferRegion(id);
+    var dossiers = H.filter(function (h) { return (h.ulke || []).indexOf(id) !== -1; });
+
+    // 1. Travel
+    var travelBase = 16;
+    var travelNotes = [];
+    if (s && s.us) {
+      travelBase = ({ 1: 10, 2: 32, 3: 62, 4: 88 })[s.us.l] || 16;
+      travelNotes.push(L('ABD Seviye ', 'US Level ') + s.us.l);
+    }
+    if (s && s.de) {
+      travelBase += (s.de.w === 'tam' ? 12 : 6);
+      travelNotes.push(L('Almanya: ', 'Germany: ') + (s.de.w === 'tam' ? L('tam uyarı', 'full warning') : L('kısmi uyarı', 'partial warning')));
+    }
+    if (s && s.uk) {
+      travelBase += (s.uk.s === 'tam' ? 12 : s.uk.s === 'zorunlu' ? 8 : 4);
+      travelNotes.push(L('BK: ', 'UK: ') + (s.uk.s === 'tam' ? L('seyahat etmeyin', 'do not travel') : s.uk.s === 'zorunlu' ? L('zorunlu hariç', 'essential only') : L('kısmi', 'partial')));
+    }
+    if (s && s.tr) {
+      travelBase += 4;
+      travelNotes.push(L('T.C. Dışişleri duyurusu', 'TR MFA notice'));
+    }
+    var travel = clamp(travelBase + (useShock && state.shocks.crisis_esc && travelBase >= 45 ? 10 : 0), 0, 100);
+
+    // 2. Crisis (direct dossiers + geographic spillover)
+    var crisis = 8;
+    var crisisReason = L('Aktif kriz dosyası yok', 'No active crisis dossier');
+    if (dossiers.length) {
+      var mx = 0;
+      dossiers.forEach(function (d) { mx = Math.max(mx, SEV_SCORE[d.sev] || 25); });
+      crisis = mx + (dossiers.length - 1) * 6;
+      crisisReason = dossiers.map(function (d) { return d.ad; }).join(', ');
+    } else if (CENTROID[id]) {
+      var c = CENTROID[id], maxSpill = 0, spillSrc = null;
+      H.forEach(function (h) {
+        if (h.sev !== 'savas' && h.sev !== 'kirilgan') return;
+        var dist = haversineKm(c[0], c[1], h.lon, h.lat);
+        if (dist < 1100) {
+          var sp = Math.round((h.sev === 'savas' ? 40 : 26) * (1 - dist / 1100));
+          if (sp > maxSpill) { maxSpill = sp; spillSrc = h; }
+        }
+      });
+      if (maxSpill > 8) {
+        crisis = maxSpill;
+        crisisReason = L('Coğrafi taşma: ', 'Geographic spillover: ') + spillSrc.ad;
+      }
+    }
+    if (useShock && state.shocks.crisis_esc && (dossiers.length || crisis >= 24)) {
+      crisis = clamp(crisis + 18, 0, 100);
+    } else {
+      crisis = clamp(crisis, 0, 100);
+    }
+
+    // 3. Trade & Sanctions
+    var trade = 8;
+    var tradeNotes = [];
+    if (t && t.yap) {
+      var yapSc = ({ kapsamli: 94, genis: 76, hedefli: 52 })[t.yap.k] || 40;
+      trade = Math.max(trade, yapSc);
+      tradeNotes.push(L('Yaptırım: ', 'Sanctions: ') + t.yap.k + ' (' + t.yap.r + ')');
+    }
+    if (t && t.abd) {
+      var abdSc = ({ cok: 66, '125': 42, '10': 24 })[t.abd.k] || 20;
+      if (t && t.yap) trade = Math.min(100, Math.max(trade, abdSc) + 12);
+      else trade = Math.max(trade, abdSc);
+      tradeNotes.push(L('ABD vergi: ', 'US tariff: ') + t.abd.v);
+    }
+    if (id === '792' || (t && t.abd && /232|301|kapasite|overcapacity/i.test(t.abd.n || ''))) {
+      trade = Math.min(100, trade + 6);
+    }
+    if (useShock && state.shocks.tariff_surge) {
+      trade = clamp(trade + ((t && t.abd) || id === '792' ? 16 : 10), 0, 100);
+    }
+
+    // 4. Maritime exposure (country default corridors, blended with portfolio corridors if inside portfolio)
+    var cStraits = defaultStraitsFor(id, reg);
+    var activeStraitIds = (overridePortfolioStraits && overridePortfolioStraits.length)
+      ? Array.from(new Set(cStraits.concat(overridePortfolioStraits)))
+      : cStraits;
+    var bzObjects = activeStraitIds.map(function (sid) {
+      return BOGAZLAR.find(function (b) { return b.id === sid; });
+    }).filter(Boolean);
+    var maritime = 15;
+    if (bzObjects.length) {
+      var sumM = 0, maxM = 0;
+      bzObjects.forEach(function (b) {
+        var sc = straitScore(b, useShock);
+        sumM += sc;
+        if (sc > maxM) maxM = sc;
+      });
+      maritime = Math.round(maxM * 0.65 + (sumM / bzObjects.length) * 0.35);
+    }
+    if (useShock && state.shocks.hormuz_close && (reg === 'ortadogu' || id === '792' || id === '156' || id === '356')) {
+      maritime = clamp(maritime + 14, 0, 100);
+    }
+
+    // Weighted Composite
+    var wT = Math.max(0, +state.weights.travel || 0);
+    var wC = Math.max(0, +state.weights.crisis || 0);
+    var wTr = Math.max(0, +state.weights.trade || 0);
+    var wM = Math.max(0, +state.weights.maritime || 0);
+    var wSum = wT + wC + wTr + wM || 1;
+    var composite = Math.round((travel * wT + crisis * wC + trade * wTr + maritime * wM) / wSum);
+
+    var dims = [
+      { k: L('Seyahat', 'Travel'), v: travel },
+      { k: L('Kriz', 'Crisis'), v: crisis },
+      { k: L('Ticaret', 'Trade'), v: trade },
+      { k: L('Deniz Yolu', 'Maritime'), v: maritime }
+    ].sort(function (a, b) { return b.v - a.v; });
+
+    return {
+      id: id,
+      name: AD[id] || id,
+      a2: (s && s.a2) || (t && t.a2) || '',
+      region: reg,
+      regionName: REG_LABELS[reg] || reg,
+      travel: travel,
+      crisis: crisis,
+      trade: trade,
+      maritime: maritime,
+      composite: composite,
+      driver: dims[0].k + ' (' + dims[0].v + ')',
+      travelNotes: travelNotes,
+      crisisReason: crisisReason,
+      tradeNotes: tradeNotes,
+      dossiers: dossiers,
+      straitNames: bzObjects.map(function (b) { return b.kisa || b.ad; }),
+      rawTravel: s,
+      rawTrade: t
+    };
+  }
+
+  function scoreClass(v) {
+    if (v >= 70) return 'sc-crit';
+    if (v >= 50) return 'sc-high';
+    if (v >= 30) return 'sc-med';
+    return 'sc-low';
+  }
+  function scoreBandLabel(v) {
+    if (v >= 70) return L('Kritik', 'Critical');
+    if (v >= 50) return L('Yüksek', 'High');
+    if (v >= 30) return L('Orta', 'Moderate');
+    return L('Düşük', 'Low');
+  }
+
+  function anyShockActive() {
+    return Object.values(state.shocks).some(Boolean);
+  }
+
+  // Populate country datalist & region dropdown
+  var allIds = Object.keys(AD).sort(function (a, b) { return AD[a].localeCompare(AD[b], KLANG); });
+  $('countryDatalist').innerHTML = allIds.map(function (id) {
+    return '<option value="' + esc(AD[id]) + '"></option>';
+  }).join('');
+  var nameLookup = {};
+  allIds.forEach(function (id) { nameLookup[AD[id].toLocaleLowerCase(KLANG)] = id; });
+
+  $('tblRegion').innerHTML = ['all', 'ortadogu', 'avrupa', 'afrika', 'asya', 'amerika'].map(function (rk) {
+    return '<option value="' + rk + '">' + esc(REG_LABELS[rk]) + '</option>';
+  }).join('');
+
+  // Render static Shock checkboxes & Method grid
+  function renderShocks() {
+    $('shockList').innerHTML = SHOCKS.map(function (sh) {
+      var on = !!state.shocks[sh.id];
+      return '<label class="shock-item ' + (on ? 'on' : '') + '">' +
+        '<input type="checkbox" data-shock="' + sh.id + '"' + (on ? ' checked' : '') + '>' +
+        '<span><strong>' + esc(sh.title) + '</strong><span>' + esc(sh.desc) + '</span></span>' +
+      '</label>';
+    }).join('');
+  }
+
+  $('methodGrid').innerHTML = [
+    {
+      t: L('01 · Seyahat (0–100)', '01 · Travel (0–100)'),
+      d: L('ABD Seviye 1–4 temel ölçeğine (10/32/62/88) Almanya (+12/+6), İngiltere (+12/+8/+4) ve T.C. Dışişleri (+4) uyarıları eklenir.', 'Base US Level 1–4 scale (10/32/62/88) plus Germany (+12/+6), UK (+12/+8/+4) and Türkiye MFA (+4) advisories.')
+    },
+    {
+      t: L('02 · Kriz Maruziyeti (0–100)', '02 · Crisis Exposure (0–100)'),
+      d: L('Doğrudan kriz dosyaları (Savaş 92, Kırılgan 72, Gerilim 50, Dönüşüm 30) veya 1.100 km içindeki sıcak çatışmalardan coğrafi taşma skoru.', 'Direct crisis dossiers (War 92, Fragile 72, Tension 50, Transition 30) or proximity spillover within 1,100 km.')
+    },
+    {
+      t: L('03 · Ticaret ve Yaptırım (0–100)', '03 · Trade & Sanctions (0–100)'),
+      d: L('Kapsamlı (94), geniş (76) veya hedefli (52) yaptırımlar ile ABD ek gümrük vergileri (%10→24, %12,5→42, çok katmanlı→66) ve Section 232/301 izlemesi.', 'Comprehensive (94), broad (76) or targeted (52) sanctions combined with US tariffs (10%→24, 12.5%→42, layered→66) and 232/301 watch.')
+    },
+    {
+      t: L('04 · Deniz Yolu / Boğaz (0–100)', '04 · Maritime / Strait (0–100)'),
+      d: L('BOGAZLAR durumları (Kapalı 96, Yüksek 78, Kısıtlı 58, Gerilim 44, Toparlanıyor 28) seçili portföy rotaları ve bölgesel koridorlarla birleştirilir.', 'BOGAZLAR statuses (Closed 96, High 78, Restricted 58, Tension 44, Recovering 28) blended across selected corridors.')
+    }
+  ].map(function (m) {
+    return '<div class="method-card"><h3>' + esc(m.t) + '</h3><p>' + esc(m.d) + '</p></div>';
+  }).join('');
+
+  // Render Türkiye Trade Notes
+  $('trNotesList').innerHTML = (typeof TR_NOTLAR !== 'undefined' ? TR_NOTLAR : []).map(function (n) {
+    return '<li class="med"><strong>' + esc(n.b) + ' · <span class="mono">' + esc(n.v) + '</span></strong>' +
+      '<span>' + esc(n.d) + '</span></li>';
+  }).join('');
+
+  // Main render loop
+  function render() {
+    saveState();
+
+    // Update weight labels
+    var wT = +state.weights.travel, wC = +state.weights.crisis, wTr = +state.weights.trade, wM = +state.weights.maritime;
+    var wSum = wT + wC + wTr + wM || 1;
+    $('wTravelPct').textContent = '%' + Math.round(wT * 100 / wSum);
+    $('wCrisisPct').textContent = '%' + Math.round(wC * 100 / wSum);
+    $('wTradePct').textContent = '%' + Math.round(wTr * 100 / wSum);
+    $('wMaritimePct').textContent = '%' + Math.round(wM * 100 / wSum);
+    $('weightTotal').textContent = L('Ham toplam: ', 'Raw sum: ') + (wT + wC + wTr + wM) + L(' · Normalize: %100', ' · Normalized: 100%');
+
+    // Sync profile buttons
+    document.querySelectorAll('[data-profile]').forEach(function (b) {
+      b.setAttribute('aria-pressed', b.dataset.profile === state.profile ? 'true' : 'false');
+    });
+
+    // Render straits selector
+    var shockOn = anyShockActive();
+    $('straitsGrid').innerHTML = BOGAZLAR.map(function (b) {
+      var checked = state.straits.indexOf(b.id) !== -1;
+      var baseSc = straitScore(b, false);
+      var curSc = straitScore(b, shockOn);
+      var diff = curSc - baseSc;
+      return '<label class="strait-opt">' +
+        '<span class="st-name"><input type="checkbox" data-strait="' + esc(b.id) + '"' + (checked ? ' checked' : '') + '>' +
+        '<span>' + esc(b.kisa || b.ad) + ' <span style="color:var(--muted);font-weight:400">(' + esc(BZ_LABELS[b.d] || b.d) + ')</span></span></span>' +
+        '<span class="st-score ' + scoreClass(curSc) + '">' + curSc + (diff > 0 ? ' (+' + diff + ')' : '') + '</span>' +
+      '</label>';
+    }).join('');
+
+    // Compute portfolio countries (base and stressed)
+    var baseList = state.countries.map(function (id) { return computeCountry(id, false, state.straits); });
+    var stressList = state.countries.map(function (id) { return computeCountry(id, shockOn, state.straits); });
+
+    // Watchlist chips
+    $('watchlistCount').textContent = state.countries.length + L(' ülke seçili', ' countries selected');
+    if (!stressList.length) {
+      $('watchlist').innerHTML = '<span style="color:var(--muted);font-size:13px">' + L('Portföyde henüz ülke yok; yukarıdan ekleyin veya bir şablon seçin.', 'No countries in portfolio yet; add above or pick a preset.') + '</span>';
+    } else {
+      $('watchlist').innerHTML = stressList.map(function (c, idx) {
+        var b = baseList[idx];
+        var delta = c.composite - b.composite;
+        var active = c.id === state.selectedId;
+        return '<span class="w-item" data-active="' + (active ? 'true' : 'false') + '">' +
+          '<button type="button" class="pick" data-pick="' + esc(c.id) + '">' + esc(c.name) +
+          ' <span class="sc ' + scoreClass(c.composite) + '">' + c.composite + (delta > 0 ? ' +' + delta : '') + '</span></button>' +
+          '<button type="button" class="rm" data-rm="' + esc(c.id) + '" aria-label="' + esc(L('Çıkar', 'Remove') + ' ' + c.name) + '">×</button>' +
+        '</span>';
+      }).join('');
+    }
+
+    // KPI Cards
+    var avgBase = baseList.length ? Math.round(baseList.reduce(function (s, x) { return s + x.composite; }, 0) / baseList.length) : 0;
+    var avgStress = stressList.length ? Math.round(stressList.reduce(function (s, x) { return s + x.composite; }, 0) / stressList.length) : 0;
+    var avgDelta = avgStress - avgBase;
+    var topCountry = stressList.slice().sort(function (a, b) { return b.composite - a.composite; })[0] || null;
+    var highCount = stressList.filter(function (c) { return c.composite >= 50; }).length;
+
+    $('kpiGrid').innerHTML =
+      '<div class="kpi"><span class="k">' + L('Portföy Bileşik Riski', 'Portfolio Composite Risk') + '</span>' +
+      '<span class="v ' + scoreClass(avgStress) + '">' + avgStress + ' <small style="font-size:16px;color:var(--muted)">/ 100</small></span>' +
+      '<span class="s">' + scoreBandLabel(avgStress) + ' · ' + L('Baz skor: ', 'Baseline: ') + avgBase + '</span></div>' +
+
+      '<div class="kpi"><span class="k">' + L('En Kritik Unsur', 'Most Critical Element') + '</span>' +
+      '<span class="v">' + (topCountry ? esc(topCountry.name) : '—') + '</span>' +
+      '<span class="s">' + (topCountry ? (topCountry.composite + '/100 · ' + esc(topCountry.driver)) : L('Ülke ekleyin', 'Add country')) + '</span></div>' +
+
+      '<div class="kpi"><span class="k">' + L('Stres Artışı (Δ)', 'Stress Uplift (Δ)') + '</span>' +
+      '<span class="v ' + (avgDelta > 0 ? 'sc-high' : '') + '">+' + avgDelta + '</span>' +
+      '<span class="s">' + (shockOn ? L('Aktif şok senaryosu devrede', 'Shock scenario active') : L('Baz durum (şok kapalı)', 'Baseline (no shocks)')) + '</span></div>' +
+
+      '<div class="kpi"><span class="k">' + L('Yüksek / Kritik Ülke', 'High / Critical Countries') + '</span>' +
+      '<span class="v">' + highCount + ' <small style="font-size:16px;color:var(--muted)">/ ' + stressList.length + '</small></span>' +
+      '<span class="s">' + state.straits.length + L(' deniz boğazı izleniyor', ' sea chokepoints monitored') + '</span></div>';
+
+    // Ensure selectedId is sensible
+    if (!state.selectedId || !AD[state.selectedId]) {
+      state.selectedId = stressList.length ? stressList[0].id : '792';
+    }
+
+    // Matrix SVG (Country Horizontal Comparison Bar Chart: Base vs Shock)
+    renderMatrixSvg(baseList, stressList);
+
+    // Detail Box for selectedId
+    renderDetail(state.selectedId);
+
+    // Diagnostics / Actionable Recommendations
+    renderDiagnostics(stressList);
+
+    // Global Table
+    renderTable();
+  }
+
+  function renderMatrixSvg(baseList, stressList) {
+    var wrap = $('matrixWrap');
+    if (!stressList.length) {
+      wrap.innerHTML = '<p style="color:var(--muted);font-size:13.5px;margin:0">' + L('Karşılaştırma grafiği için portföye en az bir ülke ekleyin.', 'Add at least one country to render the comparison matrix.') + '</p>';
+      return;
+    }
+    var paired = stressList.map(function (s, i) { return { s: s, b: baseList[i] }; })
+      .sort(function (x, y) { return y.s.composite - x.s.composite; });
+
+    var rowH = 34, topPad = 24, leftPad = 136, rightPad = 56, W = 540;
+    var plotW = W - leftPad - rightPad;
+    var Hsvg = topPad + paired.length * rowH + 14;
+    var xOf = function (v) { return leftPad + (v / 100) * plotW; };
+
+    var parts = ['<svg id="matrixSvg" viewBox="0 0 ' + W + ' ' + Hsvg + '" role="img" aria-label="' + esc(L('Portföy risk karşılaştırma grafiği', 'Portfolio risk comparison chart')) + '">'];
+
+    // Grid lines
+    [0, 30, 50, 70, 100].forEach(function (tick) {
+      var x = xOf(tick);
+      parts.push('<line x1="' + x + '" y1="' + (topPad - 4) + '" x2="' + x + '" y2="' + (Hsvg - 10) + '" stroke="var(--line)" stroke-dasharray="' + (tick === 50 || tick === 70 ? '3 3' : 'none') + '" stroke-width="1"/>');
+      parts.push('<text x="' + x + '" y="14" text-anchor="middle" fill="var(--muted)" font-family="var(--f-mono)" font-size="10.5">' + tick + '</text>');
+    });
+
+    paired.forEach(function (pair, idx) {
+      var c = pair.s, b = pair.b;
+      var y = topPad + idx * rowH;
+      var isSel = c.id === state.selectedId;
+      var fill = c.composite >= 70 ? 'var(--r-crit)' : c.composite >= 50 ? 'var(--r-high)' : c.composite >= 30 ? 'var(--r-med)' : 'var(--r-low)';
+      var baseW = Math.max(2, (b.composite / 100) * plotW);
+      var fullW = Math.max(2, (c.composite / 100) * plotW);
+
+      parts.push('<g class="mx-row" data-pick="' + esc(c.id) + '" style="cursor:pointer">');
+      if (isSel) {
+        parts.push('<rect x="0" y="' + (y + 1) + '" width="' + W + '" height="' + (rowH - 4) + '" rx="4" fill="color-mix(in srgb,var(--accent) 12%,transparent)"/>');
+      }
+      var nm = c.name.length > 17 ? c.name.slice(0, 16) + '…' : c.name;
+      parts.push('<text x="6" y="' + (y + 20) + '" fill="var(--ink)" font-family="var(--f-body)" font-size="12.5" font-weight="' + (isSel ? '700' : '500') + '">' + esc(nm) + '</text>');
+      parts.push('<rect x="' + leftPad + '" y="' + (y + 8) + '" width="' + plotW + '" height="14" rx="3" fill="var(--surface-2)" stroke="var(--line)" stroke-width="0.6"/>');
+      if (c.composite > b.composite) {
+        parts.push('<rect x="' + leftPad + '" y="' + (y + 8) + '" width="' + fullW + '" height="14" rx="3" fill="' + fill + '" opacity="0.4"/>');
+      }
+      parts.push('<rect x="' + leftPad + '" y="' + (y + 8) + '" width="' + baseW + '" height="14" rx="3" fill="' + fill + '"/>');
+      var lbl = c.composite + (c.composite > b.composite ? ' (+' + (c.composite - b.composite) + ')' : '');
+      parts.push('<text x="' + (leftPad + plotW + 8) + '" y="' + (y + 19) + '" fill="var(--ink)" font-family="var(--f-mono)" font-size="11.5" font-weight="600">' + esc(lbl) + '</text>');
+      parts.push('</g>');
+    });
+
+    parts.push('</svg>');
+    wrap.innerHTML = parts.join('');
+  }
+
+  function renderDetail(id) {
+    var shockOn = anyShockActive();
+    var inPort = state.countries.indexOf(id) !== -1;
+    var base = computeCountry(id, false, inPort ? state.straits : null);
+    var cur = computeCountry(id, shockOn, inPort ? state.straits : null);
+
+    var dimRows = [
+      { label: L('Seyahat güvenliği', 'Travel safety'), b: base.travel, s: cur.travel },
+      { label: L('Çatışma ve kriz', 'Conflict & crisis'), b: base.crisis, s: cur.crisis },
+      { label: L('Ticaret ve yaptırım', 'Trade & sanctions'), b: base.trade, s: cur.trade },
+      { label: L('Deniz yolu / boğaz', 'Maritime / strait'), b: base.maritime, s: cur.maritime }
+    ];
+
+    var detailMeta = [cur.a2 || cur.id, cur.regionName, scoreBandLabel(cur.composite) + ' (' + cur.composite + '/100)'].filter(Boolean).join(' · ');
+
+    var html =
+      '<div class="detail-head">' +
+        '<div><h3>' + esc(cur.name) + '</h3><div class="detail-meta">' + esc(detailMeta) + '</div></div>' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap">' +
+          (!inPort ? '<button type="button" class="btn sm primary" data-addid="' + esc(cur.id) + '">+ ' + L('Portföye ekle', 'Add to portfolio') + '</button>' : '') +
+          '<a class="btn sm" href="../kuresel/#ulke-' + encodeURIComponent(cur.id) + '">' + L('Küresel kartı aç', 'Open global card') + '</a>' +
+        '</div>' +
+      '</div>' +
+      '<div class="dim-bars">' +
+        dimRows.map(function (d) {
+          var color = d.s >= 70 ? 'var(--r-crit)' : d.s >= 50 ? 'var(--r-high)' : d.s >= 30 ? 'var(--r-med)' : 'var(--r-low)';
+          var diff = d.s - d.b;
+          return '<div class="dim-row">' +
+            '<span>' + esc(d.label) + '</span>' +
+            '<div class="dim-track">' +
+              '<div class="dim-fill" style="width:' + d.b + '%;background:' + color + '"></div>' +
+              (diff > 0 ? '<div class="dim-shock" style="left:' + d.b + '%;width:' + diff + '%;background:' + color + '"></div>' : '') +
+            '</div>' +
+            '<span class="dim-val ' + scoreClass(d.s) + '">' + d.s + (diff > 0 ? ' +' + diff : '') + '</span>' +
+          '</div>';
+        }).join('') +
+      '</div>' +
+      '<div style="font-size:13px;color:var(--muted);display:grid;gap:4px">' +
+        '<div><strong style="color:var(--ink)">' + L('Seyahat:', 'Travel:') + '</strong> ' + esc(cur.travelNotes.length ? cur.travelNotes.join(' · ') : L('Özel seviye kısıtı yok', 'No special restriction')) + '</div>' +
+        '<div><strong style="color:var(--ink)">' + L('Kriz:', 'Crisis:') + '</strong> ' + esc(cur.crisisReason) + '</div>' +
+        '<div><strong style="color:var(--ink)">' + L('Ticaret:', 'Trade:') + '</strong> ' + esc(cur.tradeNotes.length ? cur.tradeNotes.join(' · ') : L('Ek tarife/yaptırım kaydı yok', 'No tariff/sanction entry')) + '</div>' +
+        '<div><strong style="color:var(--ink)">' + L('Bağlı boğazlar:', 'Linked straits:') + '</strong> ' + esc(cur.straitNames.join(', ')) + '</div>' +
+      '</div>';
+
+    $('detailBox').innerHTML = html;
+  }
+
+  function renderDiagnostics(list) {
+    var notes = [];
+    var shockOn = anyShockActive();
+
+    list.forEach(function (c) {
+      if (c.travel >= 75) {
+        notes.push({
+          cls: 'crit',
+          t: c.name + ' · ' + L('Seyahat yasağı / yüksek fiziksel tehdit', 'Do-not-travel / high physical threat'),
+          d: L('ABD/AB/BK en üst uyarı kademesinde. Personel konuşlandırması ve sigorta istisnaları gözden geçirilmeli.', 'Top US/EU/UK advisory tier. Review personnel travel bans and war-risk insurance exclusions.')
+        });
+      }
+      if (c.rawTrade && c.rawTrade.yap) {
+        notes.push({
+          cls: c.rawTrade.yap.k === 'kapsamli' ? 'crit' : 'high',
+          t: c.name + ' · ' + L('Yaptırım uyumu (', 'Sanctions compliance (') + c.rawTrade.yap.r + ')',
+          d: c.rawTrade.yap.n
+        });
+      }
+      if (c.crisis >= 70 && c.dossiers.length) {
+        notes.push({
+          cls: 'crit',
+          t: c.name + ' · ' + L('Aktif çatışma / kırılgan ateşkes: ', 'Active conflict / fragile ceasefire: ') + c.dossiers[0].ad,
+          d: c.dossiers[0].ozet
+        });
+      }
+    });
+
+    state.straits.forEach(function (sid) {
+      var b = BOGAZLAR.find(function (x) { return x.id === sid; });
+      if (!b) return;
+      var sc = straitScore(b, shockOn);
+      if (sc >= 58) {
+        notes.push({
+          cls: sc >= 85 ? 'crit' : 'high',
+          t: b.ad + ' (' + sc + '/100 · ' + (BZ_LABELS[b.d] || b.d) + ')',
+          d: b.ozet.slice(0, 220) + (b.ozet.length > 220 ? '…' : '')
+        });
+      }
+    });
+
+    if (state.countries.indexOf('792') !== -1) {
+      notes.push({
+        cls: 'med',
+        t: L('Türkiye Ticaret Maruziyeti (TR_NOTLAR)', 'Türkiye Trade Exposure (TR_NOTLAR)'),
+        d: L('ABD %12,5 zorla çalıştırma vergisi, çelik/alüminyum %50 Section 232, AB çelik kotası (−%47) ve SKDM (€82,32/t) maliyet baskısı aşağıda detaylandırılmıştır.', 'US 12.5% forced-labor tariff, Section 232 steel/auto duties, EU steel quota (-47%), and CBAM (€82.32/t) impact below.')
+      });
+    }
+
+    if (!notes.length) {
+      notes.push({
+        cls: 'med',
+        t: L('Kritik eşik aşan doğrudan bulgu yok', 'No critical threshold breached'),
+        d: L('Seçili ülke ve boğazlarda kritik seviye uyarısı görünmüyor; stres testi senaryolarını açarak şok duyarlılığını ölçebilirsiniz.', 'No critical threshold triggered; toggle stress-test shocks to test corridor sensitivity.')
+      });
+    }
+
+    $('diagCount').textContent = notes.length + L(' tespit', ' findings');
+    $('diagList').innerHTML = notes.slice(0, 10).map(function (n) {
+      return '<li class="' + n.cls + '"><strong>' + esc(n.t) + '</strong><span>' + esc(n.d) + '</span></li>';
+    }).join('');
+  }
+
+  function getAllComputedRows() {
+    var shockOn = anyShockActive();
+    return allIds.map(function (id) {
+      var inPort = state.countries.indexOf(id) !== -1;
+      return computeCountry(id, shockOn, inPort ? state.straits : null);
+    });
+  }
+
+  function renderTable() {
+    var rows = getAllComputedRows();
+    var q = state.search.trim().toLocaleLowerCase(KLANG);
+    var filtered = rows.filter(function (r) {
+      if (state.region !== 'all' && r.region !== state.region) return false;
+      if (state.band === 'crit' && r.composite < 70) return false;
+      if (state.band === 'high' && (r.composite < 50 || r.composite >= 70)) return false;
+      if (state.band === 'med' && (r.composite < 30 || r.composite >= 50)) return false;
+      if (state.band === 'low' && r.composite >= 30) return false;
+      if (q && r.name.toLocaleLowerCase(KLANG).indexOf(q) === -1 && r.a2.toLowerCase().indexOf(q) === -1) return false;
+      return true;
+    });
+
+    var k = state.sortKey, dir = state.sortDir === 'asc' ? 1 : -1;
+    filtered.sort(function (a, b) {
+      if (typeof a[k] === 'number' && typeof b[k] === 'number') {
+        return (a[k] - b[k]) * dir || a.name.localeCompare(b.name, KLANG);
+      }
+      return String(a[k]).localeCompare(String(b[k]), KLANG) * dir;
+    });
+
+    $('tableSummary').textContent = filtered.length + ' / ' + rows.length + L(' ülke gösteriliyor', ' countries shown');
+
+    $('rankBody').innerHTML = filtered.map(function (r) {
+      var inPort = state.countries.indexOf(r.id) !== -1;
+      return '<tr>' +
+        '<td><button type="button" style="background:none;border:0;padding:0;cursor:pointer;font-weight:600;text-align:left" data-pick="' + esc(r.id) + '">' + esc(r.name) + '</button>' +
+        (r.a2 ? ' <span style="font:500 11px var(--f-mono);color:var(--muted)">' + esc(r.a2) + '</span>' : '') + '</td>' +
+        '<td style="color:var(--muted)">' + esc(r.regionName) + '</td>' +
+        '<td class="num ' + scoreClass(r.travel) + '">' + r.travel + '</td>' +
+        '<td class="num ' + scoreClass(r.crisis) + '">' + r.crisis + '</td>' +
+        '<td class="num ' + scoreClass(r.trade) + '">' + r.trade + '</td>' +
+        '<td class="num ' + scoreClass(r.maritime) + '">' + r.maritime + '</td>' +
+        '<td class="num ' + scoreClass(r.composite) + '">' + r.composite + '</td>' +
+        '<td style="font-size:12.5px;color:var(--muted)">' + esc(r.driver) + '</td>' +
+        '<td style="white-space:nowrap">' +
+          '<button type="button" class="btn sm" data-toggleport="' + esc(r.id) + '">' + (inPort ? L('Çıkar', 'Remove') : L('+ Ekle', '+ Add')) + '</button> ' +
+          '<a class="btn sm" href="../kuresel/#ulke-' + encodeURIComponent(r.id) + '">' + L('Harita', 'Map') + '</a>' +
+        '</td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  // Event Wiring
+  document.querySelectorAll('[data-preset]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = PRESETS[b.dataset.preset];
+      if (!p) return;
+      state.countries = p.countries.slice();
+      state.straits = p.straits.slice();
+      if (state.countries.length) state.selectedId = state.countries[0];
+      render();
+    });
+  });
+
+  function addCountryByInput() {
+    var val = $('countryAddInput').value.trim().toLocaleLowerCase(KLANG);
+    var id = nameLookup[val];
+    if (!id) {
+      id = allIds.find(function (k) { return AD[k].toLocaleLowerCase(KLANG).indexOf(val) !== -1; });
+    }
+    if (id) {
+      if (state.countries.indexOf(id) === -1) state.countries.unshift(id);
+      state.selectedId = id;
+      $('countryAddInput').value = '';
+      render();
+    }
+  }
+  $('countryAddBtn').addEventListener('click', addCountryByInput);
+  $('countryAddInput').addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); addCountryByInput(); } });
+
+  $('watchlist').addEventListener('click', function (e) {
+    var rm = e.target.closest('[data-rm]');
+    if (rm) {
+      state.countries = state.countries.filter(function (id) { return id !== rm.dataset.rm; });
+      if (state.selectedId === rm.dataset.rm) state.selectedId = state.countries[0] || '792';
+      render();
+      return;
+    }
+    var pk = e.target.closest('[data-pick]');
+    if (pk) { state.selectedId = pk.dataset.pick; render(); }
+  });
+
+  $('straitsGrid').addEventListener('change', function (e) {
+    var cb = e.target.closest('[data-strait]');
+    if (!cb) return;
+    var sid = cb.dataset.strait;
+    if (cb.checked && state.straits.indexOf(sid) === -1) state.straits.push(sid);
+    if (!cb.checked) state.straits = state.straits.filter(function (x) { return x !== sid; });
+    render();
+  });
+
+  document.querySelectorAll('[data-profile]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var arr = PROFILES[b.dataset.profile];
+      if (!arr) return;
+      state.profile = b.dataset.profile;
+      state.weights = { travel: arr[0], crisis: arr[1], trade: arr[2], maritime: arr[3] };
+      $('wTravel').value = arr[0];
+      $('wCrisis').value = arr[1];
+      $('wTrade').value = arr[2];
+      $('wMaritime').value = arr[3];
+      render();
+    });
+  });
+
+  [['wTravel', 'travel'], ['wCrisis', 'crisis'], ['wTrade', 'trade'], ['wMaritime', 'maritime']].forEach(function (pair) {
+    $(pair[0]).addEventListener('input', function (e) {
+      state.profile = 'custom';
+      state.weights[pair[1]] = +e.target.value;
+      render();
+    });
+  });
+
+  $('shockList').addEventListener('change', function (e) {
+    var cb = e.target.closest('[data-shock]');
+    if (!cb) return;
+    state.shocks[cb.dataset.shock] = cb.checked;
+    renderShocks();
+    render();
+  });
+
+  $('matrixWrap').addEventListener('click', function (e) {
+    var row = e.target.closest('[data-pick]');
+    if (row) { state.selectedId = row.dataset.pick; render(); }
+  });
+
+  $('detailBox').addEventListener('click', function (e) {
+    var add = e.target.closest('[data-addid]');
+    if (add) {
+      var id = add.dataset.addid;
+      if (state.countries.indexOf(id) === -1) state.countries.unshift(id);
+      state.selectedId = id;
+      render();
+    }
+  });
+
+  $('tblSearch').addEventListener('input', function (e) { state.search = e.target.value; renderTable(); });
+  $('tblRegion').addEventListener('change', function (e) { state.region = e.target.value; renderTable(); });
+  $('tblBand').addEventListener('change', function (e) { state.band = e.target.value; renderTable(); });
+
+  document.querySelectorAll('table.rtbl th [data-sort]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var k = b.dataset.sort;
+      if (state.sortKey === k) state.sortDir = state.sortDir === 'desc' ? 'asc' : 'desc';
+      else { state.sortKey = k; state.sortDir = (k === 'name' || k === 'regionName') ? 'asc' : 'desc'; }
+      renderTable();
+    });
+  });
+
+  $('rankBody').addEventListener('click', function (e) {
+    var tg = e.target.closest('[data-toggleport]');
+    if (tg) {
+      var id = tg.dataset.toggleport;
+      if (state.countries.indexOf(id) !== -1) state.countries = state.countries.filter(function (x) { return x !== id; });
+      else { state.countries.unshift(id); state.selectedId = id; }
+      render();
+      return;
+    }
+    var pk = e.target.closest('[data-pick]');
+    if (pk) {
+      state.selectedId = pk.dataset.pick;
+      renderDetail(state.selectedId);
+      render();
+      $('detailBox').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  });
+
+  // Exports
+  function triggerDownload(filename, content, mime) {
+    var blob = new Blob([content], { type: mime });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+
+  $('btnExportMd').addEventListener('click', function () {
+    var shockOn = anyShockActive();
+    var baseList = state.countries.map(function (id) { return computeCountry(id, false, state.straits); });
+    var curList = state.countries.map(function (id) { return computeCountry(id, shockOn, state.straits); });
+    var lines = [
+      '# Kızılelma — ' + L('Risk Analiz Raporu', 'Risk Analysis Report'),
+      '',
+      '- ' + L('Tarih:', 'Date:') + ' ' + new Date().toISOString().slice(0, 10),
+      '- ' + L('Veri seti:', 'Dataset:') + ' ' + (typeof RISK_GUNCELLEME !== 'undefined' ? RISK_GUNCELLEME : ''),
+      '- ' + L('Boyut ağırlıkları (Seyahat / Kriz / Ticaret / Deniz):', 'Weights (Travel / Crisis / Trade / Maritime):') + ' ' +
+        [state.weights.travel, state.weights.crisis, state.weights.trade, state.weights.maritime].join(' / '),
+      '- ' + L('Aktif şoklar:', 'Active shocks:') + ' ' +
+        (SHOCKS.filter(function (s) { return state.shocks[s.id]; }).map(function (s) { return s.title; }).join(', ') || L('Yok', 'None')),
+      '',
+      '## ' + L('Portföy Özeti', 'Portfolio Summary'),
+      '',
+      '| ' + L('Ülke', 'Country') + ' | ' + L('Seyahat', 'Travel') + ' | ' + L('Kriz', 'Crisis') + ' | ' + L('Ticaret', 'Trade') + ' | ' + L('Deniz', 'Maritime') + ' | ' + L('Baz', 'Base') + ' | ' + L('Stres', 'Stress') + ' | ' + L('Baskın Etken', 'Primary Driver') + ' |',
+      '|---|---:|---:|---:|---:|---:|---:|---|'
+    ];
+    curList.forEach(function (c, i) {
+      lines.push('| ' + c.name + ' | ' + c.travel + ' | ' + c.crisis + ' | ' + c.trade + ' | ' + c.maritime + ' | ' + baseList[i].composite + ' | ' + c.composite + ' | ' + c.driver + ' |');
+    });
+    triggerDownload('kizilelma-risk-raporu.md', lines.join('\n'), 'text/markdown;charset=utf-8');
+  });
+
+  $('btnExportCsv').addEventListener('click', function () {
+    var rows = getAllComputedRows().sort(function (a, b) { return b.composite - a.composite; });
+    var header = ['id', 'a2', 'country', 'region', 'travel', 'crisis', 'trade', 'maritime', 'composite', 'driver'];
+    var csvRows = [header.join(',')].concat(rows.map(function (r) {
+      return [r.id, r.a2, '"' + r.name.replace(/"/g, '""') + '"', '"' + r.regionName + '"', r.travel, r.crisis, r.trade, r.maritime, r.composite, '"' + r.driver + '"'].join(',');
+    }));
+    triggerDownload('kizilelma-risk-siralamasi.csv', '\uFEFF' + csvRows.join('\n'), 'text/csv;charset=utf-8');
+  });
+
+  // Sync sliders with persisted weights
+  $('wTravel').value = state.weights.travel;
+  $('wCrisis').value = state.weights.crisis;
+  $('wTrade').value = state.weights.trade;
+  $('wMaritime').value = state.weights.maritime;
+
+  renderShocks();
+  render();
+})();
+</script>
+</body>
+</html>

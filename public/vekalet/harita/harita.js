@@ -110,6 +110,63 @@
       document.getElementById("scaleL").innerHTML = ["0", "1", "3", "6", "11", "21+"].map((t) => `<span>${t}</span>`).join("");
     }
 
+    function renderCountryTimeline(iso) {
+      const yrs = {};
+      for (let y = 1946; y <= 2017; y++) yrs[y] = { inC: 0, outC: 0 };
+      const cy = D.cy[iso] || {};
+      for (const y in cy) if (yrs[+y]) yrs[+y].inC += cy[y][1] || 0;
+      D.links.filter((l) => l.s === iso && (!state.heavy || l.heavy)).forEach((l) => {
+        l.yrs.forEach((y) => { if (yrs[y]) yrs[y].outC += 1; });
+      });
+      let maxV = 1;
+      for (let y = 1946; y <= 2017; y++) maxV = Math.max(maxV, yrs[y].inC, yrs[y].outC);
+      const W = 310, H = 74, padL = 4, padR = 4, barW = (W - padL - padR) / 72;
+      const x0 = padL + (state.y0 - 1946) * barW, x1 = padL + (state.y1 - 1945) * barW;
+      let bars = `<rect x="${x0.toFixed(1)}" y="4" width="${Math.max(2, x1 - x0).toFixed(1)}" height="${H - 20}" fill="var(--accent)" opacity="0.12"/>`;
+      for (let y = 1946; y <= 2017; y++) {
+        const x = padL + (y - 1946) * barW;
+        const hi = (yrs[y].inC / maxV) * 24, ho = (yrs[y].outC / maxV) * 24;
+        if (hi > 0) bars += `<rect x="${x.toFixed(1)}" y="${(32 - hi).toFixed(1)}" width="${Math.max(1.5, barW - 0.6).toFixed(1)}" height="${hi.toFixed(1)}" fill="var(--s2)"><title>${y}: ${yrs[y].inC} vekalet hedefi</title></rect>`;
+        if (ho > 0) bars += `<rect x="${x.toFixed(1)}" y="34" width="${Math.max(1.5, barW - 0.6).toFixed(1)}" height="${ho.toFixed(1)}" fill="var(--s1)"><title>${y}: ${yrs[y].outC} isyancıya destek</title></rect>`;
+      }
+      return `<div style="margin:12px 0"><div class="small muted" style="margin-bottom:4px">1946–2017 zaman şeridi (turuncu: hedef · mavi: destekçi)</div>
+        <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:74px;display:block;background:var(--page);border:1px solid var(--grid);border-radius:6px">
+          <line x1="${padL}" x2="${W - padR}" y1="33" y2="33" stroke="var(--grid)" stroke-width="1"/>
+          ${bars}
+          <text x="6" y="${H - 4}" font-size="10" fill="var(--ink-2)">1946</text>
+          <text x="${W / 2}" y="${H - 4}" text-anchor="middle" font-size="10" fill="var(--ink-2)">1989</text>
+          <text x="${W - 6}" y="${H - 4}" text-anchor="end" font-size="10" fill="var(--ink-2)">2017</text>
+        </svg></div>`;
+    }
+
+    function renderCountryNetwork(iso, name, inn, out) {
+      if (!inn.length && !out.length) return "";
+      const inNodes = new Map(), outNodes = new Map();
+      inn.forEach((l) => { const prev = inNodes.get(l.s) || { id: l.s, name: l.sup, yrs: 0 }; prev.yrs += linkYears(l).length; inNodes.set(l.s, prev); });
+      out.forEach((l) => { const prev = outNodes.get(l.t) || { id: l.t, name: l.loc.split(":")[0], yrs: 0 }; prev.yrs += linkYears(l).length; outNodes.set(l.t, prev); });
+      const ins = [...inNodes.values()].sort((a, b) => b.yrs - a.yrs).slice(0, 6);
+      const outs = [...outNodes.values()].sort((a, b) => b.yrs - a.yrs).slice(0, 6);
+      const rows = Math.max(ins.length, outs.length, 1);
+      const W = 310, H = Math.max(100, rows * 28 + 24), cx = W / 2, cy = H / 2;
+      let svgBody = "";
+      ins.forEach((n, i) => {
+        const y = ((i + 1) / (ins.length + 1)) * (H - 16) + 8;
+        const sw = Math.min(4.5, 1 + Math.sqrt(n.yrs) * 0.6);
+        svgBody += `<path d="M58,${y} Q${(58 + cx) / 2},${y} ${cx - 18},${cy}" fill="none" stroke="var(--s2)" stroke-width="${sw.toFixed(1)}" opacity="0.8"/>`;
+        svgBody += `<g class="net-node" data-jump="${esc(n.id)}" style="cursor:pointer"><circle cx="54" cy="${y}" r="5" fill="var(--s2)"/><text x="46" y="${y + 3}" text-anchor="end" font-size="10" fill="var(--ink)">${esc(n.name.slice(0, 11))}</text></g>`;
+      });
+      outs.forEach((n, i) => {
+        const y = ((i + 1) / (outs.length + 1)) * (H - 16) + 8;
+        const sw = Math.min(4.5, 1 + Math.sqrt(n.yrs) * 0.6);
+        svgBody += `<path d="M${cx + 18},${cy} Q${(W - 58 + cx) / 2},${y} ${W - 58},${y}" fill="none" stroke="var(--s1)" stroke-width="${sw.toFixed(1)}" opacity="0.8"/>`;
+        svgBody += `<g class="net-node" data-jump="${esc(n.id)}" style="cursor:pointer"><circle cx="${W - 54}" cy="${y}" r="5" fill="var(--s1)"/><text x="${W - 46}" y="${y + 3}" text-anchor="start" font-size="10" fill="var(--ink)">${esc(n.name.slice(0, 11))}</text></g>`;
+      });
+      svgBody += `<rect x="${cx - 34}" y="${cy - 12}" width="68" height="24" rx="5" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>`;
+      svgBody += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--ink)">${esc(name.slice(0, 12))}</text>`;
+      return `<div style="margin:12px 0"><div class="small muted" style="margin-bottom:4px">İlişki ağı (düğüme tıklayarak geçiş yap)</div>
+        <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:${H}px;display:block;background:var(--page);border:1px solid var(--grid);border-radius:6px">${svgBody}</svg></div>`;
+    }
+
     function panel() {
       const el = document.getElementById("panel");
       const L = activeLinks();
@@ -120,7 +177,7 @@
           <h2>Coğrafi bulgular</h2>
           <div class="rel">Rakip destekçilerin <b>%${S.komsu_orani.rakip_destekci.toLocaleString("tr-TR")}</b>'i hedef ülkenin sınır komşusu (rakip olmayan destekçilerde %${S.komsu_orani.rakip_olmayan_destekci.toLocaleString("tr-TR")}).</div>
           <div class="rel">İsyancının etnik yurdu rakip bir devletin sınırına 100 km'den yakınsa vekalet oranı <b>%${S.etnik_yurt.vekalet_orani_yurt_rakip_sinirinda.toLocaleString("tr-TR")}</b>, değilse %${S.etnik_yurt.vekalet_orani_degil.toLocaleString("tr-TR")}.</div>
-          <div class="rel muted">Bir ülkeye dokunarak o ülkenin destek verdiği ve aldığı ilişkileri görebilirsin.</div>`;
+          <div class="rel muted">Bir ülkeye dokunarak o ülkenin destek verdiği ve aldığı ilişkileri, zaman şeridini ve ilişki ağını görebilirsin.</div>`;
         return;
       }
       const name = byIso.get(state.sel)?.properties.name || "";
@@ -128,10 +185,13 @@
       const row = (l, who) => `<div class="rel"><b>${esc(who)}</b> <span class="muted">· ${fmtYrs(linkYears(l))}</span><br>${esc(l.reb.join(", "))}<br><span class="muted small">${esc(l.loc)} · ${esc(l.riv)}</span></div>`;
       el.innerHTML = `<h2>${esc(name)}</h2>
         <div class="small muted">${value(state.sel)} ${state.mode === "hedef" ? "vekalet dyad-yılı" : "yıl destek"} · ${state.y0}–${state.y1} · <a href="#" id="clr">seçimi kaldır</a></div>
+        ${renderCountryTimeline(state.sel)}
+        ${renderCountryNetwork(state.sel, name, inn, out)}
         ${inn.length ? `<h2>Bu ülkedeki isyancılara destek verenler</h2>${inn.map((l) => row(l, l.sup)).join("")}` : ""}
         ${out.length ? `<h2>Bu ülkenin desteklediği isyancılar</h2>${out.map((l) => row(l, "→ " + l.loc.split(":")[0])).join("")}` : ""}
         ${!inn.length && !out.length ? `<div class="rel muted">Bu dönemde kayıtlı vekalet ilişkisi yok.</div>` : ""}`;
       document.getElementById("clr").onclick = (e) => { e.preventDefault(); state.sel = null; render(); };
+      el.querySelectorAll("[data-jump]").forEach((n) => { n.onclick = () => { state.sel = n.dataset.jump; render(); }; });
     }
 
     // kontroller

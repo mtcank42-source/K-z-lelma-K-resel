@@ -4,69 +4,161 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kızılelma</title>
-<script src="en.js"></script><script>window.I18N_BTNPOS="left:auto;right:16px;top:16px;bottom:auto"</script><script src="i18n.js"></script>
+<meta name="description" content="Kriz, çatışma ve harekât: küresel risk haritası, vekalet savaşları atlası ve hibrit harekât simülatörü.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="en.js"></script><script>window.I18N_NOBTN=true;</script><script src="i18n.js"></script>
+<script src="/assets/shell.js" defer></script>
 <style>
-:root{color-scheme:dark;--bg:#10171a;--card:#18232a;--line:#2a3a44;--ink:#eef2ef;--mut:#a9b7b5;--acc:#e3b23c}
+:root{
+  color-scheme:dark;
+  --bg:#10171a; --surface:#18232a; --surface-2:#1f2d36; --card:#18232a; --line:#2a3a44;
+  --ink:#eef2ef; --mut:#a9b7b5; --acc:#e3b23c; --accent:#e3b23c; --acc-ink:#10171a;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#edf0f3; --surface:#ffffff; --surface-2:#f5f7f9; --card:#ffffff; --line:#d3dae0;
+  --ink:#15212c; --mut:#56646f; --acc:#9c1730; --accent:#9c1730; --acc-ink:#ffffff;
+}
 *{box-sizing:border-box}
-body{margin:0;background:radial-gradient(1200px 600px at 20% -10%,#1d2d33 0,transparent 60%),var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
-.wrap{max-width:1100px;margin:0 auto;padding:clamp(28px,6vw,72px) max(4vw,16px)}
-h1{font:800 clamp(36px,6vw,60px)/1.02 system-ui,sans-serif;letter-spacing:-.01em;margin:0}
-.lead{color:var(--mut);margin:12px 0 36px;max-width:60ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-a.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,border-color .15s}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,56px) 20px 64px}
+
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:stretch;margin-bottom:52px}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.kicker{font:500 13px/1 var(--f-mono);color:var(--acc);letter-spacing:.04em}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(40px,5.2vw,62px);line-height:.98;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.lead{color:var(--mut);margin:0;max-width:52ch;font-size:17px;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px}
+.cta{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:8px;white-space:nowrap;transition:transform .16s cubic-bezier(0.16,1,0.3,1),filter .16s}
+.cta:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.cta:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.cta-sec{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;padding:11px 20px;border-radius:8px;white-space:nowrap;transition:border-color .16s}
+.cta-sec:hover{border-color:var(--acc)}
+
+.hero-media{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,var(--surface) 0%,var(--surface-2) 100%);aspect-ratio:16/9}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(16,23,26,.45) 100%);pointer-events:none}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:18px 0;margin-bottom:44px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--f-display);font-weight:700;font-size:32px;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--ink)}
+.stat span{font-size:13.5px;color:var(--mut)}
+
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px}
+.sec-head h2{font-family:var(--f-display);font-weight:700;font-size:28px;letter-spacing:.01em;margin:0}
+
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+a.card{grid-column:span 6;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .18s cubic-bezier(0.16,1,0.3,1),border-color .18s}
 a.card:hover{transform:translateY(-3px);border-color:var(--acc)}
-a.card:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-.art{height:170px;display:block}
-.body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-h2{margin:0;font:700 24px/1.15 system-ui,sans-serif}
-.body p{margin:0;color:var(--mut);font-size:16px}
-.go{margin-top:auto;padding-top:10px;color:var(--acc);font-weight:700}
-footer{color:var(--mut);font-size:14px;margin-top:40px}
+a.card:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.media{position:relative;aspect-ratio:16/9;background:linear-gradient(145deg,var(--surface-2),var(--surface));overflow:hidden;border-bottom:1px solid var(--line)}
+.media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s cubic-bezier(0.16,1,0.3,1)}
+a.card:hover .media img{transform:scale(1.02)}
+.body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-kicker{font:500 12px/1 var(--f-mono);color:var(--mut);letter-spacing:.03em}
+.body h3{margin:2px 0 0;font-family:var(--f-display);font-weight:700;font-size:25px;line-height:1.1;text-wrap:balance}
+.body p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.go{margin-top:auto;padding-top:12px;color:var(--acc);font-weight:600;font-size:14.5px;white-space:nowrap}
+
+footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+
+@media(max-width:940px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  a.card{grid-column:span 6}
+}
+@media(max-width:620px){
+  .stats{grid-template-columns:1fr;gap:12px}
+  a.card{grid-column:span 12}
+}
+@media(prefers-reduced-motion:reduce){
+  .cta,a.card,.media img{transition:none}
+}
 </style>
 </head>
 <body>
 <div class="wrap">
-<h1>Kızılelma</h1>
-<p class="lead">Kriz, çatışma ve harekât: küresel risk haritası, vekalet savaşları atlası ve hibrit harekât simülatörü. Kurulum ya da hesap gerekmez; bir karta dokun.</p>
-<div class="grid">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">Kriz, çatışma ve harekât analizi</div>
+      <h1>Kızılelma</h1>
+      <p class="lead">Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve çok boyutlu hibrit harekât simülatörü tek çalışma masasında.</p>
+      <div class="hero-actions">
+        <a class="cta" href="kuresel/">Küresel haritayı aç →</a>
+        <a class="cta-sec" href="risk/">Risk analizi yap →</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="/assets/images/hero_atlas_desk_1796935461018.jpg" alt="Kızılelma stratejik kartografya ve harekât analiz masası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+    </div>
+  </section>
 
-<a class="card" href="kuresel/">
-<svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="400" height="170" fill="#16202a"/>
-<g fill="none" stroke="#2f4456" stroke-width="1"><ellipse cx="200" cy="85" rx="150" ry="70"/><ellipse cx="200" cy="85" rx="95" ry="70"/><ellipse cx="200" cy="85" rx="40" ry="70"/><path d="M50 85H350M66 50H334M66 120H334"/></g>
-<path d="M120 60 q20 -14 44 -4 q14 10 30 2 l10 18 q-20 14 -40 6 q-24 -2 -44 -22z M220 70 q24 -10 50 0 l8 22 q-26 18 -52 6z M150 110 q16 -6 28 4 l-6 14 q-14 2 -22 -18z" fill="#2c3d4c"/>
-<g><circle cx="248" cy="82" r="7" fill="#c8202b"/><circle cx="248" cy="82" r="14" fill="none" stroke="#c8202b" opacity=".5"/><circle cx="170" cy="72" r="6" fill="#e3b23c"/><circle cx="160" cy="118" r="5" fill="#e0663f"/><path d="M300 104 l7 -7 l7 7 l-7 7z" fill="#5fa3e0"/></g>
-</svg>
-<div class="body"><h2>Kızılelma Küresel</h2><p>Kriz, seyahat ve ticaret riski haritası: dünyadaki kriz dosyaları, resmî seyahat uyarıları, gümrük vergileri, yaptırımlar ve kritik deniz yolları.</p><span class="go">Aç →</span></div>
-</a>
+  <section class="stats" aria-label="Özet göstergeler">
+    <div class="stat"><b>19</b><span>Kriz dosyası</span></div>
+    <div class="stat"><b>190+</b><span>Ülke risk puanı</span></div>
+    <div class="stat"><b>1946–2017</b><span>Vekalet dönemi</span></div>
+    <div class="stat"><b>3</b><span>Harekât senaryosu</span></div>
+  </section>
 
-<a class="card" href="vekalet/">
-<svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="400" height="170" fill="#16202a"/>
-<path d="M70 70 q30 -26 70 -12 q22 12 18 34 q-24 26 -62 18 q-30 -8 -26 -40z" fill="#2c3d4c"/>
-<path d="M230 52 q40 -18 80 2 q18 22 0 50 q-34 22 -70 8 q-26 -26 -10 -60z" fill="#2c3d4c"/>
-<path d="M170 120 q20 -10 40 2 q6 18 -10 26 q-26 2 -30 -28z" fill="#2c3d4c"/>
-<g fill="none" stroke="#e76624" stroke-width="2.5" stroke-linecap="round"><path d="M112 82 Q180 20 262 80"/><path d="M276 92 Q250 150 192 134"/></g>
-<g><circle cx="262" cy="80" r="6" fill="#e76624"/><circle cx="192" cy="134" r="6" fill="#e76624"/><circle cx="112" cy="82" r="5" fill="#338ced"/><circle cx="276" cy="92" r="5" fill="#338ced"/></g>
-<path d="M240 66 q14 -6 24 4 q2 12 -10 16 q-16 -2 -14 -20z" fill="#00a888" opacity=".45"/>
-</svg>
-<div class="body"><h2>Vekalet Savaşları Atlası</h2><p>1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.</p><span class="go">Aç →</span></div>
-</a>
+  <div class="sec-head">
+    <h2>Bölümler</h2>
+  </div>
 
-<a class="card" href="harp/">
-<svg class="art" viewBox="0 0 400 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-<rect width="400" height="170" fill="#e9ece6"/>
-<g stroke="#c9cfc6" stroke-width="1"><path d="M0 34H400M0 68H400M0 102H400M0 136H400M50 0V170M100 0V170M150 0V170M200 0V170M250 0V170M300 0V170M350 0V170"/></g>
-<circle cx="230" cy="80" r="26" fill="none" stroke="#7a7f76" stroke-dasharray="4 4"/>
-<g fill="#2f5fb0"><rect x="70" y="100" width="26" height="16"/><rect x="110" y="60" width="26" height="16"/></g>
-<g fill="#c0302a"><path d="M260 40 l12 12 l-12 12 l-12 -12z"/><path d="M300 110 l12 12 l-12 12 l-12 -12z"/></g>
-<path d="M96 108 L220 84" stroke="#2f5fb0" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
-<path d="M34 150 L120 140 L200 146 L280 126 L370 132" stroke="#1f2a24" stroke-width="2" fill="none"/>
-</svg>
-<div class="body"><h2>HİBRİT-SİM Harekât Masası</h2><p>Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.</p><span class="go">Aç →</span></div>
-</a>
-</div>
-<footer>Her bölüm kendi sayfasında açılır; tarayıcının geri tuşuyla bu sayfaya dönebilirsin.</footer>
+  <div class="grid">
+    <a class="card" href="kuresel/">
+      <div class="media">
+        <img src="/assets/images/card_kuresel_risk_1796935459650.jpg" alt="Küresel deniz yolları ve ticaret risk haritası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">01 · Küresel Risk</span>
+        <h3>Kızılelma Küresel</h3>
+        <p>Kriz, seyahat ve ticaret riski haritası: dünyadaki kriz dosyaları, resmî seyahat uyarıları, gümrük vergileri, yaptırımlar ve kritik deniz yolları.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="risk/">
+      <div class="media">
+        <img src="/assets/images/card_risk_analizi_1796935640862.jpg" alt="Çok boyutlu ülke, tedarik ve boğaz risk analizi matrisi" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">02 · Puanlama ve Stres Testi</span>
+        <h3>Risk Analizi</h3>
+        <p>Seyahat, çatışma, gümrük/yaptırım ve boğaz darboğazlarını birleştiren portföy risk motoru: özelleştirilebilir ağırlıklar, şok simülasyonu ve raporlama.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="vekalet/">
+      <div class="media">
+        <img src="/assets/images/card_vekalet_atlas_1796935461191.jpg" alt="Tarihsel vekalet savaşları atlası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">03 · Tarihsel Atlas</span>
+        <h3>Vekalet Savaşları Atlası</h3>
+        <p>1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="harp/">
+      <div class="media">
+        <img src="/assets/images/card_hibrit_sim_1796935460179.jpg" alt="HİBRİT-SİM taktik harekât masası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">04 · Harekât Masası</span>
+        <h3>HİBRİT-SİM Harekât Masası</h3>
+        <p>Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+  </div>
+
+  <footer>Her bölüm kendi sayfasında açılır; üst menüden modüller arasında geçiş yapabilirsiniz.</footer>
 </div>
 </body>
 </html>

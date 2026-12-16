@@ -1,6 +1,22 @@
-const GUNCELLEME = "7 Aralık 2026";
+const GUNCELLEME = "16 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "16 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."
+ },
+ {
+  "t": "16 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): G20 exposes rifts between Trump and allies on Russia."
+ },
+ {
+  "t": "16 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Russia and Ukraine begin largest prisoner exchange of the war."
+ },
+ {
+  "t": "16 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Point at which humans can no longer keep pace with AI has begun, Anthropic says."
+ },
  {
   "t": "7 Aralık 2026",
   "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: İsrail’de Eisenkot’un Netanyahu’yu iktidardan uzaklaştıracak hükümeti kurduğunu açıklaması (6 Aralık); Kim Jong-un’un Çin’e ilk devlet ziyareti (1–2 Aralık); BAE’nin Sudan Quad’ından çekilmesi (2 Aralık)."
@@ -44,10 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "23 Kasım 2026",
   "d": "Myanmar dosyasına Uluslararası Adalet Divanı’nın Rohingya soykırımı kararı (19 Kasım) eklendi. ABD dosyasında Senato ve Temsilciler Meclisi sayımı güncellendi."
- },
- {
-  "t": "15 Kasım 2026",
-  "d": "İlk sürüm: 19 dosya yayımlandı."
  }
 ];
 

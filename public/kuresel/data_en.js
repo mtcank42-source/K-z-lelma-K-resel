@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "7 December 2026";
+const GUNCELLEME = "16 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "16 December 2026",
+  "d": "Daily world briefing: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."
+ },
+ {
+  "t": "16 December 2026",
+  "d": "Daily world briefing: G20 exposes rifts between Trump and allies on Russia."
+ },
+ {
+  "t": "16 December 2026",
+  "d": "Daily world briefing: Russia and Ukraine begin largest prisoner exchange of the war."
+ },
+ {
+  "t": "16 December 2026",
+  "d": "Daily world briefing: Point at which humans can no longer keep pace with AI has begun, Anthropic says."
+ },
  {
   "t": "7 December 2026",
   "d": "Weekly update: all 19 files refreshed. Highlights: Eisenkot announcing in Israel a government that would remove Netanyahu from power (6 December); Kim Jong Un’s first state visit to China (1–2 December); the UAE’s withdrawal from the Sudan Quad (2 December)."
@@ -45,10 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "23 November 2026",
   "d": "The International Court of Justice’s Rohingya genocide ruling (19 November) was added to the Myanmar file. Senate and House counts were updated in the US file."
- },
- {
-  "t": "15 November 2026",
-  "d": "First version: 19 files published."
  }
 ];
 

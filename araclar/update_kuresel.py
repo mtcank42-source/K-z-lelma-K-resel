@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """
 Kızılelma Küresel otomatik veri güncelleyici.
-Öncelikle Gemini API (+ Google Search grounding) ile Türkçe ve İngilizce
-güncel özetler üretir; kota/429 veya bağlantı hatası durumunda ücretsiz ve
-kotasız kamuya açık RSS/API kaynaklarından (BBC World & ReliefWeb) beslenir.
+1) Gemini API'deki güncel aktif Flash modellerini otomatik keşfeder (sürüm
+   değişikliğinden etkilenmez) ve Google Search grounding ile özet üretir.
+2) Kota (429) veya erişim hatası durumunda ücretsiz ve kotasız kamuya açık
+   RSS/API kaynaklarından (BBC World & ReliefWeb) kesintisiz günceller.
 """
 
 import datetime
@@ -30,6 +31,33 @@ def today_labels():
     tr = f"{now.day} {TR_MONTHS[now.month]} {now.year}"
     en = f"{now.day} {EN_MONTHS[now.month]} {now.year}"
     return tr, en, now.strftime("%Y-%m-%d")
+
+
+def discover_flash_models(api_key: str, preferred: str = "") -> list[str]:
+    """API'den aktif generateContent destekli en güncel Flash modellerini listeler."""
+    candidates = []
+    if preferred:
+        candidates.append(preferred)
+    try:
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models?key={api_key}",
+            method="GET",
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        flash_models = []
+        for m in data.get("models", []):
+            name = (m.get("name") or "").replace("models/", "")
+            methods = m.get("supportedGenerationMethods") or []
+            if "generateContent" in methods and "flash" in name.lower():
+                flash_models.append(name)
+        flash_models.sort(reverse=True)
+        for fm in flash_models:
+            if fm not in candidates:
+                candidates.append(fm)
+    except Exception as e:
+        print(f"Model listesi alınamadı ({e})", file=sys.stderr)
+    return candidates[:4]
 
 
 def call_gemini(api_key: str, model: str, tr_date: str, en_date: str, last_date: str) -> dict:
@@ -157,18 +185,26 @@ def read_current_date(path: str, var_name: str) -> str:
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+    preferred = os.environ.get("GEMINI_MODEL", "").strip()
     tr_date, en_date, _ = today_labels()
     last_date = read_current_date("public/kuresel/risk.js", "RISK_GUNCELLEME")
 
     data = None
     if api_key:
-        try:
-            data = call_gemini(api_key, model, tr_date, en_date, last_date)
-        except Exception as e:
-            print(f"Gemini API kullanılamadı ({e}); ücretsiz RSS/ReliefWeb yedeğine geçiliyor...", file=sys.stderr)
+        for model in discover_flash_models(api_key, preferred):
+            try:
+                data = call_gemini(api_key, model, tr_date, en_date, last_date)
+                print(f"Gemini modeli kullanıldı: {model}")
+                break
+            except urllib.error.HTTPError as e:
+                print(f"Model {model} başarısız (HTTP {e.code})", file=sys.stderr)
+                if e.code == 429:
+                    break
+            except Exception as e:
+                print(f"Model {model} başarısız ({e})", file=sys.stderr)
 
     if data is None:
+        print("Ücretsiz RSS/ReliefWeb yedeği kullanılıyor...", file=sys.stderr)
         data = fetch_rss_fallback(tr_date, en_date)
 
     update_js_file("public/kuresel/data.js", "GUNCELLEME", "DEGISIKLIK", tr_date, data.get("kuresel_tr", []))

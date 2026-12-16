@@ -1,0 +1,59 @@
+name: Küresel verisini otomatik güncelle
+
+on:
+  schedule:
+    # Her gün 09:00 TRT (06:00 UTC)
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Node.js kur (sözdizimi kontrolü için)
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Küresel verilerini güncelle
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-2.5-flash
+        run: python3 araclar/update_kuresel.py
+
+      - name: JavaScript sözdizimini doğrula
+        run: |
+          node --check public/kuresel/data.js
+          node --check public/kuresel/data_en.js
+          node --check public/kuresel/risk.js
+          node --check public/kuresel/risk_en.js
+
+      - name: Değişiklikleri kaydet ve gönder
+        id: git
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/kuresel/data.js public/kuresel/data_en.js public/kuresel/risk.js public/kuresel/risk_en.js
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            TODAY=$(date -u +%Y-%m-%d)
+            git commit -m "Küresel verisi: ${TODAY} (otomatik güncelleme)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Firebase Hosting'e yayınla
+        if: steps.git.outputs.changed == 'true'
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KYZYLALMA_25EEF }}
+          channelId: live
+          projectId: kyzylalma-25eef

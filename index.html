@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kızılelma</title>
+<meta name="description" content="Kriz, çatışma ve harekât: küresel risk haritası, vekalet savaşları atlası ve hibrit harekât simülatörü.">
+<meta property="og:title" content="Kızılelma — Kriz, Çatışma ve Harekât Analizi">
+<meta property="og:description" content="Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve HİBRİT-SİM harekât simülatörü tek çalışma masasında.">
+<meta property="og:image" content="/assets/images/hero_atlas_desk_1796935461018.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="en.js"></script><script>window.I18N_NOBTN=true;</script><script src="i18n.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#10171a; --surface:#18232a; --surface-2:#1f2d36; --card:#18232a; --line:#2a3a44;
+  --ink:#eef2ef; --mut:#a9b7b5; --acc:#e3b23c; --accent:#e3b23c; --acc-ink:#10171a;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#edf0f3; --surface:#ffffff; --surface-2:#f5f7f9; --card:#ffffff; --line:#d3dae0;
+  --ink:#15212c; --mut:#56646f; --acc:#9c1730; --accent:#9c1730; --acc-ink:#ffffff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);min-height:100vh;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1200px;margin:0 auto;padding:clamp(28px,5vw,56px) 20px 64px}
+
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:stretch;margin-bottom:52px}
+.hero-copy{display:flex;flex-direction:column;justify-content:center;gap:16px}
+.kicker{font:500 13px/1 var(--f-mono);color:var(--acc);letter-spacing:.04em}
+h1{font-family:var(--f-display);font-weight:700;font-size:clamp(40px,5.2vw,62px);line-height:.98;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.lead{color:var(--mut);margin:0;max-width:52ch;font-size:17px;line-height:1.55}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:6px}
+.cta{display:inline-flex;align-items:center;justify-content:center;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:15px;text-decoration:none;padding:12px 22px;border-radius:8px;white-space:nowrap;transition:transform .16s cubic-bezier(0.16,1,0.3,1),filter .16s}
+.cta:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.cta:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.cta-sec{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-weight:600;font-size:15px;text-decoration:none;padding:11px 20px;border-radius:8px;white-space:nowrap;transition:border-color .16s}
+.cta-sec:hover{border-color:var(--acc)}
+
+.hero-media{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(135deg,var(--surface) 0%,var(--surface-2) 100%);aspect-ratio:16/9}
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(16,23,26,.45) 100%);pointer-events:none}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;padding:18px 0;margin-bottom:44px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{display:flex;flex-direction:column;gap:2px}
+.stat b{font-family:var(--f-display);font-weight:700;font-size:32px;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--ink)}
+.stat span{font-size:13.5px;color:var(--mut)}
+
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:20px}
+.sec-head h2{font-family:var(--f-display);font-weight:700;font-size:28px;letter-spacing:.01em;margin:0}
+
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+a.card{grid-column:span 6;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .18s cubic-bezier(0.16,1,0.3,1),border-color .18s}
+a.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+a.card:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.media{position:relative;aspect-ratio:16/9;background:linear-gradient(145deg,var(--surface-2),var(--surface));overflow:hidden;border-bottom:1px solid var(--line)}
+.media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s cubic-bezier(0.16,1,0.3,1)}
+a.card:hover .media img{transform:scale(1.02)}
+.body{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-kicker{font:500 12px/1 var(--f-mono);color:var(--mut);letter-spacing:.03em}
+.body h3{margin:2px 0 0;font-family:var(--f-display);font-weight:700;font-size:25px;line-height:1.1;text-wrap:balance}
+.body p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.go{margin-top:auto;padding-top:12px;color:var(--acc);font-weight:600;font-size:14.5px;white-space:nowrap}
+
+footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
+
+@media(max-width:940px){
+  .hero{grid-template-columns:1fr;gap:24px}
+  a.card{grid-column:span 6}
+}
+@media(max-width:620px){
+  .stats{grid-template-columns:1fr;gap:12px}
+  a.card{grid-column:span 12}
+}
+@media(prefers-reduced-motion:reduce){
+  .cta,a.card,.media img{transition:none}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="kicker">Kriz, çatışma ve harekât analizi</div>
+      <h1>Kızılelma</h1>
+      <p class="lead">Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve çok boyutlu hibrit harekât simülatörü tek çalışma masasında.</p>
+      <div class="hero-actions">
+        <a class="cta" href="kuresel/">Küresel haritayı aç →</a>
+        <a class="cta-sec" href="risk/">Risk analizi yap →</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="/assets/images/hero_atlas_desk_1796935461018.jpg" alt="Kızılelma stratejik kartografya ve harekât analiz masası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Özet göstergeler">
+    <div class="stat"><b>19</b><span>Kriz dosyası</span></div>
+    <div class="stat"><b>190+</b><span>Ülke risk puanı</span></div>
+    <div class="stat"><b>1946–2017</b><span>Vekalet dönemi</span></div>
+    <div class="stat"><b>3</b><span>Harekât senaryosu</span></div>
+  </section>
+
+  <div class="sec-head">
+    <h2>Bölümler</h2>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="kuresel/">
+      <div class="media">
+        <img src="/assets/images/card_kuresel_risk_1796935459650.jpg" alt="Küresel deniz yolları ve ticaret risk haritası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">01 · Küresel Risk</span>
+        <h3>Kızılelma Küresel</h3>
+        <p>Kriz, seyahat ve ticaret riski haritası: dünyadaki kriz dosyaları, resmî seyahat uyarıları, gümrük vergileri, yaptırımlar ve kritik deniz yolları.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="risk/">
+      <div class="media">
+        <img src="/assets/images/card_risk_analizi_1796935640862.jpg" alt="Çok boyutlu ülke, tedarik ve boğaz risk analizi matrisi" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">02 · Puanlama ve Stres Testi</span>
+        <h3>Risk Analizi</h3>
+        <p>Seyahat, çatışma, gümrük/yaptırım ve boğaz darboğazlarını birleştiren portföy risk motoru: özelleştirilebilir ağırlıklar, şok simülasyonu ve raporlama.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="vekalet/">
+      <div class="media">
+        <img src="/assets/images/card_vekalet_atlas_1796935461191.jpg" alt="Tarihsel vekalet savaşları atlası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">03 · Tarihsel Atlas</span>
+        <h3>Vekalet Savaşları Atlası</h3>
+        <p>1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card" href="harp/">
+      <div class="media">
+        <img src="/assets/images/card_hibrit_sim_1796935460179.jpg" alt="HİBRİT-SİM taktik harekât masası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <span class="card-kicker">04 · Harekât Masası</span>
+        <h3>HİBRİT-SİM Harekât Masası</h3>
+        <p>Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+  </div>
+
+  <footer style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center">
+    <span>Her bölüm kendi sayfasında açılır; üst menüden modüller arasında geçiş yapabilirsiniz.</span>
+    <span style="display:flex;gap:16px;flex-wrap:wrap">
+      <a href="metodoloji/" style="color:var(--acc);text-decoration:none;font-weight:600">Veri Kaynakları ve Metodoloji →</a>
+      <a href="vekalet/indir/" style="color:var(--acc);text-decoration:none;font-weight:600">Vekalet Veri Seti →</a>
+    </span>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kızılelma — Veri Kaynakları ve Metodoloji</title>
+<meta name="description" content="Kızılelma platformundaki risk puanlama, vekalet savaşları veri seti ve HİBRİT-SİM simülasyon metodolojisi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="/assets/shell.js" defer></script>
+<style>
+:root{
+  color-scheme:dark;
+  --bg:#10171a; --surface:#18232a; --surface-2:#1f2d36; --card:#18232a; --line:#2a3a44;
+  --ink:#eef2ef; --mut:#a9b7b5; --acc:#e3b23c; --accent:#e3b23c; --acc-ink:#10171a;
+  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;
+}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#edf0f3; --surface:#ffffff; --surface-2:#f5f7f9; --card:#ffffff; --line:#d3dae0;
+  --ink:#15212c; --mut:#56646f; --acc:#9c1730; --accent:#9c1730; --acc-ink:#ffffff;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);min-height:100vh}
+.wrap{max-width:960px;margin:0 auto;padding:36px 20px 64px}
+.kicker{font:500 13px/1 var(--f-mono);color:var(--acc);letter-spacing:.04em;margin-bottom:8px}
+h1{font-family:var(--f-display);font-size:clamp(34px,4.5vw,48px);line-height:1.05;margin:0 0 12px}
+.lead{color:var(--mut);margin:0 0 32px;max-width:65ch}
+.cards{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h2{font-family:var(--f-display);font-size:24px;margin:0 0 8px;color:var(--acc)}
+.card p{margin:0 0 10px;color:var(--ink);font-size:15px}
+.card p:last-child{margin-bottom:0}
+.muted{color:var(--mut);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.btn:hover{border-color:var(--acc)}
+</style>
+</head>
+<body class="kl-site-dark-override">
+<main class="wrap" id="main">
+  <div class="kicker" data-tr="Şeffaflık ve Çerçeve" data-en="Transparency & Framework">Şeffaflık ve Çerçeve</div>
+  <h1 data-tr="Veri Kaynakları ve Metodoloji" data-en="Data Sources & Methodology">Veri Kaynakları ve Metodoloji</h1>
+  <p class="lead" data-tr="Kızılelma çalışma masası dört bağımsız modülü tek arayüzde birleştirir. Aşağıda her modülün kapsamı, hesaplama mantığı ve sınırlılıkları özetlenmiştir." data-en="The Kızılelma desk brings four independent modules together. Below is a summary of each module's scope, scoring logic, and limitations.">Kızılelma çalışma masası dört bağımsız modülü tek arayüzde birleştirir. Aşağıda her modülün kapsamı, hesaplama mantığı ve sınırlılıkları özetlenmiştir.</p>
+
+  <div class="cards">
+    <section class="card">
+      <h2 data-tr="01 · Kızılelma Küresel (/kuresel/)" data-en="01 · Kızılelma Global (/kuresel/)">01 · Kızılelma Küresel (/kuresel/)</h2>
+      <p data-tr="19 kriz dosyası ve 190+ ülke için resmî seyahat uyarıları, gümrük vergileri, yaptırım rejimleri ve kritik deniz boğazlarına ilişkin derlenmiş göstergeleri harita üzerinde sunar." data-en="Maps compiled indicators across 19 crisis files and 190+ countries covering official travel advisories, tariffs, sanctions, and critical maritime chokepoints.">19 kriz dosyası ve 190+ ülke için resmî seyahat uyarıları, gümrük vergileri, yaptırım rejimleri ve kritik deniz boğazlarına ilişkin derlenmiş göstergeleri harita üzerinde sunar.</p>
+      <p class="muted" data-tr="Not: Gösterilen puanlar statik referans anlık görüntüsüne dayanır; anlık kararlar için resmî dışişleri ve ticaret duyurularıyla birlikte değerlendirilmelidir." data-en="Note: Scores reflect a static reference snapshot; verify with official advisories for real-time decisions.">Not: Gösterilen puanlar statik referans anlık görüntüsüne dayanır; anlık kararlar için resmî dışişleri ve ticaret duyurularıyla birlikte değerlendirilmelidir.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-tr="02 · Risk Analizi (/risk/)" data-en="02 · Risk Analysis (/risk/)">02 · Risk Analizi (/risk/)</h2>
+      <p data-tr="Seyahat, çatışma, gümrük/yaptırım ve deniz yolu darboğazı bileşenlerini kullanıcının seçtiği ağırlıklarla birleştirerek bileşik portföy risk puanı ve stres senaryosu üretir." data-en="Combines travel, conflict, tariff/sanction, and chokepoint components with user-defined weights to compute portfolio risk scores and shock simulations.">Seyahat, çatışma, gümrük/yaptırım ve deniz yolu darboğazı bileşenlerini kullanıcının seçtiği ağırlıklarla birleştirerek bileşik portföy risk puanı ve stres senaryosu üretir.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-tr="03 · Vekalet Savaşları Atlası (/vekalet/)" data-en="03 · Proxy Wars Atlas (/vekalet/)">03 · Vekalet Savaşları Atlası (/vekalet/)</h2>
+      <p data-tr="1946–2017 dönemi iç savaşlarında rakip devletlerin devlet dışı silahlı aktörlere sağladığı dış desteği coğrafi ve zamansal olarak inceler; ham veri seti dışa aktarıma açıktır." data-en="Examines external state support to non-state armed actors in civil wars between 1946 and 2017 geographically and over time; the underlying dataset is available for download.">1946–2017 dönemi iç savaşlarında rakip devletlerin devlet dışı silahlı aktörlere sağladığı dış desteği coğrafi ve zamansal olarak inceler; ham veri seti dışa aktarıma açıktır.</p>
+    </section>
+
+    <section class="card">
+      <h2 data-tr="04 · HİBRİT-SİM Harekât Masası (/harp/)" data-en="04 · HYBRID-SIM Operations Desk (/harp/)">04 · HİBRİT-SİM Harekât Masası (/harp/)</h2>
+      <p data-tr="3 kurgusal hibrit harekât senaryosunda kara, deniz, siber ve bilgi boyutlarını PMESII göstergeleri ve Monte Carlo olasılık dağılımı üzerinden simüle eder." data-en="Simulates land, sea, cyber, and information domains across 3 fictional hybrid scenarios using PMESII indicators and Monte Carlo runs.">3 kurgusal hibrit harekât senaryosunda kara, deniz, siber ve bilgi boyutlarını PMESII göstergeleri ve Monte Carlo olasılık dağılımı üzerinden simüle eder.</p>
+      <p class="muted" data-tr="Not: Bu modüldeki senaryolar eğitim ve kavramsal analiz amaçlı kurgusal modellerdir." data-en="Note: Scenarios in this module are fictional models built for educational and conceptual analysis.">Not: Bu modüldeki senaryolar eğitim ve kavramsal analiz amaçlı kurgusal modellerdir.</p>
+    </section>
+  </div>
+
+  <div class="links">
+    <a class="btn" href="/" data-tr="← Ana Sayfaya Dön" data-en="← Back to Home">← Ana Sayfaya Dön</a>
+    <a class="btn" href="/vekalet/indir/" data-tr="Vekalet Veri Setini İndir →" data-en="Download Proxy Dataset →">Vekalet Veri Setini İndir →</a>
+  </div>
+</main>
+<script>
+(function(){
+  function getLang(){
+    try{ return localStorage.getItem('salon_lang') || 'tr'; }catch(e){ return 'tr'; }
+  }
+  window.getLang = getLang;
+  window.setLang = function(l){
+    try{ localStorage.setItem('salon_lang', l); }catch(e){}
+    location.reload();
+  };
+  var lang = getLang();
+  document.documentElement.lang = lang;
+  if(lang === 'en'){
+    document.title = 'Kızılelma — Data Sources & Methodology';
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      el.textContent = el.getAttribute('data-en');
+    });
+  }
+})();
+</script>
+</body>
+</html>

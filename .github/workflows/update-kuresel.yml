@@ -57,3 +57,4 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_KYZYLALMA_25EEF }}
           channelId: live
           projectId: kyzylalma-25eef
+          

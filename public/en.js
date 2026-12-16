@@ -22,5 +22,7 @@ window.I18N_EN=[
   ["HİBRİT-SİM Harekât Masası", "HYBRID-SIM Operations Desk"],
   ["Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.", "An operations simulator that runs land, sea, cyber and information dimensions together in fictional hybrid scenarios: situation map, PMESII dashboard, after-action review and Monte Carlo analysis."],
   ["Aç →", "Open →"],
-  ["Her bölüm kendi sayfasında açılır; üst menüden modüller arasında geçiş yapabilirsiniz.", "Each section opens on its own page; use the top navigation bar to switch between modules."]
+  ["Her bölüm kendi sayfasında açılır; üst menüden modüller arasında geçiş yapabilirsiniz.", "Each section opens on its own page; use the top navigation bar to switch between modules."],
+  ["Veri Kaynakları ve Metodoloji →", "Data Sources & Methodology →"],
+  ["Vekalet Veri Seti →", "Proxy Dataset →"]
 ];

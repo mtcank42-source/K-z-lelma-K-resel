@@ -24,7 +24,7 @@ jobs:
     - name: Küresel verilerini güncelle
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-2.5-flash
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: python3 araclar/update_kuresel.py
 
     - name: JavaScript sözdizimini doğrula

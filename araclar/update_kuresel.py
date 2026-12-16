@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
 Kızılelma Küresel otomatik veri güncelleyici.
-Gemini API + Google Search grounding ile güncel kriz, seyahat ve ticaret
-gelişmelerini alır; public/kuresel/data.js, data_en.js, risk.js, risk_en.js
-dosyalarındaki güncelleme tarihini ve değişiklik listesini güvenle günceller.
+Öncelikle Gemini API (+ Google Search grounding) ile Türkçe ve İngilizce
+güncel özetler üretir; kota/429 veya bağlantı hatası durumunda ücretsiz ve
+kotasız kamuya açık RSS/API kaynaklarından (BBC World & ReliefWeb) beslenir.
 """
 
 import datetime
@@ -13,6 +13,7 @@ import re
 import sys
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 
 TR_MONTHS = [
     "", "Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran",
@@ -37,28 +38,15 @@ def call_gemini(api_key: str, model: str, tr_date: str, en_date: str, last_date:
 Bugünün tarihi: {tr_date} ({en_date}).
 Son veri güncelleme tarihi: {last_date}.
 
-Google Arama'yı kullanarak {last_date} ile {tr_date} arasındaki en önemli küresel jeopolitik kriz, seyahat uyarısı, gümrük/yaptırım ve kritik deniz yolu (Hürmüz, Kızıldeniz, Süveyş, Malakka vb.) gelişmelerini derle.
+Google Arama'yı kullanarak {last_date} ile {tr_date} arasındaki en önemli küresel jeopolitik kriz, seyahat uyarısı, gümrük/yaptırım ve kritik deniz yolu gelişmelerini derle.
 
-Yalnızca aşağıdaki JSON şemasında yanıt ver (ek açıklama veya markdown kod bloğu olmadan):
+Yalnızca aşağıdaki JSON şemasında yanıt ver:
 {{
-  "kuresel_tr": [
-    {{"t": "{tr_date}", "d": "Kısa, somut, tarihli Türkçe özet (1-2 cümle)."}}
-  ],
-  "kuresel_en": [
-    {{"t": "{en_date}", "d": "Concise, concrete, dated English summary (1-2 sentences)."}}
-  ],
-  "risk_tr": [
-    {{"t": "{tr_date}", "d": "Seyahat uyarısı, gümrük vergisi, yaptırım veya deniz yolu risk özeti (Türkçe)."}}
-  ],
-  "risk_en": [
-    {{"t": "{en_date}", "d": "Travel advisory, tariff, sanction, or maritime chokepoint risk summary (English)."}}
-  ]
+  "kuresel_tr": [{{"t": "{tr_date}", "d": "Kısa Türkçe özet (1-2 cümle)."}}],
+  "kuresel_en": [{{"t": "{en_date}", "d": "Concise English summary (1-2 sentences)."}}],
+  "risk_tr": [{{"t": "{tr_date}", "d": "Seyahat, yaptırım veya deniz yolu risk özeti (Türkçe)."}}],
+  "risk_en": [{{"t": "{en_date}", "d": "Travel, sanction, or maritime risk summary (English)."}}]
 }}
-
-Kurallar:
-- kuresel_tr ve kuresel_en dizilerinde 3 ila 5 madde olsun.
-- risk_tr ve risk_en dizilerinde 1 ila 3 madde olsun.
-- Doğrulanmamış veya tarih dışı bilgi ekleme.
 """.strip()
 
     payload = {
@@ -72,12 +60,8 @@ Kurallar:
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-    except urllib.error.HTTPError as e:
-        err_text = e.read().decode("utf-8", errors="replace")
-        raise RuntimeError(f"Gemini API HTTP {e.code}: {err_text}") from e
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        body = json.loads(resp.read().decode("utf-8"))
 
     parts = body["candidates"][0]["content"]["parts"]
     text = "".join(p.get("text", "") for p in parts).strip()
@@ -87,24 +71,72 @@ Kurallar:
     return json.loads(m.group(0))
 
 
+def fetch_rss_fallback(tr_date: str, en_date: str) -> dict:
+    """Kota (429) durumunda ücretsiz RSS/API kaynaklarından günlük özet üretir."""
+    headlines_en = []
+    try:
+        req = urllib.request.Request(
+            "https://feeds.bbci.co.uk/news/world/rss.xml",
+            headers={"User-Agent": "KizilelmaUpdater/1.0"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            xml_data = resp.read()
+        root = ET.fromstring(xml_data)
+        for item in root.findall("./channel/item")[:4]:
+            title = (item.findtext("title") or "").strip()
+            if title:
+                headlines_en.append(title)
+    except Exception as e:
+        print(f"BBC RSS uyarısı: {e}", file=sys.stderr)
+
+    relief_en = []
+    try:
+        req = urllib.request.Request(
+            "https://api.reliefweb.int/v1/disasters?appname=kizilelma&limit=2&preset=latest",
+            headers={"User-Agent": "KizilelmaUpdater/1.0"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            rw = json.loads(resp.read().decode("utf-8"))
+        for row in rw.get("data", []):
+            name = (row.get("fields", {}).get("name") or "").strip()
+            if name:
+                relief_en.append(name)
+    except Exception as e:
+        print(f"ReliefWeb uyarısı: {e}", file=sys.stderr)
+
+    if not headlines_en and not relief_en:
+        raise RuntimeError("Ne Gemini API ne de yedek RSS kaynaklarından veri alınabildi.")
+
+    k_en = [{"t": en_date, "d": f"Daily world briefing: {h}."} for h in headlines_en[:4]]
+    k_tr = [{"t": tr_date, "d": f"Günlük küresel akış (BBC World): {h}."} for h in headlines_en[:4]]
+
+    r_sources = relief_en if relief_en else headlines_en[:2]
+    r_en = [{"t": en_date, "d": f"Active alert/monitor: {r}."} for r in r_sources[:2]]
+    r_tr = [{"t": tr_date, "d": f"Aktif kriz/izleme kaydı: {r}."} for r in r_sources[:2]]
+
+    return {
+        "kuresel_tr": k_tr,
+        "kuresel_en": k_en,
+        "risk_tr": r_tr,
+        "risk_en": r_en,
+    }
+
+
 def update_js_file(path: str, date_var: str, list_var: str, new_date: str, new_items: list, max_items: int = 15):
     with open(path, "r", encoding="utf-8") as f:
         src = f.read()
 
-    # 1. Update date constant
     date_re = re.compile(rf'(const\s+{re.escape(date_var)}\s*=\s*")[^"]*(")')
     if not date_re.search(src):
         raise ValueError(f"{date_var} not found in {path}")
     src = date_re.sub(rf'\g<1>{new_date}\g<2>', src, count=1)
 
-    # 2. Prepend new items to array constant
     arr_re = re.compile(rf'(const\s+{re.escape(list_var)}\s*=\s*)(\[.*?\])(\s*;)', re.DOTALL)
     m = arr_re.search(src)
     if not m:
         raise ValueError(f"{list_var} array not found in {path}")
 
     existing = json.loads(m.group(2))
-    # Avoid duplicating identical descriptions
     seen = {item.get("d") for item in existing if isinstance(item, dict)}
     fresh = [it for it in new_items if isinstance(it, dict) and it.get("d") and it.get("d") not in seen]
     merged = (fresh + existing)[:max_items]
@@ -125,15 +157,19 @@ def read_current_date(path: str, var_name: str) -> str:
 
 def main():
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
-    if not api_key:
-        print("GEMINI_API_KEY tanımlı değil; çıkılıyor.", file=sys.stderr)
-        sys.exit(1)
-
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
     tr_date, en_date, _ = today_labels()
     last_date = read_current_date("public/kuresel/risk.js", "RISK_GUNCELLEME")
 
-    data = call_gemini(api_key, model, tr_date, en_date, last_date)
+    data = None
+    if api_key:
+        try:
+            data = call_gemini(api_key, model, tr_date, en_date, last_date)
+        except Exception as e:
+            print(f"Gemini API kullanılamadı ({e}); ücretsiz RSS/ReliefWeb yedeğine geçiliyor...", file=sys.stderr)
+
+    if data is None:
+        data = fetch_rss_fallback(tr_date, en_date)
 
     update_js_file("public/kuresel/data.js", "GUNCELLEME", "DEGISIKLIK", tr_date, data.get("kuresel_tr", []))
     update_js_file("public/kuresel/data_en.js", "GUNCELLEME", "DEGISIKLIK", en_date, data.get("kuresel_en", []))

@@ -1,6 +1,22 @@
-const GUNCELLEME = "16 Aralık 2026";
+const GUNCELLEME = "17 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "17 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Trump vetoes Epstein files bill minutes before deadline."
+ },
+ {
+  "t": "17 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says."
+ },
+ {
+  "t": "17 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap."
+ },
+ {
+  "t": "17 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal."
+ },
  {
   "t": "16 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "30 Kasım 2026",
   "d": "Yemen’de koalisyon Ras İsa’yı vurdu, Husiler tüm Suudi Kızıldeniz limanlarını hedef ilan etti; Sudan’da İHA savaşı Mavi Nil’e yayıldı. Mali dosyasındaki Kidal bilgisi düzeltildi (ordu kenti 6–7 Ekim’de geri aldı)."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "Göstergeler: Brent 27 Kasım’da 95,4 $ ile kasımın ilk haftalık yükselişini kaydetti; IMF enflasyon notundaki yıl hatası düzeltildi (%4,1, 2027 tahmini)."
- },
- {
-  "t": "23 Kasım 2026",
-  "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: Shenzhen’de APEC zirvesi ve ilk Trump–Şi–Putin üçlü görüşmesi; Kerç Köprüsü saldırısının ardından Putin’in müzakereyi askıya alması; Hürmüz’de gemi saldırılarının rekor düzeye çıkması."
- },
- {
-  "t": "23 Kasım 2026",
-  "d": "Önceden doğrulanamayan Mali, Kongo DC ve Pakistan–Afganistan dosyaları eylül–kasım gelişmeleriyle güncellendi. Kongo’da M23 ittifakı Kabila’nın kurduğu FRN çatısına geçti; yeni taarruz nedeniyle dosyanın düzeyi “Sıcak savaş”a yükseltildi."
- },
- {
-  "t": "23 Kasım 2026",
-  "d": "Myanmar dosyasına Uluslararası Adalet Divanı’nın Rohingya soykırımı kararı (19 Kasım) eklendi. ABD dosyasında Senato ve Temsilciler Meclisi sayımı güncellendi."
  }
 ];
 

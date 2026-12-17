@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "16 December 2026";
+const GUNCELLEME = "17 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "17 December 2026",
+  "d": "Daily world briefing: Trump vetoes Epstein files bill minutes before deadline."
+ },
+ {
+  "t": "17 December 2026",
+  "d": "Daily world briefing: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says."
+ },
+ {
+  "t": "17 December 2026",
+  "d": "Daily world briefing: US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap."
+ },
+ {
+  "t": "17 December 2026",
+  "d": "Daily world briefing: Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal."
+ },
  {
   "t": "16 December 2026",
   "d": "Daily world briefing: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."
@@ -45,22 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "30 November 2026",
   "d": "In Yemen the coalition struck Ras Isa and the Houthis declared all Saudi Red Sea ports targets; in Sudan the drone war spread to the Blue Nile. The Kidal information in the Mali file was corrected (the army retook the town on 6–7 October)."
- },
- {
-  "t": "30 November 2026",
-  "d": "Indicators: Brent recorded November’s first weekly gain on 27 November at $95.4; a year error in the IMF inflation note was corrected (4.1%, 2027 forecast)."
- },
- {
-  "t": "23 November 2026",
-  "d": "Weekly update: all 19 files refreshed. Highlights: the APEC summit in Shenzhen and the first Trump–Xi–Putin trilateral meeting; Putin suspending negotiations after the Kerch Bridge attack; ship attacks in Hormuz reaching a record."
- },
- {
-  "t": "23 November 2026",
-  "d": "The Mali, DR Congo and Pakistan–Afghanistan files, previously unverified, were updated with September–November developments. In Congo the M23 alliance moved under the FRN umbrella founded by Kabila; the file was raised to “Open war” over the new offensive."
- },
- {
-  "t": "23 November 2026",
-  "d": "The International Court of Justice’s Rohingya genocide ruling (19 November) was added to the Myanmar file. Senate and House counts were updated in the US file."
  }
 ];
 

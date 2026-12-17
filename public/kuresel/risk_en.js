@@ -1,5 +1,13 @@
-const RISK_GUNCELLEME = "16 December 2026";
+const RISK_GUNCELLEME = "17 December 2026";
 const RISK_DEGISIKLIK = [
+ {
+  "t": "17 December 2026",
+  "d": "Active alert/monitor: Trump vetoes Epstein files bill minutes before deadline."
+ },
+ {
+  "t": "17 December 2026",
+  "d": "Active alert/monitor: Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says."
+ },
  {
   "t": "16 December 2026",
   "d": "Active alert/monitor: Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."

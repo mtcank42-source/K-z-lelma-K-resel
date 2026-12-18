@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "17 December 2026";
+const GUNCELLEME = "18 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "18 December 2026",
+  "d": "Daily world briefing: Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
+ },
+ {
+  "t": "18 December 2026",
+  "d": "Daily world briefing: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt."
+ },
+ {
+  "t": "18 December 2026",
+  "d": "Daily world briefing: US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing."
+ },
+ {
+  "t": "18 December 2026",
+  "d": "Daily world briefing: 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking."
+ },
  {
   "t": "17 December 2026",
   "d": "Daily world briefing: Trump vetoes Epstein files bill minutes before deadline."
@@ -45,22 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "7 December 2026",
   "d": "Türkiye: November inflation 30.08%; the Monitoring Commission held its first meeting on 4 December; Özel announced İmamoğlu as the YENİ Party’s candidate (30 November). US: the AP called Minnesota’s 1st district for the Democrats, who according to the AP reached 260 seats."
- },
- {
-  "t": "7 December 2026",
-  "d": "Indicators: global growth updated to 3.2% with the OECD’s 4 December forecast; Brent at $91.63 on 4 December; Türkiye CPI 30.08% (November)."
- },
- {
-  "t": "30 November 2026",
-  "d": "Weekly update: all 19 files refreshed. Highlights: the Israeli cabinet approving the pilot unit of the International Stabilization Force for Gaza (29 November); the EU failing to agree on the €45 billion Ukraine loan, leaving it to December; the DPP doubling the number of counties and cities it runs from 5 to 10 in Taiwan’s local elections."
- },
- {
-  "t": "30 November 2026",
-  "d": "The US–China file was raised from “Transition” to “Tension”: on 25 November the USTR proposed new tariffs on China of up to 20% (40% if commitments fall short) over excess capacity; Beijing reserved the right to retaliate."
- },
- {
-  "t": "30 November 2026",
-  "d": "In Yemen the coalition struck Ras Isa and the Houthis declared all Saudi Red Sea ports targets; in Sudan the drone war spread to the Blue Nile. The Kidal information in the Mali file was corrected (the army retook the town on 6–7 October)."
  }
 ];
 

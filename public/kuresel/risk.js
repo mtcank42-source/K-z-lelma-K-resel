@@ -1,5 +1,13 @@
-const RISK_GUNCELLEME = "17 Aralık 2026";
+const RISK_GUNCELLEME = "18 Aralık 2026";
 const RISK_DEGISIKLIK = [
+ {
+  "t": "18 Aralık 2026",
+  "d": "Aktif kriz/izleme kaydı: Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
+ },
+ {
+  "t": "18 Aralık 2026",
+  "d": "Aktif kriz/izleme kaydı: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt."
+ },
  {
   "t": "17 Aralık 2026",
   "d": "Aktif kriz/izleme kaydı: Trump vetoes Epstein files bill minutes before deadline."

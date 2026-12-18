@@ -1,6 +1,22 @@
-const GUNCELLEME = "17 Aralık 2026";
+const GUNCELLEME = "18 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "18 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
+ },
+ {
+  "t": "18 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Board of Peace and Cairo sign deal to train new Gaza police force in Egypt."
+ },
+ {
+  "t": "18 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing."
+ },
+ {
+  "t": "18 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): 'Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking."
+ },
  {
   "t": "17 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Trump vetoes Epstein files bill minutes before deadline."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "7 Aralık 2026",
   "d": "Türkiye: kasım enflasyonu %30,08; İzleme Komisyonu 4 Aralık’ta ilk toplantısını yaptı; Özel, İmamoğlu’nu YENİ Parti’nin adayı olarak açıkladı (30 Kasım). ABD: AP Minnesota 1. bölgeyi Demokratlara verdi, AP’ye göre Demokratlar 260 sandalyeye ulaştı."
- },
- {
-  "t": "7 Aralık 2026",
-  "d": "Göstergeler: küresel büyüme OECD’nin 4 Aralık tahminiyle %3,2’ye güncellendi; Brent 4 Aralık’ta 91,63 $; Türkiye TÜFE %30,08 (Kasım)."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: İsrail kabinesinin Gazze’ye Uluslararası İstikrar Gücü’nün pilot birliğini onaylaması (29 Kasım); AB’nin 45 milyar euroluk Ukrayna kredisinde anlaşamadan aralığa kalması; Tayvan yerel seçimlerinde DPP’nin yönettiği il ve şehir sayısını 5’ten 10’a çıkarması."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "ABD–Çin dosyasının düzeyi “Dönüşüm”den “Gerilim”e yükseltildi: USTR 25 Kasım’da aşırı kapasite gerekçesiyle Çin’e %20’ye (taahhüt yetersizse %40’a) kadar yeni vergi önerdi, Pekin misilleme hakkını saklı tuttu."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "Yemen’de koalisyon Ras İsa’yı vurdu, Husiler tüm Suudi Kızıldeniz limanlarını hedef ilan etti; Sudan’da İHA savaşı Mavi Nil’e yayıldı. Mali dosyasındaki Kidal bilgisi düzeltildi (ordu kenti 6–7 Ekim’de geri aldı)."
  }
 ];
 

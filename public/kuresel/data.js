@@ -1,6 +1,22 @@
-const GUNCELLEME = "18 Aralık 2026";
+const GUNCELLEME = "19 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "19 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO."
+ },
+ {
+  "t": "19 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster."
+ },
+ {
+  "t": "19 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Ukraine strikes Russian bridge to Crimea, Russia says."
+ },
+ {
+  "t": "19 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Release of new Epstein files face uncertain path even with new law, legal experts say."
+ },
  {
   "t": "18 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "16 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Russia and Ukraine begin largest prisoner exchange of the war."
- },
- {
-  "t": "16 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Point at which humans can no longer keep pace with AI has begun, Anthropic says."
- },
- {
-  "t": "7 Aralık 2026",
-  "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: İsrail’de Eisenkot’un Netanyahu’yu iktidardan uzaklaştıracak hükümeti kurduğunu açıklaması (6 Aralık); Kim Jong-un’un Çin’e ilk devlet ziyareti (1–2 Aralık); BAE’nin Sudan Quad’ından çekilmesi (2 Aralık)."
- },
- {
-  "t": "7 Aralık 2026",
-  "d": "Hürmüz çevresinde 4–6 Aralık’ta altı tanker olayı ve bir ABD F-16’sının kaybı; İran boğazı iki günde açma önerisini resmen sunduğunu açıkladı, Trump anlaşma aramadığını söylüyor. Lübnan’da Hizbullah destekçileri beş gün Beyrut’ta yol kapattı; Mali’de JNIM Tonka’yı ablukaya aldı."
- },
- {
-  "t": "7 Aralık 2026",
-  "d": "Türkiye: kasım enflasyonu %30,08; İzleme Komisyonu 4 Aralık’ta ilk toplantısını yaptı; Özel, İmamoğlu’nu YENİ Parti’nin adayı olarak açıkladı (30 Kasım). ABD: AP Minnesota 1. bölgeyi Demokratlara verdi, AP’ye göre Demokratlar 260 sandalyeye ulaştı."
  }
 ];
 

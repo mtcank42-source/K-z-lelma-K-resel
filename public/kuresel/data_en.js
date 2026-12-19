@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "18 December 2026";
+const GUNCELLEME = "19 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "19 December 2026",
+  "d": "Daily world briefing: Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO."
+ },
+ {
+  "t": "19 December 2026",
+  "d": "Daily world briefing: US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster."
+ },
+ {
+  "t": "19 December 2026",
+  "d": "Daily world briefing: Ukraine strikes Russian bridge to Crimea, Russia says."
+ },
+ {
+  "t": "19 December 2026",
+  "d": "Daily world briefing: Release of new Epstein files face uncertain path even with new law, legal experts say."
+ },
  {
   "t": "18 December 2026",
   "d": "Daily world briefing: Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
@@ -45,22 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "16 December 2026",
   "d": "Daily world briefing: Russia and Ukraine begin largest prisoner exchange of the war."
- },
- {
-  "t": "16 December 2026",
-  "d": "Daily world briefing: Point at which humans can no longer keep pace with AI has begun, Anthropic says."
- },
- {
-  "t": "7 December 2026",
-  "d": "Weekly update: all 19 files refreshed. Highlights: Eisenkot announcing in Israel a government that would remove Netanyahu from power (6 December); Kim Jong Un’s first state visit to China (1–2 December); the UAE’s withdrawal from the Sudan Quad (2 December)."
- },
- {
-  "t": "7 December 2026",
-  "d": "Six tanker incidents and the loss of a US F-16 around Hormuz on 4–6 December; Iran said it had formally submitted an offer to reopen the strait within two days, while Trump says he is not seeking a deal. In Lebanon, Hezbollah supporters blocked roads in Beirut for five days; in Mali, JNIM placed Tonka under blockade."
- },
- {
-  "t": "7 December 2026",
-  "d": "Türkiye: November inflation 30.08%; the Monitoring Commission held its first meeting on 4 December; Özel announced İmamoğlu as the YENİ Party’s candidate (30 November). US: the AP called Minnesota’s 1st district for the Democrats, who according to the AP reached 260 seats."
  }
 ];
 

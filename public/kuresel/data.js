@@ -1,6 +1,22 @@
-const GUNCELLEME = "19 Aralık 2026";
+const GUNCELLEME = "20 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "20 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Dozens injured as Israel anti-government protests turn violent."
+ },
+ {
+  "t": "20 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Serbia seeks international help to investigate factory explosion."
+ },
+ {
+  "t": "20 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Australia's Home Affairs department hit in latest wave of cyber-attacks."
+ },
+ {
+  "t": "20 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Vance calls out hecklers as he's booed at conservative conference."
+ },
  {
   "t": "19 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "17 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap."
- },
- {
-  "t": "17 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal."
- },
- {
-  "t": "16 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Trump closes G20 summit saying Putin wants a deal, but Zelensky does not."
- },
- {
-  "t": "16 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): G20 exposes rifts between Trump and allies on Russia."
- },
- {
-  "t": "16 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Russia and Ukraine begin largest prisoner exchange of the war."
  }
 ];
 

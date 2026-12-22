@@ -1,6 +1,22 @@
-const GUNCELLEME = "21 Aralık 2026";
+const GUNCELLEME = "22 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "22 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): US Congress passes AI chip export restrictions in wake of Nvidia scandal."
+ },
+ {
+  "t": "22 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Ukrainians in 'tormented city' see life upended by Russian strikes."
+ },
+ {
+  "t": "22 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Large mosaic unearthed at school where Aristotle taught Alexander the Great."
+ },
+ {
+  "t": "22 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace."
+ },
  {
   "t": "21 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "19 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Ukraine strikes Russian bridge to Crimea, Russia says."
- },
- {
-  "t": "19 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Release of new Epstein files face uncertain path even with new law, legal experts say."
- },
- {
-  "t": "18 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
- },
- {
-  "t": "18 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Board of Peace and Cairo sign deal to train new Gaza police force in Egypt."
- },
- {
-  "t": "18 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing."
  }
 ];
 

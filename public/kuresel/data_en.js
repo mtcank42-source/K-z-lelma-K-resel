@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "21 December 2026";
+const GUNCELLEME = "22 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "22 December 2026",
+  "d": "Daily world briefing: US Congress passes AI chip export restrictions in wake of Nvidia scandal."
+ },
+ {
+  "t": "22 December 2026",
+  "d": "Daily world briefing: Ukrainians in 'tormented city' see life upended by Russian strikes."
+ },
+ {
+  "t": "22 December 2026",
+  "d": "Daily world briefing: Large mosaic unearthed at school where Aristotle taught Alexander the Great."
+ },
+ {
+  "t": "22 December 2026",
+  "d": "Daily world briefing: Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace."
+ },
  {
   "t": "21 December 2026",
   "d": "Daily world briefing: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
@@ -45,22 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "19 December 2026",
   "d": "Daily world briefing: Ukraine strikes Russian bridge to Crimea, Russia says."
- },
- {
-  "t": "19 December 2026",
-  "d": "Daily world briefing: Release of new Epstein files face uncertain path even with new law, legal experts say."
- },
- {
-  "t": "18 December 2026",
-  "d": "Daily world briefing: Trump says he has 'nothing to hide' after Congress overrides Epstein files veto."
- },
- {
-  "t": "18 December 2026",
-  "d": "Daily world briefing: Board of Peace and Cairo sign deal to train new Gaza police force in Egypt."
- },
- {
-  "t": "18 December 2026",
-  "d": "Daily world briefing: US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing."
  }
 ];
 

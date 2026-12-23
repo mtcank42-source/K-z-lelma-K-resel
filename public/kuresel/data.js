@@ -1,6 +1,22 @@
-const GUNCELLEME = "22 Aralık 2026";
+const GUNCELLEME = "23 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "23 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Trump confirms deal to sell historic property near White House to his library foundation."
+ },
+ {
+  "t": "23 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): No immediate plan for further military action in Iran, says Trump after Eisenkot meeting."
+ },
+ {
+  "t": "23 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire."
+ },
+ {
+  "t": "23 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?."
+ },
  {
   "t": "22 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): US Congress passes AI chip export restrictions in wake of Nvidia scandal."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "20 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Australia's Home Affairs department hit in latest wave of cyber-attacks."
- },
- {
-  "t": "20 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Vance calls out hecklers as he's booed at conservative conference."
- },
- {
-  "t": "19 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO."
- },
- {
-  "t": "19 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster."
- },
- {
-  "t": "19 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Ukraine strikes Russian bridge to Crimea, Russia says."
  }
 ];
 

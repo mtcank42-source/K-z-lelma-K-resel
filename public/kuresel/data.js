@@ -3,63 +3,51 @@ const GUNCELLEME = "24 Aralık 2026";
 const DEGISIKLIK = [
  {
   "t": "24 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+  "d": "19 dosyanın tamamı kaynaklarıyla yenilendi. Otomatik akış 11–24 Aralık arasında güncelleme tarihini ilerletmiş ama dosya içeriklerini yenilememişti; bu düzeltildi. Son dakika başlıkları artık yalnızca “Canlı akış” bölümünde."
  },
  {
   "t": "24 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): US and China agree to extend trade truce by six months."
+  "d": "ABD ve Çin ticaret ateşkesini 10 Temmuz 2027’ye uzattı (23–24 Aralık). İsrail’de Eisenkot hükümeti 10 Aralık’ta güvenoyu aldı ve Netanyahu’nun başbakanlığı sona erdi. AB 22. yaptırım paketini kabul etti, Ukrayna kredisini ocağa bıraktı."
  },
  {
   "t": "24 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Musk's SpaceX says it restricted Starlink in Ukraine over drone use."
+  "d": "Küba dosyasında “sınırlı ABD saldırısı” senaryosu “Düşük olasılık”tan “Olası”ya çıkarıldı: New York Times, saldırı planlamasının hızlandığını ve Guantánamo’ya asker gönderildiğini bildirdi; Trump karar vermedi."
  },
  {
   "t": "24 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Severe weather sweeps across US on busiest travel day before Christmas."
+  "d": "Göstergeler: Brent 23 Aralık’ta 90,65 $; Merkez Bankası politika faizini 10 Aralık’ta %36’da sabit tuttu."
  },
  {
-  "t": "23 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Trump confirms deal to sell historic property near White House to his library foundation."
+  "t": "7 Aralık 2026",
+  "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: İsrail’de Eisenkot’un Netanyahu’yu iktidardan uzaklaştıracak hükümeti kurduğunu açıklaması (6 Aralık); Kim Jong-un’un Çin’e ilk devlet ziyareti (1–2 Aralık); BAE’nin Sudan Quad’ından çekilmesi (2 Aralık)."
  },
  {
-  "t": "23 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): No immediate plan for further military action in Iran, says Trump after Eisenkot meeting."
+  "t": "7 Aralık 2026",
+  "d": "Hürmüz çevresinde 4–6 Aralık’ta altı tanker olayı ve bir ABD F-16’sının kaybı; İran boğazı iki günde açma önerisini resmen sunduğunu açıkladı, Trump anlaşma aramadığını söylüyor. Lübnan’da Hizbullah destekçileri beş gün Beyrut’ta yol kapattı; Mali’de JNIM Tonka’yı ablukaya aldı."
  },
  {
-  "t": "23 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire."
+  "t": "7 Aralık 2026",
+  "d": "Türkiye: kasım enflasyonu %30,08; İzleme Komisyonu 4 Aralık’ta ilk toplantısını yaptı; Özel, İmamoğlu’nu YENİ Parti’nin adayı olarak açıkladı (30 Kasım). ABD: AP Minnesota 1. bölgeyi Demokratlara verdi, AP’ye göre Demokratlar 260 sandalyeye ulaştı."
  },
  {
-  "t": "23 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?."
+  "t": "7 Aralık 2026",
+  "d": "Göstergeler: küresel büyüme OECD’nin 4 Aralık tahminiyle %3,2’ye güncellendi; Brent 4 Aralık’ta 91,63 $; Türkiye TÜFE %30,08 (Kasım)."
  },
  {
-  "t": "22 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): US Congress passes AI chip export restrictions in wake of Nvidia scandal."
+  "t": "30 Kasım 2026",
+  "d": "Haftalık güncelleme: 19 dosyanın tamamı yenilendi. Öne çıkanlar: İsrail kabinesinin Gazze’ye Uluslararası İstikrar Gücü’nün pilot birliğini onaylaması (29 Kasım); AB’nin 45 milyar euroluk Ukrayna kredisinde anlaşamadan aralığa kalması; Tayvan yerel seçimlerinde DPP’nin yönettiği il ve şehir sayısını 5’ten 10’a çıkarması."
  },
  {
-  "t": "22 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Ukrainians in 'tormented city' see life upended by Russian strikes."
+  "t": "30 Kasım 2026",
+  "d": "ABD–Çin dosyasının düzeyi “Dönüşüm”den “Gerilim”e yükseltildi: USTR 25 Kasım’da aşırı kapasite gerekçesiyle Çin’e %20’ye (taahhüt yetersizse %40’a) kadar yeni vergi önerdi, Pekin misilleme hakkını saklı tuttu."
  },
  {
-  "t": "22 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Large mosaic unearthed at school where Aristotle taught Alexander the Great."
+  "t": "30 Kasım 2026",
+  "d": "Yemen’de koalisyon Ras İsa’yı vurdu, Husiler tüm Suudi Kızıldeniz limanlarını hedef ilan etti; Sudan’da İHA savaşı Mavi Nil’e yayıldı. Mali dosyasındaki Kidal bilgisi düzeltildi (ordu kenti 6–7 Ekim’de geri aldı)."
  },
  {
-  "t": "22 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace."
- },
- {
-  "t": "21 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
- },
- {
-  "t": "21 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Tens of thousands of Hezbollah supporters stage mass protest in central Beirut."
- },
- {
-  "t": "21 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Stanford student charged with rape is back in class - many on campus want to know why."
+  "t": "30 Kasım 2026",
+  "d": "Göstergeler: Brent 27 Kasım’da 95,4 $ ile kasımın ilk haftalık yükselişini kaydetti; IMF enflasyon notundaki yıl hatası düzeltildi (%4,1, 2027 tahmini)."
  }
 ];
 
@@ -78,34 +66,89 @@ const KURESEL = [
  },
  {
   "k": "Brent petrol",
-  "v": "91,63 $",
-  "n": "4 Aralık (Cuma) kapanışı, ICE şubat vadeli · WTI 83,15 $",
-  "u": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
+  "v": "90,65 $",
+  "n": "23 Aralık 2026 kapanışı, ICE şubat vadeli · WTI 81,29 $",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
  },
  {
   "k": "Türkiye yıllık TÜFE",
   "v": "%30,08",
-  "n": "TÜİK, Kasım 2026 · aylık %1,11 · politika faizi %36 · sıradaki PPK 10 Aralık",
+  "n": "TÜİK, Kasım 2026 · aylık %1,11 · politika faizi %36 (10 Aralık’ta sabit) · sıradaki PPK 21 Ocak 2027",
   "u": "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/"
  }
 ];
 
 const SEV = {
-  savas:   {ad:'Sıcak savaş', kisa:'Savaş'},
-  kirilgan:{ad:'Kırılgan ateşkes / kriz', kisa:'Kırılgan'},
-  gerilim: {ad:'Gerilim', kisa:'Gerilim'},
-  donusum: {ad:'Siyasi dönüşüm / süreç', kisa:'Dönüşüm'}
+ "savas": {
+  "ad": "Sıcak savaş",
+  "kisa": "Savaş"
+ },
+ "kirilgan": {
+  "ad": "Kırılgan ateşkes / kriz",
+  "kisa": "Kırılgan"
+ },
+ "gerilim": {
+  "ad": "Gerilim",
+  "kisa": "Gerilim"
+ },
+ "donusum": {
+  "ad": "Siyasi dönüşüm / süreç",
+  "kisa": "Dönüşüm"
+ }
 };
 
-const KAT = {askeri:'Askeri', siyasi:'Siyasi', ekonomik:'Ekonomik', diplomatik:'Diplomatik', sosyal:'Sosyal / insani'};
+const KAT = {
+ "askeri": "Askeri",
+ "siyasi": "Siyasi",
+ "ekonomik": "Ekonomik",
+ "diplomatik": "Diplomatik",
+ "sosyal": "Sosyal / insani"
+};
 
 const BOLGE = {
-  dunya:{ad:'Dünya'},
-  ortadogu:{ad:'Orta Doğu', c:[45,27], k:4.4},
-  avrupa:{ad:'Avrupa', c:[20,50], k:3.6},
-  afrika:{ad:'Afrika', c:[15,4], k:2.3},
-  asya:{ad:'Asya-Pasifik', c:[105,24], k:2.4},
-  amerika:{ad:'Amerika', c:[-80,18], k:2.3}
+ "dunya": {
+  "ad": "Dünya"
+ },
+ "ortadogu": {
+  "ad": "Orta Doğu",
+  "c": [
+   45,
+   27
+  ],
+  "k": 4.4
+ },
+ "avrupa": {
+  "ad": "Avrupa",
+  "c": [
+   20,
+   50
+  ],
+  "k": 3.6
+ },
+ "afrika": {
+  "ad": "Afrika",
+  "c": [
+   15,
+   4
+  ],
+  "k": 2.3
+ },
+ "asya": {
+  "ad": "Asya-Pasifik",
+  "c": [
+   105,
+   24
+  ],
+  "k": 2.4
+ },
+ "amerika": {
+  "ad": "Amerika",
+  "c": [
+   -80,
+   18
+  ],
+  "k": 2.3
+ }
 };
 
 const H = [
@@ -125,29 +168,29 @@ const H = [
   "ulke": [
    "364"
   ],
-  "guncel": "7 Aralık 2026",
-  "ozet": "Savaş onuncu ayında. Arakçi 6 Aralık’ta, ABD yedi şartı ilk gün karşılarsa Hürmüz’ü ikinci gün açma önerisini resmen sunduklarını söyledi; Trump anlaşma aramadığını, CIA Direktörü Ratcliffe ablukanın ay sonuna kadar İran’ın petrol gelirini tüketeceğini söylüyor. Boğaz çevresinde 4–6 Aralık’ta altı tanker olayı yaşandı.",
+  "guncel": "24 Aralık 2026",
+  "ozet": "Trump 22 Aralık’ta Eisenkot’la görüşmesinin ardından İran’a yeni saldırı için “acil plan olmadığını” söyledi, ancak İran “teslim olmazsa” ocakta karar vereceğini belirtti. Tanker saldırıları Hürmüz’den Basra açıklarına yayıldı; Irak’ın ihracatı durdurup durdurmadığı tartışmalı.",
   "bugun": [
-   "Hürmüz çevresindeki çatışma yazdan bu yana en yoğun düzeyinde. UKMTO’ya göre 4 Aralık’tan bu yana bölgede altı tanker olayı yaşandı, beşi saldırı olarak sınıflandırıldı: 5 Aralık’ta Fujeyre ve Dibba açıklarında en az dört tanker hedef alındı; 6 Aralık’ta Hor Fakkan’ın 13 deniz mili doğusunda demirli bir tanker kimliği belirsiz bir mermiyle vuruldu (mürettebat güvende), Umman’ın Suhar açığında bir LPG tankeri askerî güçlerin karıştığı bir olay bildirdi. ABD Merkez Kuvvetler Komutanlığı (CENTCOM) 6 Aralık’ta uyarılara uymayan Angola bayraklı Fogas tankerini Umman Körfezi’nde hassas mühimmatla etkisiz hâle getirdi; temmuzdan bu yana 166 gemiyi geri çevirdiğini, yedisini etkisiz hâle getirdiğini açıkladı. 4 Aralık’ta Hürmüz üzerinde düşen bir F-16’nın pilotu insansız bir deniz aracıyla kurtarıldı; CENTCOM’un ön değerlendirmesine göre jet, başka bir ABD uçağının hatalı hedeflemesi sonucu düştü.",
-   "Diplomasi tıkalı. Katar Dışişleri yetkilisi İbrahim el-Haşimi 1 Aralık’ta görüşmeleri canlandırmak için tüm taraflarla temasların sürdüğünü söyledi; haziran mutabakatı Hürmüz konusundaki anlaşmazlık nedeniyle çökmüştü. Trump 1 Aralık’ta “hiçbir şekilde bir anlaşma aramadıklarını” ve ablukanın gerektiği sürece kalacağını söyledi. Dışişleri Bakanı Arakçi 6 Aralık’ta, ABD’nin saldırıların durması, yaptırımlar ve ablukanın kalkması, dondurulmuş varlıkların serbest bırakılması gibi yedi şartı ilk gün karşılaması hâlinde boğazın ikinci gün açılacağı resmî bir öneri sunduklarını ve Washington’ın yanıtını beklediklerini söyledi. CIA Direktörü John Ratcliffe 5 Aralık’ta ablukanın İran’ın kalan petrol ihracat gelirini aralık sonuna kadar tüketeceğini ve Trump’ın “stratejik sabır” izlediğini söyledi.",
-   "Ekonomik baskı derinleşiyor: riyal serbest piyasada dolar başına 3 milyonu aştı. İran 3–4 Aralık’ta Tahran’da Ekonomik İşbirliği Teşkilatı zirvesine ev sahipliği yaptı. Devrim Muhafızları ablukaya katılan ülkelerin “tek bir ağ” olarak görüleceğini söyledi; İran, tam ölçekli savaş yeniden başlarsa Körfez’deki kabloları, veri merkezlerini ve yapay zekâ tesislerini hedef alabileceği uyarısında bulundu. Brent 4 Aralık’ta varil başına 91,63 dolardan kapandı; piyasalar ABD arzındaki artışı ve doğrulanmamış mayın iddialarını tartıyor."
+   "Denizdeki saldırılar aralık ortasından beri yoğun. Palaemon Maritime 14–20 Aralık haftasında Hürmüz, Umman Körfezi ve Basra Körfezi’nde 14 olay kaydetti. Katarlı Nakilat, 22 Aralık’ta ortak sahibi olduğu Al Shamal LNG tankerinin kimliği belirsiz bir cisimle vurulduğunu açıkladı; Katar İran’ı sorumlu tuttu. 23 Aralık’ta Basra açığında Floria, Wildbeast ve Stella tankerleri İHA’larla vuruldu. Iraklı bir güvenlik yetkilisi ihracatın durduğunu, petrol ve liman kaynakları ise güney terminallerinin çalıştığını söyledi. İran’ın aynı gün dört tankerin mayına çarptığı iddiası bağımsız olarak doğrulanmadı.",
+   "ABD Merkez Kuvvetler Komutanlığı (CENTCOM) 22 Aralık’ta ablukayı delmeye çalıştığını söylediği Panama bayraklı Ken G’yi Umman Körfezi’nde etkisiz hâle getirdi; temmuzdan bu yana 175 gemi geri çevrildi, sekizi etkisiz hâle getirildi. 21 Aralık’ta Irak’ın Zikar ilinde bir araca düzenlenen saldırıda İranlılar ve Ketaib Hizbullah’tan bir komutan dahil dört kişi öldü. Tahran ABD’yi suçladı, Devrim Muhafızları “kararlı ve sert” yanıt sözü verdi; Washington sorumluluğu üstlenmedi.",
+   "Diplomaside sınırlı hareket var: BM, Hürmüz’de güvenli geçiş mekanizması için “ilerleme” bildirdi ve Katar arabuluculuğu sürdürüyor. Eisenkot ABD ile İsrail’in İran için ortak bir stratejik ekip kuracağını söyledi. Brent 22 Aralık’ta 93,90 dolara çıktıktan sonra 23 Aralık’ta 90,65 dolardan kapandı."
   ],
   "rakam": [
    {
-    "k": "Savaşın süresi",
-    "v": "~9,5 ay"
+    "k": "Savaşın süresi (23 Aralık)",
+    "v": "299 gün"
    },
    {
-    "k": "Doğrulanmış gemi olayı (IMO, 3 Aralık’a dek)",
-    "v": "150+"
+    "k": "Körfez ve Hürmüz’de gemi olayı, 14–20 Aralık",
+    "v": "14"
    },
    {
-    "k": "ABD’nin geri çevirdiği / etkisiz hâle getirdiği gemi (CENTCOM, temmuzdan beri)",
-    "v": "166 / 7"
+    "k": "ABD’nin geri çevirdiği / etkisiz hâle getirdiği gemi (temmuzdan beri)",
+    "v": "175 / 8"
    },
    {
-    "k": "Brent (4 Aralık kapanışı)",
-    "v": "91,63 $"
+    "k": "Brent (23 Aralık kapanışı)",
+    "v": "90,65 $"
    }
   ],
   "gecmis": [
@@ -190,6 +233,10 @@ const H = [
    {
     "t": "1–6 Aralık 2026",
     "d": "Trump anlaşma aramadığını söyledi; Hürmüz’de saldırılar yoğunlaştı, bir ABD F-16’sı düştü; CENTCOM Fogas tankerini etkisiz hâle getirdi; İran boğazı iki günde açma önerisini resmen sundu."
+   },
+   {
+    "t": "14–23 Aralık 2026",
+    "d": "Tanker saldırıları Basra açıklarına yayıldı; Irak’ta İranlıların öldüğü saldırı misilleme tehdidi doğurdu; Trump İran kararını ocağa bıraktı."
    }
   ],
   "gelecek": [
@@ -210,39 +257,35 @@ const H = [
    }
   ],
   "izle": [
-   "Washington’ın İran’ın iki aşamalı önerisine yanıtı",
-   "Abluka altında İran’ın petrol geliri ve riyal",
-   "Hürmüz ve Umman Körfezi’ndeki tanker saldırıları ve F-16 soruşturması",
-   "Ocak 2027’de göreve başlayacak yeni ABD Kongresi’nin savaş yetkilerine yaklaşımı"
+   "Trump’ın ocakta vereceğini söylediği İran kararı",
+   "Devrim Muhafızları’nın Irak’taki saldırıya vereceği yanıt",
+   "Basra’dan petrol yüklemelerinin durumu",
+   "BM’nin Hürmüz güvenli geçiş mekanizması ve Katar arabuluculuğu"
   ],
   "kaynak": [
    {
-    "ad": "ABC News canlı akış: F-16, Fogas tankeri ve UKMTO olayları (4–6 Aralık)",
-    "u": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    "ad": "Gulf News: günün gelişmeleri (23 Aralık)",
+    "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
    },
    {
-    "ad": "Pragativadi: Arakçi’nin iki günlük önerisi ve Ratcliffe (7 Aralık)",
-    "u": "https://pragativadi.com/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-cia-chief-signals-tougher-blockade-pressure/"
+    "ad": "Al Jazeera: Basra açığında üç tanker vuruldu (23 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
    },
    {
-    "ad": "Iran International: Hor Fakkan açığında tanker vuruldu, riyal (6 Aralık)",
-    "u": "https://www.iranintl.com/en/202612064732"
+    "ad": "Zona Militar: Ken G ve abluka verileri (22 Aralık)",
+    "u": "https://www.zona-militar.com/en/2026/12/22/centcom-disables-ken-g-gulf-oman"
    },
    {
-    "ad": "Al Jazeera: Hürmüz’de saldırılar neden yoğunlaşıyor (4 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+    "ad": "Al-Monitor (Reuters): Eisenkot–Trump görüşmesi (23 Aralık)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    },
    {
-    "ad": "Times of Israel (AFP): Katar arabuluculuğu sürdürüyor (1 Aralık)",
-    "u": "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/"
+    "ad": "Palaemon Maritime: 14–20 Aralık raporu",
+    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    },
    {
-    "ad": "The Star (Reuters): Brent 91,63 $ (4 Aralık)",
-    "u": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
-   },
-   {
-    "ad": "Asharq Al-Awsat (AFP): ABD mayın döşeyen İran aracını vurdu, JMIC verileri (30 Kasım)",
-    "u": "https://english.aawsat.com/world/5347179-us-says-struck-iranian-vessel-laying-sea-mines-hormuz"
+    "ad": "Global Oil Shock: Brent ve Basra (23 Aralık)",
+    "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
    }
   ]
  },
@@ -263,29 +306,29 @@ const H = [
    "804",
    "643"
   ],
-  "guncel": "6 Aralık 2026",
-  "ozet": "Rusya 1–3 Aralık’ta Kiev’e üç gün üst üste gündüz saldırısı düzenledi; Zelenski 6 Aralık’ta ABD’den Putin’e karşı “yumuşak adımları” bırakmasını istedi. Yeni bir üçlü tur için tarih yok; Zelenski Miami’deki G20 zirvesine davet edilmedi, Rusya’yı Lavrov temsil edecek.",
+  "guncel": "24 Aralık 2026",
+  "ozet": "ABD’nin aracılık ettiği 48 saatlik Noel ateşkesi 24 Aralık’a girerken başladı ve 25 Aralık sonuna kadar sürecek; yılbaşı ve Ortodoks Noeli için iki ara daha planlanıyor. Ateşkesten önceki yaklaşık 24 saatte Rus saldırılarında en az 20 kişi öldü; kalıcı barış görüşmelerinde ilerleme yok.",
   "bugun": [
-   "Diplomasi durgun: Ukrayna, Rusya ve ABD arasındaki son doğrudan üçlü görüşme kasımda Abu Dabi’de yapılmıştı ve yeni tur için tarih belirlenmedi. Zelenski 6 Aralık’ta Newsmax’e Washington’ın ekonomik ve askerî gücünü Moskova’yı masaya getirmek için kullanması gerektiğini söyledi, kış için hava savunması istedi ve 14–15 Aralık’taki G20 zirvesine davet edilmediğini belirtti; Rusya heyetine Lavrov başkanlık edecek. Lavrov 5 Aralık’ta Doha Forumu’nda Ukrayna’nın NATO üyeliğine asla göz yummayacaklarını söyledi; İngiliz dış istihbaratı MI6’nın başı Rusya’nın toplam kaybının 1,6 milyonu, ölülerin 600 bini aştığını tahmin etti, Lavrov bunu reddetti. ISW, 1 Aralık’ta yayılan sahte bir Burnham–Macron görüşme dökümünün Kremlin tarafından Avrupalıları müzakerelerden dışlamak için kullanıldığını değerlendiriyor; İngiltere ve Fransa dökümü 3 Aralık’ta yalanladı.",
-   "Rusya 1, 2 ve 3 Aralık’ta Kiev’e gündüz İHA saldırıları düzenledi; Kyiv Independent’a göre ilk iki günde en az 15 kişi öldü, üçüncü gün Kiev ve çevresinde en az 6 kişi öldü, 53 kişi yaralandı, bir İHA Alman büyükelçiliğine hasar verdi. Ukrayna Enerji Bakanlığı 1–3 Aralık’ta enerji altyapısına 40’tan fazla saldırı bildirdi; Zelenski 6 Aralık’ta Rusya’nın enerji şebekesine yeni saldırılar hazırladığı uyarısında bulundu ve Pentagon’un henüz onaylamadığı Patriot önleyicilerini istedi. Ukrayna 2–3 Aralık gecesi cepheden yaklaşık bin kilometre uzaktaki Tataristan’da yıllık 16 milyon ton kapasiteli Taneco rafinerisini vurdu.",
-   "Cephede ISW’ye göre Rusya Kostiantınivka, Dobropillia ve Huliaipole yönlerinde baskıyı sürdürüyor; Ukrayna Borova’da Oskil Nehri’ne uzanan Rus koridorunu daralttı. Büyük bir toprak değişimi doğrulanmadı. Kerç Köprüsü’nün 17 Kasım’da çöken karayolu açıklığı seyir kanalını tıkamaya devam ediyor. Zelenski 6 Aralık’ta habersiz olarak İngiltere’ye gitti; 7 Aralık’ta Londra’da Kırım Platformu’nun beşinci parlamenter zirvesi yapılıyor. İngiltere ekimde 2027 için 10 milyar sterlinlik destek paketi açıklamıştı."
+   "Ateşkes, Trump’ın 11 Aralık’ta Putin ve Zelenski ile ayrı ayrı görüşmesinin ardından kararlaştırıldı; cephe hattını ve uzun menzilli saldırıları kapsıyor. Taraflar ihlale karşılık vereceklerini açıkladı. Kiev ve Batılı müttefikler tek ve kesintisiz bir ateşkes istemiş, Moskova bunu reddetmişti. Ateşkesten önceki günde Zaporijya’da 11, Kiev’de en az 5 kişi öldü; Rusya 850’den fazla Ukrayna İHA’sını düşürdüğünü öne sürdü.",
+   "15 Aralık’ta 500’er esirle, toplam 3.404 kişiyi kapsaması öngörülen savaşın en büyük takası başladı. Miami’deki G20 zirvesinde (14–15 Aralık) Trump, Zelenski’yi savaşı uzatmakla suçladı; Putin zirveye uzaktan katıldı. Zelenski 16 Aralık’ta Trump’ın “Rusya’nın tarafını tuttuğunu” söyledi. AB 45 milyar euroluk kredi kararını 21 Ocak’a bıraktı, ancak yaklaşık 3 milyar euroluk ödeme yaptı.",
+   "ISW’ye göre Rusya ekimden bu yana Dinyeper köprülerini sistematik olarak vuruyor; 22 Aralık’ta Kremençuk köprüsünde trafik geçici olarak durdu. Kostiantınivka yönünde bir günde 43 saldırı kaydedildi; bu, eylül sonundan beri en yüksek sayı. Ukrayna Kerç Köprüsü’nü 20 Aralık’ta üç gün içinde ikinci kez vurdu; Rusya demiryolu geçişini askıya aldı, sınırlı banliyö seferleri 21 Aralık’ta yeniden başladı."
   ],
   "rakam": [
    {
-    "k": "Kiev’e gündüz saldırılarında ölü (1–2 / 3 Aralık)",
-    "v": "15+ / 6+"
+    "k": "Noel ateşkesi",
+    "v": "48 saat (25 Aralık sonuna dek)"
    },
    {
-    "k": "Enerji altyapısına saldırı, 1–3 Aralık (Enerji Bak.)",
-    "v": "40+"
+    "k": "Ateşkesten önceki ~24 saatte ölü",
+    "v": "20+"
    },
    {
-    "k": "Rusya’nın toplam kaybı (MI6 tahmini)",
-    "v": "1,6 milyon+ (600 bin+ ölü)"
+    "k": "Takas kapsamındaki esir (toplam)",
+    "v": "3.404"
    },
    {
-    "k": "İngiltere’nin 2027 destek paketi",
-    "v": "10 mlr £"
+    "k": "Kostiantınivka yönünde bir günde saldırı (22 Aralık)",
+    "v": "43"
    }
   ],
   "gecmis": [
@@ -324,61 +367,64 @@ const H = [
    {
     "t": "1–6 Aralık 2026",
     "d": "Kiev’e üç gün üst üste gündüz saldırısı; Ukrayna Tataristan’daki Taneco rafinerisini vurdu; Zelenski ABD’den daha sert tutum istedi ve İngiltere’ye gitti."
+   },
+   {
+    "t": "11–24 Aralık 2026",
+    "d": "Trump’ın aracılığıyla üç bayram ateşkesi kararlaştırıldı ve ilki başladı; savaşın en büyük esir takası başladı; Kerç Köprüsü yeniden vuruldu."
    }
   ],
   "gelecek": [
    {
-    "ad": "Kış boyunca yıpratma",
+    "ad": "Bayram ateşkeslerinden sonra yıpratma sürer",
     "ol": "Daha olası",
-    "d": "Cephe büyük ölçüde sabit kalır; enerji şebekesi, limanlar, köprüler ve rafineriler üzerindeki karşılıklı vuruşlar ile Rusya’daki yakıt sıkıntısı belirleyici olur."
+    "d": "Aralar kısmen tutar, ihlal suçlamaları artar; ocakta enerji şebekesi, köprüler ve limanlara yönelik vuruşlar yeniden yoğunlaşır."
    },
    {
-    "ad": "Avrupa’nın da katıldığı yeni tur",
+    "ad": "Ateşkeslerin uzaması ve yeni tur",
     "ol": "Olası",
-    "d": "Moskova’nın Avrupalılara davetinin karşılık bulması ya da ABD’nin araya girmesiyle genişletilmiş bir tur gündeme gelebilir; Avrupa ise önce Kiev ve Washington ile uyum arıyor."
+    "d": "Üç ara büyük ölçüde tutarsa Washington bunu daha uzun bir ateşkes ve yeni üçlü görüşme için kullanabilir."
    },
    {
-    "ad": "Sınırlı ateşkesler",
-    "ol": "Düşük olasılık",
-    "d": "Enerji ve Karadeniz ateşkesi seçenekleri Moskova’ca rafa kaldırıldı; Rusya BM’de yeni bir tahıl anlaşmasını reddetti. Ceset ve esir değişimleri gibi insani adımlar sürüyor."
+    "ad": "Ateşkesin erken çökmesi",
+    "ol": "Olası",
+    "d": "Karşılıklı ihlal iddiaları yılbaşı ve Ortodoks Noeli aralarını boşa çıkarabilir."
    },
    {
     "ad": "Kapsamlı barış",
     "ol": "Düşük olasılık",
-    "d": "Toprak, NATO ve Avrupa askeri başlıklarında tarafların pozisyonları birbirinden uzak; ABD de toprakta kilitlenme olduğunu kabul ediyor."
+    "d": "Putin toprak ve siyasi taleplerini sertleştirdi; tarafların konumları birbirinden uzak."
    }
   ],
   "izle": [
-   "Miami G20 zirvesi (14–15 Aralık) ve olası yeni üçlü tur",
-   "Rusya’nın enerji şebekesine yeni büyük saldırısı ve Patriot tedariki",
-   "AB’nin 17–18 Aralık zirvesinde 45 milyar euroluk kredi kararı",
-   "Kerç Köprüsü ve Azak Denizi’nde seyir",
-   "Rusya’daki rafinerilere saldırılar ve yakıt arzı"
+   "Noel ateşkesine uyum ve yılbaşı arası",
+   "5–7 Ocak Ortodoks Noeli ateşkesi",
+   "21 Ocak AB zirvesinde 45 milyar euroluk kredi",
+   "Dinyeper köprülerine ve Kerç Köprüsü’ne saldırılar"
   ],
   "kaynak": [
    {
-    "ad": "AOL (Reuters): Zelenski ABD’den taktik değişikliği istedi (6 Aralık)",
-    "u": "https://www.aol.com/articles/ukraines-zelenskiy-urges-us-change-143515000.html"
+    "ad": "Al Jazeera: Noel ateşkesi başladı (24 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
    },
    {
-    "ad": "Kyiv Independent: Kiev’e üçüncü gün saldırı (3 Aralık)",
-    "u": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+    "ad": "Axios: ateşkesin kapsamı (14 Aralık)",
+    "u": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
    },
    {
-    "ad": "ISW, 3 Aralık değerlendirmesi",
-    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
+    "ad": "Critical Threats/ISW, 22 Aralık değerlendirmesi",
+    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026"
    },
    {
-    "ad": "Euronews: Doha Forumu’nda Lavrov ve MI6 tahmini (5 Aralık)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Commonspace: en büyük esir takası ve G20 (16 Aralık)",
+    "u": "https://www.commonspace.eu/news/russia-and-ukraine-begin-largest-prisoner-exchange-war-while-g20-leaders-critique-putin"
    },
    {
-    "ad": "Kyiv Independent: Zelenski’nin İngiltere ziyareti (6 Aralık)",
-    "u": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+    "ad": "Irish Examiner: Kerç Köprüsü’ne yeni saldırı (21 Aralık)",
+    "u": "https://www.irishexaminer.com/world/arid-41952874.html"
    },
    {
-    "ad": "Kyiv Post: Zelenski’nin Kerç Köprüsü emri (28 Kasım)",
-    "u": "https://www.kyivpost.com/post/91483"
+    "ad": "Eastern Herald: AB kredisi ocağa kaldı (17 Aralık)",
+    "u": "https://easternherald.com/2026/12/17/zelensky-brussels-3-billion-45-billion-loan-january/"
    }
   ]
  },
@@ -399,29 +445,29 @@ const H = [
    "275",
    "376"
   ],
-  "guncel": "6 Aralık 2026",
-  "ozet": "Eisenkot 6 Aralık’ta Netanyahu’yu iktidardan uzaklaştıracak bir “acil durum hükümeti” kurduğunu açıkladı; güven oylaması bir hafta içinde. Uluslararası İstikrar Gücü komutanı 500 askerin 60 gün içinde Gazze’ye gireceğini söyledi; İsrail 6 Aralık’ta Hamas’ın askerî kanat liderini öldürdüğünü açıkladı.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Gadi Eisenkot 10 Aralık’ta 58’e karşı 50 oyla başbakan oldu. Yeni hükümet Barış Kurulu planına bağlı olduğunu söylüyor; Savunma Bakanı Liberman ise Hamas’ın 90 günde silahsızlandırılmaması hâlinde İsrail’in harekete geçeceğini açıkladı.",
   "bugun": [
-   "Uluslararası İstikrar Gücü (UİG) komutanı ABD’li Tümgeneral Jasper Jeffers 3 Aralık’ta, İsrail kabinesinin 29 Kasım’daki pilot onayının ardından 500 askerin 60 gün içinde, yani en geç şubat başına kadar Gazze’ye konuşlanacağını açıkladı. Askerlerin çoğunu Kosova, Fas, Arnavutluk, Mısır ve Ürdün verecek; güç Refah’ta bir üs kuracak ve önce kendi güvenliğine ve yollara odaklanacak. İsrail Gazze’nin yaklaşık yüzde 65’ini denetliyor; Netanyahu Hamas silah bırakmadan çekilme olmayacağını, Hamas ise İsrail çekilmeden silah bırakmayacağını söylüyor.",
-   "İsrail’de 27 Ekim seçimlerinde Netanyahu bloku 120 sandalyenin 53’ünü almıştı. Cumhurbaşkanı Herzog’un görevlendirdiği Yaşar partisi lideri Gadi Eisenkot 6 Aralık’ta süre dolmadan bir acil durum hükümeti kurduğunu açıkladı; 46 milletvekilinin desteğini doğruladı, Birleşik Tora Yahudiliği’nin yedi milletvekili ve Arap partilerinin tutumu belirsiz; Knesset güven oylaması bir hafta içinde yapılmalı. Smotrich bunu “İsrail’in düşmanlarına dayanan azınlık hükümeti” olarak niteledi. Eisenkot Gazze savaşını genel olarak desteklemiş, yerleşimci şiddetine karşı çıkacağını ama Filistin devletini reddettiğini söylemişti. Suriye Cumhurbaşkanı Şara da güvenlik anlaşması için yeni İsrail hükümetini beklediklerini açıkladı.",
-   "Ateşkes kâğıt üzerinde sürüyor ama saldırılar devam ediyor: İsrail ordusu 6 Aralık’ta Gazze kentine düzenlenen gece saldırısında Hamas’ın askerî kanadının başı Nafez Sabih’i öldürdüğünü açıkladı; Wafa’ya göre saldırıda en az altı kişi öldü. Gazze Sağlık Bakanlığı’na göre Ekim 2025 ateşkesinden bu yana 1.735 kişi öldü, 6.276 kişi yaralandı; savaşın başından beri ölü sayısı 74.808. Kış yağmurları çadırları ve hastaneleri su altında bırakıyor; OCHA’ya göre yaklaşık 1,36 milyon kişi çadır ya da derme çatma barınaklarda yaşıyor."
+   "Knesset 10 Aralık’ta Eisenkot hükümetini 58–50 onayladı; 11 üye çekimser kaldı. Ra’am hükümeti destekledi, Ortak Liste’nin çekimserliği salt çoğunluk olmadan kurulmasını sağladı. Avigdor Liberman savunma, Yair Lapid dışişleri, Yair Golan ulusal güvenlik bakanı oldu. Netanyahu muhalefete geçti.",
+   "Eisenkot 21 Aralık’ta Barış Kurulu’ndan Tony Blair ve Nikolay Mladenov’la görüştü, Netanyahu döneminde varılan anlaşmaları uygulayacağını söyledi. Kurul yeniden imarı ve İsrail’in çekilmesini doğrulanmış silahsızlanmaya bağlıyor ama Liberman’ın 90 günlük süresini benimsemedi. Trump 22 Aralık’ta, Hamas silah bırakmayı reddederse İsrail’in askerî harekâtını destekleyeceğini söyledi. İstikrar gücünün ilk birliklerinin şubat başına kadar Refah’a girmesi hedefleniyor; 17 Aralık’ta Kahire’de yeni Gazze polisinin eğitimi için mutabakat imzalandı.",
+   "Saldırılar sürüyor: hastane kaynaklarına göre 19–20 Aralık’ta en az 11 kişi öldü. Gazze Sağlık Bakanlığı’na göre 17 Aralık itibarıyla ateşkesten bu yana 1.788, savaşın başından beri 74.908 kişi öldü. UNICEF’e göre bir haftada beklenen 4.200 yardım tırından yalnızca 290’ı girdi. Batı Şeria’da ocak–kasım arasında yaklaşık 1.200 yerleşimci saldırısı kaydedildi."
   ],
   "rakam": [
    {
-    "k": "Ateşkesten beri ölü (Gazze Sağlık Bak., 2 Aralık)",
-    "v": "1.735"
+    "k": "Ateşkesten beri ölü (Gazze Sağlık Bak., 17 Aralık)",
+    "v": "1.788"
    },
    {
-    "k": "UİG’nin 60 günde konuşlandıracağı asker",
-    "v": "500"
+    "k": "Savaşın başından beri ölü",
+    "v": "74.908"
    },
    {
-    "k": "İsrail’in Gazze’de denetlediği alan",
-    "v": "~%65"
+    "k": "Knesset güven oylaması (10 Aralık)",
+    "v": "58–50"
    },
    {
-    "k": "Netanyahu bloku / Eisenkot’un doğrulanmış desteği (milletvekili)",
-    "v": "53 / 46"
+    "k": "Haftada giren / beklenen yardım tırı (UNICEF)",
+    "v": "290 / 4.200"
    }
   ],
   "gecmis": [
@@ -460,6 +506,10 @@ const H = [
    {
     "t": "3–6 Aralık 2026",
     "d": "UİG komutanı 500 askerin 60 günde gireceğini açıkladı; İsrail Hamas’ın askerî kanat lideri Nafez Sabih’i öldürdüğünü söyledi; Eisenkot acil durum hükümeti kurduğunu açıkladı."
+   },
+   {
+    "t": "10–22 Aralık 2026",
+    "d": "Eisenkot başbakan oldu; Liberman Hamas için 90 günlük süre verdi; Gazze polisinin eğitimi için mutabakat imzalandı; Eisenkot Trump’la görüştü."
    }
   ],
   "gelecek": [
@@ -480,40 +530,28 @@ const H = [
    }
   ],
   "izle": [
-   "Eisenkot hükümetinin Knesset güven oylaması",
-   "UİG’nin Refah’taki üssü ve ilk birliklerin girişi",
-   "Sabih suikastına Hamas’ın yanıtı ve ateşkesin akıbeti",
-   "Kış yardımları ve çadır girişi",
-   "Batı Şeria’da yerleşimci şiddeti"
+   "Liberman’ın mart sonunda dolacak 90 günlük süresi",
+   "İstikrar gücünün Refah’a ilk girişi (hedef: şubat başı)",
+   "Ocak ortasında başlayacak polis eğitimi",
+   "Kış koşulları ve yardım girişi",
+   "Batı Şeria’da yerleşimci şiddeti ve karakol tahliyeleri"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: 500 asker iki ay içinde Gazze’ye (3 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+    "ad": "Al Jazeera: Eisenkot güvenoyu aldı (10 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
    },
    {
-    "ad": "Al Jazeera: Eisenkot hükümet kurduğunu açıkladı (6 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    "ad": "Long War Journal: Barış Kurulu ve silahsızlanma (Aralık)",
+    "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
    },
    {
-    "ad": "The National: Hamas askerî kanat lideri öldürüldü (6 Aralık)",
-    "u": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/"
+    "ad": "Next Century Foundation: Gazze göstergeleri (22 Aralık)",
+    "u": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/"
    },
    {
-    "ad": "Latin Times: Gazze Sağlık Bakanlığı verileri (3 Aralık)",
-    "u": "https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146"
-   },
-   {
-    "ad": "Al Jazeera: İsrail UİG pilotunu onayladı (30 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-   },
-   {
-    "ad": "Al Jazeera: Gazze’de kış yağmurları ve barınma (26 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again"
-   },
-   {
-    "ad": "Al Jazeera: Batı Şeria’da yerleşimci saldırısı (17 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/17/israeli-settler-pogrom-kills-palestinian-woman-wounds-10-people"
+    "ad": "Al-Monitor (Reuters): Eisenkot–Trump görüşmesi (23 Aralık)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    }
   ]
  },
@@ -532,29 +570,28 @@ const H = [
   "ulke": [
    "422"
   ],
-  "guncel": "5 Aralık 2026",
-  "ozet": "Hükümetin Hizbullah’a ait silah sevkiyatı dosyasını Adalet Divanı’na göndermesinin ardından Hizbullah destekçileri 5 Aralık itibarıyla beş gündür Beyrut’ta yolları kapatıyor; Naim Kasım orduyla çatışma istemediklerini ama eylemlerin “süresiz” süreceğini söyledi. İsrail ile müzakereler ağustostan beri durgun; UNIFIL’in görevi 31 Aralık’ta bitiyor.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Hizbullah 20 Aralık’ta Beyrut’ta hükümete karşı bugüne kadarki en büyük gösterisini yaptı; dönüş yolunda açılan ateşte iki kişi öldü. BM Güvenlik Konseyi 18 Aralık’ta UNIFIL’in görevini 31 Aralık’ta bitiren ve çekilmeyi düzenleyen 2844 sayılı kararı kabul etti.",
   "bugun": [
-   "Hizbullah’ın 2 Mart’ta İran’a destek gerekçesiyle İsrail’e ateş açmasıyla başlayan savaşın ardından Lübnan ve İsrail 26 Haziran’da Washington’da kademeli İsrail çekilmesi, Lübnan ordusunun konuşlanması ve Hizbullah’ın silahsızlanmasını öngören bir çerçeve anlaşma imzaladı. Ağustostan bu yana yeni bir müzakere turu planlanmadı. Washington Enstitüsü’nün 15 Kasım değerlendirmesine göre ordunun münhasır denetimine bırakılacak pilot bölgelerin hiçbiri resmen onaylanmış değil; taraflarca kabul edilen bağımsız bir doğrulama mekanizması da yok. İsrail çekilmeden önce doğrulanmış silahsızlanma isterken Hizbullah önce çekilme ve saldırıların durmasını şart koşuyor.",
-   "İç gerilim tırmanıyor. Hükümet ekimde Beyrut yolunda yakalanan Hizbullah silah sevkiyatı dosyasını devlet güvenliği suçlarına bakan Adalet Divanı’na havale etti; savcılık, patlayıcı taşırken yakalanan iki kişi dahil 13 kişiyi suçladı. Hizbullah destekçileri 5 Aralık itibarıyla beş gündür Beyrut’taki ana yolları kapatıyor; 4 Aralık’ta çevik kuvvet biber gazı kullandı, bazı mahallelerde güvenlik güçlerine taş atıldı. Genel Sekreter Naim Kasım 5 Aralık’ta eylemlerin “süresiz” devam edeceğini, orduyla çatışma niyetleri olmadığını söyledi ve yönetimi İsrail’in çıkarlarına hizmet etmekle suçladı. Başbakan Nevvaf Selam barışçıl gösteri hakkını tanıdığını ama yol kapatmaya ve kamu malına zarara izin verilmeyeceğini belirtti.",
-   "Hizbullah, İsrail’in güneydeki mevzilerinden çekilmesini silah bırakmanın önkoşulu sayıyor; İsrail’in Bekaa’ya uzanan saldırıları kasım sonunda da sürdü. ABD’nin İsrail–Lübnan görüşmelerinde heyetlere başkanlık eden Dışişleri yetkilisi Dan Holler 5 Aralık’ta istifasını açıkladı; yerine biri bulununca, büyük olasılıkla ocakta ayrılacak. İngiltere 4 Aralık’ta seyahat tavsiyesini güncelledi: Güney ve Nebatiye valilikleri ile Beyrut’un güney banliyöleri dahil bölgelere hiç gidilmemesini öneriyor. UNIFIL’in görevi 31 Aralık’ta sona eriyor ve sonrası için uzlaşılmış bir plan yok."
+   "1 Aralık’ta başlayan eylemler 23. gününe girdi. Hizbullah, askerî faaliyetlerini yasaklayan kararların ve patlayıcı sevkiyatı dosyasının Adalet Divanı’na gönderilmesinin geri alınmasını istiyor. 20 Aralık’taki gösteriden dönenlere Cola kavşağında ateş açıldı; iki güvenlik yetkilisine göre iki kişi öldü, beş kişi yaralandı, ordu saldırganı yakaladığını açıkladı. 23 Aralık’ta yollar yeniden kapatıldı; Başbakan Selam acil toplantı yapıp daha sert tutum talimatı verdi. Emel Hareketi 20 Aralık’taki gösteriye katılmadı.",
+   "Euronews’e göre İsrail, Hizbullah’ın devlet kurumlarını ele geçirmeye çalışması hâlinde sert karşılık vereceği uyarısını arabulucularla iletti. Şarku’l Avsat, İsrail’le müzakerelerin ocakta yeniden başlamasının beklendiğini yazdı. 2844 sayılı karar 13 oyla, Çin ve Rusya’nın çekimserliğiyle geçti: UNIFIL’in tasfiyesi en geç 31 Aralık 2027’de başlayacak, Konsey sonraki destek biçimine 31 Mart 2027’ye kadar karar verecek."
   ],
   "rakam": [
    {
-    "k": "Mart 2026’dan beri ölü (Al Jazeera, kasım ortası)",
-    "v": "4.386+"
+    "k": "Eylemlerin süresi (23 Aralık)",
+    "v": "23 gün"
    },
    {
-    "k": "Washington çerçeve anlaşması",
-    "v": "26 Haziran 2026"
+    "k": "20 Aralık saldırısında ölü / yaralı",
+    "v": "2 / 5"
    },
    {
     "k": "UNIFIL görevinin sonu",
     "v": "31 Aralık 2026"
    },
    {
-    "k": "Silah sevkiyatı davasında suçlanan",
-    "v": "13"
+    "k": "2844 sayılı karar oylaması",
+    "v": "13–0–2"
    }
   ],
   "gecmis": [
@@ -593,6 +630,10 @@ const H = [
    {
     "t": "1–5 Aralık 2026",
     "d": "Silah sevkiyatı davası Adalet Divanı’na gönderildi; Hizbullah destekçileri Beyrut’ta beş gün yol kapattı; ABD’nin Lübnan müzakerecisi Holler istifa etti."
+   },
+   {
+    "t": "18–23 Aralık 2026",
+    "d": "BM Güvenlik Konseyi UNIFIL’in çekilmesini düzenledi; Hizbullah en büyük gösterisini yaptı, iki kişi öldürüldü; hükümet daha sert tutum kararı aldı."
    }
   ],
   "gelecek": [
@@ -613,39 +654,31 @@ const H = [
    }
   ],
   "izle": [
-   "Hizbullah eylemlerinin seyri ve ordunun tutumu",
-   "Holler’in yerine gelecek ABD müzakerecisi ve yeni tur takvimi",
-   "İsrail’in Bekaa’daki saldırılarının sıklığı",
-   "UNIFIL sonrası güneydeki güvenlik düzenlemesi"
+   "Eylemlerin seyri ve güvenlik güçlerinin tutumu",
+   "Ocakta beklenen Lübnan–İsrail görüşmeleri",
+   "31 Aralık’ta UNIFIL görevinin bitişi",
+   "Güvenlik Konseyi’nin 31 Mart 2027’ye kadar vereceği karar"
   ],
   "kaynak": [
    {
-    "ad": "Euronews: Hizbullah eylemlerin süresiz süreceğini söyledi (5 Aralık)",
-    "u": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    "ad": "Euronews: Hizbullah eylemleri ve İsrail uyarısı (23 Aralık)",
+    "u": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
    },
    {
-    "ad": "Times of Israel canlı akış: Holler’in istifası (5 Aralık)",
-    "u": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+    "ad": "Al Jazeera: Beyrut’ta büyük gösteri (21 Aralık)",
+    "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm"
    },
    {
-    "ad": "GOV.UK: Lübnan seyahat tavsiyesi (4 Aralık)",
+    "ad": "Dawn: gösteri sonrası iki ölü (21 Aralık)",
+    "u": "https://www.dawn.com/news/2052688"
+   },
+   {
+    "ad": "BM: 2844 sayılı karar (18 Aralık)",
+    "u": "https://press.un.org/en/2026/sc16549.doc.htm"
+   },
+   {
+    "ad": "GOV.UK: Lübnan seyahat tavsiyesi (15 Aralık)",
     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
-   },
-   {
-    "ad": "Xinhua: Ayn el-Tine’de Radvan kampı vuruldu (27 Kasım)",
-    "u": "https://english.news.cn/20261127/e823f4a19fde460382aafea1091e38b8/c.html"
-   },
-   {
-    "ad": "Al Jazeera: Avn’ın çekilme talebi (21 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference"
-   },
-   {
-    "ad": "Eurasia Review: pilot bölgeler ve doğrulama boşluğu (28 Kasım)",
-    "u": "https://www.eurasiareview.com/28112026-a-little-headroom-in-lebanon-oped/"
-   },
-   {
-    "ad": "Daily Sabah: UNIFIL’in çekilme takvimi",
-    "u": "https://www.dailysabah.com/world/mid-east/unifil-to-pull-most-peacekeepers-from-lebanon-by-2027/amp"
    }
   ]
  },
@@ -665,29 +698,28 @@ const H = [
    "887",
    "682"
   ],
-  "guncel": "5 Aralık 2026",
-  "ozet": "Husiler 3 Aralık’ta Riyad’a seyir füzesi attı, düşürülen füzenin parçaları bir kuleye isabet etti, dört kişi yaralandı; koalisyon 5 Aralık’ta Riyad’a yönelik bir balistik füzeyi düşürdü. DSÖ’ye göre çatışmalar 16 Kasım’a dek 2.260 can aldı; WFP yerinden edilenlerin 370 bini aştığını bildiriyor.",
+  "guncel": "24 Aralık 2026",
+  "ozet": "Husiler 24 Aralık’ta Yanbu rafinerisini ve Riyad’daki enerji tesislerini vurduklarını öne sürdü; koalisyon bir balistik füze ve birkaç İHA düşürdüğünü açıkladı. Taiz’de kuşatma daralıyor; ACLED bu yıl en az 13 bin ölüm kaydetti.",
   "bugun": [
-   "Husi–Suudi savaşı karşılıklı saldırılarla sürüyor. Husiler 3 Aralık’ta Riyad’daki Kral Halid Havalimanı, Doğu–Batı boru hattına ait bir pompa istasyonu, Şukayk elektrik santrali ve Cizan ile Asir’deki askerî hedeflere dört saldırı düzenlediklerini açıkladı; Riyad’a atılan bir seyir füzesinin düşürülmesiyle parçaları Olaya’daki Taavuniye Kulesi’ne isabet etti, iki Suudi ve iki Mısırlı yaralandı. Koalisyon 2 Aralık’ta bir seyir ve bir balistik füzeyle üç İHA’yı düşürdüğünü, 5 Aralık’ta Riyad bölgesine yönelik bir balistik füzeyi imha ettiğini açıkladı. Husiler Suudi uçaklarının 2 Aralık’ta Yemen genelinde 124 hava saldırısı yaptığını öne sürdü; koalisyon yorum yapmadı.",
-   "Husiler 29 Kasım’da Cidde dahil Suudi Kızıldeniz limanlarını hedef ilan etmiş, şirketlere gemilerini çekme çağrısı yapmıştı; Lloyd’s List verilerine göre buna rağmen Babülmendep’ten kasımda 1.380 gemi geçti ve büyük hatlar Suudi limanlarına uğramayı sürdürüyor. Husiler 4 Aralık’ta Suudi Arabistan’ı yeni askerî ittifaklar kurmaya karşı uyardı; Türkiye Dışişleri Bakanı Fidan 5 Aralık’ta Doha Forumu’nda Türkiye, Suudi Arabistan ve Pakistan arasındaki Mekke Paktı’nın kimseye karşı olmadığını ve yeni katılımlara açık olduğunu söyledi. Riyad, Hürmüz’deki aksama nedeniyle ham petrolünü büyük ölçüde Yanbu üzerinden Kızıldeniz’e yönlendiriyor.",
-   "Kara cephesinde Husiler eylülde Kızıldeniz kıyısındaki stratejik bölgeleri alıp Babülmendep’e doğru ilerlemişti; Taiz kuşatma altında. Yemen hükümeti Lahic’te bir çadıra düzenlenen Husi İHA saldırısında dört yerinden edilmiş çocuğun öldüğünü açıkladı; Husiler yorum yapmadı. DSÖ’ye göre tırmanma 16 Kasım’a dek 2.260 kişinin ölümüne, 10.519 kişinin yaralanmasına yol açtı; WFP 30 Kasım’da 370 binden fazla kişinin yerinden edildiğini, OCHA ise ülkede 22,3 milyon kişinin yardıma muhtaç olduğunu bildirdi."
+   "Karşılıklı saldırılar sertleşti. 20 Aralık’ta Cizan’daki rafineri iskelesine isabet eden bir mermi bir kişiyi öldürdü. Husiler 24 Aralık’ta Yanbu rafinerisinde yangın çıkardıklarını öne sürdü; koalisyon Riyad’a yönelen İHA’ları ve ülkenin doğusuna atılan bir füzeyi önlediğini, enkazın kimseyi yaralamadığını açıkladı. Husilere göre Suudi uçakları Yemen’de 156 hava saldırısı yaptı; Al Jazeera iki tarafın iddialarını da doğrulayamadı. Husiler 22 Aralık’ta Sana dışındaki bir yerleşime saldırıda en az 19 kişinin öldüğünü bildirdi.",
+   "Kara cephesinde askerî kaynaklar Husilerin Taiz’e hâkim Sabir Dağı’nın zirvesindeki El-Arus’u aldığını söylüyor; hükümet güçleri çevredeki tepeleri tutuyor. BM’ye göre Taiz’de bir milyon kişi temel ihtiyaçlardan kopuk; ağustostan beri 400 binden fazla kişi yerinden edildi. ABD, Suudi Arabistan’a 12 milyar dolarlık füze uyarı sistemi satışına onay verdi."
   ],
   "rakam": [
    {
-    "k": "Çatışmalarda ölü / yaralı (DSÖ, 16 Kasım)",
-    "v": "2.260 / 10.519"
+    "k": "2026’da ölü (ACLED)",
+    "v": "13.000+"
    },
    {
-    "k": "Yerinden edilen (WFP, 30 Kasım)",
-    "v": "370.000+"
+    "k": "Ağustostan beri yerinden edilen (BMMYK)",
+    "v": "400.000+"
    },
    {
-    "k": "Babülmendep geçişi, kasım (Lloyd’s List)",
-    "v": "1.380"
+    "k": "Taiz’de mahsur kalan (BM)",
+    "v": "1 milyon"
    },
    {
-    "k": "Yardıma muhtaç (OCHA)",
-    "v": "22,3 milyon"
+    "k": "ABD’nin onayladığı füze uyarı sistemi satışı",
+    "v": "12 mlr $"
    }
   ],
   "gecmis": [
@@ -722,6 +754,10 @@ const H = [
    {
     "t": "1–5 Aralık 2026",
     "d": "Husiler Riyad’ı seyir ve balistik füzelerle hedef aldı, bir kule hasar gördü; Husiler Suudi Arabistan’ı yeni ittifaklara karşı uyardı."
+   },
+   {
+    "t": "19–24 Aralık 2026",
+    "d": "Cizan iskelesi vuruldu, bir kişi öldü; Husiler Yanbu ve Riyad’daki enerji tesislerini hedef aldıklarını açıkladı; Taiz’de Sabir Dağı’nın zirvesini aldıkları bildirildi."
    }
   ],
   "gelecek": [
@@ -747,35 +783,23 @@ const H = [
    }
   ],
   "izle": [
-   "Riyad ve Suudi enerji tesislerine yönelik füze saldırıları",
-   "Cidde, Yanbu ve Cizan limanlarına yönelik tehdit",
-   "Taiz ve Aden cepheleri; Pakistan birliklerinin rolü",
+   "Taiz cephesi ve kentin insani durumu",
+   "Yanbu, Cizan ve Cidde tesislerine saldırılar",
+   "Kızıldeniz’de ticari gemilere yönelik saldırılar",
    "İran hattındaki diplomasinin Husilere etkisi"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: Riyad’da kuleye füze parçası düştü (3 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    "ad": "Al Jazeera: Husiler enerji tesislerini vurduklarını öne sürdü (24 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
    },
    {
-    "ad": "Al Jazeera: Gemiler Babülmendep’ten nasıl geçiyor (5 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
+    "ad": "Euronews: ABD’nin 12 milyar dolarlık satışı ve Cizan (23 Aralık)",
+    "u": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
    },
    {
-    "ad": "Times of Israel canlı akış: Riyad’a balistik füze (5 Aralık)",
-    "u": "https://www.timesofisrael.com/liveblog-december-05-2026/"
-   },
-   {
-    "ad": "Euronews: Doha Forumu’nda Fidan ve Mekke Paktı (5 Aralık)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
-   },
-   {
-    "ad": "Jerusalem Post (Reuters): Ras İsa saldırısı ve Husi tehdidi (29 Kasım)",
-    "u": "https://www.jpost.com/middle-east/article-916452"
-   },
-   {
-    "ad": "Khaleej Times canlı akış: koalisyon ve Husiler (29 Kasım)",
-    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+    "ad": "Palaemon Maritime: 14–20 Aralık raporu",
+    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    }
   ]
  },
@@ -795,12 +819,11 @@ const H = [
   "ulke": [
    "760"
   ],
-  "guncel": "5 Aralık 2026",
-  "ozet": "Şara 5 Aralık’ta Doha Forumu’nda İsrail’le güvenlik anlaşması için yeni İsrail hükümetini beklediklerini, ancak 1974 anlaşmasına dönüş ve Esad sonrası ilerlenen bölgelerden çekilme istediklerini söyledi. SDG entegrasyonu yıl sonu hedefine doğru sürüyor; Türkiye ilerlemeyi yetersiz buluyor.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Eisenkot 22 Aralık’ta Trump’la görüşmesinin ardından İsrail’in Suriye’yle diyaloğu kabul ettiğini, biçiminin henüz belirlenmediğini söyledi. Trump İsrail’in bir miktar Suriye toprağını muhtemelen geri vereceğini belirtti. SDG entegrasyonunun yıl sonu hedefine yetişip yetişmediği bu taramada doğrulanamadı.",
   "bugun": [
-   "Cumhurbaşkanı Ahmed eş-Şara 5 Aralık’ta Doha Forumu’nda Suriye’yi bir “yatırım fırsatı” olarak tanıttı, ülkenin uluslararası enerji arzı için alternatif bir geçiş yolu olabileceğini ve üç milyonu aşkın mülteci ve iç göçmenin gönüllü olarak döndüğünü söyledi; sorunların aylar içinde çözülemeyeceğini de kabul etti. İsrail konusunda, yeni hükümet kurulana kadar güvenlik anlaşması imzalamayacaklarını, 1974 Ayrılma Anlaşması’na bağlı kaldıklarını ve İsrail’in Aralık 2024’ten sonra ilerlediği bölgelerden çekilmesini istediklerini belirtti; ABD arabuluculuğuna ve İngiltere ile Rusya’nın desteğine değindi. Açıklamalar, İsrail’in güneyde işgal bölgesine girmeye çalıştığını söylediği altı kişiyi öldürdüğü saldırının ardından geldi.",
-   "SDG’nin 25 Ağustos’ta feshini ilan etmesinin ardından Şara Doha’da entegrasyon çalışmalarının sürdüğünü söyledi; Mazlum Abdi entegrasyonun yıl sonuna kadar tamamlanmasını bekliyor. Kalan başlıklar savaşçı ve komutanların atanması, konuşlanma yerleri, güvenlik ve idari kurumların devri ile personel ve kaynakların durumu. Türkiye ilerlemeyi yetersiz buluyor; Dışişleri Bakanı Hakan Fidan Doha’da Şara ile görüştü ve bölge ülkelerinin kendi güvenliklerini “dışarıya havale edemeyeceğini” söyledi.",
-   "Ahmed eş-Şara yönetimi uluslararası açılımını sürdürüyor. AB dışişleri bakanları 16 Kasım’da 2008 tarihli ortaklık anlaşmasını insan hakları koşuluyla canlandırma ve güncel bir anlaşma için görüşme açma kararı aldı; Dışişleri Bakanı Esad eş-Şeybani ertesi gün Şam’da tarafların yeni anlaşma için ortak bir kapsam belgesi hazırladığını söyledi. AB Yüksek Temsilcisi Kaja Kallas, yeni anlaşmanın insan hakları koşulları içereceğini ve Şam’ın Rusya’nın işgal ettiği Ukrayna ve Gürcistan topraklarına ilişkin tanımasını geri çekmesini beklediklerini belirtti."
+   "Eisenkot İsrail’in Suriye’de toprak talebi olmadığını, ancak yeterli güvenlik düzenlemesi olmadan çekilmeyeceğini ve “ileri bir mevziye” ihtiyaç duyduğunu söyledi. Şam’dan hemen bir açıklama gelmedi. Suriye Dışişleri Bakanı Şeybani ağustosta, İran savaşı sırasında görüşmeler durmadan önce güvenlik anlaşmasının neredeyse tamamında kâğıt üzerinde uzlaşıldığını söylemişti; ABD temsilcisi Barrack görüşmelerin Eisenkot döneminde yeniden başlamasını istiyor. Sijil Merkezi, Esad’ın devrilmesinden kasım ayına kadar en az 2.763 İsrail ihlali ve 38 sivil ölümü kaydetti.",
+   "SDG 25 Ağustos’ta feshini ilan etmişti; Şara 5 Aralık’ta entegrasyonun sürdüğünü, Mazlum Abdi ise yıl sonuna kadar tamamlanmasını beklediğini söylemişti. Kalan başlıklar komutan atamaları, konuşlanma yerleri ve kurumların devri. Türkiye ilerlemeyi yetersiz buluyordu."
   ],
   "rakam": [
    {
@@ -812,8 +835,8 @@ const H = [
     "v": "2026 sonu"
    },
    {
-    "k": "AB’nin 2026–27 finansman paketi",
-    "v": "620 mn €"
+    "k": "İsrail ihlali, kasıma dek (Sijil Merkezi)",
+    "v": "2.763+"
    },
    {
     "k": "Gönüllü dönen mülteci ve iç göçmen (Şara, 5 Aralık)",
@@ -856,6 +879,10 @@ const H = [
    {
     "t": "5 Aralık 2026",
     "d": "Şara Doha Forumu’nda İsrail’le anlaşma için yeni İsrail hükümetini beklediklerini söyledi; Fidan’la görüştü."
+   },
+   {
+    "t": "22 Aralık 2026",
+    "d": "Eisenkot, Trump’la görüşmesinin ardından İsrail’in Suriye’yle diyaloğu kabul ettiğini açıkladı."
    }
   ],
   "gelecek": [
@@ -877,30 +904,18 @@ const H = [
   ],
   "izle": [
    "Entegrasyonun 31 Aralık hedefine yetişip yetişmeyeceği",
-   "İsrail’de yeni hükümet ve güvenlik anlaşması görüşmeleri",
-   "AB ile yeni anlaşma görüşmelerinin başlaması",
+   "İsrail–Suriye diyaloğunun biçimi ve takvimi",
+   "Şam’ın toprak iadesi açıklamasına yanıtı",
    "Doğuda IŞİD hücrelerinin saldırıları"
   ],
   "kaynak": [
    {
-    "ad": "Euronews: Doha Forumu’nda Şara ve Fidan (5 Aralık)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Al-Monitor (Reuters): İsrail Suriye diyaloğunu kabul etti (23 Aralık)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    },
    {
-    "ad": "Arab News (AFP): Şara yeni İsrail hükümetini bekliyor (5 Aralık)",
-    "u": "https://www.arabnews.pk/middle-east/syria-president-says-waiting-for-new-israeli-government-on-security-deal-3009084"
-   },
-   {
-    "ad": "The Syrian Observer/Enab Baladi: Katz’ın sözleri (30 Kasım)",
-    "u": "https://syrianobserver.com/foreign-actors/sharaa-a-shrewd-adversary-what-lies-behind-katzs-remarks.html"
-   },
-   {
-    "ad": "Hürriyet Daily News: Türkiye entegrasyonu yetersiz buluyor (17 Kasım)",
-    "u": "https://www.hurriyetdailynews.com/turkiye-says-sdf-integration-in-syria-falls-short-229485"
-   },
-   {
-    "ad": "Kurdistan24: Suriye–AB yeni anlaşma çalışması (17 Kasım)",
-    "u": "https://www.kurdistan24.net/en/story/953724"
+    "ad": "Enab Baladi: kuzeyde istikrar, güneyde İsrail (6 Aralık)",
+    "u": "https://english.enabbaladi.net/archives/2026/12/northern-syria-stability-israel-south/"
    },
    {
     "ad": "Enab Baladi: SDG entegrasyonunda kalan başlıklar (Kasım)",
@@ -924,29 +939,29 @@ const H = [
   "ulke": [
    "792"
   ],
-  "guncel": "4 Aralık 2026",
-  "ozet": "Süreç yasası kapsamındaki İzleme Komisyonu 4 Aralık’ta Kurtulmuş başkanlığında ilk toplantısını yaptı ve çalışma usulünü oybirliğiyle kabul etti; bazı partiler üye vermedi. Kasımda yıllık enflasyon yüzde 30,08’e çıktı; Özgür Özel YENİ Parti’nin cumhurbaşkanı adayı olarak Ekrem İmamoğlu’nu açıkladı.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "2027 asgari ücreti 22 Aralık’ta yüzde 30,08 artışla net 36.521 lira olarak açıklandı. Merkez Bankası 10 Aralık’ta faizi beklenen indirimin aksine yüzde 36’da tuttu. İzleme Komisyonu’nun ikinci toplantısı ocağın ilk haftasına ertelendi.",
   "bugun": [
-   "Milli Dayanışma ve Toplumsal Bütünleşmenin Güçlendirilmesine Dair 7595 sayılı Kanun kapsamında kurulan İzleme Komisyonu 4 Aralık’ta Meclis Başkanı Numan Kurtulmuş başkanlığında ilk kez toplandı ve çalışma usul ve esaslarını oybirliğiyle kabul etti. Buna göre komisyon yasa kapsamındaki faaliyetleri izleyip öneri sunacak, kamu kurumlarından, üniversitelerden ve sivil toplumdan bilgi isteyebilecek, gerekirse kapalı oturum yapabilecek. Bazı partiler üye bildirmedi (Yeni Parti ve İYİ Parti katılmayacağını önceden açıklamıştı); MHP’li Feti Yıldız bu partilerin yeniden davet edilmesini önerdi, Kurtulmuş da kararlarını gözden geçirmelerini istedi. Bir sonraki toplantının tarihi belirlenmedi.",
-   "Mayıstaki mutlak butlan kararının ardından CHP’den ayrılan milletvekilleriyle kurulan YENİ Parti’nin Genel Başkanı Özgür Özel, 30 Kasım’da genel merkezde partinin cumhurbaşkanı adayının tutuklu Ekrem İmamoğlu olduğunu açıkladı ve Erdoğan’ı 60 gün içinde seçime çağırdı (Özel açıklama için daha önce 4 Aralık’ı işaret etmişti). Özel, İmamoğlu’nun Belçika’daki Vrije Universiteit Brussel’den 2 Temmuz 2026’da mezun olduğunu söyleyerek belgeleri paylaştı; habere göre Ankara Cumhuriyet Başsavcılığı bu diplomaya ilişkin resmî belgede sahtecilik iddiasıyla soruşturma başlattı. CHP kurultay davasında 18 Kasım’da İmamoğlu dahil dokuz sanığa verilen hapis cezaları kesinleşirse siyasi yasak doğabilir.",
-   "TÜİK’e göre tüketici fiyatları kasımda aylık yüzde 1,11, yıllık yüzde 30,08 arttı (ekimde yıllık yüzde 29,77). Merkez Bankası’nın kendi yıl sonu tahmini yüzde 29,5, Kasım Piyasa Katılımcıları Anketi’nde yıl sonu beklentisi yüzde 30,04 idi. Politika faizi yüzde 36; ankete göre 10 Aralık’taki PPK’dan 100 baz puan indirim bekleniyordu. 2027 bütçesi Genel Kurul’da 7–20 Aralık’ta görüşülüyor. Dışişleri Bakanı Hakan Fidan 5 Aralık’ta Doha Forumu’nda Türkiye, Suudi Arabistan ve Pakistan arasındaki Mekke Paktı’nı bölgesel iş birliği için örnek gösterdi; 7 Aralık’ta Irak’a gitti."
+   "Yeni asgari ücret 1 Ocak’ta yürürlüğe giriyor: brüt 42.966 lira, işverene maliyeti 53.170 lira. Türk-İş komisyon toplantılarına katılmadı ve 46 bin lira talep etmişti. Merkez Bankası, ankette beklenen 100 baz puanlık indirimi yapmadı; jeopolitik gerilimlerin enflasyon riskini yukarı yönlü tuttuğunu belirtti. Sıradaki toplantı 21 Ocak’ta. Aralık anketinde yıl sonu enflasyon beklentisi yüzde 29,93’e geriledi.",
+   "Meclis 2027 bütçesini 327’ye karşı 224 oyla kabul etti: 27,3 trilyon lira gider, 3,87 trilyon lira açık. İzleme Komisyonu’nun ertelenen toplantısına Cumhurbaşkanı Yardımcısı Cevdet Yılmaz’ın davet edilmesi bekleniyor. YENİ Parti ile İYİ Parti’ye ayrılan dört boş üyeliğin AK Parti, CHP, DEM Parti ve MHP arasında paylaştırılması gündemde.",
+   "YENİ Parti ile CHP arasında İmamoğlu için toplanan imzalar üzerine yeni bir tartışma çıktı: CHP imza çuvallarının yıl sonuna kadar alınmasını istedi, YENİ Parti 23 Aralık’ta almayacağını açıkladı."
   ],
   "rakam": [
+   {
+    "k": "Net asgari ücret, 2027",
+    "v": "36.521 TL (+%30,08)"
+   },
+   {
+    "k": "Politika faizi (10 Aralık)",
+    "v": "%36"
+   },
    {
     "k": "Yıllık TÜFE (Kasım, TÜİK)",
     "v": "%30,08"
    },
    {
-    "k": "Aylık TÜFE (Kasım)",
-    "v": "%1,11"
-   },
-   {
-    "k": "Politika faizi",
-    "v": "%36"
-   },
-   {
-    "k": "10 Aralık PPK beklentisi (TCMB anketi)",
-    "v": "%35"
+    "k": "2027 bütçesi oylaması",
+    "v": "327–224"
    }
   ],
   "gecmis": [
@@ -985,65 +1000,64 @@ const H = [
    {
     "t": "30 Kasım–4 Aralık 2026",
     "d": "Özel, İmamoğlu’nu YENİ Parti’nin adayı olarak açıkladı; kasım enflasyonu yüzde 30,08; İzleme Komisyonu ilk toplantısını yaptı."
+   },
+   {
+    "t": "10–22 Aralık 2026",
+    "d": "Merkez Bankası faizi yüzde 36’da tuttu; 2027 bütçesi kabul edildi; asgari ücret net 36.521 lira oldu; İzleme Komisyonu’nun ikinci toplantısı ocağa kaldı."
    }
   ],
   "gelecek": [
    {
-    "ad": "Komisyon izleme çalışmalarına başlar",
+    "ad": "Komisyon ocakta çalışmaya döner",
     "ol": "Daha olası",
-    "d": "İzleme Komisyonu düzenli toplanıp kurumlardan bilgi istemeye ve öneriler hazırlamaya başlar; üye vermeyen partilerin katılımı belirsiz kalır."
+    "d": "İkinci toplantı ocak başında yapılır; boş üyeliklerin paylaşımı süreci ilerletir ama muhalefetin dışarıda kalması tartışma yaratır."
    },
    {
     "ad": "Süreç ağırdan alınır",
     "ol": "Olası",
-    "d": "Boş kalan sandalyeler ve teyit mekanizması tartışmaları uzar; DEM Parti ile iktidar arasındaki karşılıklı “adım atın” çağrıları gerilime dönüşür."
+    "d": "Ertelemeler ve teyit mekanizması tartışmaları uzar; DEM Parti ile iktidar arasındaki karşılıklı “adım atın” çağrıları gerilime dönüşür."
    },
    {
-    "ad": "Aralıkta ölçülü faiz indirimi",
-    "ol": "Daha olası",
-    "d": "Kasım enflasyonu beklentiye yakın gelirse Merkez Bankası 100 baz puan indirir; enerji fiyatları ve döviz talebi tempoyu sınırlayabilir."
-   },
-   {
-    "ad": "Muhalefette aday tartışması derinleşir",
+    "ad": "Ocakta sınırlı faiz indirimi",
     "ol": "Olası",
-    "d": "İmamoğlu’nun adaylığı, diploma soruşturması ve kurultay davasındaki cezanın istinaf süreci erken seçim tartışmasını öne çıkarır."
+    "d": "Aralık enflasyonu ılımlı gelirse Merkez Bankası 21 Ocak’ta indirime dönebilir; ücret artışı ve enerji fiyatları alanı daraltıyor."
+   },
+   {
+    "ad": "Muhalefette ayrışma derinleşir",
+    "ol": "Olası",
+    "d": "İmamoğlu’nun adaylığı, diploma soruşturması ve YENİ Parti–CHP çekişmesi muhalefetin gündemini belirler."
    }
   ],
   "izle": [
-   "İzleme Komisyonu’nun ikinci toplantısı ve üye vermeyen partilerin kararı",
-   "10 Aralık PPK kararı",
-   "İmamoğlu’nun diplomasıyla ilgili soruşturma ve adaylık tartışması",
-   "2027 bütçe görüşmeleri (7–20 Aralık) ve asgari ücret",
-   "CHP kurultay davasında istinaf süreci"
+   "İzleme Komisyonu’nun ocak başındaki ikinci toplantısı",
+   "Ocak başında açıklanacak aralık enflasyonu",
+   "21 Ocak PPK kararı",
+   "İmamoğlu’nun adaylığı ve yargı süreçleri"
   ],
   "kaynak": [
    {
-    "ad": "Memurlar.net: İzleme Komisyonu toplandı (4 Aralık)",
-    "u": "https://www.memurlar.net/haber/1186096/izleme-komisyonu-toplandi.html"
+    "ad": "Gazete Oksijen: 2027 asgari ücreti (22 Aralık)",
+    "u": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"
    },
    {
-    "ad": "Halka Arz (TÜİK): kasım enflasyonu (3 Aralık)",
-    "u": "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/"
+    "ad": "Banka Dünyası: Merkez Bankası faiz kararı (10 Aralık)",
+    "u": "https://bankadunyasi.com/merkez-bankasi-faiz-karari-aralik-2026/"
    },
    {
-    "ad": "Merzifon Bilgi Gazetesi: Özel’in aday açıklaması (30 Kasım)",
-    "u": "https://www.merzifonbilgigazetesi.com/siyaset/ozgur-ozel-acikladi-yeni-partinin-cumhurbaskani-adayi-ekrem-imamoglu/77292"
+    "ad": "Endeks24: 2027 bütçesi kabul edildi (21 Aralık)",
+    "u": "https://www.endeks24.com/tbmm-genel-kurulu-2027-butcesini-327-kabul-224-ret-oyuyla-onayladi"
    },
    {
-    "ad": "Kayseri Haber: Özel’in aday açıklaması (30 Kasım)",
-    "u": "https://www.kayserihaber.com/ozgur-ozel-cumhurbaskani-adayini-acikladi-ekrem-imamoglu"
+    "ad": "Ekotürk: İzleme Komisyonu toplantısı ertelendi (21 Aralık)",
+    "u": "https://ekoturk.com/gundem/izleme-komisyonunda-ikinci-toplanti-2027ye-ertelendi"
    },
    {
-    "ad": "Euronews: Doha Forumu’nda Fidan (5 Aralık)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Medyascope: YENİ Parti–CHP imza tartışması (23 Aralık)",
+    "u": "https://medyascope.tv/2026/12/23/yeni-parti-ve-chp-arasinda-yeni-polemik-imamoglu-icin-verilen-imzalar/"
    },
    {
-    "ad": "İstanbul Ticaret Gazetesi: TCMB Kasım Piyasa Katılımcıları Anketi (13 Kasım)",
-    "u": "https://istanbulticaretgazetesi.com/son-dakika-merkez-bankasi-kasim-2026-anketini-yayimladi-yil-sonu-enflasyon-tahmini-degisti"
-   },
-   {
-    "ad": "NTV: CHP kurultay davasında karar (18 Kasım)",
-    "u": "https://www.ntv.com.tr/turkiye/chp-kurultay-davasinda-karar-cikti-1751391"
+    "ad": "Forbes Türkiye: TCMB aralık anketi",
+    "u": "https://www.forbes.com.tr/ekonomi/yil-sonu-enflasyon-beklentisi-yuzde-29-93-e-geriledi-12-ay-sonrasi-icin-yukseldi"
    }
   ]
  },
@@ -1062,29 +1076,29 @@ const H = [
   "ulke": [
    "729"
   ],
-  "guncel": "3 Aralık 2026",
-  "ozet": "BAE 2 Aralık’ta Sudan için kurulan Quad’dan ayrıldı; ABD Dışişleri Bakanı Rubio 60–90 günlük insani ateşkes çağrısını yineledi. Mavi Nil’de ordu 3 Aralık’ta Ed-Damazin’in güneyindeki Madim el-Cebel’i geri aldığını açıkladı; Kordofan’da En-Nuhud’a yönelik baskı sürüyor.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Ordu Kuzey ve Batı Kordofan’da ilerlediğini, üst düzey HDK komutanlarının saf değiştirdiğini açıkladı; Genelkurmay Başkanı Yasir el-Atta 21 Aralık’ta Ed-Damazin’de HDK yenilene kadar savaşacaklarını söyledi. BM Güvenlik Konseyi Darfur yaptırım rejimini 12 Şubat 2027’ye uzattı.",
   "bugun": [
-   "Birleşik Arap Emirlikleri 2 Aralık’ta ABD, Suudi Arabistan ve Mısır’la birlikte oluşturduğu Quad’dan derhâl çekildiğini açıkladı; barış vizyonunun, özellikle koşulsuz ve derhâl ateşkes ile sivil yönetime geçiş önceliklerinin uzlaşı görmediğini, ayrılığın “hedefte değil yaklaşımda” olduğunu söyledi ve rolünü yalnızca insani olarak tanımladı. Rubio Brüksel’de 60–90 günlük insani ateşkes istediklerini, BAE, Mısır ve Suudi Arabistan’ın etkili oldukları tarafı zorlaması gerektiğini söyledi. Ordu BAE’yi HDK’ya silah sağlamakla suçluyor; BAE bunu reddediyor. 25–28 Kasım’daki Nyon toplantısında siviller hızlandırılmış bir ateşkes çağrısı yapmıştı; savaşan taraflar masada değil.",
-   "Mavi Nil’de HDK ve SPLM-N 19–20 Kasım’da Bau ilçe merkezini ve çevresini alıp çatışmayı Ed-Damazin’e yaklaşık 40 kilometreye kadar taşımıştı; ordu 2 Aralık’ta Bau’daki El-Silk’e yönelik bir saldırıyı püskürttüğünü, 3 Aralık’ta Ed-Damazin’in güneyindeki Madim el-Cebel’i geri aldığını açıkladı. IOM’a göre bölgede yerinden edilenler 25 Kasım itibarıyla 257 bini aştı. Kordofan’da ordu 5 Kasım’da başlattığı taarruzla El-Huvey ve El-Merkib’i alıp En-Nuhud’a yaklaştı; analistler Mavi Nil’deki saldırının orduyu Kordofan’dan uzaklaştırmayı amaçlayabileceğini değerlendiriyor.",
-   "İHA savaşı iki yönlü sürüyor; Hartum, Omdurman ve Ed-Damazin kasım sonunda hedef alındı. Üç buçuk yılı aşan savaşta yaklaşık 14 milyon kişi yerinden edildi; BM’ye göre 34 milyon kişi yardıma muhtaç ve Çad gibi komşu ülkeler mültecileri karşılamakta zorlanıyor."
+   "Ordu 8 Aralık’ta Kuzey Kordofan’daki Ebu Zaima’yı geri aldığını, Batı Kordofan’da En-Nuhud, Ebu Zebed ve Gubeyş yönünde ilerlediğini bildirdi. Bu açıklamalar ordu kaynaklı. Yerel bir acil yardım birimine göre En-Nuhud’da iki günde 24 sivil öldü. Mavi Nil’de ordu HDK’nin güneyde ele geçirdiği yerlerin bir kısmını kaybettiğini belirtiyor ve yeni bir harekât aşamasına hazırlandığını söylüyor.",
+   "Ordu, Etiyopya sınırının 265 kilometrelik bölümünü kapattı; HDK, Basinda’daki ordu birliğine İHA saldırılarını yeniledi. Nyala’da 19 Aralık’taki İHA saldırılarında bir hak örgütüne göre en az 13 sivil öldü. BM insan hakları ofisi, ocak–ekim arasında İHA’ların 1.630’dan fazla sivili öldürdüğünü bildiriyor; bu, belgelenen çatışma kaynaklı sivil ölümlerin yüzde 70’inden fazlası.",
+   "Konsey 2841 sayılı kararı oybirliğiyle kabul etti, ancak İHA tedarikine yönelik kısıtlama önerileri metinden çıkarıldı. ABD’nin istediği insani ateşkes için taraflardan kabul gelmedi."
   ],
   "rakam": [
    {
-    "k": "Yerinden edilen (toplam)",
-    "v": "~14 milyon"
+    "k": "İHA saldırılarında ölen sivil, ocak–ekim (BM)",
+    "v": "1.630+"
    },
    {
-    "k": "Mavi Nil’de yerinden edilen (IOM, 25 Kasım)",
-    "v": "257.020"
+    "k": "Kordofan’da yerinden edilen (IOM)",
+    "v": "439.791"
    },
    {
-    "k": "BAE’nin çekilmesinin ardından Quad üyesi",
-    "v": "3"
+    "k": "Ülkede yerinden edilen (BM)",
+    "v": "~13 milyon"
    },
    {
-    "k": "Yardıma muhtaç (OCHA)",
-    "v": "34 milyon"
+    "k": "Darfur yaptırım rejiminin yeni bitişi",
+    "v": "12 Şubat 2027"
    }
   ],
   "gecmis": [
@@ -1119,6 +1133,10 @@ const H = [
    {
     "t": "2–3 Aralık 2026",
     "d": "BAE Quad’dan çekildi; ABD 60–90 günlük insani ateşkes istedi; ordu Mavi Nil’de Madim el-Cebel’i geri aldı."
+   },
+   {
+    "t": "8–23 Aralık 2026",
+    "d": "Ordu Ebu Zaima’yı geri aldığını açıkladı; BM yaptırım rejimi iki ay uzatıldı; Etiyopya sınırı kapatıldı; Nyala’ya İHA saldırılarında en az 13 sivil öldü."
    }
   ],
   "gelecek": [
@@ -1139,39 +1157,31 @@ const H = [
    }
   ],
   "izle": [
-   "Mavi Nil’de Ed-Damazin çevresindeki çatışmalar",
    "En-Nuhud cephesi ve Darfur’a geçiş",
-   "BAE’nin çekilmesinin ardından ABD, Suudi Arabistan ve Mısır’ın girişimleri",
-   "BM Güvenlik Konseyi’nde 11 Aralık’ta sona eren Darfur yaptırım rejimi ve silah ambargosu"
+   "Mavi Nil’de ordunun yeni harekâtı",
+   "Etiyopya sınırındaki gerilim",
+   "12 Şubat’ta sona erecek yaptırım rejimi"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: BAE Quad’dan çekildi, ABD ateşkes istedi (2 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    "ad": "The Guardian Nigeria: ordunun ilerleyişi ve saf değiştirmeler (22 Aralık)",
+    "u": "https://guardian.ng/news/world/africa/army-advances-in-kordofan-blue-nile-as-senior-rsf-officers-defect/"
    },
    {
-    "ad": "aNews (AA): ordu Mavi Nil’de Madim el-Cebel’i aldı (3 Aralık)",
-    "u": "https://www.anews.com.tr/middle-east/2026/12/03/sudanese-army-captures-key-area-in-blue-nile-state"
+    "ad": "Sudan Tribune: el-Atta Ed-Damazin’de (21 Aralık)",
+    "u": "https://sudantribune.com/article/322621"
    },
    {
-    "ad": "Sudan War Monitor: Mavi Nil’de ilerleyiş (21 Kasım)",
-    "u": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin"
+    "ad": "Al-Quds: Etiyopya sınırı ve Kordofan (23 Aralık)",
+    "u": "https://alquds.com/en/posts/531550-sudan-completes-the-closure-of-its-borders-with-ethiopia-and-intensifies-its"
    },
    {
-    "ad": "Al Jazeera: HDK’nın Mavi Nil’e İHA saldırıları (25 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan"
+    "ad": "The Defense Post: BM silah ambargosu (12 Aralık)",
+    "u": "https://thedefensepost.com/2026/12/12/un-renews-sudan-arms-embargo-for-two-months-without-drone-curbs/"
    },
    {
-    "ad": "The New Arab (AFP): Batı Kordofan’da İHA saldırıları (29 Kasım)",
-    "u": "https://www.newarab.com/news/drone-attacks-kill-14-civilians-sudans-west-kordofan"
-   },
-   {
-    "ad": "Daily News Egypt: IOM, Mavi Nil’de göç (29 Kasım)",
-    "u": "https://africa.dailynewsegypt.com/blue-nile-displacement/"
-   },
-   {
-    "ad": "Sudan Horizon: Nyon toplantısı sonuçları (28 Kasım)",
-    "u": "https://sudanhorizon.com/nyon-meeting-in-switzerland-rejects-any-path-leading-to-sudans-partition/"
+    "ad": "Rio Times: Afrika bülteni, Nyala (22 Aralık)",
+    "u": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-22-2026"
    }
   ]
  },
@@ -1190,29 +1200,28 @@ const H = [
   "ulke": [
    "466"
   ],
-  "guncel": "5 Aralık 2026",
-  "ozet": "JNIM’in kasım sonundan beri ablukada tuttuğu Tonka’da RFI’ye göre bir haftada en az 19 sivil öldü, 11’inin ölümünden ordu sorumlu tutuluyor; 3 Aralık’ta Tonka–Goundam yolunda bir patlayıcı sekiz yolcuyu öldürdü. Ordu 2 Aralık’ta Boni ve Tonka yakınındaki saldırılarda en az 35 militanı öldürdüğünü açıkladı.",
+  "guncel": "18 Aralık 2026 (sonrası doğrulanamadı)",
+  "ozet": "JNIM’in 28 Kasım’da başlattığı Tonka ablukası sürüyor: pazar neredeyse boş, nehir ulaşımı durdu. Ordu 17 Aralık’ta ablukanın askerî bir gerçeklik olmadığını savundu.",
   "bugun": [
-   "Ordu ve Afrika Kolordusu, 25 Nisan’da Azavad Kurtuluş Cephesi’nin (FLA) eline geçen Kidal’a 6–7 Ekim’de girdi; FLA bunu hava saldırıları sonrası “stratejik geri çekilme” olarak niteledi. Ancak JNIM kırsal kuzey ve merkezde etkinliğini koruyor: 21 Kasım’da Segu bölgesinde Niono’daki bir askerî kampa ve bir Afrika Kolordusu zırhlısına saldırdı, ordu JNIM’in iddia ettiği kayıp sayısına itiraz etti. JNIM 29 Kasım’da son iki haftada 40’tan fazla Rus paralı askeri öldürdüğünü ya da yaraladığını öne sürdü; iddia bağımsız olarak doğrulanmadı.",
-   "Timbuktu bölgesindeki Tonka, JNIM’in kasım sonunda sakinlere verdiği sürenin dolmasının ardından ablukada. Madar’ın aktardığına göre 3 Aralık’ta Tonka–Goundam yolunda Bamako’dan Timbuktu’ya giden bir araç patlayıcıya çarptı; iki kadın ve iki çocuk dahil sekiz kişi öldü, önceki günlerde Tonka çevresinde başka gömülü patlayıcılar bulundu. RFI bölgede bir haftada en az 19 sivilin öldüğünü, bunların 11’inin ordu tarafından öldürüldüğünü bildirdi; rakam bağımsız olarak doğrulanamadı, ordu yorum yapmadı. Ordu 2 Aralık’ta Boni ve Tonka yakınındaki saldırılarda en az 35 militanı öldürdüğünü, 2–3 Aralık’ta Segu bölgesinde yeni hava saldırıları düzenlediğini açıkladı.",
-   "Bamako’ya kasımda dört konvoyla toplam 2.882 tanker ulaştı; bu, ekimin aynı dönemine göre yaklaşık yüzde 16 düşüş. ACLED verilerine göre JNIM yılbaşından kasım ortasına kadar 96 İHA saldırısı düzenledi (2025’in tamamında 81); İnsan Hakları İzleme Örgütü ordu ve Afrika Kolordusu’nun nisan–ağustos arasındaki hava saldırılarında 89 sivili öldürdüğünü belgelemişti. 2026 insani yardım planı 23 Kasım itibarıyla yüzde 30 finanse edilebildi."
+   "RFI’ye göre Diré, Goundam, Niafunké ve Timbuktu’dan tüccarlar artık Tonka’ya gelmiyor; kentin ürünleri dışarı çıkamadığı için çevre köylerde fiyatlar yükseldi. Yerel kaynaklara göre JNIM mayınları yaklaşık on sivili öldürdü; RFI kesin sayıyı doğrulayamadı. JNIM 15 Aralık’ta ordu ve Afrika Kolordusu mevzilerine top atışı ve kamikaze İHA’larla saldırdı; bir İHA’nın futbol sahasına düştüğü, yaralananlar olduğu bildirildi.",
+   "Ordunun açıklamalarına göre 13–14 Aralık’ta Tonka çevresindeki hava saldırılarında en az dört kişi öldü. RFI, kasım sonundaki ordu operasyonlarında Arabébé köyünde silahsız sakinlerin infaz edildiğini, köyün boşaldığını aktardı. Bamako’nun yakıt durumuna dair aralık ayına ait doğrulanmış yeni veri bulunamadı; son rakam kasımda gelen 2.882 tanker."
   ],
   "rakam": [
    {
-    "k": "Tonka çevresinde bir haftada ölen sivil (RFI)",
-    "v": "19+"
+    "k": "Tonka ablukasının başlangıcı",
+    "v": "28 Kasım 2026"
+   },
+   {
+    "k": "Tonka çevresinde mayınlarda ölen sivil (yerel kaynaklar)",
+    "v": "~10"
    },
    {
     "k": "3 Aralık patlayıcı saldırısında ölü",
     "v": "8"
    },
    {
-    "k": "Kasımda Bamako’ya ulaşan tanker (4 konvoy)",
+    "k": "Kasımda Bamako’ya ulaşan tanker",
     "v": "2.882"
-   },
-   {
-    "k": "JNIM İHA saldırısı, ocak–kasım ortası (ACLED)",
-    "v": "96"
    }
   ],
   "gecmis": [
@@ -1251,6 +1260,10 @@ const H = [
    {
     "t": "Kasım sonu–3 Aralık 2026",
     "d": "JNIM Tonka’yı ablukaya aldı; Tonka–Goundam yolunda patlayıcı sekiz yolcuyu öldürdü; ordu Boni ve Tonka yakınında hava saldırıları düzenledi."
+   },
+   {
+    "t": "9–17 Aralık 2026",
+    "d": "JNIM Tonka’da ordu ve Afrika Kolordusu mevzilerine İHA ve top atışıyla saldırdı; ordu hava saldırıları düzenledi ve ablukayı yalanladı."
    }
   ],
   "gelecek": [
@@ -1272,38 +1285,22 @@ const H = [
   ],
   "izle": [
    "Tonka ablukası ve Timbuktu yolu",
-   "Bamako’ya yakıt girişi ve iç bölgelerdeki kıtlık",
-   "Sivil kayıplar: JNIM patlayıcıları ve ordu hava saldırıları",
+   "Bamako’ya yakıt girişi",
+   "Sivil kayıplar: JNIM mayınları ve ordu operasyonları",
    "Nijer ve Burkina Faso’daki benzer baskı"
   ],
   "kaynak": [
    {
-    "ad": "Madar: Tonka–Goundam yolunda patlayıcı, Tonka ablukası (5 Aralık)",
+    "ad": "AllAfrica (RFI): Tonka ablukasının üçüncü haftası (18 Aralık)",
+    "u": "https://fr.allafrica.com/stories/202612180188.html"
+   },
+   {
+    "ad": "Timbuktu Institute: Mali güvenlik özeti (13 Aralık)",
+    "u": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1914-mali-security-a-time-of-regional-reconciliations-and-the-return-of-partnerships"
+   },
+   {
+    "ad": "Madar: Tonka–Goundam yolunda patlayıcı (5 Aralık)",
     "u": "https://fr.madar.mr/actualites/sahel/mali-tonka-goundam-road-explosive-device-eight-passengers-killed-women-children-jnim-blockade-19-civilians-20261205"
-   },
-   {
-    "ad": "Afreeque (RFI): Tonka’ya abluka tehdidi (25 Kasım)",
-    "u": "https://afreeque.com/en/news/jnim-threatens-to-blockade-tonka-after-friday-in-mali"
-   },
-   {
-    "ad": "Madar (APA): kasımda Bamako’ya gelen tankerler (30 Kasım)",
-    "u": "https://fr.madar.mr/actualites/sahel/mali-fuel-convoy-621-tankers-bamako-2882-november-20261128"
-   },
-   {
-    "ad": "PressAfrik (RFI): Segu’da JNIM saldırıları (22 Kasım)",
-    "u": "https://www.pressafrik.com/Mali-des-jihadistes-du-JNIM-attaquent-l-armee-et-ses-suppletifs-dans-la-region-de-Segou_a314939.html"
-   },
-   {
-    "ad": "Afripoli: ordunun Kidal’ı geri alması (7 Ekim)",
-    "u": "https://afripoli.com/malis-army-retakes-kidal-after-separatist-rebels-withdraw/"
-   },
-   {
-    "ad": "PressAfrik (RFI): Segu ve Mopti’de sivillere saldırılar (25 Kasım)",
-    "u": "https://www.pressafrik.com/Mali-attaques-du-Jnim-contre-des-civils-dans-les-regions-de-Segou-et-Mopti_a315068.html"
-   },
-   {
-    "ad": "Al Jazeera: HRW raporu (19 Ekim)",
-    "u": "https://www.aljazeera.com/news/2026/10/19/malis-military-and-armed-groups-committing-abuses-against-civilians-hrw"
    }
   ]
  },
@@ -1324,29 +1321,29 @@ const H = [
    "180",
    "646"
   ],
-  "guncel": "2 Aralık 2026",
-  "ozet": "FRN Güney Kivu’nun Ruzizi ovasında Luvungi, Luberizi, Bwegera, Lemera ve Mulenge’yi aldı; Kabila 1 Aralık’ta Goma’da hükümet saldırılarına “misilleme” yapacaklarını ama Doha sürecine bağlı kaldıklarını söyledi. Uganda Lubero’dan çekilme kararını 29 Kasım’da geri aldı.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Yerel kaynaklar FRN’nin 20 Aralık’ta Uvira’nın yaklaşık 35 kilometre kuzeyindeki Sange’yi aldığını bildirdi; eyalet yönetimi bunu yalanlıyor. SOS Médias Burundi 23 Aralık’ta FRN’nin Uvira’ya yaklaşık 15 kilometre kaldığını yazdı.",
   "bugun": [
-   "Critical Threats’in 2 Aralık değerlendirmesine göre FRN, Güney Kivu’nun Ruzizi ovasında 29 Kasım civarında Lubarika ve Luvungi’yi, ardından Luberizi ve Bwegera’yı aldı, 30 Kasım’da Mutarule’de durdu, 1 Aralık’ta Lemera ve Mulenge’yi ele geçirdi. Edward Gölü kıyısında 24–25 Kasım’da Kanjanja ve Taliha’yı alan FRN, Kalehe’deki Bunyakiri’den 27–28 Kasım’da çekildi ve ordu kenti geri aldı. BM’nin geçici tahminine göre 6–9 Kasım’da Kalehe ve Kabare’de 323 binden fazla kişi yerinden edilmişti.",
-   "Kabila’nın 24 Kasım’da FRN başkanı sıfatıyla imzaladığı üç kararname paralel bir yönetim kurdu; Kinşasa 29 Kasım ve 1 Aralık’ta bunu kınadı, İçişleri Bakanlığı Ruanda ile FRN’yi toprak bütünlüğünü ihlalle suçladı. Kabila 1 Aralık’ta Goma’daki basın toplantısında hükümet saldırılarına misilleme yapacaklarını ama Doha sürecine bağlı kaldıklarını söyledi. Tshisekedi görev süresini uzatabilecek referandum yasasını imzaladı; bazı ABD’li milletvekilleri bunu eleştirdi. Vital Kamerhe’nin savaş yönetimini eleştirmesi partisi UNC’de bölünmeye yol açtı.",
-   "Uganda Ordu Komutanı Muhoozi Kainerugaba’nın FRN’nin Walikale’yi almasını destekleyen, sonradan silinen paylaşımı üzerine Kinşasa 24 Kasım’da Uganda temsilcisini çağırmıştı; Uganda 27 Kasım’da Lubero’dan çekilme kararı açıkladı, ancak Muhoozi 29 Kasım’da bunu geri aldı. Kongo Dışişleri Bakanı ADF’ye karşı Shujaa operasyonunun değişmeyeceğini söyledi. Kongo ülkede yaklaşık 20 bin Ruanda askeri bulunduğunu öne sürüyor; Ruanda bunu reddediyor ve yazın yaklaşık 2.500 askeri çektiğini söylüyor. Kagame 29 Kasım’da Doha’da Katar Emiri ile görüştü; Doha sürecinde ateşkes için sanal görüşmeler ve bir esir takası planlanıyor."
+   "Ruzizi ovasında çatışmalar 11 Aralık’tan itibaren Kibirizi, Mutarule, Sange ve Luberizi çevresinde yoğunlaştı. SOS Médias Burundi’ye göre Kongo askerleri Katobo’daki mevzilerini bıraktı. Kongo ordusu Ruanda’nın Bugarama üzerinden 3 binden fazla asker ve zırhlı araç soktuğunu öne sürüyor; Ruanda silahlı gruplara destek verdiğini reddediyor. FRN de Minembwe ve Rugezi’ye İHA saldırılarında 12 kişinin öldüğünü söyledi.",
+   "OCHA’ya göre 20 Kasım’dan bu yana Uvira bölgesinde en az 156 bin kişi yerinden edildi. ABD derhâl, yenilenebilir bir aylık ateşkes istedi. FRN insani arayı 24 Kasım’da kabul etmişti; Kinşasa ilke olarak onay verdi ama Ruanda’nın açık taahhüdünü şart koştu, Ruanda bunu reddetti. Uganda birliklerinin 13 Aralık civarında Lubero’nun kuzeyinde yeni mevzilere geçtiği bildirildi.",
+   "Ülkenin doğusunda ayrıca büyük bir Ebola salgını sürüyor: 21 Aralık itibarıyla 13.566 vaka ve 6.800 ölüm bildirildi. DSÖ Başkanı Tedros 20 Aralık’ta Beni’yi ziyaret ederek ateşkes çağrısı yaptı."
   ],
   "rakam": [
    {
-    "k": "Kalehe–Kabare’de yerinden edilen, 6–9 Kasım (BM)",
-    "v": "323.000+"
+    "k": "Uvira bölgesinde yerinden edilen, 20 Kasım’dan beri (OCHA)",
+    "v": "156.000+"
    },
    {
-    "k": "FRN’nin 29 Kasım–1 Aralık’ta Ruzizi ovasında aldığı yerleşim",
-    "v": "6"
+    "k": "FRN’nin Uvira’ya uzaklığı (SOS Médias, 23 Aralık)",
+    "v": "~15 km"
    },
    {
-    "k": "Kongo’nun iddia ettiği / Ruanda’nın çektiğini söylediği Ruanda askeri",
-    "v": "~20.000 / ~2.500"
+    "k": "Ebola vakası / ölümü (21 Aralık)",
+    "v": "13.566 / 6.800"
    },
    {
-    "k": "FRN’nin paralel kurumlar kararnamesi",
-    "v": "24 Kasım 2026"
+    "k": "Önerilen insani ara",
+    "v": "1 ay, yenilenebilir"
    }
   ],
   "gecmis": [
@@ -1385,6 +1382,10 @@ const H = [
    {
     "t": "24 Kasım–2 Aralık 2026",
     "d": "FRN Ruzizi ovasında ilerledi, Kabila Goma’da basın toplantısı yaptı; Uganda Lubero’dan çekilme kararını açıklayıp geri aldı; Tshisekedi referandum yasasını imzaladı."
+   },
+   {
+    "t": "11–23 Aralık 2026",
+    "d": "FRN Uvira’ya doğru ilerledi, Sange’yi aldığı bildirildi; ABD bir aylık ateşkes istedi; Kinşasa ve Kigali insani aranın şartlarında anlaşamadı."
    }
   ],
   "gelecek": [
@@ -1405,40 +1406,27 @@ const H = [
    }
   ],
   "izle": [
-   "Ruzizi ovası ve Uvira’ya doğru ilerleyiş",
-   "FRN’nin paralel kurumları ve Kinşasa’nın hukuki adımları",
-   "Uganda–Kongo ilişkileri ve Walikale’ye yönelik tehdit",
-   "Doha sürecinde ateşkes ve esir takası görüşmeleri",
-   "Referandum yasası ve Kinşasa’daki siyasi gerilim"
+   "Uvira’nın akıbeti ve Burundi’nin tutumu",
+   "Bir aylık insani ara önerisi",
+   "Doha görüşmelerinin yeniden başlaması",
+   "Çatışma bölgesinde Ebola müdahalesi"
   ],
   "kaynak": [
    {
-    "ad": "Critical Threats: Congo War Security Review (2 Aralık)",
-    "u": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+    "ad": "Al Jazeera: Sange’nin alındığı iddiası (22 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
    },
    {
-    "ad": "Radio Okapi: Kinşasa paralel kurumları kınadı (30 Kasım)",
-    "u": "https://www.radiookapi.net/2026/11/30/actualite/politique/le-gouvernement-denonce-un-projet-dinstallation-dinstitutions"
+    "ad": "Critical Threats: Congo War Security Review (18 Aralık)",
+    "u": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-18-2026"
    },
    {
-    "ad": "Afreeque: FRN Luvungi’yi aldı (30 Kasım)",
-    "u": "https://afreeque.com/fr/news/le-frn-de-kabila-prend-luvungi-au-sud-kivu"
+    "ad": "SOS Médias Burundi: Uvira’ya doğru ilerleyiş (23 Aralık)",
+    "u": "https://www.sosmediasburundi.org/en/2026/12/23/drc-south-kivu-the-frn-pushes-back-burundian-and-congolese-forces-to-the-gates-of-burundi/"
    },
    {
-    "ad": "SOS Médias Burundi: Uvira yaylalarında FRN ilerleyişi (25 Kasım)",
-    "u": "https://www.sosmediasburundi.org/2026/11/25/sud-kivu-le-frn-reprend-rurambo-et-munanira-les-forces-burundaises-et-congolaises-sous-pression/"
-   },
-   {
-    "ad": "Anadolu Ajansı: Uganda Lubero’dan çekiliyor (27 Kasım)",
-    "u": "https://www.aa.com.tr/en/africa/uganda-announces-troop-withdrawal-from-lubero-in-eastern-dr-congo/4140637"
-   },
-   {
-    "ad": "KT Press: FRN’nin uçak düşürme iddiası (22 Kasım)",
-    "u": "https://www.ktpress.rw/2026/11/frn-rebels-shoot-down-dr-congo-military-aircraft-in-south-kivu/"
-   },
-   {
-    "ad": "Actualite.cd: BM FRN’yi yaptırım listesine ekledi (12 Kasım)",
-    "u": "https://actualite.cd/2026/11/12/rdc-lonu-ajoute-le-frn-la-fiche-de-lalliance-fleuve-congo-sur-sa-liste-de-sanctions"
+    "ad": "Rio Times: Afrika bülteni, Ebola verileri (22 Aralık)",
+    "u": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-22-2026"
    }
   ]
  },
@@ -1458,29 +1446,28 @@ const H = [
    "158",
    "156"
   ],
-  "guncel": "2 Aralık 2026",
-  "ozet": "28 Kasım yerel seçimlerinde KMT 11, DPP 10 il ve şehir kazandı, bir yerde bağımsız aday seçildi; DPP altı yeri KMT’den aldı. Seçimden sonra Çin Tayvan’ın doğusunda sahil güvenlik devriyeleri ilan etti; Tayvan Savunma Bakanlığı büyük çaplı bir tatbikat işareti görmediğini söyledi.",
+  "guncel": "24 Aralık 2026",
+  "ozet": "Çin 23–24 Aralık’ta Tayvan’ın doğusunda hazirandan bu yana ikinci “özel deniz kolluk operasyonunu” başlattı; Tayvan sahil güvenliği Çin’in bu sularda egemenlik hakkı olmadığını açıkladı. 14 milyar dolarlık ABD silah paketi hâlâ Trump’ın onayını bekliyor.",
   "bugun": [
-   "Seçim sonuçlarına göre iktidardaki DPP 22 il ve şehrin 10’unu kazandı (2022’de 5); Hsinchu ilçesi, Yilan, Changhua, Yunlin, Taichung ve Chiayi şehrini KMT’den aldı, Tainan ile Kaohsiung’u korudu. KMT 11 yerde kazandı (2022’de 14): Taipei’de Chiang Wan-an DPP’li Puma Shen’i yaklaşık sekiz puan farkla yenerek ikinci dönemini aldı, Yeni Taipei’yi korudu; bir yerde bağımsız aday kazandı. Nükleersiz ülke politikasının kaldırılmasını öneren referandum yaklaşık yüzde 62 evetle kabul edildi. Savcılar 23 Kasım itibarıyla 3.933 oy satın alma vakasını soruşturuyordu. Seçimden yaklaşık iki gün sonra KMT Genel Başkan Yardımcısı Chang Jung-kang, Çin’in Tayvan İşleri Ofisi Direktörü Song Tao ile görüştü.",
-   "Seçimin ardından ilk iş gününde Çin, Tayvan’ın doğusundaki sularda sahil güvenlik “kolluk devriyeleri” ilan etti; Pekin bu devriye dizisini haziranda Japonya ile Filipinler’in deniz sınırı görüşmelerini gerekçe göstererek başlatmıştı. Tayvan Savunma Bakanlığı ertesi gün büyük çaplı bir PLA tatbikatına dair olağan dışı bir işaret görmediğini açıkladı. Fujian’daki Dacheng Körfezi’nde sivil gemilerle kurulan yaklaşık 800 metrelik yüzer iskeleyle yapılan çıkarma tatbikatı 1 Kasım’dan bu yana izleniyor. AEI’nin derlemesine göre PLA kasımda Tayvan’ın hava savunma tanımlama bölgesine 203 kez girdi; 2026 boyunca bu sayı düşük seyretti. Seçim günü (27–28 Kasım) adanın çevresinde 33 uçak ve 8 savaş gemisi tespit edilmişti.",
-   "Çin’in Tayvan İşleri Ofisi sonuç için ilişkilerin yönünün ada siyasetiyle değişmeyeceğini söyledi. Litvanya yönetimi, Vilnius’taki temsilciliğin adından “Tayvanlı” ifadesi çıkarılmazsa yasal statüsünü iptal etmekle tehdit etti; Tayvan Dışişleri adı değiştirme planı olmadığını açıkladı. 14 milyar dolarlık ABD silah paketi Beyaz Saray onayı bekliyor."
+   "Tayvan Sahil Güvenlik İdaresi, Xiamen’den ayrılan üç Çin devlet gemisini 2102 numaralı sahil güvenlik gemisinin eşlik ettiğini, kendisinin izleme için beş gemi gönderdiğini açıkladı. Çin gemileri kısıtlı sulara girmedi. Savunma Bakanlığı 24 Aralık sabahına kadar 23 uçak sortisi, 6 savaş gemisi ve 5 resmî gemi tespit etti; 19 sorti orta hattı geçti.",
+   "Trump, 15 Aralık’ta Şi ile yemeğinin ardından Tayvan’ın “çok az konuşulduğunu” söyledi. CNN, Tayvanlı bir yetkiliye dayanarak ABD’nin önümüzdeki aylarda toplam yaklaşık 14 milyar dolarlık daha küçük paketleri onaylamasının beklendiğini aktardı. ISW ve AEI, Çin’in kasım yerel seçimlerine müdahalesinin büyük ölçüde sonuçsuz kaldığını değerlendirdi; Pekin müdahale suçlamasını 16 Aralık’ta reddetti."
   ],
   "rakam": [
    {
-    "k": "Yerel seçimde il/şehir (KMT–DPP–bağımsız)",
-    "v": "11–10–1"
+    "k": "Çin uçak sortisi / savaş gemisi (24 Aralık sabahı)",
+    "v": "23 / 6"
    },
    {
-    "k": "Nükleer referandumunda evet",
-    "v": "~%62"
+    "k": "Orta hattı geçen sorti",
+    "v": "19"
    },
    {
-    "k": "PLA’nın kasımda ADIZ’a girişi (AEI)",
-    "v": "203"
+    "k": "Doğuda özel kolluk operasyonu (hazirandan beri)",
+    "v": "2."
    },
    {
-    "k": "Seçim gününde Çin uçağı / gemisi (27–28 Kasım)",
-    "v": "33 / 8"
+    "k": "Bekleyen ABD silah paketi",
+    "v": "14 mlr $"
    }
   ],
   "gecmis": [
@@ -1519,6 +1506,10 @@ const H = [
    {
     "t": "30 Kasım–1 Aralık 2026",
     "d": "Çin Tayvan’ın doğusunda sahil güvenlik devriyeleri ilan etti; Tayvan büyük tatbikat işareti görmediğini açıkladı."
+   },
+   {
+    "t": "15–24 Aralık 2026",
+    "d": "Trump ile Şi Florida’da görüştü, silah paketi beklemede kaldı; Çin Tayvan’ın doğusunda yeni kolluk operasyonu başlattı."
    }
   ],
   "gelecek": [
@@ -1544,39 +1535,27 @@ const H = [
    }
   ],
   "izle": [
-   "Pekin’in Tayvan’ın doğusundaki devriyeleri ve olası isimli tatbikat",
-   "Litvanya’daki temsilcilik krizi",
+   "Çin’in doğudaki kolluk operasyonunun süresi",
    "ABD silah paketinin akıbeti",
-   "KMT–Pekin temasları ve parti içi tartışmalar"
+   "Yıl sonunda olası isimli tatbikat",
+   "KMT–Pekin temasları"
   ],
   "kaynak": [
    {
-    "ad": "AEI: China & Taiwan Update (1 Aralık)",
-    "u": "https://www.aei.org/commentary/china-taiwan-update-december-1-2026/"
+    "ad": "Focus Taiwan: sahil güvenliğin açıklaması (24 Aralık)",
+    "u": "https://focustaiwan.tw/politics/202612240009"
    },
    {
-    "ad": "Taipei Times: büyük PLA tatbikatı işareti yok (2 Aralık)",
-    "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736"
+    "ad": "The Tribune (ANI): 23 sorti (24 Aralık)",
+    "u": "https://www.tribuneindia.com/news/adiz-violations/taiwan-detects-23-pla-sorties-6-chinese-naval-vessels-around-island"
    },
    {
-    "ad": "Taipei Times: DPP ilerledi, KMT Taipei’yi korudu (29 Kasım)",
-    "u": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572"
+    "ad": "RFA: Trump, Şi ve silah satışları (18 Aralık)",
+    "u": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
    },
    {
-    "ad": "Al Jazeera: Taipei seçimi ve Çin uçuşları (28 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
-   },
-   {
-    "ad": "Reuters (Taipei Times): Dacheng Körfezi çıkarma tatbikatı (28 Kasım)",
-    "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868536"
-   },
-   {
-    "ad": "Korea Times: Çin’in seçim sonrası açıklaması (29 Kasım)",
-    "u": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election"
-   },
-   {
-    "ad": "Focus Taiwan: seçim gecesi canlı sonuçlar (28 Kasım)",
-    "u": "https://focustaiwan.tw/politics/202611285002"
+    "ad": "AEI: China & Taiwan Update (18 Aralık)",
+    "u": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"
    }
   ]
  },
@@ -1596,29 +1575,28 @@ const H = [
    "408",
    "410"
   ],
-  "guncel": "2 Aralık 2026",
-  "ozet": "Kim Jong-un 1–2 Aralık’ta Çin’e ilk devlet ziyaretini yaptı; bu, 1982’den beri bir Kuzey Kore liderinin ilk devlet ziyareti. Şi iki ülkenin dostluğunun değişmeyeceğini söyledi; açıklamalarda nükleer konuya değinilmedi.",
+  "guncel": "22 Aralık 2026",
+  "ozet": "Kim Jong-un, 18–21 Aralık’taki yıl sonu parti toplantısını nükleer gücü artırmaya yönelik yeni önlemlerle kapattı; ayrıntı verilmedi. Güney Kore ordusu bu yıl Kuzey’in 21 balistik füze fırlatması yaptığını kaydetti; 2025’te bu sayı 6 idi.",
   "bugun": [
-   "Kim Jong-un 1 Aralık’ta özel trenle Pekin’e vararak Çin’e ilk devlet ziyaretini yaptı; bu, 1982’de Kim İl-sung’dan bu yana bir Kuzey Kore liderinin ilk devlet ziyareti ve Kim’in 2018’den beri yedinci Çin ziyareti. Şi Jinping’in 21 pare top atışıyla karşıladığı Kim, Büyük Halk Salonu’nda görüşmeler yaptı, ikinci gün Zhongnanhai’de öğle yemeğine katıldı; dönüşte Tianjin’e uğradı. Dışişleri Bakanı Çoe Son-hui heyetteydi, ordudan subay yoktu.",
-   "Şi “geleneksel dostluğun” değişmeyeceğini söyledi ve iki tarafı “stratejik çıkarlarını kararlılıkla korumaya”, ekonomik ve ticari ilişkileri geliştirmeye çağırdı. CSIS’e göre iki tarafın açıklamalarında nükleer meseleye değinilmedi; Yonhap, bu ifadenin Çin’in Kuzey Kore’nin nükleer silahlarını fiilen kabullenebileceği yorumlarına yol açtığını yazdı. Çin 2025’te Kuzey Kore’nin kayıtlı dış ticaretinin yüzde 98,2’sini oluşturdu. Ziyaret, Kim’in 25–26 Kasım’da nükleer tesisleri denetleyip taktik nükleer silahların konuşlandırılmasını genişletme çağrısı yapmasının hemen ardından geldi.",
-   "Trump ilk döneminde Kim’le üç kez görüşmüştü; Shenzhen zirvesi öncesi Kim’le görüşebileceğini ima etse de Kim katılmadı. Analist Rachel Minyoung Lee yakın vadede bir Trump–Kim görüşmesini olası görmüyor. 4 Kasım’daki çoklu atıştan bu yana doğrulanmış yeni bir füze denemesi bulunamadı; yıl sonu parti toplantısında yeni nükleer hedeflerin belirlenmesi bekleniyor."
+   "Dört günlük genişletilmiş Merkez Komitesi toplantısı 21 Aralık’ta Kim’in konuşmasıyla sona erdi. Kuzey Kore 10 Aralık civarında iki gün üst üste balistik füze fırlattı. Üst düzey yetkili Kim Jong-sik 15 Aralık’ta “hayal edilemez köklü bir değişim” uyarısı yaptı ve Japonya’yı “önemli hedef” olarak andı. UAEA Başkanı Grossi cephaneliğin 100 başlığa yaklaştığını söyledi; Trump ağustosta 57 rakamını vermişti.",
+   "Trump gelecek yıl Kim’le görüşmeyi planladığını söyledi. 18 Aralık’ta Florida’da Devlet Başkanı Lee Jae-myung’la bir araya geldiğinde ise Seul askerî maliyetler ve 90 milyar dolarlık ticaret açığı konusunda anlaşmazsa ülkedeki yaklaşık 28.500 ABD askerini çekmekle ya da azaltmakla tehdit etti."
   ],
   "rakam": [
    {
-    "k": "Kim’in Çin’e devlet ziyareti",
-    "v": "1–2 Aralık 2026"
+    "k": "Balistik füze fırlatması, 2026 / 2025",
+    "v": "21 / 6"
    },
    {
-    "k": "Kim döneminde Çin ziyareti",
-    "v": "7."
+    "k": "Tahmini nükleer başlık (UAEA)",
+    "v": "100’e yakın"
    },
    {
-    "k": "Çin’in Kuzey Kore dış ticaretindeki payı (2025)",
-    "v": "%98,2"
+    "k": "Güney Kore’deki ABD askeri",
+    "v": "~28.500"
    },
    {
-    "k": "Son doğrulanmış füze atışı",
-    "v": "4 Kasım 2026"
+    "k": "Yıl sonu parti toplantısı",
+    "v": "18–21 Aralık"
    }
   ],
   "gecmis": [
@@ -1653,55 +1631,52 @@ const H = [
    {
     "t": "1–2 Aralık 2026",
     "d": "Kim Çin’e ilk devlet ziyaretini yaptı; açıklamalarda nükleer konuya değinilmedi."
+   },
+   {
+    "t": "10–21 Aralık 2026",
+    "d": "Kuzey Kore iki gün üst üste balistik füze fırlattı; parti toplantısı yeni nükleer önlemler kabul etti; Trump Güney Kore’deki askerleri çekmekle tehdit etti."
    }
   ],
   "gelecek": [
    {
     "ad": "Denemeler ve nükleer genişleme",
     "ol": "Daha olası",
-    "d": "Pyongyang yıl sonu parti toplantısında yeni hedefler koyar, silah denemelerini sürdürür, Seul’ün önerilerini yanıtsız bırakır."
+    "d": "Pyongyang parti toplantısındaki kararları 2027’de yeni denemeler ve üretim artışıyla uygular, Seul’ün önerilerini yanıtsız bırakır."
    },
    {
     "ad": "Pekin eksenli diplomasi",
     "ol": "Olası",
-    "d": "Devlet ziyareti Pekin’in etkisini artırdı; ekonomik projeler ve Çin’in ABD ile temas için aracılık rolü gündeme gelebilir."
+    "d": "Kim’in devlet ziyareti Pekin’in etkisini artırdı; ekonomik projeler ve Çin’in ABD ile temas için aracılık rolü gündeme gelebilir."
+   },
+   {
+    "ad": "ABD–Güney Kore ittifakında çatlak",
+    "ol": "Olası",
+    "d": "Asker maliyeti ve ticaret açığı pazarlığı, ABD varlığının azaltılması tartışmasını büyütebilir."
    },
    {
     "ad": "Trump–Kim zirvesi",
     "ol": "Düşük olasılık",
-    "d": "Washington nükleer silahsızlanmayı, Pyongyang nükleer statünün kabulünü şart koştukça yakın vadede zirve zor görünüyor."
+    "d": "Trump 2027’de görüşme istiyor; Pyongyang nükleer statünün kabulünü şart koştukça zirve zor görünüyor."
    }
   ],
   "izle": [
-   "Ziyaretin ardından olası ortak açıklama ve ekonomik projeler",
-   "Yıl sonu parti toplantısında nükleer hedefler",
-   "Yeni füze ve denizaltı denemeleri",
+   "Parti toplantısı kararlarının ayrıntıları",
+   "Yeni füze denemeleri",
+   "ABD–Güney Kore asker maliyeti görüşmeleri",
    "Trump–Kim temasına dair işaretler"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: Kim Çin’e ilk devlet ziyaretinde (1 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "ad": "Al Jazeera: parti toplantısında yeni nükleer önlemler (21 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+   },
+   {
+    "ad": "Euronews: Kim nükleer gücü artıracak (22 Aralık)",
+    "u": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
    },
    {
     "ad": "CSIS Beyond Parallel: Kim’in devlet ziyareti (2 Aralık)",
     "u": "https://beyondparallel.csis.org/kim-jong-uns-state-visit-china-and-north-korea-together-again/"
-   },
-   {
-    "ad": "AP (PBS): Kim daha fazla nükleer silah sözü verdi (26 Kasım)",
-    "u": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture"
-   },
-   {
-    "ad": "NK News: Kim nükleer tesisleri denetledi (26 Kasım)",
-    "u": "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/"
-   },
-   {
-    "ad": "JoongAng Daily: WSJ’nin zirve haberi (22 Kasım)",
-    "u": "https://www.koreajoongangdaily.com/korea/trump-sought-kim-summit-before-asia-trip-but-north-koreas-conditions-blocked-progress-report/12984521"
-   },
-   {
-    "ad": "Reuters (The Star): 4 Kasım füze atışları",
-    "u": "https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says"
    }
   ]
  },
@@ -1721,29 +1696,28 @@ const H = [
    "586",
    "004"
   ],
-  "guncel": "6 Aralık 2026",
-  "ozet": "Şahbaz Şerif 3–4 Aralık’taki EİT zirvesinde Afganistan kaynaklı militan tehdidine dikkat çekti, Taliban suçlamaları reddetti; BM izleme raporu TTP’nin 6–7 bin savaşçısı olduğunu tahmin ediyor. Pakistan 6 Aralık’ta Doha sürecinde terörle mücadele çalışma grubu önerdi; 5 Aralık’ta Belucistan’daki Reko Diq madenine saldırıda en az beş kişi öldü.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Pakistan 23 Aralık’ta Afganistan’ın Paktika vilayetini vurdu: Taliban çoğu kadın ve çocuk 12 sivilin öldüğünü, İslamabad 19 militanın öldürüldüğünü söylüyor. Reko Diq saldırısında sekiz rehine öldürüldü; Barrick madendeki faaliyeti durdurdu.",
   "bugun": [
-   "Pakistan, TTP’ye sığınak sağlandığı gerekçesiyle Şubat 2026 sonunda Afganistan içine saldırdı ve çatışma açık savaşa dönüştü; eylül–kasımda Kohat saldırısı, Pakistan’ın hava saldırıları ve Paktika, Torham ve Angoor Adda’daki sınır çatışmaları yaşandı. 5 Aralık’ta Belucistan’daki Reko Diq bakır ve altın madenine düzenlenen saldırıda en az beş kişi öldü, 14 kişi yaralandı; yetkililere göre aralarında yabancıların da bulunduğu yaklaşık yirmi kişi rehin tutuluyordu, Avustralya en az iki vatandaşının rehineler arasında olduğunu doğruladı. Eyalet başbakanı BLA’yı suçladı, saldırıyı Belucistan Kurtuluş Cephesi’nin üstlendiği bildirildi. 1 Aralık’tan sonra Afganistan sınırında yeni bir büyük hava saldırısı ya da çatışma bağımsız kaynaklarla doğrulanamadı.",
-   "Başbakan Şahbaz Şerif 3–4 Aralık’ta Tahran’daki 18. Ekonomik İşbirliği Teşkilatı (EİT) zirvesinde Afganistan’dan faaliyet gösteren grupların Pakistan ve Tacikistan dahil bölgeyi tehdit ettiğini söyledi; Taliban Dışişleri Bakanı Muttaki Pakistan’ı güvensizlik kaynağı olmakla ve IŞİD-Horasan’a ev sahipliği yapmakla suçladı. BM Güvenlik Konseyi izleme ekibinin 3 Aralık raporu Afganistan’da en az sekiz yabancı militan grup tespit etti ve TTP’yi 6–7 bin savaşçıyla en aktif grup olarak tanımladı. Pakistan’ın Afganistan Özel Temsilcisi Muhammed Sadık 6–7 Aralık’ta BM’nin Doha sürecindeki toplantıda terörle mücadele için üçüncü bir çalışma grubu ve Taliban taahhütlerini kayda geçirecek bir mekanizma önerdi.",
-   "Torham ve Çaman kapıları Ekim 2025’ten beri düzenli ticarete kapalı; Pakistan’ın Afganistan’a ihracatı 2025-26 mali yılında yüzde 74 düşerek 358 milyon dolara indi. Sadık, Afganistan–Pakistan Transit Ticaret Anlaşması’nın sonuçlandırılmasını ve ticaret heyetlerinin karşılıklı ziyaretini de önerdi. Express Tribune’e göre İslamabad, Taliban TTP’ye karşı “açık ve doğrulanabilir” adım atana kadar politikasını değiştirmeyecek."
+   "Taliban’a göre saldırı Paktika’nın Dangar Lagad bölgesinde evleri vurdu, yaklaşık 20 kişi yaralandı; iki tarafın iddiaları bağımsız olarak doğrulanamadı. Pakistan 8 Aralık’ta da Nimruz’u vurmuş, 36’dan fazla militanın öldüğünü açıklamıştı; Taliban üç sınır muhafızının öldüğünü bildirmişti. Taliban 9 Aralık’ta Nuşki’ye İHA saldırısı düzenlediğini öne sürdü; Pakistanlı yetkililer hasar olmadığını söyledi.",
+   "Belucistan’daki Reko Diq madenine 4 Aralık’ta düzenlenen saldırıda sekiz rehine öldürüldü: beş Pakistanlı, iki Güney Afrikalı ve bir Avustralyalı. Yedi saldırgan da öldü; saldırıyı Belucistan Kurtuluş Cephesi üstlendi. Barrick 18 Aralık’ta mücbir sebep ilan etti. Pakistan saldırının Afganistan’dan planlandığını ve Hindistan’ın rolü olduğunu öne sürüyor; Kabil ve Yeni Delhi bunu reddediyor."
   ],
   "rakam": [
    {
-    "k": "TTP savaşçısı (BM izleme ekibi, 3 Aralık)",
-    "v": "6.000–7.000"
+    "k": "Paktika saldırısında ölü (Taliban / Pakistan iddiası)",
+    "v": "12 sivil / 19 militan"
    },
    {
-    "k": "Reko Diq saldırısında ölü / yaralı (5 Aralık)",
-    "v": "5+ / 14"
+    "k": "Reko Diq’te öldürülen rehine",
+    "v": "8"
    },
    {
-    "k": "Pakistan’ın Afganistan’a ihracatındaki düşüş (2025-26)",
-    "v": "%74"
+    "k": "2026’da sınır çatışmalarında ölen ve yaralanan sivil (BM, eylül)",
+    "v": "1.100+"
    },
    {
-    "k": "Torham ve Çaman’ın ticarete kapalı olduğu süre",
-    "v": "Ekim 2025’ten beri"
+    "k": "Barrick’in mücbir sebep ilanı",
+    "v": "18 Aralık"
    }
   ],
   "gecmis": [
@@ -1778,6 +1752,10 @@ const H = [
    {
     "t": "3–6 Aralık 2026",
     "d": "EİT zirvesinde Pakistan ile Taliban karşılıklı suçlamalarda bulundu; BM raporu TTP’yi en aktif grup olarak tanımladı; Reko Diq madenine saldırı; Pakistan Doha sürecinde terörle mücadele grubu önerdi."
+   },
+   {
+    "t": "8–23 Aralık 2026",
+    "d": "Pakistan Nimruz ve Paktika’yı vurdu; Reko Diq’te sekiz rehinenin öldürüldüğü açıklandı, maden faaliyeti durdu."
    }
   ],
   "gelecek": [
@@ -1803,35 +1781,23 @@ const H = [
    }
   ],
   "izle": [
-   "Taliban’ın TTP’ye karşı adımları ve Doha sürecindeki öneriye yanıt",
-   "Reko Diq saldırısının ardından rehinelerin durumu ve Belucistan’daki saldırılar",
-   "Torham ve Çaman kapılarının durumu",
-   "9–10 Aralık İslamabad Konklavı’nda Afganistan oturumu"
+   "Taliban’ın Paktika saldırısına yanıtı",
+   "Belucistan’daki saldırılar ve Reko Diq’in geleceği",
+   "Pakistan–Hindistan arasındaki suçlamalar",
+   "Torham ve Çaman kapılarının durumu"
   ],
   "kaynak": [
    {
-    "ad": "KabulNow: EİT zirvesi, BM raporu ve Reko Diq (5 Aralık)",
-    "u": "https://kabulnow.com/2026/12/pakistan-pm-says-regional-countries-face-terrorism-threats-originating-from-afghanistan/"
+    "ad": "Euronews: Paktika’ya hava saldırısı (23 Aralık)",
+    "u": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
    },
    {
-    "ad": "Amu TV: Pakistan’ın Doha süreci önerisi (6 Aralık)",
-    "u": "https://amu.tv/258298"
+    "ad": "Al Jazeera: Barrick mücbir sebep ilan etti (22 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
    },
    {
-    "ad": "Express Tribune (DID Press): Taliban’ın adımlarına dair işaretler (23–26 Kasım)",
-    "u": "https://en.didpress.com/41046/"
-   },
-   {
-    "ad": "Arab News PK: sınır kapanmasının ticarete etkisi (12 Kasım)",
-    "u": "https://www.arabnews.pk/pakistan/has-pakistan-closed-its-own-leverage-3006808"
-   },
-   {
-    "ad": "FDD: TTP saldırısında 10 polis öldü (12 Kasım)",
-    "u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
-   },
-   {
-    "ad": "Long War Journal: sınır çatışmaları sürüyor (29 Ekim)",
-    "u": "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"
+    "ad": "GOV.UK: Pakistan seyahat tavsiyesi (23 Aralık)",
+    "u": "https://www.gov.uk/foreign-travel-advice/pakistan"
    }
   ]
  },
@@ -1851,25 +1817,24 @@ const H = [
   "ulke": [
    "104"
   ],
-  "guncel": "1 Aralık 2026",
-  "ozet": "BM İnsan Hakları Yüksek Komiseri Türk, UAD’nin soykırım kararına rağmen ordunun saldırılarını sürdürmesinden “dehşete düştüğünü” söyledi; 26 Kasım’dan bu yana yaklaşık 80 sivil öldürüldü. Min Aung Hlaing kararın bazı gerekliliklerine uymayacaklarını açıklamıştı.",
+  "guncel": "22 Aralık 2026",
+  "ozet": "Myanmar Now’a göre 19–20 Aralık’ta Karenni ve Rakhine’deki hava saldırılarında, aralarında altı yaşın altında dört kardeşin de bulunduğu en az 18 kişi öldü. Çin ve Rusya, 7 Aralık’taki Güvenlik Konseyi oturumunda soykırım kararının ardından yaptırıma karşı çıktı.",
   "bugun": [
-   "Uluslararası Adalet Divanı 19 Kasım’da 9’a karşı 6 oyla Myanmar’ın 2017’de Rohingyalara karşı soykırım işlediğine hükmetti; mahkeme ilk kez bir devleti soykırımdan sorumlu buldu ve tazminat ile güvenli, gönüllü dönüş öngördü. 2017 operasyonunu yöneten ve 2026’da cumhurbaşkanı olan Min Aung Hlaing 26 Kasım’daki kabine toplantısında davayı “tek taraflı bir suçlama” olarak niteledi, ülkenin uygunsuz gördüğü gerekliliklere uymayacağını, ancak “sorumlu bir ülkeye yakışır” adımlar atacağını söyledi. İngiltere beş üst düzey subaya yaptırım uyguladı, savunma ataşesini sınır dışı etti; BM Güvenlik Konseyi’nin İngiltere’nin talebiyle 7 Aralık’ta kapalı oturumla toplanması bekleniyor.",
-   "AFP’nin 1 Aralık haberine göre BM İnsan Hakları Yüksek Komiseri Volker Türk, mahkeme kararına rağmen ordunun şiddet kampanyasını sürdürmesinden “dehşete düştüğünü” söyledi ve önceki perşembeden bu yana yaklaşık 80 sivilin öldürüldüğünü bildirdi. Moebye yakınındaki bir düğüne yapılan saldırıda yerel bir yardım grubunun başına göre 21, bir tanığa göre 17 kişi öldü; Rakhine’deki Mrauk-U’da 28 Kasım’daki saldırılarda bir cenaze kuruluşunun başına göre 29 kişi öldü. 26 Kasım’da Magway’de bir okul ve manastırın bulunduğu yerleşkeye yapılan saldırıda Ulusal Birlik Hükümeti yaklaşık 20 sivil ve 9 direnişçinin öldüğünü açıklamış, devlet medyası sivil kayıp olmadığını savunmuştu.",
-   "Ordunun atadığı seçim kurulu, savaş nedeniyle oy kullanılamayan bölgeleri de kapsayan ara seçimlerin 4 Nisan 2027’de 55 seçim çevresinde yapılacağını açıkladı; ASEAN Manila zirvesinde Myanmar’la “yapıcı ve ilkeli” ilişkiyi sürdürme kararı aldı. ACLED savaşta 100 binden fazla kişinin öldüğünü tahmin ediyor; Aung San Suu Kyi hâlâ cezaevinde."
+   "Ordu bir yandan yeni bir barış süreci planını öne çıkarırken hava saldırılarını artırıyor. 20 Aralık’ta Karenni eyaletinde Mawchi’nin batısındaki bir köye düzenlenen saldırıda sekiz kişi öldü; Rakhine’de Ramree kenti de vuruldu. Rakamlar yerel kaynaklara ve direniş yönetimlerine dayanıyor.",
+   "Uluslararası Adalet Divanı 19 Kasım’da Myanmar’ın 2017’de Rohingyalara soykırım uyguladığına hükmetmişti. Konsey 7 Aralık’ta 2024’ten beri ilk açık Myanmar oturumunu yaptı: İngiltere kararı dönüm noktası olarak niteledi, Çin yaptırımın durumu karmaşıklaştıracağını söyledi, Rusya Batı’yı suçladı, ABD yükün paylaşılmasını istedi. Ordu yönetimi kararın bazı gerekliliklerine uymayacağını açıklamıştı."
   ],
   "rakam": [
+   {
+    "k": "19–20 Aralık hava saldırılarında ölü",
+    "v": "18+"
+   },
    {
     "k": "Tahmini can kaybı (ACLED)",
     "v": "100.000+"
    },
    {
-    "k": "26 Kasım’dan beri hava saldırılarında ölen sivil (BM, 1 Aralık)",
-    "v": "~80"
-   },
-   {
-    "k": "Bangladeş’e sığınan Rohingya",
-    "v": "700.000+"
+    "k": "Öldürülen ya da sakat kalan çocuk (UNICEF)",
+    "v": "2.500+"
    },
    {
     "k": "UAD kararı",
@@ -1912,6 +1877,10 @@ const H = [
    {
     "t": "26 Kasım–1 Aralık 2026",
     "d": "Karardan sonraki hava saldırılarında yaklaşık 80 sivil öldü; BM insan hakları şefi “dehşete düştüğünü” söyledi."
+   },
+   {
+    "t": "7–20 Aralık 2026",
+    "d": "BM Güvenlik Konseyi soykırım kararını görüştü, ortak adım çıkmadı; Karenni ve Rakhine’deki hava saldırılarında en az 18 kişi öldü."
    }
   ],
   "gelecek": [
@@ -1932,39 +1901,23 @@ const H = [
    }
   ],
   "izle": [
-   "BM Güvenlik Konseyi’nin 7 Aralık’taki kapalı oturumu",
+   "Ordunun yeni barış süreci planı",
    "UAD kararına uyum ve yeni yaptırımlar",
    "Sivil yerleşimlere hava saldırıları",
-   "Ara seçim öncesi ordunun toprak kazanma hamleleri"
+   "4 Nisan 2027 ara seçimleri"
   ],
   "kaynak": [
    {
-    "ad": "Myanmar Now (AFP): BM karar sonrası şiddetten dehşete düştü (1 Aralık)",
-    "u": "https://myanmar-now.org/en/news/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/"
+    "ad": "Myanmar Now (KhanList): hafta sonu saldırılarında 18 ölü (22 Aralık)",
+    "u": "https://khanlist.com/story/four-young-siblings-among-18-killed-in-myanmar-junta-54208cf6"
    },
    {
-    "ad": "AP (DVB): hava saldırılarında 70’ten fazla ölü (30 Kasım)",
-    "u": "https://english.dvb.no/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/"
+    "ad": "BM: Güvenlik Konseyi oturumu (7 Aralık)",
+    "u": "https://press.un.org/en/2026/sc16525.doc.htm"
    },
    {
-    "ad": "AP (Yahoo): Min Aung Hlaing karara kısmen uymayacak (26 Kasım)",
-    "u": "https://ca.news.yahoo.com/myanmars-leader-says-country-refuse-104448378.html"
-   },
-   {
-    "ad": "Al Jazeera: UAD’nin soykırım kararı (19 Kasım)",
-    "u": "https://www.aljazeera.com/news/2026/11/19/un-top-court-finds-myanmar-killed-10000-rohingya-as-it-rules-on-genocide"
-   },
-   {
-    "ad": "HRW: UAD kararı (19 Kasım)",
-    "u": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
-   },
-   {
-    "ad": "Reuters (The Star): ASEAN’ın tutumu (15 Kasım)",
-    "u": "https://www.thestar.com.my/news/world/2026/11/15/asean-to-continue-039constructive-and-principled-engagement039-with-myanmar-bloc039s-chair-philippines-says"
-   },
-   {
-    "ad": "AFP (The Star): ara seçim kararı (6 Kasım)",
-    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/06/myanmar-announces-by-elections-expanding-parliament-writ-and-confident-of-holding-on-to-territories"
+    "ad": "Myanmar Now: Çin ve Rusya’nın tutumu (Aralık)",
+    "u": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/"
    }
   ]
  },
@@ -1984,29 +1937,28 @@ const H = [
   "ulke": [
    "862"
   ],
-  "guncel": "2 Aralık 2026",
-  "ozet": "Rubio’nun yol haritası 11 Aralık’a kadar 32 yeni yüksek mahkeme yargıcının atanmasını, ardından yeni seçim kurulu ve başkanlığın boşaldığının ilanını öngörüyor; Machado aday olacağını ve seçimin altı ay içinde, belki 24 Temmuz 2027’de yapılabileceğini söyledi. Beşinci tur görüşmelerin 10 Aralık’ta başlaması bekleniyor.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "Beşinci görüşme turu 16 Aralık’ta Yüksek Mahkeme (TSJ) gündemiyle açıldı, ancak Ulusal Meclis yargıçları seçmeden yıl sonu arasına girdi. Atamalar ve ardından gelecek seçim kurulu değişikliği 2027’nin ilk çeyreğine kaldı.",
   "bugun": [
-   "ABD destekli görüşmelerin dördüncü turu, 20 Kasım’daki planlı bitişten sonra uzatılarak 23 Kasım’da Caracas’ta sona erdi. Taraflar sekiz maddelik ortak bildiri yayımladı: siyasi partilere dair kuralların ulusal istişareye açılması ve mevcut partilerin yeniden onaydan geçmesi, nefret yasasının gözden geçirilmesi ve yayın lisanslarının düzenlenmesi gibi başlıklar çoğunlukla “çalışmaya devam” taahhüdü niteliğinde. CNE’nin yenilenmesi, siyasi yasakların kaldırılması ve tutuklu tahliyeleri konusunda anlaşma çıkmadı; beşinci turun aralıkta yapılması bekleniyor. Machado’nun hareketi masada değil ve partisi hâlâ resmî kayıt yaptıramıyor.",
-   "Yüksek Mahkeme (TSJ) için 1.343 başvuru yapılmıştı. María Corina Machado 1 Aralık’ta yayımlanan Newsmax röportajında cumhurbaşkanlığına aday olacağını doğruladı ve Rubio’nun planına güvendiğini söyledi: plan 11 Aralık’a kadar 32 yeni TSJ yargıcının atanmasını, ardından yeni bir Ulusal Seçim Konseyi (CNE) kurulmasını ve başkanlığın boşaldığının ilanını öngörüyor; Machado’ya göre seçim yaklaşık altı ay sonra, belki 24 Temmuz 2027’de yapılabilir. Latin Times’a göre beşinci turun 10 Aralık’ta başlaması bekleniyor, ancak Rubio’nun ekimde çizdiği sıra dördüncü tur bildirisinde resmîleşmedi. Machado tutuklu sayısını 400’ün üzerinde verirken Foro Penal 9 Kasım itibarıyla 321 siyasi tutuklu sayıyor; geçici devlet başkanı Delcy Rodríguez aralıkta af ilan edileceğini, sayı ve tarih vermeden açıkladı.",
-   "Sağlık, eğitim ve üniversite sendikaları 16 Kasım’daki 12 saatlik iş bırakmanın ardından 24–25 Kasım’da 48 saatlik eylem yaptı. Sol eğilimli La Izquierda Diario’ya göre 24 Kasım’da Miraflores’e yürüyen kalabalık polis barikatlarıyla durduruldu ve arbede yaşandı; yaralı sayısı doğrulanamadı. Sendikalar 2022’den beri donmuş asgari ücretin ve düşük yıl sonu ikramiyelerinin iyileştirilmesini istiyor; Rodríguez 2027’de dört gelir artışı yapılacağını açıkladı."
+   "Rubio’nun planı 11 Aralık’a kadar 32 yargıcın atanmasını, sonra seçim kurulunun (CNE) yenilenmesini, ardından başkanlığın boşaldığının ilanı ve altı ay içinde seçim yapılmasını öngörüyordu. Adaylık komitesi 1.343 başvuruyu kaydedip 237 itirazı inceledi; Meclis’in tatili tahminen 5 Ocak’a kadar sürecek. Muhalefet heyetinin başkanı Dinorah Figuera “zamana karşı yarışmadıklarını” söyledi.",
+   "Meclis 21 Aralık’ta, yaptırım çağrısı yapanlara 30 yıla kadar hapis öngören Simón Bolívar Yasası’nın kaldırılmasını ilk görüşmede onayladı; ikinci görüşme 2027’de. Foro Penal’in 21 Aralık’ta aktarılan sayımına göre en az 94 kişi siyasi nedenlerle tutuklu; kasımda bu sayı 321’di. Serbest bırakılanların birçoğu hâlâ adli kontrol altında."
   ],
   "rakam": [
    {
-    "k": "TSJ’ye atanacak yargıç (hedef 11 Aralık)",
+    "k": "Siyasi tutuklu (Foro Penal, 21 Aralık)",
+    "v": "94+"
+   },
+   {
+    "k": "Seçilmeyi bekleyen TSJ yargıcı",
     "v": "32"
    },
    {
-    "k": "TSJ başvurusu",
-    "v": "1.343"
+    "k": "TSJ başvurusu / incelenen itiraz",
+    "v": "1.343 / 237"
    },
    {
-    "k": "Siyasi tutuklu (Foro Penal, 9 Kasım)",
-    "v": "321"
-   },
-   {
-    "k": "Beşinci turun beklenen başlangıcı",
-    "v": "10 Aralık 2026"
+    "k": "Meclis tatilinin tahmini bitişi",
+    "v": "5 Ocak 2027"
    }
   ],
   "gecmis": [
@@ -2041,59 +1993,43 @@ const H = [
    {
     "t": "1–2 Aralık 2026",
     "d": "Machado adaylığını doğruladı ve TSJ atamaları için 11 Aralık hedefini aktardı; Rodríguez aralıkta af sözü verdi."
+   },
+   {
+    "t": "16–23 Aralık 2026",
+    "d": "Beşinci tur başladı; TSJ yargıçları seçilemeden Meclis tatile girdi; Simón Bolívar Yasası’nın kaldırılması ilk görüşmede kabul edildi."
    }
   ],
   "gelecek": [
    {
     "ad": "Uzayan “istikrar” aşaması",
     "ol": "Daha olası",
-    "d": "CNE ve siyasi yasaklar başlıkları ertelendikçe seçim takvimi belirsiz kalır; petrol gelirleri ve yaptırım muafiyetleri üzerinden ABD etkisi sürer."
+    "d": "TSJ ve CNE yenilenmesi ertelendikçe seçim takvimi belirsiz kalır; ABD etkisi petrol gelirleri ve yaptırım muafiyetleri üzerinden sürer."
    },
    {
-    "ad": "Kurumların yenilenmesiyle seçim takvimi",
+    "ad": "İlk çeyrekte kurumların yenilenmesi",
     "ol": "Olası",
-    "d": "TSJ aralık ortasında, CNE ardından kurulursa başkanlığın boşaldığının ilanı ve altı ay içinde seçim yolu açılabilir; muhalefet heyeti 2027’yi olası görüyor."
+    "d": "Meclis ocakta yargıçları seçer ve CNE ardından kurulursa 2027’nin ikinci yarısında seçim yolu açılabilir."
    },
    {
     "ad": "Ücret eylemlerinin büyümesi",
     "ol": "Olası",
-    "d": "İkramiye ve ücret talepleri karşılanmazsa kamu sektöründe grev ve sokak eylemleri sertleşebilir."
+    "d": "İkramiye ve ücret talepleri karşılanmazsa kamu sektöründe grevler sertleşebilir."
    }
   ],
   "izle": [
-   "11 Aralık’a kadar 32 TSJ yargıcının atanması",
-   "10 Aralık’ta beklenen beşinci tur ve CNE’nin yenilenmesi",
-   "Aralıktaki af ve tutuklu tahliyeleri",
-   "Kamu sendikalarının yeni grev kararları"
+   "Meclis’in ocakta TSJ yargıçlarını seçmesi",
+   "CNE’nin yenilenmesi",
+   "Kalan siyasi tutukluların durumu",
+   "Simón Bolívar Yasası’nın ikinci görüşmesi"
   ],
   "kaynak": [
    {
-    "ad": "CiberCuba: Machado ve Rubio’nun takvimi (2 Aralık)",
-    "u": "https://en.cibercuba.com/noticias/2026-12-02-u1-e207888-s27061-nid347199-maria-corina-machado-confia-marco-rubio-seis-meses"
+    "ad": "El Diario: diyalog turlarının bilançosu (23 Aralık)",
+    "u": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/"
    },
    {
-    "ad": "Latin Times: beşinci tur ve dördüncü tur bildirisi (Aralık)",
-    "u": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
-   },
-   {
-    "ad": "Radio América: dördüncü tur CNE’siz kapandı (24 Kasım)",
-    "u": "https://www.radioamericave.com/2026/11/mesa-de-dialogo-aplaza-el-cne-y.html"
-   },
-   {
-    "ad": "Moncloa: parti kuralları uzlaşısı ve seçim sırası (25 Kasım)",
-    "u": "https://www.moncloa.com/2026/11/25/elecciones-venezuela-cne-reforma-3474465"
-   },
-   {
-    "ad": "Infobae (EFE): Figuera, 2027’de seçim olasılığı (25 Kasım)",
-    "u": "https://www.infobae.com/venezuela/2026/11/25/dinorah-figuera-hay-una-posibilidad-real-de-que-en-2027-en-venezuela-haya-elecciones/"
-   },
-   {
-    "ad": "América Económica: sendikaların Miraflores yürüyüşü (23 Kasım)",
-    "u": "https://americaeconomica.com/noticia/venezuela/los-gremios-de-salud-y-educacion-de-venezuela-marcharan-a-miraflores-para-exigir-mejores-salarios-y-aguinaldos.html"
-   },
-   {
-    "ad": "Reuters (BOE Report): petrol ihracatı (3 Kasım)",
-    "u": "https://boereport.com/2026/11/03/venezuelas-oil-exports-unchanged-amid-stagnant-output-high-freight-rates-data-shows/"
+    "ad": "Infobae: beşinci tur başladı (17 Aralık)",
+    "u": "https://www.infobae.com/venezuela/2026/12/17/el-chavismo-y-la-oposicion-abrieron-el-quinto-ciclo-de-dialogo-para-tratar-de-concretar-un-nuevo-tribunal-supremo-de-justicia/"
    }
   ]
  },
@@ -2113,29 +2049,28 @@ const H = [
   "ulke": [
    "192"
   ],
-  "guncel": "7 Aralık 2026",
-  "ozet": "Díaz-Canel 4 Aralık’ta Havana üzerinde muhalif bildiriler atan küçük bir uçağın hava sahasını “açıkça ihlal ettiğini” söyledi. CIA Direktörü Ratcliffe, Maduro’yu yakalayan ABD ekibinin artık Küba’ya odaklandığını söyledi ve Kubalı yöneticileri uyardı.",
+  "guncel": "22 Aralık 2026",
+  "ozet": "New York Times’a göre ABD, Küba’da olası askerî ya da örtülü saldırılar için planlamayı hızlandırdı; yüzlerce deniz piyadesi ve özel kuvvet mensubu Guantánamo’ya gönderiliyor. Trump henüz karar vermedi; Díaz-Canel diyaloğa açık olduklarını ama tehdidi ciddiye aldıklarını söyledi.",
   "bugun": [
-   "Küba Devlet Başkanı Miguel Díaz-Canel 4 Aralık’ta X’te, küçük bir uçağın Havana üzerinde uçarak “Küba Halkının Bağımsızlık Bildirgesi” başlıklı hükümet karşıtı bildiriler atmasını hava sahasının “açık ihlali” ve karşıdevrimci bir provokasyon olarak niteledi; Washington’daki Küba Büyükelçiliği de iç işlere müdahaleyi reddetti. Uçağın nereden geldiği ve kimin sorumlu olduğu açıklanmadı.",
-   "CIA Direktörü John Ratcliffe, ocakta Maduro’yu yakalayan ABD askerî ve istihbarat ekibinin artık Küba’ya odaklandığını, Kubalı yöneticilere “Maduro’nun başına gelenin sizin başınıza gelmesine izin vermeyin” dediğini söyledi; olası bir eylemin kararının Trump ve Rubio’da olduğunu belirtti. CNN’in 26 Kasım’da konuştuğu bir ABD’li yetkili de ara seçim yenilgisinin politikayı yumuşatmayacağını söylemişti. Trump kasımda askerî gücü “kesinlikle değerlendireceğini” söylemiş, Díaz-Canel “savaş zamanı yapılarının” devreye alındığını açıklamıştı.",
-   "Elektrik krizi sürüyor: UNE verilerine göre 28 Kasım akşamı en yüksek açık 1.767 MW oldu. Havalimanlarında jet yakıtı bulunmadığını bildiren NOTAM’lar 1 Aralık’a kadar uzatılmıştı; Latin Times’a göre on havalimanını etkileyen sıkıntı şubattan beri sürüyor, Venezuela’nın Conviasa’sı 13 Kasım’da Caracas–Havana seferlerine yeniden başladı. 2026 bütçe açığı tavanı yaklaşık 138 milyar pesoya çıkarıldı; ECLAC ekonominin 2026’da yüzde 10,3 küçüleceğini tahmin ediyor."
+   "Habere göre seçenekler arasında Küba’nın İHA filosuna saldırı var; Maduro operasyonuna benzer bir baskın şimdilik daha az olası görülüyor. ABD keşif uçuşları son haftalarda arttı. Trump, G20 zirvesinde Küba’yı “başarısız bir ülke” olarak niteleyip “önümüzdeki iki yılda” bir şey olacağını söyledi. Üst düzey Kübalı yöneticilerin Türkiye’ye sürgüne gitmesini öngören ABD planının önemli engellere takıldığı bildirildi.",
+   "Küba savunma bölgelerini güçlendirdi, yedekleri ve milisleri hazırladı. Ülkede yaygın elektrik kesintileri ve gıda kıtlığı var; Çin’in desteğiyle güneş enerjisine geçiş sürüyor. ABD Dışişleri aralarında bir Küba–Çin güneş paneli ithalatçısının da bulunduğu beş kişi ve 11 kuruluşa yaptırım uyguladı. Democracy Now’a konuşan bir gazeteci, çoğu Kübalının günde yaklaşık iki saat elektrik alabildiğini söyledi."
   ],
   "rakam": [
    {
-    "k": "Akşam zirvesindeki elektrik açığı (UNE, 28 Kasım)",
-    "v": "1.767 MW"
+    "k": "ABD’nin yakıt ablukası",
+    "v": "Ocak 2026’dan beri"
    },
    {
-    "k": "2026 bütçe açığı tavanı",
-    "v": "~138 mlr peso (+%85)"
+    "k": "Son yaptırımlar (kişi / kuruluş)",
+    "v": "5 / 11"
    },
    {
     "k": "2026 küçülme tahmini (ECLAC)",
-    "v": "%10,3"
+    "v": "%11,5"
    },
    {
-    "k": "ABD yardım programı",
-    "v": "100 mn $"
+    "k": "Guantánamo’ya gönderilen ABD askeri (NYT)",
+    "v": "Yüzlerce"
    }
   ],
   "gecmis": [
@@ -2170,59 +2105,51 @@ const H = [
    {
     "t": "4–7 Aralık 2026",
     "d": "Havana üzerinde bildiri atan uçak tartışması; Ratcliffe Maduro operasyonunu yürüten ekibin Küba’ya odaklandığını söyledi."
+   },
+   {
+    "t": "13–22 Aralık 2026",
+    "d": "ABD’nin olası saldırı planlamasını hızlandırdığı ve Guantánamo’ya asker gönderdiği bildirildi; Küba savunma hazırlığını artırdı."
    }
   ],
   "gelecek": [
    {
     "ad": "Uzayan insani kriz",
     "ol": "Daha olası",
-    "d": "Abluka sürer; elektrik açığı, bütçe açığı ve göç baskısı derinleşir."
+    "d": "Yakıt baskısı sürer; elektrik kesintileri, bütçe açığı ve göç baskısı derinleşir."
+   },
+   {
+    "ad": "Sınırlı ABD saldırısı ya da örtülü operasyon",
+    "ol": "Olası",
+    "d": "Planlama ve asker sevkiyatı ihtimali artırdı; yetkililere göre karar verilmedi ve hazırlık baskı kampanyasının parçası da olabilir."
    },
    {
     "ad": "Ekonomik taviz karşılığı gevşeme",
     "ol": "Olası",
-    "d": "Yönetim, ayakta kalmak için ekonomik serbestleşmeyi genişletir ve yardım kanallarını büyütür."
-   },
-   {
-    "ad": "ABD askerî harekâtı",
-    "ol": "Düşük olasılık",
-    "d": "Seçeneklerin en radikali; Trump görev süresi içinde meseleyi “halletme” isteğini dile getirse de kamuoyu ve Kongre’deki itirazlar sürüyor."
+    "d": "Yönetim ayakta kalmak için ekonomik serbestleşmeyi genişletir ve yardım kanallarını büyütür."
    }
   ],
   "izle": [
-   "ABD’nin Küba’ya yönelik olası adımları ve Ratcliffe’in uyarısının devamı",
-   "Hava sahası ihlalleri ve bildiri uçuşları",
-   "Yakıt tedariki ve havalimanlarında jet yakıtı durumu",
-   "UNE’nin günlük açık verileri"
+   "Trump’ın Küba kararı ve Guantánamo’daki yığınak",
+   "1 Ocak devrim yıldönümü çevresindeki gelişmeler",
+   "Yakıt tedariki ve elektrik kesintileri",
+   "Olası ABD–Küba diyaloğu"
   ],
   "kaynak": [
    {
-    "ad": "aNews (AA): Küba hava sahası ihlalini kınadı (4 Aralık)",
-    "u": "https://anews.com.tr/world/2026/12/04/cuba-denounces-airspace-violation-after-aircraft-drops-leaflets-over-havana"
+    "ad": "Inquirer (NYT): ABD’nin saldırı planlaması (22 Aralık)",
+    "u": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
    },
    {
-    "ad": "Khanlist (AP): Ratcliffe, ekip Küba’ya odaklandı (7 Aralık)",
-    "u": "https://khanlist.com/story/cia-director-says-cuba-now-focus-of-us-team-that-captured-4d0ce53b"
+    "ad": "Democracy Now: Küba’da insani durum (22 Aralık)",
+    "u": "https://www.democracynow.org/2026/12/22/us_pressure_campaign_cuba"
    },
    {
-    "ad": "Latin Times: jet yakıtı NOTAM’ları (14 Kasım)",
-    "u": "https://www.latintimes.com/cuba-extends-jet-fuel-blackout-major-airports-601338"
+    "ad": "Diario de Cuba: ECLAC büyüme tahminleri (17 Aralık)",
+    "u": "https://diariodecuba.com/economia/1797535913_70308.html"
    },
    {
-    "ad": "CiberCuba (CNN’e dayanarak): ABD’li yetkilinin uyarısı (26 Kasım)",
-    "u": "https://en.cibercuba.com/noticias/2026-11-26-u1-e129488-s27061-nid346687-funcionario-estados-unidos-lanza-advertencia-al"
-   },
-   {
-    "ad": "Directorio Cubano: UNE’nin 29 Kasım tahmini",
-    "u": "https://www.directoriocubano.info/noticias/apagones-cuba-pronostico-une-29-noviembre-2026/"
-   },
-   {
-    "ad": "Latin Times: bütçe açığı tavanı yükseltildi (28 Kasım)",
-    "u": "https://latintimes.com/cuba-raises-2026-fiscal-deficit-ceiling-601900"
-   },
-   {
-    "ad": "Newsweek: Küba Trump’ın iki yılına dayanabilir mi (14 Kasım)",
-    "u": "https://newsweek.com/can-cuba-survive-two-more-years-of-trump-12713534"
+    "ad": "Fox News: yeni yaptırımlar ve Trump’ın sözleri (18 Aralık)",
+    "u": "https://foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
    }
   ]
  },
@@ -2241,29 +2168,28 @@ const H = [
   "ulke": [
    "840"
   ],
-  "guncel": "4 Aralık 2026",
-  "ozet": "AP, Minnesota 1. bölgeyi yeniden sayımın ardından 3 Aralık’ta Demokrat Jake Johnson’a verdi; AP’nin aktardığına göre Demokratlar Temsilciler Meclisi’nde 260 sandalyeye ulaştı. Senato Demokratları 1 Aralık’ta Schumer’i yeniden lider seçti; hükümet finansmanı 11 Aralık’ta bitiyor.",
+  "guncel": "23 Aralık 2026",
+  "ozet": "NBC News’e göre Cumhuriyetçiler 12 Aralık’ta Louisiana’daki iki ikinci turu kazandı; Temsilciler Meclisi dağılımı 260 Demokrat, 175 Cumhuriyetçi oldu. Kongre 19 Mart’a kadar geçici bütçe geçirdi, Trump’ın Epstein belgeleri vetosunu geçersiz kıldı ve çip ihracatı yasasını oybirliğiyle kabul etti.",
   "bugun": [
-   "AP, yeniden sayımın tamamlanmasının ardından Minnesota 1. bölge yarışını 3 Aralık’ta Demokrat Jake Johnson’a verdi; Johnson, görevdeki Cumhuriyetçi Brad Finstad’ın yaklaşık 325 bin oyda 317 oy önünde (yeniden sayım öncesi 324). CP24’ün aktardığı AP haberine göre bu, 3 Kasım seçimlerinden açık kalan son Temsilciler Meclisi yarışıydı ve Demokratlar 260 sandalyeye ulaştı; Louisiana 5. ve 6. bölgeler 12 Aralık’ta ikinci tura gidiyor. AP’nin 24 Kasım sayımı Cumhuriyetçilere 173 sandalye veriyordu; buna göre 435 sandalyenin 433’ü belli. Senato’da AP çağrılarına dayanan dağılım Demokratlar 56 (iki bağımsız dahil), Cumhuriyetçiler 44. Rakamlar kesinleşmeyle değişebilir.",
-   "Senato Demokratları 1 Aralık’ta kapalı oturumda gizli oyla Chuck Schumer’i yeni dönem için yeniden lider seçti; ilerici grupların desteklediği Chris Van Hollen’ın meydan okuması sonuçsuz kaldı, oy dağılımı açıklanmadı. Temsilciler Meclisi Demokratları Hakeem Jeffries’i Meclis Başkanlığı’na aday göstermişti; oylama yeni Kongre’nin toplanacağı 3 Ocak 2027’de. Cumhuriyetçiler Temsilciler Meclisi’nde Jim Jordan’ı, Senato’da John Thune’u lider seçmişti.",
-   "Federal hükümetin finansmanı 11 Aralık’ta bitiyor ve 12 yıllık ödenek tasarısının hiçbiri tamamlanmadı; Newsweek’e göre en olası yol geçici bütçe. Cumhuriyetçi Senatör Mike Rounds şubat ya da marta uzanan bir uzatma beklediğini söyledi; Beyaz Saray 31 Mart’a kadar uzatma ile ek savunma ve Golden Dome fonu istiyor; bazı Demokratlar şubatta bitecek kısa bir uzatmayı tercih ediyor, dört senatör İran savaşı finansmanına sınır getirilmesini talep ediyor. Bir kapanma, bu yılki üçüncü finansman kesintisi olur."
+   "Louisiana’nın 5. bölgesini Gabe Firment, 6. bölgesini Blake Miguez kazandı; sonuçlar eyalet onayına kadar resmî değil. Senato’da AP çağrılarına dayanan dağılım 56 Demokrat (iki bağımsız dahil), 44 Cumhuriyetçi. Yeni Kongre ocak başında göreve başlayacak.",
+   "Senato 11 Aralık’ta geçici bütçeyi 82’ye karşı 14 oyla kabul ederek kapanmayı önledi; metin İran’daki saldırı operasyonlarının finansmanını kesecek değişikliği içermiyor. Kongre 17 Aralık’ta Trump’ın Epstein belgeleri yasasına vetosunu Temsilciler Meclisi’nde 415–5, Senato’da 98–1 oyla geçersiz kıldı. Çin’e gelişmiş yapay zekâ çipi ihracatını sınırlayan yasa Senato’dan 20 Aralık’ta oybirliğiyle, Temsilciler Meclisi’nden 21 Aralık’ta 331–0 geçti; Trump’ın imzalayıp imzalamayacağı belirsiz. Savunma yetki yasası (NDAA) ise ilerleyemedi."
   ],
   "rakam": [
    {
-    "k": "Temsilciler Meclisi: Demokratlar (AP, 3 Aralık)",
-    "v": "260"
+    "k": "Temsilciler Meclisi: Demokrat / Cumhuriyetçi (NBC News)",
+    "v": "260 / 175"
    },
    {
-    "k": "Temsilciler Meclisi: Cumhuriyetçiler (AP, 24 Kasım sayımı)",
-    "v": "173"
-   },
-   {
-    "k": "Senato: Demokratlar / Cumhuriyetçiler (AP çağrıları, iki bağımsız dahil)",
+    "k": "Senato: Demokrat / Cumhuriyetçi (AP çağrıları)",
     "v": "56 / 44"
    },
    {
     "k": "Geçici bütçenin bitişi",
-    "v": "11 Aralık 2026"
+    "v": "19 Mart 2027"
+   },
+   {
+    "k": "Çip ihracatı yasası, Temsilciler Meclisi",
+    "v": "331–0"
    }
   ],
   "gecmis": [
@@ -2290,65 +2216,57 @@ const H = [
    {
     "t": "1–3 Aralık 2026",
     "d": "Schumer yeniden Senato Demokrat lideri seçildi; AP Minnesota 1. bölgeyi yeniden sayımdan sonra Demokratlara verdi."
+   },
+   {
+    "t": "11–21 Aralık 2026",
+    "d": "Geçici bütçe 19 Mart’a uzatıldı; Louisiana ikinci turlarıyla ara seçim tamamlandı; Kongre Epstein vetosunu geçersiz kıldı ve çip ihracatı yasasını geçirdi."
    }
   ],
   "gelecek": [
    {
     "ad": "Veto ve denetim dönemi",
     "ol": "Daha olası",
-    "d": "Sayımdaki dağılıma göre, Ocak 2027’de göreve başlayacak Kongre ile Beyaz Saray arasında denetim, bütçe ve veto eksenli bir çekişme dönemi beklenir."
+    "d": "Ocakta göreve başlayacak Kongre ile Beyaz Saray arasında denetim, bütçe ve veto eksenli bir çekişme dönemi beklenir."
    },
    {
-    "ad": "Aralıkta kısa vadeli bütçe uzatması",
+    "ad": "Mart ayında yeni bütçe krizi",
     "ol": "Olası",
-    "d": "11 Aralık öncesi yeni bir geçici bütçe kabul edilerek asıl pazarlık yeni Kongre’ye bırakılabilir; savunma paketi ve İran tartışması kapanma riskini canlı tutuyor."
+    "d": "19 Mart’a yaklaşılırken İran savaşının finansmanı ve harcama öncelikleri kapanma riskini yeniden doğurabilir."
    },
    {
     "ad": "Dış politikada hızlanma",
     "ol": "Olası",
-    "d": "Yönetim, yeni Kongre toplanmadan İran, Ukrayna ve Küba dosyalarında sonuç almaya çalışabilir."
+    "d": "Yönetim ocakta İran ve Küba dosyalarında karar almaya yönelebilir."
    }
   ],
   "izle": [
-   "11 Aralık finansman tarihi ve olası geçici bütçe",
-   "Louisiana ikinci turları (12 Aralık)",
-   "Yeni Kongre’nin 3 Ocak 2027’de toplanması ve Meclis Başkanlığı oylaması",
-   "İran savaşı finansmanına sınır tartışması"
+   "Trump’ın çip ihracatı yasasına kararı",
+   "Yeni Kongre’nin göreve başlaması ve Meclis Başkanlığı oylaması",
+   "İran savaşı finansmanı tartışması",
+   "19 Mart bütçe tarihi"
   ],
   "kaynak": [
    {
-    "ad": "PBS (AP): Schumer yeniden lider seçildi (1 Aralık)",
-    "u": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+    "ad": "Nacionale (NBC News): Louisiana ikinci turları (12 Aralık)",
+    "u": "https://www.nacionale.com/en/articles/when-do-polls-close-louisiana-runoff-today-december-12-house-district-5-6"
    },
    {
-    "ad": "CP24 (AP): Minnesota 1. bölge yeniden sayım sonrası (3 Aralık)",
-    "u": "https://www.cp24.com/news/world/2026/12/04/democrat-wins-minnesota-us-house-district-following-recount-flipping-gop-held-seat/"
+    "ad": "Government Executive: geçici bütçe geçti (11 Aralık)",
+    "u": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
    },
    {
-    "ad": "Newsweek: 11 Aralık finansman tarihi (30 Kasım)",
-    "u": "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991"
+    "ad": "ABC News: çip ihracatı yasası (21 Aralık)",
+    "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    },
    {
-    "ad": "GSM Global News: AP Tennessee 4. bölgeyi çağırdı (24 Kasım)",
-    "u": "https://gsmglobalnews.com/article/d20261124-broderick1.html"
-   },
-   {
-    "ad": "Fox 17: Broderick’in zaferi, AP (24 Kasım)",
-    "u": "https://fox17.com/news/election/victoria-broderick-officially-wins-tennessees-4th-congressional-district-per-ap"
-   },
-   {
-    "ad": "Yahoo News: açık kalan yarışlar (25 Kasım)",
-    "u": "https://www.yahoo.com/news/politics/article/lots-of-2026-midterm-races-still-havent-been-called-heres-where-things-stand-205425643.html"
-   },
-   {
-    "ad": "PBS: Jeffries’in adaylığı (18 Kasım)",
-    "u": "https://www.pbs.org/newshour/politics/democrats-nominate-hakeem-jeffries-to-become-house-speaker-a-historic-first"
+    "ad": "ABC News: Epstein vetosu geçersiz kılındı (18 Aralık)",
+    "u": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/"
    }
   ]
  },
  {
   "id": "cin-abd",
-  "ad": "ABD–Çin: Shenzhen sonrası yeni vergi tehdidi",
+  "ad": "ABD–Çin: uzayan ticaret ateşkesi",
   "bolge": "Asya-Pasifik",
   "reg": "asya",
   "lon": 114.06,
@@ -2362,29 +2280,28 @@ const H = [
    "156",
    "840"
   ],
-  "guncel": "4 Aralık 2026",
-  "ozet": "USTR’nin Çin’e yönelik aşırı kapasite önerisi 3 Aralık’ta Federal Register’da yayımlandı: çoğu üründe yüzde 20’ye kadar, bir listede yüzde 10 vergi; yorumlar 5 Ocak’a kadar, duruşma 25 Ocak 2027’de. Ticaret ateşkesi 10 Ocak’a kadar sürüyor; Miami G20 zirvesi 14–15 Aralık’ta.",
+  "guncel": "24 Aralık 2026",
+  "ozet": "ABD 23 Aralık’ta, Çin 24 Aralık’ta ticaret ateşkesinin altı ay uzatılarak 10 Temmuz 2027’ye taşındığını duyurdu. Aşırı kapasite vergisi önerisinin 25 Ocak duruşması takvimde duruyor ve Kongre’nin yeni çip ihracatı yasası Trump’ın önünde.",
   "bugun": [
-   "ABD Ticaret Temsilciliği (USTR) 25 Kasım’da, mart ayında başlattığı Section 301 soruşturmasında 14 ekonominin “yapısal aşırı kapasite” uygulamalarının ABD ticaretine yük olduğuna karar verdi ve yeni vergiler önerdi. Çin için öneri, zorla çalıştırma kaynaklı mevcut 301 vergisi düşülerek yüzde 20’ye kadar; bazı ürünlerde yüzde 10, bir ürün listesinde muafiyet. Taahhütler yetersiz bulunursa tüm Çin mallarına yüzde 40’a kadar vergi seçeneği var. Oranlar ancak kamuoyu görüşü ve Ocak 2027’deki duruşmalardan sonra yürürlüğe girebilecek. Önlem, Yüksek Mahkeme’nin şubatta acil durum yetkisine dayalı vergilerin çoğunu iptal etmesinin ardından vergileri yeniden kurmayı amaçlıyor.",
-   "Öneri 3 Aralık’ta Federal Register’da yayımlandı; Skadden’in özetine göre Çin için çoğu malda yüzde 20’ye kadar, Ek A’daki ürünlerde yüzde 10 vergi öngörülüyor, Ek B’deki ürünler kapsam dışı. Diğer 13 ekonomi için önerilen oranlar yüzde 15 (AB, Japonya, Güney Kore, İsviçre ve Tayvan’da MFN dahil) ile yüzde 35 (Vietnam) arasında; yazılı görüşler 5 Ocak 2027’ye kadar alınacak, duruşma 25 Ocak’ta. Çin Ticaret Bakanlığı ek vergilere kesinlikle karşı olduğunu açıkladı ve misilleme hakkını saklı tuttu.",
-   "ABD 4 Aralık’ta, ağustosta ilan edilen Section 232 önlemi kapsamında polisilikon, gofret, güneş hücresi ve panellerine yüzde 15 vergi ve asgari ithalat fiyatı uygulamaya başladı; AB, Japonya, Kore, Tayvan ve İsviçre için vergi MFN dahil yüzde 15, İngiltere için yüzde 10. Çin 9 Kasım’da bazı kritik mineral kısıtlamalarının askıya alınmasını ve ABD mallarına yüzde 24’lük ek vergiyi 10 Ocak’a kadar ertelemişti. Liderlerin Miami’deki G20 zirvesinde (14–15 Aralık) görüşüp görüşmeyeceği belli değil."
+   "Hazine Bakanı Bessent ile Ticaret Temsilcisi Greer’in duyurduğu uzatma, 10 Ocak’ta dolacak süreyi altı ay ileri alıyor. Trump ve Şi 14–15 Aralık’taki G20 zirvesinden bir uzatma açıklamadan ayrılmıştı. Çin Ticaret Bakanlığı uzatmayı doğruladı ve uygulama duyurularının sonra yapılacağını söyledi. 23 Aralık itibarıyla ABD’de resmî bir kararname ya da Federal Register bildirimi yayımlanmamıştı.",
+   "Ateşkes, USTR’nin Çin mallarına yüzde 20’ye, görüşmeler başarısız sayılırsa yüzde 40’a kadar vergi önerisini kendiliğinden kaldırmıyor: yazılı görüşler 5 Ocak’a kadar alınacak, duruşma 25 Ocak’ta. Hâlen yürürlükteki zorla çalıştırma vergisi yüzde 12,5. ABD’li şirketler, birçoğu kasımda dolan nadir toprak mıknatısı lisanslarının yenilenmesini bekliyor. Kongre’den geçen yasa, Nvidia’nın Blackwell sınıfı çiplerinin Çin’deki şirketlere satışına lisans verilmesini yasaklıyor."
   ],
   "rakam": [
    {
-    "k": "Önerilen yeni Çin vergisi (Federal Register, 3 Aralık)",
-    "v": "%20’ye kadar (Ek A’da %10)"
+    "k": "Ateşkesin yeni bitişi",
+    "v": "10 Temmuz 2027"
    },
    {
-    "k": "Ticaret ateşkesinin bitişi",
-    "v": "10 Ocak 2027"
+    "k": "Yürürlükteki zorla çalıştırma vergisi",
+    "v": "%12,5"
+   },
+   {
+    "k": "Önerilen aşırı kapasite vergisi",
+    "v": "%20’ye kadar (yedek: %40)"
    },
    {
     "k": "Yorum son tarihi / duruşma",
     "v": "5 Ocak / 25 Ocak 2027"
-   },
-   {
-    "k": "Polisilikon ve güneş ürünlerinde Section 232 vergisi (4 Aralık’tan)",
-    "v": "%15 + asgari fiyat"
    }
   ],
   "gecmis": [
@@ -2423,59 +2340,47 @@ const H = [
    {
     "t": "3–4 Aralık 2026",
     "d": "Aşırı kapasite önerisi Federal Register’da yayımlandı; polisilikon ve güneş ürünlerine Section 232 vergisi yürürlüğe girdi."
+   },
+   {
+    "t": "14–24 Aralık 2026",
+    "d": "Trump ve Şi Miami’de görüştü; Kongre çip ihracatı yasasını geçirdi; ateşkes 10 Temmuz 2027’ye uzatıldı."
    }
   ],
   "gelecek": [
    {
-    "ad": "Pazarlıkla ateşkesin uzatılması",
+    "ad": "Ateşkes altında kontrollü rekabet",
     "ol": "Daha olası",
-    "d": "Yeni vergi önerisi kaldıraç olarak kullanılır; G20’de veya ocak başında ateşkes uzatılır, oranlar duruşma sürecinde yumuşatılabilir."
+    "d": "Uzatma temmuza kadar zaman kazandırır; vergi önerisi pazarlık kozu olarak kullanılır, oranlar yumuşatılabilir ya da ertelenebilir."
    },
    {
-    "ad": "Karşılıklı tırmanma",
+    "ad": "Çip yasası veya yeni vergilerle tırmanma",
     "ol": "Olası",
-    "d": "Vergiler yürürlüğe girerse Çin nadir toprak ve diğer kritik mineral kısıtlamalarını yeniden devreye sokabilir."
+    "d": "Yasa yürürlüğe girer ya da aşırı kapasite vergisi uygulanırsa Çin nadir toprak kısıtlamalarını yeniden sıkılaştırabilir."
    },
    {
-    "ad": "Yapısal başlıklarda tıkanma",
-    "ol": "Olası",
-    "d": "Çip ihracat kontrolleri, nadir toprak tedariki ve Tayvan konularında kalıcı uzlaşma uzak görünüyor."
+    "ad": "Yapısal uzlaşma",
+    "ol": "Düşük olasılık",
+    "d": "Çip kontrolleri, nadir toprak tedariki ve Tayvan konularında kalıcı uzlaşma uzak görünüyor."
    }
   ],
   "izle": [
-   "Miami G20 zirvesi (14–15 Aralık) ve olası Trump–Şi görüşmesi",
-   "10 Ocak 2027 ateşkes bitişi ve uzatma",
-   "Section 301 önerisine yorum süreci ve Ocak 2027 duruşmaları",
-   "Çin’in olası misillemesi ve nadir toprak lisansları"
+   "Ateşkes uzatmasının resmî metinleri",
+   "Trump’ın çip ihracatı yasasına kararı",
+   "5 Ocak yorum süresi ve 25 Ocak duruşması",
+   "Nadir toprak lisanslarının yenilenmesi"
   ],
   "kaynak": [
    {
-    "ad": "Skadden: 14 ekonomiye aşırı kapasite vergileri (Aralık)",
-    "u": "https://www.skadden.com/insights/publications/2026/12/ustr-announces-intent-to-impose-overcapacity-tariffs-on-fourteen-countries"
+    "ad": "Al Jazeera: ateşkes altı ay uzatıldı (24 Aralık)",
+    "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
    },
    {
-    "ad": "Federal Register (GovInfo): Çin bildirimi (3 Aralık)",
-    "u": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24549.pdf"
+    "ad": "Business Upturn: ateşkes temmuza, vergi duruşması ocağa (23 Aralık)",
+    "u": "https://businessupturn.com/trade-policy/china/us-china-truce-extended-july-2027-section-301-january-hearing/"
    },
    {
-    "ad": "Customs & International Trade Law: polisilikon vergisi yürürlükte (4 Aralık)",
-    "u": "https://customsandinternationaltradelaw.com/2026/12/04/section-232-polysilicon-tariff-implementation/"
-   },
-   {
-    "ad": "EY: polisilikon için Section 232 oranları",
-    "u": "https://taxnews.ey.com/news/2026-1695-us-section-232-proclamation-establishes-minimum-import-prices-and-a-15-percent-tariff-on-polysilicon-and-derivative-products"
-   },
-   {
-    "ad": "SCIO: Çin Ticaret Bakanlığı’nın tepkisi (27 Kasım)",
-    "u": "http://english.scio.gov.cn/pressroom/2026-11/27/content_118791390.html"
-   },
-   {
-    "ad": "International Trade Insights: USTR’nin 14 ekonomi önerisi (25 Kasım)",
-    "u": "https://www.internationaltradeinsights.com/2026/11/ustr-announces-proposed-section-301-excess-capacity-tariffs-on-fourteen-economies/"
-   },
-   {
-    "ad": "Al Jazeera: Trump’ın yeni vergilerinin hesabı (27 Kasım)",
-    "u": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan"
+    "ad": "ABC News: çip ihracatı yasası (21 Aralık)",
+    "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    }
   ]
  },
@@ -2499,29 +2404,28 @@ const H = [
    "208",
    "304"
   ],
-  "guncel": "4 Aralık 2026",
-  "ozet": "AB liderleri 45 milyar euroluk ek Ukrayna kredisini 17–18 Aralık zirvesinde yeniden ele alacak; Komisyon Ukrayna’nın 2027’de yaklaşık 70 milyar euroluk finansman açığı olduğunu tahmin ediyor. Polonya 2 Aralık’ta NATO’yu Rus füze ve İHA’larını Avrupa’ya ulaşmadan imha etmeyi değerlendirmeye çağırdı; AB’nin 22. yaptırım paketi 14 Aralık’ta Dışişleri Konseyi’nde.",
+  "guncel": "18 Aralık 2026",
+  "ozet": "AB 17 Aralık’ta 22. yaptırım paketini kabul etti ve Rusya’ya ekonomik yaptırımları üç yıl, Aralık 2029 sonuna kadar uzattı. Ukrayna için 45 milyar euroluk kredi kararı 21–22 Ocak’taki özel zirveye kaldı.",
   "bugun": [
-   "AB Konseyi, 26–27 Kasım’daki özel zirvede uzlaşı sağlanamayan ek Ukrayna kredisini 17–18 Aralık’taki zirvede yeniden görüşecek. 27 üyeden 24’ünün desteklediği 45 milyar euroluk kredi, 2026–27’yi kapsayan 90 milyar euroluk krediye eklenecek; Komisyon krediyi AB bütçe garantili piyasa borçlanmasıyla finanse etmeyi, anaparanın Rusya tazminat ödediğinde geri ödenmesini öneriyor. Komisyon Ukrayna’nın 2027 finansman açığını yaklaşık 70 milyar euro olarak tahmin ediyor ve bu açığın nasıl kapanacağı belirsiz. Almanya Başbakanı Merz krediyi 2028–34 bütçesine bağlamıştı.",
-   "Polonya 2 Aralık’ta NATO’yu Rus füze ve İHA’larını Avrupa’ya ulaşmadan imha etmeyi değerlendirmeye çağırdı; İngiltere Savunma Bakanı Wes Streeting de 4 Aralık’ta NATO ülkelerinin Rus füzelerini düşürmesine izin verilmesinden yana olduğunu söyledi. NATO, kasımda Polonya’ya düşen Rus füzelerinin ardından ülkeye bir AWACS uçağı konuşlandırmıştı. 3 Aralık’ta Kiev’e yapılan Rus saldırısında bir İHA Alman büyükelçiliğine hasar verdi; Almanya Savunma Bakanı Pistorius saldırıyı kınadı.",
-   "Komisyon 23 Kasım’da Rusya’ya yönelik 22. yaptırım paketini önerdi: yaklaşık 60 Rus bankasına işlem yasağı ve SWIFT’ten çıkarma, enerji hizmetleri yasağının elektriğe genişletilmesi, 70’ten fazla gölge filo gemisinin listelenmesi ve Rusya’da sigortalı tankerlerin yasaklanması. Üyeler aralıkta, 14 Aralık’taki Dışişleri Konseyi’nde uzlaşmayı hedefliyor. ISW, 1 Aralık’ta yayılan sahte bir Burnham–Macron görüşme dökümünün Kremlin tarafından İngiltere ile Fransa’yı ve Gönüllüler Koalisyonu’nu bölmek için kullanıldığını değerlendiriyor; iki ülke dökümü 3 Aralık’ta yalanladı."
+   "Paket 163 yeni kayıt içeriyor: 64 Rus bankası ve finans kuruluşuna işlem yasağı, altı bankaya varlık dondurma, 74 yeni gölge filo gemisi (toplam 735), iki Rus limanı ve iki rafineri. İlk kez bir ülkeye, Kırgızistan’a karşı kripto üzerinden yaptırım delme aracı devreye alındı; eski ve hâlen görevli Rus savaşçılara vize yasağı getirildi.",
+   "Kredi 2028–34 bütçesiyle birlikte ele alınacak. Kasımda 27 üyenin 24’ü destek vermiş, Macaristan, Slovakya ve Çekya dışarıda kalmıştı. Komisyon bu arada Ukrayna’ya yaklaşık 3 milyar euro ödedi; Ukrayna ve Moldova ile üyelik müzakerelerinin son fasıl kümeleri 18 Aralık’taki konferansla açılacaktı. 18 Aralık’ta üç ticari gemi Romanya sularında İHA’larla vuruldu; Romanya cumhurbaşkanı Kırım’dan kalkan Rus İHA’larını sorumlu tuttu, Moskova reddetti."
   ],
   "rakam": [
    {
-    "k": "Ek Ukrayna kredisini destekleyen üye",
-    "v": "24 / 27"
+    "k": "22. pakette yeni kayıt",
+    "v": "163"
    },
    {
-    "k": "Önerilen ek kredi (2027)",
+    "k": "Listelenen gölge filo gemisi (toplam)",
+    "v": "735"
+   },
+   {
+    "k": "Ekonomik yaptırımların yeni bitişi",
+    "v": "Aralık 2029"
+   },
+   {
+    "k": "Ocağa kalan Ukrayna kredisi",
     "v": "45 mlr €"
-   },
-   {
-    "k": "Ukrayna’nın 2027 finansman açığı (Komisyon tahmini)",
-    "v": "~70 mlr €"
-   },
-   {
-    "k": "22. pakette listelenecek gölge filo gemisi",
-    "v": "70+"
    }
   ],
   "gecmis": [
@@ -2556,6 +2460,10 @@ const H = [
    {
     "t": "1–4 Aralık 2026",
     "d": "Polonya NATO’dan Rus füzelerini erken imha seçeneğini istedi; sahte Burnham–Macron dökümü yalanlandı; Ukrayna kredisi 17–18 Aralık zirvesine kaldı."
+   },
+   {
+    "t": "16–18 Aralık 2026",
+    "d": "22. yaptırım paketi kabul edildi, yaptırımlar 2029 sonuna uzatıldı; Ukrayna kredisi ocağa kaldı; Romanya sularında üç gemi vuruldu."
    }
   ],
   "gelecek": [
@@ -2565,52 +2473,39 @@ const H = [
     "d": "Ortak projeler ve krediler ilerler, ancak ABD’nin nükleer şemsiyesine ve istihbaratına bağımlılık yıllarca sürer."
    },
    {
-    "ad": "Aralıkta Ukrayna kredisi uzlaşısı",
+    "ad": "Ocakta Ukrayna kredisi uzlaşısı",
     "ol": "Olası",
-    "d": "Merz’in bütçeyi krediye bağlaması çekimser ülkeler üzerinde baskı yaratıyor; yine de Macaristan, Slovakya ve Çekya’nın muafiyet ya da kısmi katılım istemesi bekleniyor."
+    "d": "21–22 Ocak zirvesinde kredi, uzun vadeli bütçeyle birlikte pazarlanır; bazı ülkeler dışarıda kalmayı sürdürebilir."
    },
    {
-    "ad": "Ukrayna barışında Avrupa’nın dışlanması",
+    "ad": "Rusya’yla doğrudan sürtüşmenin artması",
     "ol": "Olası",
-    "d": "Moskova Avrupalıları ikili istişareye çağırıyor ama üçlü masada Avrupa’yı istemiyor; Washington ile Moskova uzlaşırsa Avrupa sonucu uygulamakla yetinmek zorunda kalabilir."
+    "d": "Romanya sularındaki saldırılar ve Polonya’ya düşen füzeler, NATO’nun hava savunma kurallarını sertleştirme baskısını artırabilir."
    }
   ],
   "izle": [
-   "17–18 Aralık AB zirvesi: 45 milyar euroluk kredi ve 2028–34 bütçesi",
-   "22. yaptırım paketi ve 14 Aralık Dışişleri Konseyi",
-   "NATO’nun doğu kanadında hava savunması ve Polonya’nın önerisi",
-   "Kremlin’in Avrupa’ya yönelik dezenformasyon kampanyaları"
+   "21–22 Ocak AB özel zirvesi",
+   "Romanya sularındaki saldırılara yanıt",
+   "2028–34 bütçe pazarlığı",
+   "Ukrayna ve Moldova ile üyelik müzakereleri"
   ],
   "kaynak": [
    {
-    "ad": "Wisevoter: AB kredi kararını erteledi (1 Aralık)",
-    "u": "https://wisevoter.com/world/2026/12/01/eu-delays-45-billion-ukraine-financing-decision"
+    "ad": "AB Konseyi: 22. yaptırım paketi (17 Aralık)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
    },
    {
-    "ad": "Steptoe: haftalık yaptırım güncellemesi (1 Aralık)",
-    "u": "https://www.steptoe.com/en/news-publications/international-compliance-blog/weekly-sanctions-update-december-1-2026.html"
+    "ad": "Edge Consultancy: AB zirvesi sonuçları (17 Aralık)",
+    "u": "https://edgeconsultancykw.com/european-council-ukraine-financing-sanctions-december-2026/"
    },
    {
-    "ad": "ITV (AP): Polonya’nın NATO çağrısı (2 Aralık)",
-    "u": "https://www.itv.com/news/2026-12-02/poland-urges-nato-to-counter-russian-missiles-and-drones-before-they-hit-europe"
+    "ad": "Eastern Herald: 45 milyar euroluk kredi ocağa kaldı (17 Aralık)",
+    "u": "https://easternherald.com/2026/12/17/zelensky-brussels-3-billion-45-billion-loan-january/"
    },
    {
-    "ad": "ISW, 3 Aralık değerlendirmesi",
-    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
-   },
-   {
-    "ad": "Kyiv Independent: Streeting’in açıklaması ve Zelenski’nin ziyareti (6 Aralık)",
-    "u": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
-   },
-   {
-    "ad": "Euromaidan Press: AB zirvesi krediyi aralığa erteledi (27 Kasım)",
-    "u": "https://euromaidanpress.com/2026/11/27/eu-leaders-push-ukraines-e45-billion-loan-to-december-as-three-of-27-states-hold-out-germanys-merz-ties-the-blocs-budget-to-it/"
-   },
-   {
-    "ad": "Notes from Poland: NATO Polonya’ya AWACS gönderiyor (24 Kasım)",
-    "u": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+    "ad": "Irish Examiner: Romanya sularındaki gemiler (21 Aralık)",
+    "u": "https://www.irishexaminer.com/world/arid-41952874.html"
    }
   ]
  }
 ];
-

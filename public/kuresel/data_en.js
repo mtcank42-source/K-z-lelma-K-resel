@@ -4,63 +4,51 @@ const GUNCELLEME = "24 December 2026";
 const DEGISIKLIK = [
  {
   "t": "24 December 2026",
-  "d": "Daily world briefing: Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+  "d": "All 19 files were renewed with their sources. Between 11 and 24 December the automatic feed moved the update date forward without refreshing the files; this has been corrected. Breaking headlines now appear only in the “Live feed” section."
  },
  {
   "t": "24 December 2026",
-  "d": "Daily world briefing: US and China agree to extend trade truce by six months."
+  "d": "The US and China extended their trade truce to 10 July 2027 (23–24 December). In Israel the Eisenkot government won a confidence vote on 10 December, ending Netanyahu’s premiership. The EU adopted its 22nd sanctions package and put off the Ukraine loan to January."
  },
  {
   "t": "24 December 2026",
-  "d": "Daily world briefing: Musk's SpaceX says it restricted Starlink in Ukraine over drone use."
+  "d": "In the Cuba file the “limited US strike” scenario was raised from “Low probability” to “Possible”: the New York Times reported faster strike planning and troops being sent to Guantánamo; Trump has not decided."
  },
  {
   "t": "24 December 2026",
-  "d": "Daily world briefing: Severe weather sweeps across US on busiest travel day before Christmas."
+  "d": "Indicators: Brent at $90.65 on 23 December; Türkiye’s central bank held its policy rate at 36% on 10 December."
  },
  {
-  "t": "23 December 2026",
-  "d": "Daily world briefing: Trump confirms deal to sell historic property near White House to his library foundation."
+  "t": "7 December 2026",
+  "d": "Weekly update: all 19 files refreshed. Highlights: Eisenkot announcing in Israel a government that would remove Netanyahu from power (6 December); Kim Jong Un’s first state visit to China (1–2 December); the UAE’s withdrawal from the Sudan Quad (2 December)."
  },
  {
-  "t": "23 December 2026",
-  "d": "Daily world briefing: No immediate plan for further military action in Iran, says Trump after Eisenkot meeting."
+  "t": "7 December 2026",
+  "d": "Six tanker incidents and the loss of a US F-16 around Hormuz on 4–6 December; Iran said it had formally submitted an offer to reopen the strait within two days, while Trump says he is not seeking a deal. In Lebanon, Hezbollah supporters blocked roads in Beirut for five days; in Mali, JNIM placed Tonka under blockade."
  },
  {
-  "t": "23 December 2026",
-  "d": "Daily world briefing: Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire."
+  "t": "7 December 2026",
+  "d": "Türkiye: November inflation 30.08%; the Monitoring Commission held its first meeting on 4 December; Özel announced İmamoğlu as the YENİ Party’s candidate (30 November). US: the AP called Minnesota’s 1st district for the Democrats, who according to the AP reached 260 seats."
  },
  {
-  "t": "23 December 2026",
-  "d": "Daily world briefing: An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?."
+  "t": "7 December 2026",
+  "d": "Indicators: global growth updated to 3.2% with the OECD’s 4 December forecast; Brent at $91.63 on 4 December; Türkiye CPI 30.08% (November)."
  },
  {
-  "t": "22 December 2026",
-  "d": "Daily world briefing: US Congress passes AI chip export restrictions in wake of Nvidia scandal."
+  "t": "30 November 2026",
+  "d": "Weekly update: all 19 files refreshed. Highlights: the Israeli cabinet approving the pilot unit of the International Stabilization Force for Gaza (29 November); the EU failing to agree on the €45 billion Ukraine loan, leaving it to December; the DPP doubling the number of counties and cities it runs from 5 to 10 in Taiwan’s local elections."
  },
  {
-  "t": "22 December 2026",
-  "d": "Daily world briefing: Ukrainians in 'tormented city' see life upended by Russian strikes."
+  "t": "30 November 2026",
+  "d": "The US–China file was raised from “Transition” to “Tension”: on 25 November the USTR proposed new tariffs on China of up to 20% (40% if commitments fall short) over excess capacity; Beijing reserved the right to retaliate."
  },
  {
-  "t": "22 December 2026",
-  "d": "Daily world briefing: Large mosaic unearthed at school where Aristotle taught Alexander the Great."
+  "t": "30 November 2026",
+  "d": "In Yemen the coalition struck Ras Isa and the Houthis declared all Saudi Red Sea ports targets; in Sudan the drone war spread to the Blue Nile. The Kidal information in the Mali file was corrected (the army retook the town on 6–7 October)."
  },
  {
-  "t": "22 December 2026",
-  "d": "Daily world briefing: Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace."
- },
- {
-  "t": "21 December 2026",
-  "d": "Daily world briefing: Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says."
- },
- {
-  "t": "21 December 2026",
-  "d": "Daily world briefing: Tens of thousands of Hezbollah supporters stage mass protest in central Beirut."
- },
- {
-  "t": "21 December 2026",
-  "d": "Daily world briefing: Stanford student charged with rape is back in class - many on campus want to know why."
+  "t": "30 November 2026",
+  "d": "Indicators: Brent recorded November’s first weekly gain on 27 November at $95.4; a year error in the IMF inflation note was corrected (4.1%, 2027 forecast)."
  }
 ];
 
@@ -79,14 +67,14 @@ const KURESEL = [
  },
  {
   "k": "Brent crude",
-  "v": "$91.63",
-  "n": "Close on 4 December (Friday), ICE February contract · WTI $83.15",
-  "u": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
+  "v": "$90.65",
+  "n": "Close on 23 December 2026, ICE February contract · WTI $81.29",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
  },
  {
   "k": "Türkiye annual CPI",
   "v": "30.08%",
-  "n": "TÜİK, November 2026 · monthly 1.11% · policy rate 36% · next MPC meeting 10 December",
+  "n": "TurkStat, November 2026 · monthly 1.11% · policy rate 36% (held on 10 December) · next MPC meeting 21 January 2027",
   "u": "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/"
  }
 ];
@@ -181,29 +169,29 @@ const H = [
   "ulke": [
    "364"
   ],
-  "guncel": "7 December 2026",
-  "ozet": "The war is in its tenth month. Araghchi said on 6 December that Iran had formally submitted an offer to reopen Hormuz on day two if the US met its seven conditions on day one; Trump says he is not seeking a deal, and CIA Director Ratcliffe says the blockade will exhaust Iran’s oil revenue by the end of the month. Six tanker incidents occurred around the strait on 4–6 December.",
+  "guncel": "24 December 2026",
+  "ozet": "After meeting Eisenkot on 22 December, Trump said there was “no immediate plan” for new strikes on Iran, but that he would decide in January if Iran does not “surrender”. Tanker attacks have spread from Hormuz to waters off Basra; whether Iraq has halted exports is disputed.",
   "bugun": [
-   "Fighting around Hormuz is at its most intense since the summer. According to UKMTO, six tanker incidents have occurred in the area since 4 December, five of them classified as attacks: on 5 December at least four tankers were targeted off Fujairah and Dibba; on 6 December a tanker at anchor 13 nautical miles east of Khor Fakkan was hit by an unknown projectile (crew safe), and an LPG tanker off Sohar, Oman, reported an incident involving military forces. On 6 December US Central Command (CENTCOM) disabled the Angola-flagged tanker Fogas in the Gulf of Oman with precision munitions after it ignored warnings; it said it had turned back 166 vessels and disabled seven since July. An F-16 that went down over Hormuz on 4 December saw its pilot rescued by an uncrewed surface vessel; CENTCOM’s preliminary assessment is that the jet was lost to incorrect targeting by another US aircraft.",
-   "Diplomacy is stalled. Qatari foreign ministry official Ibrahim Al Hashmi said on 1 December that contacts with all parties to revive talks were continuing; the June memorandum collapsed over disagreement on Hormuz. Trump said on 1 December that the US was “not looking for an agreement in any way, shape, or form” and that the blockade would stay as long as necessary. Foreign Minister Araghchi said on 6 December that Iran had submitted a formal proposal under which the strait would reopen on day two if the US met seven conditions on day one, including an end to attacks, the lifting of sanctions and the blockade, and the release of frozen assets, and that Tehran was awaiting Washington’s reply. CIA Director John Ratcliffe said on 5 December that the blockade would exhaust Iran’s remaining oil export revenue by the end of December and that Trump was exercising “strategic patience”.",
-   "Economic pressure is deepening: the rial passed 3 million to the dollar on the open market. Iran hosted an Economic Cooperation Organization summit in Tehran on 3–4 December. The Revolutionary Guards said countries taking part in the blockade would be treated as a “single network”; Iran warned it could target Gulf cables, data centres and AI facilities if full-scale war resumes. Brent closed at $91.63 a barrel on 4 December as markets weighed rising US supply against unverified mine claims."
+   "Attacks at sea have been intense since mid-December. Palaemon Maritime logged 14 incidents in Hormuz, the Gulf of Oman and the Gulf in the week of 14–20 December. Qatar’s Nakilat said its jointly owned LNG carrier Al Shamal was hit by an unidentified object on 22 December; Qatar blamed Iran. On 23 December the tankers Floria, Wildbeast and Stella were hit by drones off Basra. An Iraqi security official said exports had stopped, while oil and port sources said the southern terminals were still working. Iran’s claim that four tankers struck mines the same day has not been independently confirmed.",
+   "US Central Command (CENTCOM) disabled the Panama-flagged Ken G in the Gulf of Oman on 22 December, saying it was trying to run the blockade; since July 175 ships have been turned back and eight disabled. On 21 December a strike on a vehicle in Iraq’s Dhi Qar province killed four people, including Iranians and a Kataeb Hezbollah commander. Tehran blamed the US and the Revolutionary Guards promised a “decisive and harsh” response; Washington has not claimed responsibility.",
+   "Diplomacy shows limited movement: the UN reported “progress” on a mechanism for safe passage through Hormuz, and Qatar continues to mediate. Eisenkot said the US and Israel will set up a joint strategic team on Iran. Brent rose to $93.90 on 22 December, then settled at $90.65 on 23 December."
   ],
   "rakam": [
    {
-    "k": "Duration of the war",
-    "v": "~9.5 months"
+    "k": "Length of the war (23 December)",
+    "v": "299 days"
    },
    {
-    "k": "Verified ship incidents (IMO, to 3 December)",
-    "v": "150+"
+    "k": "Ship incidents in the Gulf and Hormuz, 14–20 December",
+    "v": "14"
    },
    {
-    "k": "Ships turned back / disabled by the US (CENTCOM, since July)",
-    "v": "166 / 7"
+    "k": "Ships turned back / disabled by the US (since July)",
+    "v": "175 / 8"
    },
    {
-    "k": "Brent (close on 4 December)",
-    "v": "$91.63"
+    "k": "Brent (23 December settlement)",
+    "v": "$90.65"
    }
   ],
   "gecmis": [
@@ -246,6 +234,10 @@ const H = [
    {
     "t": "1–6 December 2026",
     "d": "Trump said he was not seeking a deal; attacks intensified around Hormuz and a US F-16 went down; CENTCOM disabled the tanker Fogas; Iran formally submitted its offer to reopen the strait within two days."
+   },
+   {
+    "t": "14–23 December 2026",
+    "d": "Tanker attacks spread to waters off Basra; a strike in Iraq that killed Iranians drew threats of retaliation; Trump put off his decision on Iran to January."
    }
   ],
   "gelecek": [
@@ -266,39 +258,35 @@ const H = [
    }
   ],
   "izle": [
-   "Washington’s reply to Iran’s two-step proposal",
-   "Iran’s oil revenue and the rial under the blockade",
-   "Tanker attacks in Hormuz and the Gulf of Oman, and the F-16 investigation",
-   "The approach to war powers of the new US Congress taking office in January 2027"
+   "The decision on Iran that Trump says he will make in January",
+   "The Revolutionary Guards’ response to the strike in Iraq",
+   "The state of oil loadings at Basra",
+   "The UN safe-passage mechanism for Hormuz and Qatari mediation"
   ],
   "kaynak": [
    {
-    "ad": "ABC News live updates: the F-16, the tanker Fogas and UKMTO incidents (4–6 December)",
-    "u": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
+    "ad": "Gulf News: key updates (23 December)",
+    "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
    },
    {
-    "ad": "Pragativadi: Araghchi’s two-day offer and Ratcliffe (7 December)",
-    "u": "https://pragativadi.com/iran-offers-to-reopen-strait-of-hormuz-in-2-days-if-us-meets-7-demands-cia-chief-signals-tougher-blockade-pressure/"
+    "ad": "Al Jazeera: three tankers hit off Basra (23 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
    },
    {
-    "ad": "Iran International: tanker struck off Khor Fakkan, the rial (6 December)",
-    "u": "https://www.iranintl.com/en/202612064732"
+    "ad": "Zona Militar: Ken G and blockade figures (22 December)",
+    "u": "https://www.zona-militar.com/en/2026/12/22/centcom-disables-ken-g-gulf-oman"
    },
    {
-    "ad": "Al Jazeera: why attacks are intensifying in Hormuz (4 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+    "ad": "Al-Monitor (Reuters): Eisenkot–Trump meeting (23 December)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    },
    {
-    "ad": "Times of Israel (AFP): Qatar keeps up its mediation (1 December)",
-    "u": "https://www.timesofisrael.com/qatar-touts-efforts-to-revive-us-iran-talks-despite-months-long-deadlock/"
+    "ad": "Palaemon Maritime: 14–20 December report",
+    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    },
    {
-    "ad": "The Star (Reuters): Brent at $91.63 (4 December)",
-    "u": "https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower"
-   },
-   {
-    "ad": "Asharq Al-Awsat (AFP): US strikes mine-laying Iranian vessel, JMIC data (30 November)",
-    "u": "https://english.aawsat.com/world/5347179-us-says-struck-iranian-vessel-laying-sea-mines-hormuz"
+    "ad": "Global Oil Shock: Brent and Basra (23 December)",
+    "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
    }
   ]
  },
@@ -319,29 +307,29 @@ const H = [
    "804",
    "643"
   ],
-  "guncel": "6 December 2026",
-  "ozet": "Russia carried out daytime attacks on Kyiv on three consecutive days on 1–3 December; on 6 December Zelensky urged the US to drop its “soft steps” towards Putin. No date has been set for a new trilateral round; Zelensky was not invited to the G20 summit in Miami, where Lavrov will represent Russia.",
+  "guncel": "24 December 2026",
+  "ozet": "A US-brokered 48-hour Christmas ceasefire began overnight into 24 December and runs to the end of 25 December; two more pauses are planned for New Year and Orthodox Christmas. Russian attacks killed at least 20 people in the roughly 24 hours before it began; talks on a lasting peace have made no progress.",
   "bugun": [
-   "Diplomacy is stalled: the last direct trilateral meeting between Ukraine, Russia and the US took place in Abu Dhabi in November, and no date has been set for a new round. On 6 December Zelensky told Newsmax that Washington should use its economic and military strength to bring Moscow to the table, asked for air defence for the winter and said he had not been invited to the G20 summit on 14–15 December; Lavrov will lead Russia’s delegation. At the Doha Forum on 5 December Lavrov said Russia would never tolerate Ukraine joining NATO; the head of Britain’s MI6 estimated Russia’s total casualties at over 1.6 million, including more than 600,000 dead, which Lavrov rejected. ISW assesses that the Kremlin is using a fake transcript of a Burnham–Macron call, circulated on 1 December, to exclude Europeans from negotiations; the UK and France denied the transcript on 3 December.",
-   "Russia launched daytime drone attacks on Kyiv on 1, 2 and 3 December; according to the Kyiv Independent at least 15 people were killed on the first two days, and on the third at least 6 were killed and 53 injured in and around Kyiv, with a drone damaging the German embassy. Ukraine’s energy ministry reported more than 40 attacks on energy infrastructure on 1–3 December; on 6 December Zelensky warned that Russia was preparing new strikes on the power grid and asked for Patriot interceptors the Pentagon has yet to approve. On the night of 2–3 December Ukraine struck the Taneco refinery in Tatarstan, about 1,000 km from the front, with a capacity of 16 million tonnes a year.",
-   "On the front, ISW says Russia keeps up pressure towards Kostiantynivka, Dobropillia and Huliaipole, while Ukraine has narrowed the Russian corridor to the Oskil River near Borova. No major territorial change has been confirmed. The road span of the Kerch Bridge that collapsed on 17 November still blocks the navigation channel. Zelensky made an unannounced visit to the UK on 6 December; the fifth parliamentary summit of the Crimea Platform is being held in London on 7 December. In October the UK announced a £10 billion support package for 2027."
+   "The truce was agreed after Trump spoke separately with Putin and Zelensky on 11 December; it covers the front line and long-range strikes. Both sides say they will respond to violations. Kyiv and its Western allies had wanted a single uninterrupted truce, which Moscow rejected. On the day before it began, 11 people were killed in Zaporizhzhia and at least five in Kyiv; Russia claimed to have shot down more than 850 Ukrainian drones.",
+   "On 15 December the largest prisoner exchange of the war began with 500 from each side; it is due to cover 3,404 people in total. At the G20 summit in Miami (14–15 December) Trump accused Zelensky of dragging out the war; Putin took part remotely. On 16 December Zelensky said Trump was “taking Russia’s side”. The EU put off its decision on a €45 billion loan to 21 January but paid out about €3 billion.",
+   "ISW says Russia has been systematically striking bridges over the Dnipro since October; traffic on the Kremenchuk bridge was temporarily halted on 22 December. The Kostiantynivka direction saw 43 assaults in one day, the most since late September. Ukraine struck the Kerch Bridge on 20 December, for the second time in three days; Russia suspended rail traffic, and limited commuter trains resumed on 21 December."
   ],
   "rakam": [
    {
-    "k": "Killed in daytime attacks on Kyiv (1–2 / 3 December)",
-    "v": "15+ / 6+"
+    "k": "Christmas ceasefire",
+    "v": "48 hours (to end of 25 December)"
    },
    {
-    "k": "Attacks on energy infrastructure, 1–3 December (energy ministry)",
-    "v": "40+"
+    "k": "Killed in the ~24 hours before the truce",
+    "v": "20+"
    },
    {
-    "k": "Russia’s total casualties (MI6 estimate)",
-    "v": "1.6 million+ (600,000+ dead)"
+    "k": "Prisoners covered by the exchange (total)",
+    "v": "3,404"
    },
    {
-    "k": "UK support package for 2027",
-    "v": "£10bn"
+    "k": "Assaults in one day, Kostiantynivka direction (22 December)",
+    "v": "43"
    }
   ],
   "gecmis": [
@@ -380,61 +368,64 @@ const H = [
    {
     "t": "1–6 December 2026",
     "d": "Three consecutive days of daytime attacks on Kyiv; Ukraine struck the Taneco refinery in Tatarstan; Zelensky urged a tougher US stance and travelled to the UK."
+   },
+   {
+    "t": "11–24 December 2026",
+    "d": "Three holiday ceasefires were agreed through Trump’s mediation and the first began; the largest prisoner exchange of the war got under way; the Kerch Bridge was hit again."
    }
   ],
   "gelecek": [
    {
-    "ad": "Attrition through the winter",
+    "ad": "Attrition resumes after the holiday truces",
     "ol": "More likely",
-    "d": "The front stays largely static; tit-for-tat strikes on the power grid, ports, bridges and refineries and Russia’s fuel shortages are decisive."
+    "d": "The pauses partly hold amid mutual accusations of violations; strikes on the power grid, bridges and ports intensify again in January."
    },
    {
-    "ad": "A new round including Europe",
+    "ad": "The truces are extended and a new round follows",
     "ol": "Possible",
-    "d": "An expanded round may come about if Moscow’s invitation to the Europeans is taken up or the US steps in; Europe is first seeking alignment with Kyiv and Washington."
+    "d": "If the three pauses largely hold, Washington may use them to push for a longer truce and new three-way talks."
    },
    {
-    "ad": "Limited ceasefires",
-    "ol": "Low probability",
-    "d": "Moscow has shelved options for an energy and Black Sea ceasefire; Russia rejected a new grain deal at the UN. Humanitarian steps such as body and prisoner exchanges continue."
+    "ad": "The truce collapses early",
+    "ol": "Possible",
+    "d": "Mutual claims of violations could sink the New Year and Orthodox Christmas pauses."
    },
    {
-    "ad": "Comprehensive peace",
+    "ad": "A comprehensive peace",
     "ol": "Low probability",
-    "d": "The sides’ positions on territory, NATO and a European military presence are far apart; the US also acknowledges deadlock on territory."
+    "d": "Putin has hardened his territorial and political demands; the sides remain far apart."
    }
   ],
   "izle": [
-   "The Miami G20 summit (14–15 December) and a possible new trilateral round",
-   "A new large Russian strike on the power grid and Patriot supplies",
-   "The EU decision on the €45 billion loan at the 17–18 December summit",
-   "The Kerch Bridge and navigation in the Sea of Azov",
-   "Strikes on Russian refineries and fuel supply"
+   "Compliance with the Christmas truce and the New Year pause",
+   "The Orthodox Christmas truce of 5–7 January",
+   "The €45 billion loan at the EU summit on 21 January",
+   "Strikes on the Dnipro bridges and the Kerch Bridge"
   ],
   "kaynak": [
    {
-    "ad": "AOL (Reuters): Zelensky urges the US to change tactics (6 December)",
-    "u": "https://www.aol.com/articles/ukraines-zelenskiy-urges-us-change-143515000.html"
+    "ad": "Al Jazeera: Christmas ceasefire begins (24 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
    },
    {
-    "ad": "Kyiv Independent: third day of attacks on Kyiv (3 December)",
-    "u": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+    "ad": "Axios: scope of the ceasefire (14 December)",
+    "u": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump"
    },
    {
-    "ad": "ISW, 3 December assessment",
-    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
+    "ad": "Critical Threats/ISW, 22 December assessment",
+    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-22-2026"
    },
    {
-    "ad": "Euronews: Lavrov at the Doha Forum and the MI6 estimate (5 December)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Commonspace: largest prisoner exchange and G20 (16 December)",
+    "u": "https://www.commonspace.eu/news/russia-and-ukraine-begin-largest-prisoner-exchange-war-while-g20-leaders-critique-putin"
    },
    {
-    "ad": "Kyiv Independent: Zelensky’s visit to the UK (6 December)",
-    "u": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
+    "ad": "Irish Examiner: new attack on the Kerch Bridge (21 December)",
+    "u": "https://www.irishexaminer.com/world/arid-41952874.html"
    },
    {
-    "ad": "Kyiv Post: Zelensky’s Kerch Bridge order (28 November)",
-    "u": "https://www.kyivpost.com/post/91483"
+    "ad": "Eastern Herald: EU loan put off to January (17 December)",
+    "u": "https://easternherald.com/2026/12/17/zelensky-brussels-3-billion-45-billion-loan-january/"
    }
   ]
  },
@@ -455,29 +446,29 @@ const H = [
    "275",
    "376"
   ],
-  "guncel": "6 December 2026",
-  "ozet": "Eisenkot announced on 6 December that he had formed an “emergency government” that would remove Netanyahu from power; a confidence vote is due within a week. The International Stabilization Force commander said 500 troops would enter Gaza within 60 days; Israel said on 6 December it had killed the head of Hamas’s military wing.",
+  "guncel": "23 December 2026",
+  "ozet": "Gadi Eisenkot became prime minister on 10 December by 58 votes to 50. The new government says it is committed to the Board of Peace plan, but Defence Minister Liberman said Israel would act if Hamas is not disarmed within 90 days.",
   "bugun": [
-   "The commander of the International Stabilization Force (ISF), US Maj. Gen. Jasper Jeffers, announced on 3 December, after the Israeli cabinet’s pilot approval on 29 November, that 500 troops would deploy to Gaza within 60 days, that is by early February at the latest. Most troops will come from Kosovo, Morocco, Albania, Egypt and Jordan; the force will build a base in Rafah and will first focus on securing itself and the roads. Israel controls about 65% of Gaza; Netanyahu says there will be no withdrawal until Hamas disarms, while Hamas says it will not disarm until Israel withdraws.",
-   "In Israel’s 27 October election Netanyahu’s bloc won 53 of 120 seats. Gadi Eisenkot, leader of the Yashar party, who was tasked by President Herzog, announced on 6 December, before his deadline expired, that he had formed an emergency government; he has confirmed the support of 46 members, while the position of United Torah Judaism’s seven members and of the Arab parties is unclear; a Knesset confidence vote must be held within a week. Smotrich called it a “minority government that relies on Israel’s enemies”. Eisenkot has broadly backed the Gaza war and has said he will oppose settler violence but rejects a Palestinian state. Syrian President al-Sharaa also said Damascus was waiting for the new Israeli government before a security deal.",
-   "The ceasefire holds on paper but strikes continue: the Israeli military said on 6 December that it had killed Nafez Sabih, head of Hamas’s military wing, in an overnight strike on Gaza City; according to Wafa at least six people were killed. According to Gaza’s health ministry, 1,735 people have been killed and 6,276 injured since the October 2025 ceasefire; the death toll since the start of the war is 74,808. Winter rains are flooding tents and hospitals; according to OCHA about 1.36 million people live in tents or makeshift shelters."
+   "On 10 December the Knesset approved Eisenkot’s government 58–50, with 11 abstentions. Ra’am backed it, and the Joint List’s abstention let it take office without an absolute majority. Avigdor Liberman became defence minister, Yair Lapid foreign minister and Yair Golan national security minister. Netanyahu moved into opposition.",
+   "On 21 December Eisenkot met Tony Blair and Nickolay Mladenov of the Board of Peace and said he would implement agreements reached under Netanyahu. The Board ties reconstruction and Israeli withdrawal to verified disarmament but did not endorse Liberman’s 90-day deadline. On 22 December Trump said he would back Israeli military action if Hamas refuses to disarm. The first stabilisation force troops are meant to enter Rafah by early February; a memorandum on training a new Gaza police force was signed in Cairo on 17 December.",
+   "Strikes continue: hospital sources said at least 11 people were killed on 19–20 December. The Gaza Health Ministry put the toll at 1,788 since the ceasefire and 74,908 since the war began, as of 17 December. UNICEF said only 290 of an expected 4,200 aid trucks entered in a week. About 1,200 settler attacks were recorded in the West Bank between January and November."
   ],
   "rakam": [
    {
-    "k": "Killed since the ceasefire (Gaza health ministry, 2 December)",
-    "v": "1,735"
+    "k": "Killed since the ceasefire (Gaza Health Ministry, 17 December)",
+    "v": "1,788"
    },
    {
-    "k": "ISF troops to deploy within 60 days",
-    "v": "500"
+    "k": "Killed since the war began",
+    "v": "74,908"
    },
    {
-    "k": "Share of Gaza controlled by Israel",
-    "v": "~65%"
+    "k": "Knesset confidence vote (10 December)",
+    "v": "58–50"
    },
    {
-    "k": "Netanyahu’s bloc / Eisenkot’s confirmed support (members)",
-    "v": "53 / 46"
+    "k": "Aid trucks entered / expected in a week (UNICEF)",
+    "v": "290 / 4,200"
    }
   ],
   "gecmis": [
@@ -516,6 +507,10 @@ const H = [
    {
     "t": "3–6 December 2026",
     "d": "The ISF commander said 500 troops would enter within 60 days; Israel said it had killed Hamas military wing chief Nafez Sabih; Eisenkot announced he had formed an emergency government."
+   },
+   {
+    "t": "10–22 December 2026",
+    "d": "Eisenkot became prime minister; Liberman set a 90-day deadline on Hamas; a memorandum on training Gaza police was signed; Eisenkot met Trump."
    }
   ],
   "gelecek": [
@@ -536,40 +531,28 @@ const H = [
    }
   ],
   "izle": [
-   "The Knesset confidence vote on Eisenkot’s government",
-   "The ISF base in Rafah and the entry of the first units",
-   "Hamas’s response to the Sabih killing and the fate of the ceasefire",
-   "Winter aid and the entry of tents",
-   "Settler violence in the West Bank"
+   "Liberman’s 90-day deadline, which expires in late March",
+   "The stabilisation force’s first entry into Rafah (target: early February)",
+   "Police training due to start in mid-January",
+   "Winter conditions and aid deliveries",
+   "Settler violence and outpost evacuations in the West Bank"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: 500 troops to Gaza within two months (3 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+    "ad": "Al Jazeera: Eisenkot wins confidence vote (10 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
    },
    {
-    "ad": "Al Jazeera: Eisenkot says he has formed a government (6 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+    "ad": "Long War Journal: Board of Peace and disarmament (December)",
+    "u": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php"
    },
    {
-    "ad": "The National: Hamas military wing chief killed (6 December)",
-    "u": "https://www.thenationalnews.com/news/mena/2026/12/06/israel-says-it-killed-hamas-military-wing-chief-in-gaza-city-strike/"
+    "ad": "Next Century Foundation: Gaza index (22 December)",
+    "u": "https://www.nextcenturyfoundation.org/gaza-information-index-22-december-2026/"
    },
    {
-    "ad": "Latin Times: Gaza health ministry figures (3 December)",
-    "u": "https://www.latintimes.com/gaza-death-toll-truce-israel-hamas-stalled-602146"
-   },
-   {
-    "ad": "Al Jazeera: Israel approves ISF pilot (30 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas"
-   },
-   {
-    "ad": "Al Jazeera: winter rains and shelter in Gaza (26 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/26/why-are-winter-rains-forcing-palestinians-in-gaza-to-flee-again"
-   },
-   {
-    "ad": "Al Jazeera: settler attack in the West Bank (17 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/17/israeli-settler-pogrom-kills-palestinian-woman-wounds-10-people"
+    "ad": "Al-Monitor (Reuters): Eisenkot–Trump meeting (23 December)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    }
   ]
  },
@@ -588,29 +571,28 @@ const H = [
   "ulke": [
    "422"
   ],
-  "guncel": "5 December 2026",
-  "ozet": "After the government referred the case of a Hezbollah weapons shipment to the Judicial Council, Hezbollah supporters had been blocking roads in Beirut for five days as of 5 December; Naim Qassem said they did not want to clash with the army but the protests would continue “indefinitely”. Negotiations with Israel have stalled since August; UNIFIL’s mandate ends on 31 December.",
+  "guncel": "23 December 2026",
+  "ozet": "Hezbollah held its largest anti-government rally yet in Beirut on 20 December; two people were killed when shots were fired at supporters on their way home. On 18 December the UN Security Council adopted Resolution 2844, ending UNIFIL’s mandate on 31 December and setting terms for its withdrawal.",
   "bugun": [
-   "After the war that began when Hezbollah opened fire on Israel on 2 March in support of Iran, Lebanon and Israel signed a framework agreement in Washington on 26 June providing for a gradual Israeli withdrawal, deployment of the Lebanese army and Hezbollah’s disarmament. No new round of talks has been scheduled since August. According to a 15 November assessment by the Washington Institute, none of the pilot zones to be placed under the army’s exclusive control has been formally approved, and there is no independent verification mechanism accepted by both sides. Israel wants verified disarmament before withdrawing, while Hezbollah demands withdrawal and an end to strikes first.",
-   "Domestic tension is rising. The government referred the case of a Hezbollah weapons shipment seized on a road to Beirut in October to the Judicial Council, which handles state security offences; prosecutors charged 13 people, including two men arrested while transporting explosives. As of 5 December Hezbollah supporters had been blocking main roads in Beirut for five days; riot police fired tear gas on 4 December and stones were thrown at security forces in some neighbourhoods. Secretary-General Naim Qassem said on 5 December that the protests would continue “indefinitely”, that Hezbollah had no intention of clashing with the army, and accused the authorities of serving Israel’s interests. Prime Minister Nawaf Salam said Hezbollah had the right to demonstrate peacefully but that road blockages and damage to public property would not be tolerated.",
-   "Hezbollah treats Israel’s withdrawal from its positions in the south as a precondition for disarming; Israeli strikes reaching the Bekaa continued in late November. Dan Holler, the State Department official who led US delegations in the Israel–Lebanon talks, announced his resignation on 5 December; he will leave once a replacement is found, probably in January. The UK updated its travel advice on 4 December, advising against all travel to areas including the South and Nabatieh governorates and Beirut’s southern suburbs. UNIFIL’s mandate ends on 31 December and there is no agreed plan for what follows."
+   "The protests that began on 1 December entered their 23rd day. Hezbollah wants the government to reverse decisions banning its military activities and sending the explosives case to the Judicial Council. People returning from the 20 December rally were shot at near the Cola roundabout; two security officials said two were killed and five wounded, and the army said it had arrested the gunman. Roads were blocked again on 23 December; Prime Minister Salam held an emergency meeting and ordered a firmer approach. The Amal Movement did not join the 20 December rally.",
+   "Euronews reports that Israel warned through mediators that it would respond harshly if Hezbollah tried to seize state institutions. Asharq Al-Awsat wrote that negotiations with Israel are expected to resume in January. Resolution 2844 passed with 13 votes, China and Russia abstaining: UNIFIL’s liquidation must begin by 31 December 2027, and the Council intends to decide on future support by 31 March 2027."
   ],
   "rakam": [
    {
-    "k": "Killed since March 2026 (Al Jazeera, mid-November)",
-    "v": "4,386+"
+    "k": "Length of the protests (23 December)",
+    "v": "23 days"
    },
    {
-    "k": "Washington framework agreement",
-    "v": "26 June 2026"
+    "k": "Killed / wounded in the 20 December shooting",
+    "v": "2 / 5"
    },
    {
     "k": "End of UNIFIL’s mandate",
     "v": "31 December 2026"
    },
    {
-    "k": "Charged in the weapons shipment case",
-    "v": "13"
+    "k": "Vote on Resolution 2844",
+    "v": "13–0–2"
    }
   ],
   "gecmis": [
@@ -649,6 +631,10 @@ const H = [
    {
     "t": "1–5 December 2026",
     "d": "The weapons shipment case was referred to the Judicial Council; Hezbollah supporters blocked roads in Beirut for five days; Holler, the US negotiator on Lebanon, resigned."
+   },
+   {
+    "t": "18–23 December 2026",
+    "d": "The UN Security Council set terms for UNIFIL’s withdrawal; Hezbollah held its largest rally and two people were killed; the government ordered a firmer approach."
    }
   ],
   "gelecek": [
@@ -669,39 +655,31 @@ const H = [
    }
   ],
   "izle": [
-   "The course of Hezbollah’s protests and the army’s stance",
-   "Holler’s successor as US negotiator and the timetable for a new round",
-   "Frequency of Israeli strikes in the Bekaa",
-   "Security arrangements in the south after UNIFIL"
+   "The course of the protests and the security forces’ response",
+   "Lebanon–Israel talks expected in January",
+   "The end of UNIFIL’s mandate on 31 December",
+   "The Security Council decision due by 31 March 2027"
   ],
   "kaynak": [
    {
-    "ad": "Euronews: Hezbollah vows to continue protests indefinitely (5 December)",
-    "u": "https://www.euronews.com/2026/12/05/hezbollah-vows-to-continue-protests-indefinitely-as-tensions-with-lebanese-government-esca"
+    "ad": "Euronews: Hezbollah protests and Israeli warning (23 December)",
+    "u": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
    },
    {
-    "ad": "Times of Israel live blog: Holler’s resignation (5 December)",
-    "u": "https://www.timesofisrael.com/liveblog-december-05-2026/"
+    "ad": "Al Jazeera: mass rally in Beirut (21 December)",
+    "u": "https://www.aljazeera.com/features/2026/12/21/thousands-rally-one-killed-hezbollah-protests-in-lebanon-raise-alarm"
    },
    {
-    "ad": "GOV.UK: Lebanon travel advice (4 December)",
+    "ad": "Dawn: two killed after rally (21 December)",
+    "u": "https://www.dawn.com/news/2052688"
+   },
+   {
+    "ad": "UN: Resolution 2844 (18 December)",
+    "u": "https://press.un.org/en/2026/sc16549.doc.htm"
+   },
+   {
+    "ad": "GOV.UK: Lebanon travel advice (15 December)",
     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
-   },
-   {
-    "ad": "Xinhua: Radwan camp hit in Ain el-Tineh (27 November)",
-    "u": "https://english.news.cn/20261127/e823f4a19fde460382aafea1091e38b8/c.html"
-   },
-   {
-    "ad": "Al Jazeera: Aoun’s withdrawal demand (21 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/21/lebanese-president-demands-israel-withdrawal-decries-irans-interference"
-   },
-   {
-    "ad": "Eurasia Review: pilot zones and the verification gap (28 November)",
-    "u": "https://www.eurasiareview.com/28112026-a-little-headroom-in-lebanon-oped/"
-   },
-   {
-    "ad": "Daily Sabah: UNIFIL’s withdrawal timetable",
-    "u": "https://www.dailysabah.com/world/mid-east/unifil-to-pull-most-peacekeepers-from-lebanon-by-2027/amp"
    }
   ]
  },
@@ -721,29 +699,28 @@ const H = [
    "887",
    "682"
   ],
-  "guncel": "5 December 2026",
-  "ozet": "The Houthis fired a cruise missile at Riyadh on 3 December; debris from the intercepted missile hit a tower and injured four people; the coalition shot down a ballistic missile aimed at Riyadh on 5 December. According to the WHO the fighting had killed 2,260 people by 16 November; the WFP says more than 370,000 have been displaced.",
+  "guncel": "24 December 2026",
+  "ozet": "On 24 December the Houthis claimed hits on the Yanbu refinery and energy sites in Riyadh; the coalition said it shot down a ballistic missile and several drones. The siege of Taiz is tightening; ACLED has recorded at least 13,000 deaths this year.",
   "bugun": [
-   "The Houthi–Saudi war continues with tit-for-tat strikes. The Houthis said they carried out four attacks on 3 December on King Khalid Airport in Riyadh, an East–West Pipeline pumping station, the Shuqaiq power station and military sites in Jazan and Asir; when a cruise missile fired at Riyadh was intercepted, debris hit the Taawuniya Tower in Olaya, injuring two Saudis and two Egyptians. The coalition said it downed a cruise missile, a ballistic missile and three drones on 2 December and destroyed a ballistic missile aimed at the Riyadh region on 5 December. The Houthis claimed Saudi aircraft carried out 124 air strikes across Yemen on 2 December; the coalition did not comment.",
-   "On 29 November the Houthis declared Saudi Red Sea ports including Jeddah to be targets and told companies to withdraw their ships; even so, Lloyd’s List data show 1,380 ships crossed Bab al-Mandab in November, and the major lines are still calling at Saudi ports. On 4 December the Houthis warned Saudi Arabia against forming new military alliances; at the Doha Forum on 5 December Turkish Foreign Minister Fidan said the Mecca Pact between Türkiye, Saudi Arabia and Pakistan was not aimed at anyone and was open to new members. Because of the disruption in Hormuz, Riyadh is routing much of its crude to the Red Sea via Yanbu.",
-   "On land, the Houthis seized strategic areas on the Red Sea coast in September and advanced towards Bab al-Mandab; Taiz is under siege. Yemen’s government said four displaced children were killed in a Houthi drone strike on a tent in Lahij; the Houthis did not comment. According to the WHO the escalation had killed 2,260 people and wounded 10,519 by 16 November; the WFP said on 30 November that more than 370,000 people had been displaced, and OCHA says 22.3 million people in Yemen need aid."
+   "The exchange of strikes has hardened. On 20 December a projectile hit the refinery pier at Jazan, killing one person. On 24 December the Houthis claimed to have started a fire at the Yanbu refinery; the coalition said it intercepted drones heading for Riyadh and a missile fired at the east of the country, with debris injuring no one. The Houthis say Saudi aircraft carried out 156 airstrikes in Yemen; Al Jazeera could not verify either side’s claims. On 22 December the Houthis said at least 19 people were killed in a strike on an encampment outside Sana’a.",
+   "On the ground, military sources say the Houthis took al-Arous at the summit of Jabal Sabr, overlooking Taiz; government forces hold the surrounding hills. The UN says one million people in Taiz are cut off from basic supplies; more than 400,000 have been displaced since August. The US approved a $12 billion missile-warning system sale to Saudi Arabia."
   ],
   "rakam": [
    {
-    "k": "Killed / wounded in the fighting (WHO, 16 November)",
-    "v": "2,260 / 10,519"
+    "k": "Killed in 2026 (ACLED)",
+    "v": "13,000+"
    },
    {
-    "k": "Displaced (WFP, 30 November)",
-    "v": "370,000+"
+    "k": "Displaced since August (UNHCR)",
+    "v": "400,000+"
    },
    {
-    "k": "Bab al-Mandab transits, November (Lloyd’s List)",
-    "v": "1,380"
+    "k": "Trapped in Taiz (UN)",
+    "v": "1 million"
    },
    {
-    "k": "In need of aid (OCHA)",
-    "v": "22.3 million"
+    "k": "US-approved missile-warning system sale",
+    "v": "$12bn"
    }
   ],
   "gecmis": [
@@ -778,6 +755,10 @@ const H = [
    {
     "t": "1–5 December 2026",
     "d": "The Houthis targeted Riyadh with cruise and ballistic missiles and a tower was damaged; the Houthis warned Saudi Arabia against new alliances."
+   },
+   {
+    "t": "19–24 December 2026",
+    "d": "The Jazan pier was hit, killing one; the Houthis said they targeted energy sites in Yanbu and Riyadh; they were reported to have taken the summit of Jabal Sabr at Taiz."
    }
   ],
   "gelecek": [
@@ -803,35 +784,23 @@ const H = [
    }
   ],
   "izle": [
-   "Missile attacks on Riyadh and Saudi energy facilities",
-   "The threat to the ports of Jeddah, Yanbu and Jazan",
-   "The Taiz and Aden fronts; the role of Pakistani troops",
-   "Impact of Iran diplomacy on the Houthis"
+   "The Taiz front and conditions in the city",
+   "Attacks on Yanbu, Jazan and Jeddah facilities",
+   "Attacks on commercial ships in the Red Sea",
+   "How diplomacy with Iran affects the Houthis"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: missile debris hits a Riyadh tower (3 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower"
+    "ad": "Al Jazeera: Houthis claim hits on energy sites (24 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
    },
    {
-    "ad": "Al Jazeera: how ships are getting through Bab al-Mandab (5 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat"
+    "ad": "Euronews: US $12bn sale and Jazan (23 December)",
+    "u": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu"
    },
    {
-    "ad": "Times of Israel live blog: ballistic missile at Riyadh (5 December)",
-    "u": "https://www.timesofisrael.com/liveblog-december-05-2026/"
-   },
-   {
-    "ad": "Euronews: Fidan and the Mecca Pact at the Doha Forum (5 December)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
-   },
-   {
-    "ad": "Jerusalem Post (Reuters): Ras Isa strike and the Houthi threat (29 November)",
-    "u": "https://www.jpost.com/middle-east/article-916452"
-   },
-   {
-    "ad": "Khaleej Times live blog: the coalition and the Houthis (29 November)",
-    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-november-29-2026"
+    "ad": "Palaemon Maritime: 14–20 December report",
+    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    }
   ]
  },
@@ -851,12 +820,11 @@ const H = [
   "ulke": [
    "760"
   ],
-  "guncel": "5 December 2026",
-  "ozet": "At the Doha Forum on 5 December al-Sharaa said Damascus was waiting for a new Israeli government before a security deal, but wanted a return to the 1974 agreement and a withdrawal from areas Israel entered after Assad’s fall. SDF integration continues towards its year-end target; Türkiye considers progress insufficient.",
+  "guncel": "23 December 2026",
+  "ozet": "After meeting Trump on 22 December, Eisenkot said Israel had agreed to a dialogue with Syria but that its format was not settled. Trump said Israel would probably return some Syrian territory. Whether SDF integration has met its year-end target could not be confirmed in this review.",
   "bugun": [
-   "At the Doha Forum on 5 December President Ahmed al-Sharaa presented Syria as an “investment opportunity”, said the country could become an alternative route for international energy supplies and that more than three million refugees and internally displaced people had returned voluntarily; he acknowledged that problems would not be solved within months. On Israel, he said Damascus would not sign a security agreement until a new government was formed, that it remained committed to the 1974 Disengagement Agreement and wanted Israel to withdraw from areas it entered after December 2024; he noted US mediation and British and Russian support. His remarks followed an Israeli strike that killed six people who, Israel said, had tried to enter its occupied zone in the south.",
-   "After the SDF announced its dissolution on 25 August, al-Sharaa said in Doha that integration work was continuing; Mazloum Abdi expects integration to be completed by the end of the year. Remaining issues include the assignment of fighters and commanders, deployment locations, the handover of security and administrative institutions, and the status of staff and resources. Türkiye considers progress insufficient; Foreign Minister Hakan Fidan met al-Sharaa in Doha and said countries of the region could not “outsource” their own security.",
-   "Ahmed al-Sharaa’s government continues its international opening. On 16 November EU foreign ministers decided to revive the 2008 association agreement, subject to human rights conditions, and to open talks on an updated agreement; Foreign Minister Asaad al-Shaibani said the next day in Damascus that the sides had prepared a joint scoping document for the new agreement. EU High Representative Kaja Kallas said the new agreement would include human rights conditions and that the EU expected Damascus to withdraw its recognition of Russian-occupied Ukrainian and Georgian territories."
+   "Eisenkot said Israel has no territorial claims in Syria but will not withdraw without adequate security arrangements and needs “a forward position”. Damascus did not immediately comment. Foreign Minister al-Shibani said in August that nearly all of a security deal had been agreed on paper before talks stalled during the war with Iran; US envoy Barrack wants them to resume under Eisenkot. The Sijil Center recorded at least 2,763 Israeli violations and 38 civilian deaths from Assad’s fall to November.",
+   "The SDF announced its dissolution on 25 August; Sharaa said on 5 December that integration was continuing, and Mazloum Abdi expected it to be complete by year-end. Outstanding issues are commander appointments, deployment locations and the handover of institutions. Türkiye had called progress insufficient."
   ],
   "rakam": [
    {
@@ -868,11 +836,11 @@ const H = [
     "v": "End of 2026"
    },
    {
-    "k": "EU 2026–27 funding package",
-    "v": "€620m"
+    "k": "Israeli violations to November (Sijil Center)",
+    "v": "2,763+"
    },
    {
-    "k": "Refugees and IDPs who returned voluntarily (al-Sharaa, 5 December)",
+    "k": "Voluntary returns, refugees and displaced (Sharaa, 5 December)",
     "v": "3 million+"
    }
   ],
@@ -912,6 +880,10 @@ const H = [
    {
     "t": "5 December 2026",
     "d": "At the Doha Forum al-Sharaa said Damascus was waiting for a new Israeli government before a deal; he met Fidan."
+   },
+   {
+    "t": "22 December 2026",
+    "d": "Eisenkot said after meeting Trump that Israel had agreed to a dialogue with Syria."
    }
   ],
   "gelecek": [
@@ -932,34 +904,22 @@ const H = [
    }
   ],
   "izle": [
-   "Whether integration will meet the 31 December target",
-   "A new government in Israel and security agreement talks",
-   "The start of talks with the EU on a new agreement",
-   "Attacks by ISIS cells in the east"
+   "Whether integration meets the 31 December target",
+   "The format and timetable of Israel–Syria dialogue",
+   "Damascus’s response to the remarks on returning territory",
+   "Attacks by IS cells in the east"
   ],
   "kaynak": [
    {
-    "ad": "Euronews: al-Sharaa and Fidan at the Doha Forum (5 December)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Al-Monitor (Reuters): Israel agrees to Syria dialogue (23 December)",
+    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
    },
    {
-    "ad": "Arab News (AFP): al-Sharaa waits for a new Israeli government (5 December)",
-    "u": "https://www.arabnews.pk/middle-east/syria-president-says-waiting-for-new-israeli-government-on-security-deal-3009084"
+    "ad": "Enab Baladi: northern stability, Israel in the south (6 December)",
+    "u": "https://english.enabbaladi.net/archives/2026/12/northern-syria-stability-israel-south/"
    },
    {
-    "ad": "The Syrian Observer/Enab Baladi: Katz’s remarks (30 November)",
-    "u": "https://syrianobserver.com/foreign-actors/sharaa-a-shrewd-adversary-what-lies-behind-katzs-remarks.html"
-   },
-   {
-    "ad": "Hürriyet Daily News: Türkiye finds integration insufficient (17 November)",
-    "u": "https://www.hurriyetdailynews.com/turkiye-says-sdf-integration-in-syria-falls-short-229485"
-   },
-   {
-    "ad": "Kurdistan24: work on a new Syria–EU agreement (17 November)",
-    "u": "https://www.kurdistan24.net/en/story/953724"
-   },
-   {
-    "ad": "Enab Baladi: remaining issues in SDF integration (November)",
+    "ad": "Enab Baladi: what remains of SDF integration (November)",
     "u": "https://english.enabbaladi.net/archives/2026/11/damascus-sdf-integration-due-by-year-end-what-remains/"
    }
   ]
@@ -980,29 +940,29 @@ const H = [
   "ulke": [
    "792"
   ],
-  "guncel": "4 December 2026",
-  "ozet": "The Monitoring Commission set up under the process law held its first meeting on 4 December, chaired by Kurtulmuş, and unanimously adopted its working procedures; some parties did not nominate members. Annual inflation rose to 30.08% in November; Özgür Özel announced Ekrem İmamoğlu as the YENİ Party’s presidential candidate.",
+  "guncel": "23 December 2026",
+  "ozet": "The 2027 minimum wage was set on 22 December at a net 36,521 lira, up 30.08 percent. The Central Bank held its rate at 36 percent on 10 December, against expectations of a cut. The Monitoring Commission’s second meeting was put off to the first week of January.",
   "bugun": [
-   "The Monitoring Commission set up under Law No. 7595 on Strengthening National Solidarity and Social Integration met for the first time on 4 December, chaired by Parliament Speaker Numan Kurtulmuş, and unanimously adopted its working procedures. Under them, the commission will monitor activities under the law and make recommendations, may request information from public bodies, universities and civil society, and may hold closed sessions. Some parties did not nominate members (the Yeni Party and the İYİ Party had said in advance they would stay out); the MHP’s Feti Yıldız proposed inviting them again, and Kurtulmuş asked them to reconsider. The date of the next meeting has not been set.",
-   "Özgür Özel, leader of the YENİ Party, founded by MPs who left the CHP after May’s “absolute nullity” ruling, announced at party headquarters on 30 November that the party’s presidential candidate is the jailed Ekrem İmamoğlu, and challenged Erdoğan to hold an election within 60 days (Özel had earlier pointed to 4 December for the announcement). Özel shared documents saying İmamoğlu graduated from Vrije Universiteit Brussel in Belgium on 2 July 2026; according to the report, the Ankara Chief Public Prosecutor’s Office opened an investigation into alleged forgery of an official document concerning this diploma. If the prison sentences handed to nine defendants including İmamoğlu in the CHP congress case on 18 November are upheld, a political ban could follow.",
-   "According to TÜİK, consumer prices rose 1.11% month on month and 30.08% year on year in November (29.77% in October). The central bank’s own year-end forecast is 29.5%; the year-end expectation in the November Survey of Market Participants was 30.04%. The policy rate is 36%; according to the survey, a 100 basis point cut was expected at the 10 December MPC meeting. Parliament is debating the 2027 budget in plenary on 7–20 December. At the Doha Forum on 5 December Foreign Minister Hakan Fidan cited the Mecca Pact between Türkiye, Saudi Arabia and Pakistan as a model for regional cooperation; he travelled to Iraq on 7 December."
+   "The new minimum wage takes effect on 1 January: 42,966 lira gross, at a cost to employers of 53,170 lira. The Türk-İş union confederation did not attend the commission’s meetings and had asked for 46,000 lira. The Central Bank did not make the 100-basis-point cut its survey had pointed to, saying geopolitical tensions keep inflation risks tilted upwards. The next meeting is on 21 January. Year-end inflation expectations eased to 29.93 percent in the December survey.",
+   "Parliament passed the 2027 budget by 327 votes to 224: 27.3 trillion lira in spending and a 3.87 trillion lira deficit. Vice President Cevdet Yılmaz is expected to be invited to the Monitoring Commission’s postponed meeting. The four vacant seats reserved for the YENİ Party and the İYİ Party may be shared among the AK Party, CHP, DEM Party and MHP.",
+   "A new dispute broke out between the YENİ Party and the CHP over signatures collected for İmamoğlu: the CHP asked for the sacks to be collected by year-end, and the YENİ Party said on 23 December that it would not take them."
   ],
   "rakam": [
    {
-    "k": "Annual CPI (November, TÜİK)",
-    "v": "30.08%"
+    "k": "Net minimum wage, 2027",
+    "v": "TRY 36,521 (+30.08%)"
    },
    {
-    "k": "Monthly CPI (November)",
-    "v": "1.11%"
-   },
-   {
-    "k": "Policy rate",
+    "k": "Policy rate (10 December)",
     "v": "36%"
    },
    {
-    "k": "10 December MPC expectation (CBRT survey)",
-    "v": "35%"
+    "k": "Annual CPI (November, TurkStat)",
+    "v": "30.08%"
+   },
+   {
+    "k": "2027 budget vote",
+    "v": "327–224"
    }
   ],
   "gecmis": [
@@ -1041,65 +1001,64 @@ const H = [
    {
     "t": "30 November–4 December 2026",
     "d": "Özel announced İmamoğlu as the YENİ Party’s candidate; November inflation was 30.08%; the Monitoring Commission held its first meeting."
+   },
+   {
+    "t": "10–22 December 2026",
+    "d": "The Central Bank held at 36 percent; the 2027 budget passed; the minimum wage was set at a net 36,521 lira; the Monitoring Commission’s second meeting slipped to January."
    }
   ],
   "gelecek": [
    {
-    "ad": "The commission begins its monitoring work",
+    "ad": "The commission resumes work in January",
     "ol": "More likely",
-    "d": "The Monitoring Commission meets regularly and starts requesting information from institutions and preparing recommendations; whether the parties that nominated no members will join remains unclear."
+    "d": "The second meeting takes place in early January; sharing out the vacant seats moves the process along, but the absence of opposition parties stays contentious."
    },
    {
-    "ad": "The process slows",
+    "ad": "The process drags",
     "ol": "Possible",
-    "d": "Debates over empty seats and the verification mechanism drag on; mutual “take a step” calls between the DEM Party and the government turn into tension."
+    "d": "Postponements and arguments over the verification mechanism drag on; mutual calls to “take steps” between the DEM Party and the government turn into tension."
    },
    {
-    "ad": "A measured rate cut in December",
-    "ol": "More likely",
-    "d": "If November inflation comes in close to expectations, the central bank cuts by 100 basis points; energy prices and FX demand may limit the pace."
-   },
-   {
-    "ad": "The opposition’s candidate debate deepens",
+    "ad": "A limited rate cut in January",
     "ol": "Possible",
-    "d": "İmamoğlu’s candidacy, the investigation into his diploma and the appeal process for the sentence in the congress case bring the early-election debate to the fore."
+    "d": "If December inflation is moderate, the Central Bank could return to cuts on 21 January; the wage rise and energy prices narrow its room."
+   },
+   {
+    "ad": "The opposition split deepens",
+    "ol": "Possible",
+    "d": "İmamoğlu’s candidacy, the diploma investigation and the YENİ Party–CHP dispute set the opposition’s agenda."
    }
   ],
   "izle": [
-   "The Monitoring Commission’s second meeting and the decision of parties that nominated no members",
-   "The 10 December MPC decision",
-   "The investigation into İmamoğlu’s diploma and the candidacy debate",
-   "2027 budget debates (7–20 December) and the minimum wage",
-   "The appeal in the CHP congress case"
+   "The Monitoring Commission’s second meeting in early January",
+   "December inflation, due in early January",
+   "The 21 January rate decision",
+   "İmamoğlu’s candidacy and court cases"
   ],
   "kaynak": [
    {
-    "ad": "Memurlar.net: the Monitoring Commission met (4 December)",
-    "u": "https://www.memurlar.net/haber/1186096/izleme-komisyonu-toplandi.html"
+    "ad": "Gazete Oksijen: 2027 minimum wage (22 December)",
+    "u": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"
    },
    {
-    "ad": "Halka Arz (TÜİK): November inflation (3 December)",
-    "u": "https://halkarz.com/haberler/tuik-acikladi-kasimda-enflasyon-aylik-yuzde-1-nokta-11-yillik-yuzde-otuz-oldu/"
+    "ad": "Banka Dünyası: Central Bank rate decision (10 December)",
+    "u": "https://bankadunyasi.com/merkez-bankasi-faiz-karari-aralik-2026/"
    },
    {
-    "ad": "Merzifon Bilgi Gazetesi: Özel’s candidate announcement (30 November)",
-    "u": "https://www.merzifonbilgigazetesi.com/siyaset/ozgur-ozel-acikladi-yeni-partinin-cumhurbaskani-adayi-ekrem-imamoglu/77292"
+    "ad": "Endeks24: 2027 budget passed (21 December)",
+    "u": "https://www.endeks24.com/tbmm-genel-kurulu-2027-butcesini-327-kabul-224-ret-oyuyla-onayladi"
    },
    {
-    "ad": "Kayseri Haber: Özel’s candidate announcement (30 November)",
-    "u": "https://www.kayserihaber.com/ozgur-ozel-cumhurbaskani-adayini-acikladi-ekrem-imamoglu"
+    "ad": "Ekotürk: Monitoring Commission meeting postponed (21 December)",
+    "u": "https://ekoturk.com/gundem/izleme-komisyonunda-ikinci-toplanti-2027ye-ertelendi"
    },
    {
-    "ad": "Euronews: Fidan at the Doha Forum (5 December)",
-    "u": "https://www.euronews.com/2026/12/05/al-sharaa-says-syria-is-an-investment-opportunity-as-turkey-urges-new-regional-security-ow"
+    "ad": "Medyascope: YENİ Party–CHP signature dispute (23 December)",
+    "u": "https://medyascope.tv/2026/12/23/yeni-parti-ve-chp-arasinda-yeni-polemik-imamoglu-icin-verilen-imzalar/"
    },
    {
-    "ad": "İstanbul Ticaret Gazetesi: CBRT November Survey of Market Participants (13 November)",
-    "u": "https://istanbulticaretgazetesi.com/son-dakika-merkez-bankasi-kasim-2026-anketini-yayimladi-yil-sonu-enflasyon-tahmini-degisti"
-   },
-   {
-    "ad": "NTV: verdict in the CHP congress case (18 November)",
-    "u": "https://www.ntv.com.tr/turkiye/chp-kurultay-davasinda-karar-cikti-1751391"
+    "ad": "Forbes Türkiye: Central Bank December survey",
+    "u": "https://www.forbes.com.tr/ekonomi/yil-sonu-enflasyon-beklentisi-yuzde-29-93-e-geriledi-12-ay-sonrasi-icin-yukseldi"
    }
   ]
  },
@@ -1118,29 +1077,29 @@ const H = [
   "ulke": [
    "729"
   ],
-  "guncel": "3 December 2026",
-  "ozet": "The UAE left the Quad on Sudan on 2 December; US Secretary of State Rubio repeated his call for a 60- to 90-day humanitarian truce. In Blue Nile the army said on 3 December it had retaken Madim al-Jabal south of Ed Damazin; pressure towards En Nahud in Kordofan continues.",
+  "guncel": "23 December 2026",
+  "ozet": "The army says it is advancing in North and West Kordofan and that senior RSF commanders have defected; Chief of Staff Yasir al-Atta said in Ed Damazin on 21 December that it would fight until the RSF is defeated. The UN Security Council extended the Darfur sanctions regime to 12 February 2027.",
   "bugun": [
-   "On 2 December the United Arab Emirates announced its immediate withdrawal from the Quad it formed with the US, Saudi Arabia and Egypt, saying its peace vision, particularly the priorities of an immediate, unconditional ceasefire and a civilian-led transition, had not won consensus, that the difference was “in the approach, not in the objective”, and describing its role as purely humanitarian. In Brussels Rubio said Washington wanted a 60- to 90-day humanitarian truce and that the UAE, Egypt and Saudi Arabia should press the side they influence. The army accuses the UAE of arming the RSF; the UAE denies it. At the Nyon meeting on 25–28 November civilians had called for an accelerated truce; the warring parties are not at the table.",
-   "In Blue Nile, the RSF and SPLM-N took the Bau locality headquarters and surrounding areas on 19–20 November, bringing fighting to within about 40 km of Ed Damazin; the army said it repelled an attack on al-Silk in Bau on 2 December and retook Madim al-Jabal south of Ed Damazin on 3 December. According to the IOM, more than 257,000 people had been displaced in the state as of 25 November. In Kordofan, the army’s offensive launched on 5 November took Al-Khuwai and Al-Morkib and moved closer to En Nahud; analysts say the Blue Nile offensive may aim to draw the army away from Kordofan.",
-   "The drone war runs both ways; Khartoum, Omdurman and Ed Damazin were targeted in late November. In a war now more than three and a half years old, about 14 million people have been displaced; according to the UN, 34 million need aid, and neighbouring countries such as Chad are struggling to absorb refugees."
+   "The army said it retook Abu Zaeima in North Kordofan on 8 December and is advancing towards En Nahud, Abu Zabad and Ghubaysh in West Kordofan. These are army claims. A local emergency group said 24 civilians were killed in En Nahud in two days. In Blue Nile the army says the RSF has lost ground it had captured in the south, and that a new phase of operations is being prepared.",
+   "The army closed a 265 km stretch of the border with Ethiopia; the RSF renewed drone attacks on an army unit in Basinda. A rights group said drone strikes on Nyala on 19 December killed at least 13 civilians. The UN human rights office says drones killed more than 1,630 civilians between January and October, over 70 percent of documented conflict-related civilian deaths.",
+   "The Council adopted Resolution 2841 unanimously, but proposed curbs on drone supplies were dropped from the text. Neither side has accepted the humanitarian truce sought by the US."
   ],
   "rakam": [
    {
-    "k": "Displaced (total)",
-    "v": "~14 million"
+    "k": "Civilians killed by drones, January–October (UN)",
+    "v": "1,630+"
    },
    {
-    "k": "Displaced in Blue Nile (IOM, 25 November)",
-    "v": "257,020"
+    "k": "Displaced in Kordofan (IOM)",
+    "v": "439,791"
    },
    {
-    "k": "Quad members after the UAE’s withdrawal",
-    "v": "3"
+    "k": "Displaced nationwide (UN)",
+    "v": "~13 million"
    },
    {
-    "k": "In need of aid (OCHA)",
-    "v": "34 million"
+    "k": "New expiry of the Darfur sanctions regime",
+    "v": "12 February 2027"
    }
   ],
   "gecmis": [
@@ -1175,6 +1134,10 @@ const H = [
    {
     "t": "2–3 December 2026",
     "d": "The UAE withdrew from the Quad; the US called for a 60–90 day humanitarian truce; the army retook Madim al-Jabal in Blue Nile."
+   },
+   {
+    "t": "8–23 December 2026",
+    "d": "The army said it retook Abu Zaeima; the UN sanctions regime was extended by two months; the border with Ethiopia was closed; drone strikes on Nyala killed at least 13 civilians."
    }
   ],
   "gelecek": [
@@ -1195,39 +1158,31 @@ const H = [
    }
   ],
   "izle": [
-   "Fighting around Ed Damazin in Blue Nile",
-   "The En Nahud front and the push towards Darfur",
-   "Initiatives by the US, Saudi Arabia and Egypt after the UAE’s withdrawal",
-   "The Darfur sanctions regime expiring at the UN Security Council on 11 December and the arms embargo"
+   "The En Nahud front and the push into Darfur",
+   "The army’s new operation in Blue Nile",
+   "Tension on the border with Ethiopia",
+   "The sanctions regime expiring on 12 February"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: the UAE leaves the Quad, the US urges a truce (2 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan"
+    "ad": "The Guardian Nigeria: army advances and defections (22 December)",
+    "u": "https://guardian.ng/news/world/africa/army-advances-in-kordofan-blue-nile-as-senior-rsf-officers-defect/"
    },
    {
-    "ad": "aNews (AA): army takes Madim al-Jabal in Blue Nile (3 December)",
-    "u": "https://www.anews.com.tr/middle-east/2026/12/03/sudanese-army-captures-key-area-in-blue-nile-state"
+    "ad": "Sudan Tribune: al-Atta in Ed Damazin (21 December)",
+    "u": "https://sudantribune.com/article/322621"
    },
    {
-    "ad": "Sudan War Monitor: the advance in Blue Nile (21 November)",
-    "u": "https://sudanwarmonitor.com/p/rebel-advance-in-blue-nile-brings-fighting-closer-to-damazin"
+    "ad": "Al-Quds: Ethiopian border and Kordofan (23 December)",
+    "u": "https://alquds.com/en/posts/531550-sudan-completes-the-closure-of-its-borders-with-ethiopia-and-intensifies-its"
    },
    {
-    "ad": "Al Jazeera: RSF drone strikes on the Blue Nile (25 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/25/overnight-rsf-drone-attacks-kill-19-in-sudan"
+    "ad": "The Defense Post: UN arms embargo (12 December)",
+    "u": "https://thedefensepost.com/2026/12/12/un-renews-sudan-arms-embargo-for-two-months-without-drone-curbs/"
    },
    {
-    "ad": "The New Arab (AFP): drone strikes in West Kordofan (29 November)",
-    "u": "https://www.newarab.com/news/drone-attacks-kill-14-civilians-sudans-west-kordofan"
-   },
-   {
-    "ad": "Daily News Egypt: IOM, displacement in Blue Nile (29 November)",
-    "u": "https://africa.dailynewsegypt.com/blue-nile-displacement/"
-   },
-   {
-    "ad": "Sudan Horizon: outcome of the Nyon meeting (28 November)",
-    "u": "https://sudanhorizon.com/nyon-meeting-in-switzerland-rejects-any-path-leading-to-sudans-partition/"
+    "ad": "Rio Times: Africa brief, Nyala (22 December)",
+    "u": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-22-2026"
    }
   ]
  },
@@ -1246,29 +1201,28 @@ const H = [
   "ulke": [
    "466"
   ],
-  "guncel": "5 December 2026",
-  "ozet": "In Tonka, under a JNIM blockade since late November, at least 19 civilians were killed in one week according to RFI, 11 of them attributed to the army; on 3 December an explosive device on the Tonka–Goundam road killed eight passengers. The army said it killed at least 35 militants in strikes near Boni and Tonka on 2 December.",
+  "guncel": "18 December 2026 (later events not confirmed)",
+  "ozet": "The JNIM blockade of Tonka that began on 28 November continues: the market is nearly empty and river transport has stopped. On 17 December the army argued that the blockade was not a military reality.",
   "bugun": [
-   "The army and the Africa Corps entered Kidal on 6–7 October; it had fallen to the Azawad Liberation Front (FLA) on 25 April. The FLA called it a “strategic withdrawal” after air strikes. But JNIM remains active in the rural north and centre: on 21 November it attacked a military camp in Niono in the Ségou region and an Africa Corps armoured vehicle, and the army disputed the casualty figures JNIM claimed. On 29 November JNIM claimed to have killed or wounded more than 40 Russian mercenaries in the past two weeks; the claim has not been independently verified.",
-   "Tonka, in the Timbuktu region, has been under blockade since a deadline JNIM gave its residents in late November expired. According to Madar, on 3 December a vehicle travelling from Bamako to Timbuktu hit an explosive device on the Tonka–Goundam road, killing eight people including two women and two children; other buried devices had been found around Tonka in the preceding days. RFI reported at least 19 civilians killed in the area in one week, 11 of them by the army; the figure could not be independently verified and the army did not comment. The army said it killed at least 35 militants in strikes near Boni and Tonka on 2 December and carried out new air strikes in the Ségou region on 2–3 December.",
-   "A total of 2,882 tankers reached Bamako in four convoys in November, about 16% fewer than in the same period of October. According to ACLED data, JNIM carried out 96 drone attacks from January to mid-November (81 in all of 2025); Human Rights Watch had documented 89 civilians killed in air strikes by the army and Africa Corps between April and August. The 2026 humanitarian response plan was only 30% funded as of 23 November."
+   "RFI reports that traders from Diré, Goundam, Niafunké and Timbuktu no longer come to Tonka; because its produce cannot leave, prices have risen in nearby villages. Local sources say JNIM mines have killed about ten civilians; RFI could not confirm an exact number. On 15 December JNIM attacked army and Africa Corps positions with shells and kamikaze drones; one drone reportedly fell on a football pitch, injuring people.",
+   "Army statements say airstrikes around Tonka on 13–14 December killed at least four people. RFI reported that disarmed residents were executed in the village of Arabébé during army operations in late November and that the village emptied. No confirmed new December data on Bamako’s fuel situation was found; the latest figure is 2,882 tankers arriving in November."
   ],
   "rakam": [
    {
-    "k": "Civilians killed around Tonka in one week (RFI)",
-    "v": "19+"
+    "k": "Start of the Tonka blockade",
+    "v": "28 November 2026"
    },
    {
-    "k": "Killed in the 3 December explosive attack",
+    "k": "Civilians killed by mines around Tonka (local sources)",
+    "v": "~10"
+   },
+   {
+    "k": "Killed in the 3 December explosion",
     "v": "8"
    },
    {
-    "k": "Tankers reaching Bamako in November (4 convoys)",
+    "k": "Tankers reaching Bamako in November",
     "v": "2,882"
-   },
-   {
-    "k": "JNIM drone attacks, January–mid-November (ACLED)",
-    "v": "96"
    }
   ],
   "gecmis": [
@@ -1307,6 +1261,10 @@ const H = [
    {
     "t": "Late November–3 December 2026",
     "d": "JNIM placed Tonka under blockade; an explosive device killed eight passengers on the Tonka–Goundam road; the army carried out air strikes near Boni and Tonka."
+   },
+   {
+    "t": "9–17 December 2026",
+    "d": "JNIM attacked army and Africa Corps positions in Tonka with drones and shells; the army carried out airstrikes and denied there was a blockade."
    }
   ],
   "gelecek": [
@@ -1327,39 +1285,23 @@ const H = [
    }
   ],
   "izle": [
-   "The Tonka blockade and the road to Timbuktu",
-   "Fuel deliveries to Bamako and shortages in the interior",
-   "Civilian casualties: JNIM explosives and army air strikes",
+   "The Tonka blockade and the Timbuktu road",
+   "Fuel deliveries to Bamako",
+   "Civilian casualties: JNIM mines and army operations",
    "Similar pressure in Niger and Burkina Faso"
   ],
   "kaynak": [
    {
-    "ad": "Madar: explosive on the Tonka–Goundam road, the Tonka blockade (5 December)",
+    "ad": "AllAfrica (RFI): third week of the Tonka blockade (18 December)",
+    "u": "https://fr.allafrica.com/stories/202612180188.html"
+   },
+   {
+    "ad": "Timbuktu Institute: Mali security summary (13 December)",
+    "u": "https://timbuktu-institute.org/index.php/toutes-l-actualites/item/1914-mali-security-a-time-of-regional-reconciliations-and-the-return-of-partnerships"
+   },
+   {
+    "ad": "Madar: explosive on the Tonka–Goundam road (5 December)",
     "u": "https://fr.madar.mr/actualites/sahel/mali-tonka-goundam-road-explosive-device-eight-passengers-killed-women-children-jnim-blockade-19-civilians-20261205"
-   },
-   {
-    "ad": "Afreeque (RFI): blockade threat against Tonka (25 November)",
-    "u": "https://afreeque.com/en/news/jnim-threatens-to-blockade-tonka-after-friday-in-mali"
-   },
-   {
-    "ad": "Madar (APA): tankers reaching Bamako in November (30 November)",
-    "u": "https://fr.madar.mr/actualites/sahel/mali-fuel-convoy-621-tankers-bamako-2882-november-20261128"
-   },
-   {
-    "ad": "PressAfrik (RFI): JNIM attacks in Ségou (22 November)",
-    "u": "https://www.pressafrik.com/Mali-des-jihadistes-du-JNIM-attaquent-l-armee-et-ses-suppletifs-dans-la-region-de-Segou_a314939.html"
-   },
-   {
-    "ad": "Afripoli: the army retakes Kidal (7 October)",
-    "u": "https://afripoli.com/malis-army-retakes-kidal-after-separatist-rebels-withdraw/"
-   },
-   {
-    "ad": "PressAfrik (RFI): attacks on civilians in Ségou and Mopti (25 November)",
-    "u": "https://www.pressafrik.com/Mali-attaques-du-Jnim-contre-des-civils-dans-les-regions-de-Segou-et-Mopti_a315068.html"
-   },
-   {
-    "ad": "Al Jazeera: HRW report (19 October)",
-    "u": "https://www.aljazeera.com/news/2026/10/19/malis-military-and-armed-groups-committing-abuses-against-civilians-hrw"
    }
   ]
  },
@@ -1380,29 +1322,29 @@ const H = [
    "180",
    "646"
   ],
-  "guncel": "2 December 2026",
-  "ozet": "The FRN took Luvungi, Luberizi, Bwegera, Lemera and Mulenge in South Kivu’s Ruzizi Plain; in Goma on 1 December Kabila said it would “retaliate” against government attacks but remained committed to the Doha process. Uganda reversed its decision to withdraw from Lubero on 29 November.",
+  "guncel": "23 December 2026",
+  "ozet": "Local sources reported that the FRN took Sange, about 35 km north of Uvira, on 20 December; provincial authorities deny it. SOS Médias Burundi wrote on 23 December that the FRN was about 15 km from Uvira.",
   "bugun": [
-   "According to Critical Threats’ 2 December review, the FRN took Lubarika and Luvungi in South Kivu’s Ruzizi Plain around 29 November, then Luberizi and Bwegera, halted at Mutarule on 30 November and captured Lemera and Mulenge on 1 December. Having taken Kanjanja and Taliha on the shore of Lake Edward on 24–25 November, the FRN withdrew from Bunyakiri in Kalehe on 27–28 November and the army retook the town. A provisional UN estimate put the number displaced in Kalehe and Kabare on 6–9 November at more than 323,000.",
-   "Three ordinances Kabila signed as FRN president on 24 November set up a parallel administration; Kinshasa denounced this on 29 November and 1 December, and the interior ministry accused Rwanda and the FRN of violating territorial integrity. At a press conference in Goma on 1 December Kabila said the FRN would retaliate against government attacks but remained committed to the Doha process. Tshisekedi signed a referendum law that could extend his tenure; some US lawmakers criticised it. Vital Kamerhe’s criticism of the handling of the war led to a split in his UNC party.",
-   "After a later-deleted post by Ugandan army chief Muhoozi Kainerugaba endorsing an FRN capture of Walikale, Kinshasa summoned Uganda’s head of mission on 24 November; Uganda announced a withdrawal from Lubero on 27 November, but Muhoozi reversed it on 29 November. Congo’s foreign minister said Operation Shujaa against the ADF would not change. Congo claims about 20,000 Rwandan troops are in the country; Rwanda disputes this and says it withdrew about 2,500 troops over the summer. Kagame met the Emir of Qatar in Doha on 29 November; virtual ceasefire talks and a prisoner exchange are planned under the Doha process."
+   "Fighting on the Ruzizi Plain intensified from 11 December around Kibirizi, Mutarule, Sange and Luberizi. SOS Médias Burundi says Congolese soldiers left their positions at Katobo. The Congolese army alleges Rwanda sent in more than 3,000 troops and armoured vehicles through Bugarama; Rwanda denies supporting armed groups. The FRN said drone strikes on Minembwe and Rugezi killed 12 people.",
+   "OCHA says at least 156,000 people have been displaced in Uvira territory since 20 November. The US called for an immediate, renewable one-month ceasefire. The FRN accepted a humanitarian pause on 24 November; Kinshasa agreed in principle but demanded a public Rwandan commitment, which Rwanda rejected. Ugandan troops were reported to have moved to new positions in northern Lubero around 13 December.",
+   "A major Ebola outbreak is also under way in the east of the country: 13,566 cases and 6,800 deaths had been reported as of 21 December. WHO chief Tedros visited Beni on 20 December and called for a truce."
   ],
   "rakam": [
    {
-    "k": "Displaced in Kalehe–Kabare, 6–9 November (UN)",
-    "v": "323,000+"
+    "k": "Displaced in Uvira territory since 20 November (OCHA)",
+    "v": "156,000+"
    },
    {
-    "k": "Localities taken by the FRN in the Ruzizi Plain, 29 November–1 December",
-    "v": "6"
+    "k": "FRN’s distance from Uvira (SOS Médias, 23 December)",
+    "v": "~15 km"
    },
    {
-    "k": "Rwandan troops claimed by Congo / withdrawn according to Rwanda",
-    "v": "~20,000 / ~2,500"
+    "k": "Ebola cases / deaths (21 December)",
+    "v": "13,566 / 6,800"
    },
    {
-    "k": "FRN decree on parallel institutions",
-    "v": "24 November 2026"
+    "k": "Proposed humanitarian pause",
+    "v": "1 month, renewable"
    }
   ],
   "gecmis": [
@@ -1441,6 +1383,10 @@ const H = [
    {
     "t": "24 November–2 December 2026",
     "d": "The FRN advanced in the Ruzizi Plain and Kabila held a press conference in Goma; Uganda announced and then reversed a withdrawal from Lubero; Tshisekedi signed the referendum law."
+   },
+   {
+    "t": "11–23 December 2026",
+    "d": "The FRN advanced towards Uvira and was reported to have taken Sange; the US called for a one-month ceasefire; Kinshasa and Kigali disagreed on terms for a humanitarian pause."
    }
   ],
   "gelecek": [
@@ -1461,40 +1407,27 @@ const H = [
    }
   ],
   "izle": [
-   "The Ruzizi Plain and the advance towards Uvira",
-   "The FRN’s parallel institutions and Kinshasa’s legal steps",
-   "Uganda–Congo relations and the threat to Walikale",
-   "Ceasefire and prisoner exchange talks in the Doha process",
-   "The referendum law and political tension in Kinshasa"
+   "The fate of Uvira and Burundi’s stance",
+   "The proposed one-month humanitarian pause",
+   "A resumption of the Doha talks",
+   "The Ebola response in the conflict zone"
   ],
   "kaynak": [
    {
-    "ad": "Critical Threats: Congo War Security Review (2 December)",
-    "u": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+    "ad": "Al Jazeera: reported capture of Sange (22 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
    },
    {
-    "ad": "Radio Okapi: Kinshasa condemns parallel institutions (30 November)",
-    "u": "https://www.radiookapi.net/2026/11/30/actualite/politique/le-gouvernement-denonce-un-projet-dinstallation-dinstitutions"
+    "ad": "Critical Threats: Congo War Security Review (18 December)",
+    "u": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-18-2026"
    },
    {
-    "ad": "Afreeque: FRN takes Luvungi (30 November)",
-    "u": "https://afreeque.com/fr/news/le-frn-de-kabila-prend-luvungi-au-sud-kivu"
+    "ad": "SOS Médias Burundi: advance towards Uvira (23 December)",
+    "u": "https://www.sosmediasburundi.org/en/2026/12/23/drc-south-kivu-the-frn-pushes-back-burundian-and-congolese-forces-to-the-gates-of-burundi/"
    },
    {
-    "ad": "SOS Médias Burundi: FRN advance in the Uvira highlands (25 November)",
-    "u": "https://www.sosmediasburundi.org/2026/11/25/sud-kivu-le-frn-reprend-rurambo-et-munanira-les-forces-burundaises-et-congolaises-sous-pression/"
-   },
-   {
-    "ad": "Anadolu Agency: Uganda withdraws from Lubero (27 November)",
-    "u": "https://www.aa.com.tr/en/africa/uganda-announces-troop-withdrawal-from-lubero-in-eastern-dr-congo/4140637"
-   },
-   {
-    "ad": "KT Press: FRN’s claim to have downed an aircraft (22 November)",
-    "u": "https://www.ktpress.rw/2026/11/frn-rebels-shoot-down-dr-congo-military-aircraft-in-south-kivu/"
-   },
-   {
-    "ad": "Actualite.cd: UN adds FRN to sanctions list (12 November)",
-    "u": "https://actualite.cd/2026/11/12/rdc-lonu-ajoute-le-frn-la-fiche-de-lalliance-fleuve-congo-sur-sa-liste-de-sanctions"
+    "ad": "Rio Times: Africa brief, Ebola figures (22 December)",
+    "u": "https://www.riotimesonline.com/africa-intelligence-brief-tuesday-december-22-2026"
    }
   ]
  },
@@ -1514,29 +1447,28 @@ const H = [
    "158",
    "156"
   ],
-  "guncel": "2 December 2026",
-  "ozet": "In the 28 November local elections the KMT won 11 counties and cities and the DPP 10, with an independent elected in one; the DPP took six from the KMT. After the vote China announced coast guard patrols east of Taiwan; Taiwan’s defence ministry said it saw no sign of a large-scale exercise.",
+  "guncel": "24 December 2026",
+  "ozet": "On 23–24 December China launched its second “special maritime law enforcement operation” east of Taiwan since June; Taiwan’s coast guard said China has no sovereign rights in those waters. The $14 billion US arms package still awaits Trump’s approval.",
   "bugun": [
-   "According to the results, the ruling DPP won 10 of the 22 counties and cities (5 in 2022), taking Hsinchu County, Yilan, Changhua, Yunlin, Taichung and Chiayi City from the KMT and holding Tainan and Kaohsiung. The KMT won 11 (14 in 2022): in Taipei Chiang Wan-an beat the DPP’s Puma Shen by about eight points to win a second term, and the party held New Taipei; an independent won in one place. A referendum proposing to abolish the “nuclear-free homeland” policy passed with about 62% voting yes. Prosecutors were investigating 3,933 vote-buying cases as of 23 November. About two days after the vote, KMT vice chairman Chang Jung-kang met Song Tao, director of China’s Taiwan Affairs Office.",
-   "On the first working day after the vote, China announced coast guard “law enforcement patrols” in waters east of Taiwan; Beijing began this series of patrols in June, citing maritime boundary talks between Japan and the Philippines. Taiwan’s defence ministry said the next day it saw no unusual signs of a large-scale PLA exercise. An amphibious landing drill in Fujian’s Dacheng Bay, using an approximately 800-metre floating bridge built from civilian vessels, has been monitored since 1 November. According to AEI’s compilation, the PLA made 203 incursions into Taiwan’s air defence identification zone in November, continuing a lower trend through 2026. On election day (27–28 November) 33 aircraft and 8 warships were detected around the island.",
-   "China’s Taiwan Affairs Office said the direction of cross-strait relations could not be changed by the island’s politics. Lithuania’s leaders threatened to revoke the legal status of Taiwan’s representative office in Vilnius unless it dropped the word “Taiwanese” from its name; Taiwan’s foreign ministry said it had no plans to rename it. A $14 billion US arms package is still awaiting White House approval."
+   "Taiwan’s Coast Guard Administration said three Chinese government vessels left Xiamen escorted by coast guard ship 2102, and that it sent five ships to monitor them. The Chinese ships did not enter restricted waters. The defence ministry detected 23 aircraft sorties, six warships and five official ships in the period to the morning of 24 December; 19 sorties crossed the median line.",
+   "After dining with Xi on 15 December, Trump said Taiwan was “very little discussed”. Citing a Taiwanese official, CNN reported that the US is expected to approve smaller packages worth about $14 billion in total over the coming months. ISW and AEI assessed that China’s interference in the November local elections was largely unsuccessful; Beijing rejected the accusation on 16 December."
   ],
   "rakam": [
    {
-    "k": "Counties/cities in local elections (KMT–DPP–independent)",
-    "v": "11–10–1"
+    "k": "Chinese aircraft sorties / warships (morning of 24 December)",
+    "v": "23 / 6"
    },
    {
-    "k": "Yes vote in the nuclear referendum",
-    "v": "~62%"
+    "k": "Sorties crossing the median line",
+    "v": "19"
    },
    {
-    "k": "PLA incursions into the ADIZ in November (AEI)",
-    "v": "203"
+    "k": "Special enforcement operations in the east (since June)",
+    "v": "2nd"
    },
    {
-    "k": "Chinese aircraft / ships on election day (27–28 November)",
-    "v": "33 / 8"
+    "k": "Pending US arms package",
+    "v": "$14bn"
    }
   ],
   "gecmis": [
@@ -1575,6 +1507,10 @@ const H = [
    {
     "t": "30 November–1 December 2026",
     "d": "China announced coast guard patrols east of Taiwan; Taiwan said it saw no sign of a major exercise."
+   },
+   {
+    "t": "15–24 December 2026",
+    "d": "Trump and Xi met in Florida and the arms package stayed on hold; China launched a new enforcement operation east of Taiwan."
    }
   ],
   "gelecek": [
@@ -1600,39 +1536,27 @@ const H = [
    }
   ],
   "izle": [
-   "Beijing’s patrols east of Taiwan and a possible named exercise",
-   "The representative office dispute in Lithuania",
+   "How long China’s operation in the east lasts",
    "The fate of the US arms package",
-   "KMT–Beijing contacts and debates within the party"
+   "A possible named exercise at year-end",
+   "KMT–Beijing contacts"
   ],
   "kaynak": [
    {
-    "ad": "AEI: China & Taiwan Update (1 December)",
-    "u": "https://www.aei.org/commentary/china-taiwan-update-december-1-2026/"
+    "ad": "Focus Taiwan: coast guard statement (24 December)",
+    "u": "https://focustaiwan.tw/politics/202612240009"
    },
    {
-    "ad": "Taipei Times: no sign yet of major PLA drills (2 December)",
-    "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/02/2003868736"
+    "ad": "The Tribune (ANI): 23 sorties (24 December)",
+    "u": "https://www.tribuneindia.com/news/adiz-violations/taiwan-detects-23-pla-sorties-6-chinese-naval-vessels-around-island"
    },
    {
-    "ad": "Taipei Times: DPP gains, KMT holds Taipei (29 November)",
-    "u": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868572"
+    "ad": "RFA: Trump, Xi and arms sales (18 December)",
+    "u": "https://www.rfa.org/english/china/2026/12/18/china-trump-xi-taiwan-arms-sales/"
    },
    {
-    "ad": "Al Jazeera: Taipei election and Chinese flights (28 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
-   },
-   {
-    "ad": "Reuters (Taipei Times): Dacheng Bay landing drill (28 November)",
-    "u": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/28/2003868536"
-   },
-   {
-    "ad": "Korea Times: China’s post-election statement (29 November)",
-    "u": "https://www.koreatimes.co.kr/world/20261129/china-says-reunification-cannot-be-stopped-after-taiwan-election"
-   },
-   {
-    "ad": "Focus Taiwan: live election-night results (28 November)",
-    "u": "https://focustaiwan.tw/politics/202611285002"
+    "ad": "AEI: China & Taiwan Update (18 December)",
+    "u": "https://www.aei.org/commentary/china-taiwan-update-december-18-2026/"
    }
   ]
  },
@@ -1652,29 +1576,28 @@ const H = [
    "408",
    "410"
   ],
-  "guncel": "2 December 2026",
-  "ozet": "Kim Jong Un made his first state visit to China on 1–2 December, the first state visit by a North Korean leader since 1982. Xi said the two countries’ friendship would not change; the readouts did not mention the nuclear issue.",
+  "guncel": "22 December 2026",
+  "ozet": "Kim Jong Un closed the year-end party meeting of 18–21 December with new measures to strengthen the nuclear arsenal; no details were given. South Korea’s military has recorded 21 ballistic missile launches by the North this year, against six in 2025.",
   "bugun": [
-   "Kim Jong Un arrived in Beijing by private train on 1 December for his first state visit to China, the first by a North Korean leader since Kim Il Sung in 1982 and Kim’s seventh visit to China since 2018. Welcomed by Xi Jinping with a 21-gun salute, Kim held talks at the Great Hall of the People and attended a lunch at Zhongnanhai on the second day; he stopped in Tianjin on the way back. Foreign Minister Choe Son Hui was in the delegation; no military officers were.",
-   "Xi said the “traditional friendship” would not change and urged both sides to “firmly safeguard their respective strategic interests” and develop economic and trade ties. According to CSIS, neither side’s readout mentioned the nuclear issue; Yonhap reported that the wording fuelled speculation that China could effectively accept North Korea’s nuclear weapons. China accounted for 98.2% of North Korea’s recorded foreign trade in 2025. The visit came right after Kim inspected nuclear facilities on 25–26 November and called for wider deployment of tactical nuclear weapons.",
-   "Trump met Kim three times in his first term; before the Shenzhen summit he suggested he might meet Kim there, but Kim did not attend. Analyst Rachel Minyoung Lee sees a Trump–Kim meeting as unlikely in the near term. No verified new missile test has been found since the multiple launch on 4 November; new nuclear targets are expected to be set at the year-end party meeting."
+   "The four-day enlarged Central Committee meeting ended on 21 December with a speech by Kim. North Korea launched ballistic missiles on two consecutive days around 10 December. On 15 December senior official Kim Jong Sik warned of an “unimaginable radical change” and named Japan an “important target”. IAEA chief Grossi said the arsenal was approaching 100 warheads; Trump had cited 57 in August.",
+   "Trump said he plans to meet Kim next year. But when he met President Lee Jae Myung in Florida on 18 December, he threatened to withdraw or reduce the roughly 28,500 US troops in South Korea unless Seoul agrees on military costs and a $90 billion trade deficit."
   ],
   "rakam": [
    {
-    "k": "Kim’s state visit to China",
-    "v": "1–2 December 2026"
+    "k": "Ballistic missile launches, 2026 / 2025",
+    "v": "21 / 6"
    },
    {
-    "k": "Visits to China under Kim",
-    "v": "7th"
+    "k": "Estimated nuclear warheads (IAEA)",
+    "v": "Close to 100"
    },
    {
-    "k": "China’s share of North Korea’s foreign trade (2025)",
-    "v": "98.2%"
+    "k": "US troops in South Korea",
+    "v": "~28,500"
    },
    {
-    "k": "Last verified missile launch",
-    "v": "4 November 2026"
+    "k": "Year-end party meeting",
+    "v": "18–21 December"
    }
   ],
   "gecmis": [
@@ -1709,55 +1632,52 @@ const H = [
    {
     "t": "1–2 December 2026",
     "d": "Kim made his first state visit to China; the readouts did not mention the nuclear issue."
+   },
+   {
+    "t": "10–21 December 2026",
+    "d": "North Korea launched ballistic missiles on two consecutive days; the party meeting adopted new nuclear measures; Trump threatened to pull troops from South Korea."
    }
   ],
   "gelecek": [
    {
-    "ad": "Tests and nuclear expansion",
+    "ad": "Testing and nuclear expansion",
     "ol": "More likely",
-    "d": "Pyongyang sets new targets at the year-end party meeting, continues weapons tests and leaves Seoul’s offers unanswered."
+    "d": "Pyongyang carries out the party decisions in 2027 with new tests and higher output, and leaves Seoul’s proposals unanswered."
    },
    {
     "ad": "Beijing-centred diplomacy",
     "ol": "Possible",
-    "d": "The state visit has increased Beijing’s influence; economic projects and a Chinese role as intermediary for contact with the US may come onto the agenda."
+    "d": "Kim’s state visit increased Beijing’s influence; economic projects and a Chinese role as go-between with the US could follow."
    },
    {
-    "ad": "Trump–Kim summit",
+    "ad": "A rift in the US–South Korea alliance",
+    "ol": "Possible",
+    "d": "Bargaining over troop costs and the trade deficit could widen the debate on reducing the US presence."
+   },
+   {
+    "ad": "A Trump–Kim summit",
     "ol": "Low probability",
-    "d": "As long as Washington insists on denuclearisation and Pyongyang on acceptance of its nuclear status, a summit looks hard in the near term."
+    "d": "Trump wants a meeting in 2027; as long as Pyongyang insists on recognition of its nuclear status, a summit looks difficult."
    }
   ],
   "izle": [
-   "A possible joint statement and economic projects after the visit",
-   "Nuclear targets at the year-end party meeting",
-   "New missile and submarine tests",
+   "Details of the party meeting’s decisions",
+   "New missile tests",
+   "US–South Korea talks on troop costs",
    "Signs of Trump–Kim contact"
   ],
   "kaynak": [
    {
-    "ad": "Al Jazeera: Kim on his first state visit to China (1 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+    "ad": "Al Jazeera: new nuclear measures at party meeting (21 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal"
+   },
+   {
+    "ad": "Euronews: Kim vows to bolster nuclear forces (22 December)",
+    "u": "https://www.euronews.com/2026/12/22/north-koreas-leader-kim-vows-to-bolster-nuclear-forces-at-year-end-party-meeting"
    },
    {
     "ad": "CSIS Beyond Parallel: Kim’s state visit (2 December)",
     "u": "https://beyondparallel.csis.org/kim-jong-uns-state-visit-china-and-north-korea-together-again/"
-   },
-   {
-    "ad": "AP (PBS): Kim pledges more nuclear weapons (26 November)",
-    "u": "https://www.pbs.org/newshour/world/north-koreas-kim-vows-to-build-more-nuclear-weapons-after-ignoring-trumps-overture"
-   },
-   {
-    "ad": "NK News: Kim inspects nuclear facilities (26 November)",
-    "u": "https://www.nknews.org/2026/11/kim-jong-un-inspects-nuke-facilities-says-not-seeking-recognition-from-anyone/"
-   },
-   {
-    "ad": "JoongAng Daily: the WSJ summit report (22 November)",
-    "u": "https://www.koreajoongangdaily.com/korea/trump-sought-kim-summit-before-asia-trip-but-north-koreas-conditions-blocked-progress-report/12984521"
-   },
-   {
-    "ad": "Reuters (The Star): 4 November missile launches",
-    "u": "https://www.thestar.com.my/news/world/2026/11/04/north-korea-fires-multiple-missiles-in-fourth-weapons-launch-in-a-month-seoul-says"
    }
   ]
  },
@@ -1777,29 +1697,28 @@ const H = [
    "586",
    "004"
   ],
-  "guncel": "6 December 2026",
-  "ozet": "At the ECO summit on 3–4 December Shehbaz Sharif highlighted the militant threat from Afghanistan and the Taliban rejected the accusations; a UN monitoring report estimates the TTP has 6,000–7,000 fighters. On 6 December Pakistan proposed a counterterrorism working group in the Doha process; at least five people were killed in an attack on the Reko Diq mine in Balochistan on 5 December.",
+  "guncel": "23 December 2026",
+  "ozet": "Pakistan struck Afghanistan’s Paktika province on 23 December: the Taliban say 12 civilians, mostly women and children, were killed, while Islamabad says 19 militants died. Eight hostages were killed in the Reko Diq attack; Barrick has halted work at the mine.",
   "bugun": [
-   "Pakistan struck inside Afghanistan in late February 2026, accusing it of sheltering the TTP, and the conflict turned into open war; September–November saw the Kohat attack, Pakistani air strikes and border clashes in Paktika, Torkham and Angoor Adda. On 5 December an attack on the Reko Diq copper and gold mine in Balochistan killed at least five people and wounded 14; officials said about two dozen people, including foreigners, were being held hostage, and Australia confirmed at least two of its citizens were among them. The provincial chief minister blamed the BLA; the Balochistan Liberation Front reportedly claimed the attack. No new major air strike or clash on the Afghan border after 1 December could be confirmed by independent sources.",
-   "At the 18th Economic Cooperation Organization (ECO) summit in Tehran on 3–4 December, Prime Minister Shehbaz Sharif said groups operating from Afghanistan threatened the region, including Pakistan and Tajikistan; Taliban Foreign Minister Muttaqi accused Pakistan of being a source of insecurity and of hosting ISKP. A 3 December report by the UN Security Council monitoring team identified at least eight foreign militant groups in Afghanistan and called the TTP the most active, with 6,000–7,000 fighters. At the UN-led Doha process meeting on 6–7 December, Pakistan’s special envoy for Afghanistan Mohammad Sadiq proposed a third working group on counterterrorism and a mechanism to record Taliban commitments.",
-   "The Torkham and Chaman crossings have been closed to regular trade since October 2025; Pakistan’s exports to Afghanistan fell 74% to $358 million in fiscal 2025-26. Sadiq also proposed finalising the Afghanistan–Pakistan Transit Trade Agreement and exchanging trade delegations. According to the Express Tribune, Islamabad will not change course until the Taliban take “clear and verifiable” action against the TTP."
+   "The Taliban say the strike hit houses in the Dangar Lagad area of Paktika and injured about 20 people; neither side’s claims could be independently verified. Pakistan had also struck Nimroz on 8 December, saying more than 36 militants were killed; the Taliban reported three border guards dead. On 9 December the Taliban claimed a drone strike on Nushki; Pakistani officials said there was no damage.",
+   "The 4 December attack on the Reko Diq mine in Balochistan killed eight hostages: five Pakistanis, two South Africans and one Australian. Seven attackers also died; the Balochistan Liberation Front claimed the attack. Barrick declared force majeure on 18 December. Pakistan alleges the attack was planned from Afghanistan with an Indian role; Kabul and New Delhi deny this."
   ],
   "rakam": [
    {
-    "k": "TTP fighters (UN monitoring team, 3 December)",
-    "v": "6,000–7,000"
+    "k": "Killed in the Paktika strike (Taliban / Pakistani claim)",
+    "v": "12 civilians / 19 militants"
    },
    {
-    "k": "Killed / wounded in the Reko Diq attack (5 December)",
-    "v": "5+ / 14"
+    "k": "Hostages killed at Reko Diq",
+    "v": "8"
    },
    {
-    "k": "Fall in Pakistan’s exports to Afghanistan (2025-26)",
-    "v": "74%"
+    "k": "Civilians killed or wounded in cross-border fighting in 2026 (UN, September)",
+    "v": "1,100+"
    },
    {
-    "k": "Time Torkham and Chaman have been closed to trade",
-    "v": "Since October 2025"
+    "k": "Barrick’s force majeure notice",
+    "v": "18 December"
    }
   ],
   "gecmis": [
@@ -1834,6 +1753,10 @@ const H = [
    {
     "t": "3–6 December 2026",
     "d": "Pakistan and the Taliban traded accusations at the ECO summit; a UN report named the TTP the most active group; the Reko Diq mine was attacked; Pakistan proposed a counterterrorism group in the Doha process."
+   },
+   {
+    "t": "8–23 December 2026",
+    "d": "Pakistan struck Nimroz and Paktika; eight hostages were confirmed killed at Reko Diq and mining stopped."
    }
   ],
   "gelecek": [
@@ -1859,35 +1782,23 @@ const H = [
    }
   ],
   "izle": [
-   "Taliban action against the TTP and the response to the Doha process proposal",
-   "The fate of the hostages after the Reko Diq attack and attacks in Balochistan",
-   "Status of the Torkham and Chaman crossings",
-   "Afghanistan session at the 9–10 December Islamabad Conclave"
+   "The Taliban’s response to the Paktika strike",
+   "Attacks in Balochistan and the future of Reko Diq",
+   "Accusations between Pakistan and India",
+   "The state of the Torkham and Chaman crossings"
   ],
   "kaynak": [
    {
-    "ad": "KabulNow: the ECO summit, the UN report and Reko Diq (5 December)",
-    "u": "https://kabulnow.com/2026/12/pakistan-pm-says-regional-countries-face-terrorism-threats-originating-from-afghanistan/"
+    "ad": "Euronews: airstrikes on Paktika (23 December)",
+    "u": "https://www.euronews.com/2026/12/23/afghanistan-says-12-civilians-killed-in-pakistani-airstrikes-as-islamabad-reports-19-milit"
    },
    {
-    "ad": "Amu TV: Pakistan’s Doha process proposal (6 December)",
-    "u": "https://amu.tv/258298"
+    "ad": "Al Jazeera: Barrick declares force majeure (22 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack"
    },
    {
-    "ad": "Express Tribune (DID Press): signs of Taliban action (23–26 November)",
-    "u": "https://en.didpress.com/41046/"
-   },
-   {
-    "ad": "Arab News PK: the border closure’s impact on trade (12 November)",
-    "u": "https://www.arabnews.pk/pakistan/has-pakistan-closed-its-own-leverage-3006808"
-   },
-   {
-    "ad": "FDD: 10 police killed in TTP attack (12 November)",
-    "u": "https://www.fdd.org/analysis/taliban-pakistan-border-clashes-continue-ttp-attack-kills-10-pakistani-police/"
-   },
-   {
-    "ad": "Long War Journal: border clashes continue (29 October)",
-    "u": "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php"
+    "ad": "GOV.UK: Pakistan travel advice (23 December)",
+    "u": "https://www.gov.uk/foreign-travel-advice/pakistan"
    }
   ]
  },
@@ -1907,25 +1818,24 @@ const H = [
   "ulke": [
    "104"
   ],
-  "guncel": "1 December 2026",
-  "ozet": "UN human rights chief Türk said he was “appalled” that the military was continuing its attacks despite the ICJ genocide ruling; about 80 civilians have been killed since 26 November. Min Aung Hlaing had said Myanmar would not comply with some of the ruling’s requirements.",
+  "guncel": "22 December 2026",
+  "ozet": "Myanmar Now reports that airstrikes in Karenni and Rakhine on 19–20 December killed at least 18 people, including four siblings under the age of six. At the 7 December Security Council session, China and Russia opposed pressure on Myanmar after the genocide ruling.",
   "bugun": [
-   "On 19 November the International Court of Justice ruled by 9 votes to 6 that Myanmar committed genocide against the Rohingya in 2017; it was the first time the court found a state responsible for genocide, and it ordered reparations and safe, voluntary return. Min Aung Hlaing, who led the 2017 operation and became president in 2026, called the case “a one-sided accusation” at a cabinet meeting on 26 November and said the country would not comply with requirements it considers inappropriate but would take steps “befitting a responsible country”. Britain sanctioned five senior officers and expelled the defence attaché; the UN Security Council is expected to meet in closed session on 7 December at Britain’s request.",
-   "According to an AFP report on 1 December, UN human rights chief Volker Türk said he was “appalled” that the military was continuing its campaign of violence despite the court ruling and said about 80 civilians had been killed since the previous Thursday. A strike on a wedding near Moebye killed 21 people according to the head of a local aid group, or 17 according to a witness; strikes in Mrauk-U in Rakhine on 28 November killed 29 people according to the head of a funeral organisation. In a 26 November strike on a compound with a school and a monastery in Magway, the National Unity Government said about 20 civilians and 9 resistance fighters were killed, while state media said there were no civilian casualties.",
-   "The military-appointed election commission said by-elections, including areas where voting could not take place because of the war, would be held in 55 constituencies on 4 April 2027; ASEAN decided at its Manila summit to maintain “constructive and principled” engagement with Myanmar. ACLED estimates that more than 100,000 people have died in the war; Aung San Suu Kyi is still in prison."
+   "The military is stepping up airstrikes while promoting plans for a new peace process. A strike on a village west of Mawchi in Karenni State on 20 December killed eight people; the town of Ramree in Rakhine was also hit. The figures come from residents and resistance authorities.",
+   "The International Court of Justice ruled on 19 November that Myanmar committed genocide against the Rohingya in 2017. On 7 December the Council held its first open briefing on Myanmar since 2024: the UK called the ruling a watershed, China said sanctions would complicate the situation, Russia blamed the West and the US called for burden-sharing. The military leadership had said it would not comply with some of the ruling’s requirements."
   ],
   "rakam": [
+   {
+    "k": "Killed in the 19–20 December airstrikes",
+    "v": "18+"
+   },
    {
     "k": "Estimated death toll (ACLED)",
     "v": "100,000+"
    },
    {
-    "k": "Civilians killed in air strikes since 26 November (UN, 1 December)",
-    "v": "~80"
-   },
-   {
-    "k": "Rohingya who fled to Bangladesh",
-    "v": "700,000+"
+    "k": "Children killed or permanently wounded (UNICEF)",
+    "v": "2,500+"
    },
    {
     "k": "ICJ ruling",
@@ -1968,6 +1878,10 @@ const H = [
    {
     "t": "26 November–1 December 2026",
     "d": "About 80 civilians were killed in air strikes after the ruling; the UN human rights chief said he was “appalled”."
+   },
+   {
+    "t": "7–20 December 2026",
+    "d": "The UN Security Council discussed the genocide ruling without joint action; airstrikes in Karenni and Rakhine killed at least 18."
    }
   ],
   "gelecek": [
@@ -1988,39 +1902,23 @@ const H = [
    }
   ],
   "izle": [
-   "The UN Security Council’s closed session on 7 December",
+   "The military’s plan for a new peace process",
    "Compliance with the ICJ ruling and new sanctions",
-   "Air strikes on civilian settlements",
-   "The army’s moves to gain territory before the by-elections"
+   "Airstrikes on civilian areas",
+   "The by-elections of 4 April 2027"
   ],
   "kaynak": [
    {
-    "ad": "Myanmar Now (AFP): UN appalled by violence after the ruling (1 December)",
-    "u": "https://myanmar-now.org/en/news/un-appalled-by-unabated-myanmar-violence-after-genocide-ruling/"
+    "ad": "Myanmar Now (KhanList): 18 killed in weekend strikes (22 December)",
+    "u": "https://khanlist.com/story/four-young-siblings-among-18-killed-in-myanmar-junta-54208cf6"
    },
    {
-    "ad": "AP (DVB): more than 70 killed in air strikes (30 November)",
-    "u": "https://english.dvb.no/airstrikes-in-myanmar-kill-more-than-70-people-opposition-groups-say/"
+    "ad": "UN: Security Council meeting (7 December)",
+    "u": "https://press.un.org/en/2026/sc16525.doc.htm"
    },
    {
-    "ad": "AP (Yahoo): Min Aung Hlaing will partly ignore the ruling (26 November)",
-    "u": "https://ca.news.yahoo.com/myanmars-leader-says-country-refuse-104448378.html"
-   },
-   {
-    "ad": "Al Jazeera: the ICJ genocide ruling (19 November)",
-    "u": "https://www.aljazeera.com/news/2026/11/19/un-top-court-finds-myanmar-killed-10000-rohingya-as-it-rules-on-genocide"
-   },
-   {
-    "ad": "HRW: the ICJ ruling (19 November)",
-    "u": "https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide"
-   },
-   {
-    "ad": "Reuters (The Star): ASEAN’s stance (15 November)",
-    "u": "https://www.thestar.com.my/news/world/2026/11/15/asean-to-continue-039constructive-and-principled-engagement039-with-myanmar-bloc039s-chair-philippines-says"
-   },
-   {
-    "ad": "AFP (The Star): by-election decision (6 November)",
-    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/06/myanmar-announces-by-elections-expanding-parliament-writ-and-confident-of-holding-on-to-territories"
+    "ad": "Myanmar Now: China and Russia’s position (December)",
+    "u": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/"
    }
   ]
  },
@@ -2040,29 +1938,28 @@ const H = [
   "ulke": [
    "862"
   ],
-  "guncel": "2 December 2026",
-  "ozet": "Rubio’s roadmap envisages the appointment of 32 new Supreme Court justices by 11 December, followed by a new electoral council and a declaration that the presidency is vacant; Machado said she would run and that an election could be held within six months, possibly on 24 July 2027. The fifth round of talks is expected to start on 10 December.",
+  "guncel": "23 December 2026",
+  "ozet": "The fifth round of talks opened on 16 December with the Supreme Court (TSJ) on the agenda, but the National Assembly went into its year-end recess without electing the justices. The appointments, and the electoral council overhaul meant to follow, have slipped to the first quarter of 2027.",
   "bugun": [
-   "The fourth round of US-backed talks was extended beyond its planned 20 November end and concluded in Caracas on 23 November. The sides issued an eight-point joint statement: items such as opening party rules to national consultation with re-approval of existing parties, reviewing the hate law and regulating broadcast licences are mostly commitments to “keep working”. There was no agreement on renewing the CNE, lifting political bans or releasing detainees; a fifth round is expected in December. Machado’s movement is not at the table and her party still cannot register officially.",
-   "There were 1,343 applications for the Supreme Court (TSJ). In a Newsmax interview aired on 1 December, María Corina Machado confirmed she would run for president and said she trusted Rubio’s plan: it envisages the appointment of 32 new TSJ justices by 11 December, followed by the creation of a new National Electoral Council (CNE) and a declaration that the presidency is vacant; according to Machado an election could be held about six months later, possibly on 24 July 2027. According to the Latin Times the fifth round is expected to start on 10 December, but the sequence Rubio outlined in October was not formalised in the fourth-round communiqué. Machado puts the number of detainees at more than 400, while Foro Penal counted 321 political prisoners as of 9 November; interim president Delcy Rodríguez announced pardons for December without giving a number or date.",
-   "Health, education and university unions held a 48-hour action on 24–25 November after a 12-hour stoppage on 16 November. According to the left-leaning La Izquierda Diario, a crowd marching on Miraflores on 24 November was stopped by police barricades and scuffles broke out; the number of injured could not be verified. The unions want the minimum wage, frozen since 2022, and low year-end bonuses improved; Rodríguez announced four income increases in 2027."
+   "Rubio’s plan called for 32 justices to be appointed by 11 December, then a new electoral council (CNE), then a declaration that the presidency is vacant and elections within six months. The nominations committee registered 1,343 applications and reviewed 237 challenges; the Assembly’s recess is expected to last until about 5 January. Dinorah Figuera, head of the opposition delegation, said they were “not racing against time”.",
+   "On 21 December the Assembly approved at first reading the repeal of the Simón Bolívar Law, which sets prison terms of up to 30 years for promoting sanctions; the second reading is due in 2027. A Foro Penal count reported on 21 December put political detainees at no fewer than 94, against 321 in November. Many of those released remain under court restrictions."
   ],
   "rakam": [
    {
-    "k": "Justices to be appointed to the TSJ (target 11 December)",
+    "k": "Political prisoners (Foro Penal, 21 December)",
+    "v": "94+"
+   },
+   {
+    "k": "TSJ justices awaiting election",
     "v": "32"
    },
    {
-    "k": "TSJ applications",
-    "v": "1,343"
+    "k": "TSJ applications / challenges reviewed",
+    "v": "1,343 / 237"
    },
    {
-    "k": "Political prisoners (Foro Penal, 9 November)",
-    "v": "321"
-   },
-   {
-    "k": "Expected start of the fifth round",
-    "v": "10 December 2026"
+    "k": "Expected end of Assembly recess",
+    "v": "5 January 2027"
    }
   ],
   "gecmis": [
@@ -2097,59 +1994,43 @@ const H = [
    {
     "t": "1–2 December 2026",
     "d": "Machado confirmed her candidacy and cited the 11 December target for TSJ appointments; Rodríguez promised pardons in December."
+   },
+   {
+    "t": "16–23 December 2026",
+    "d": "The fifth round began; the Assembly went into recess without electing TSJ justices; repeal of the Simón Bolívar Law passed its first reading."
    }
   ],
   "gelecek": [
    {
-    "ad": "A prolonged “stability” phase",
+    "ad": "A prolonged “stabilisation” phase",
     "ol": "More likely",
-    "d": "As the CNE and political ban issues are postponed the election timetable stays uncertain; US influence continues through oil revenue and sanctions waivers."
+    "d": "As long as the TSJ and CNE overhauls are delayed, the election timetable stays unclear; US influence continues through oil revenue and sanctions waivers."
    },
    {
-    "ad": "An election timetable through renewal of institutions",
+    "ad": "Institutions renewed in the first quarter",
     "ol": "Possible",
-    "d": "If the TSJ is formed in mid-December and the CNE after it, the way could open to declaring the presidency vacant and holding elections within six months; the opposition delegation sees 2027 as possible."
+    "d": "If the Assembly elects the justices in January and the CNE follows, elections could become possible in the second half of 2027."
    },
    {
-    "ad": "Growing wage protests",
+    "ad": "Wage protests grow",
     "ol": "Possible",
-    "d": "If bonus and wage demands are not met, public-sector strikes and street protests could harden."
+    "d": "If bonus and pay demands are not met, public-sector strikes could escalate."
    }
   ],
   "izle": [
-   "The appointment of 32 TSJ justices by 11 December",
-   "The fifth round expected on 10 December and the renewal of the CNE",
-   "December pardons and prisoner releases",
-   "New strike decisions by public-sector unions"
+   "The Assembly’s election of TSJ justices in January",
+   "The overhaul of the CNE",
+   "The remaining political prisoners",
+   "The second reading on the Simón Bolívar Law"
   ],
   "kaynak": [
    {
-    "ad": "CiberCuba: Machado and Rubio’s timetable (2 December)",
-    "u": "https://en.cibercuba.com/noticias/2026-12-02-u1-e207888-s27061-nid347199-maria-corina-machado-confia-marco-rubio-seis-meses"
+    "ad": "El Diario: what the dialogue rounds achieved (23 December)",
+    "u": "https://eldiario.com/2026/12/23/dialogo-en-venezuela-2026/"
    },
    {
-    "ad": "Latin Times: the fifth round and the fourth-round communiqué (December)",
-    "u": "https://www.latintimes.com/venezuela-locks-fifth-dialogue-round-elections-prisoners-remain-off-table-601795"
-   },
-   {
-    "ad": "Radio América: fourth round closed without the CNE (24 November)",
-    "u": "https://www.radioamericave.com/2026/11/mesa-de-dialogo-aplaza-el-cne-y.html"
-   },
-   {
-    "ad": "Moncloa: agreement on party rules and election sequence (25 November)",
-    "u": "https://www.moncloa.com/2026/11/25/elecciones-venezuela-cne-reforma-3474465"
-   },
-   {
-    "ad": "Infobae (EFE): Figuera on a possible 2027 election (25 November)",
-    "u": "https://www.infobae.com/venezuela/2026/11/25/dinorah-figuera-hay-una-posibilidad-real-de-que-en-2027-en-venezuela-haya-elecciones/"
-   },
-   {
-    "ad": "América Económica: unions march on Miraflores (23 November)",
-    "u": "https://americaeconomica.com/noticia/venezuela/los-gremios-de-salud-y-educacion-de-venezuela-marcharan-a-miraflores-para-exigir-mejores-salarios-y-aguinaldos.html"
-   },
-   {
-    "ad": "Reuters (BOE Report): oil exports (3 November)",
-    "u": "https://boereport.com/2026/11/03/venezuelas-oil-exports-unchanged-amid-stagnant-output-high-freight-rates-data-shows/"
+    "ad": "Infobae: fifth round opens (17 December)",
+    "u": "https://www.infobae.com/venezuela/2026/12/17/el-chavismo-y-la-oposicion-abrieron-el-quinto-ciclo-de-dialogo-para-tratar-de-concretar-un-nuevo-tribunal-supremo-de-justicia/"
    }
   ]
  },
@@ -2169,29 +2050,28 @@ const H = [
   "ulke": [
    "192"
   ],
-  "guncel": "7 December 2026",
-  "ozet": "Díaz-Canel said on 4 December that a small aircraft that dropped opposition leaflets over Havana had committed a “flagrant violation” of Cuban airspace. CIA Director Ratcliffe said the US team that captured Maduro is now focused on Cuba and warned Cuba’s leaders.",
+  "guncel": "22 December 2026",
+  "ozet": "The New York Times reports that the US has stepped up planning for possible military or covert strikes in Cuba; hundreds of Marines and special forces are being sent to Guantánamo. Trump has not decided; Díaz-Canel said dialogue was possible but that Cuba takes the threat seriously.",
   "bugun": [
-   "On 4 December Cuban President Miguel Díaz-Canel said on X that a small aircraft that flew over Havana and dropped anti-government leaflets titled “The Declaration of Independence of the Cuban People” was a “flagrant violation” of Cuban airspace and a counter-revolutionary provocation; the Cuban Embassy in Washington also rejected interference in internal affairs. The aircraft’s origin and those responsible have not been identified.",
-   "CIA Director John Ratcliffe said the US military and intelligence team that captured Maduro in January is now focused on Cuba and that he had told Cuban leaders: “Don’t let what happened to Maduro happen to you”; he said decisions on any action rest with Trump and Rubio. A US official who spoke to CNN on 26 November had also said the midterm defeat would not soften policy. In November Trump said he would “certainly consider” military force, and Díaz-Canel announced that “wartime structures” had been activated.",
-   "The power crisis continues: according to UNE data the peak evening deficit was 1,767 MW on 28 November. NOTAMs declaring jet fuel unavailable at airports had been extended to 1 December; according to the Latin Times the shortage, affecting ten airports, has lasted since February, and Venezuela’s Conviasa resumed Caracas–Havana flights on 13 November. The 2026 budget deficit ceiling was raised to about 138 billion pesos; ECLAC expects the economy to shrink by 10.3% in 2026."
+   "Options reportedly include an attack on Cuba’s drone fleet; a raid like the one on Maduro is seen as less likely for now. US surveillance flights have increased in recent weeks. At the G20 summit Trump called Cuba “a failed nation” and said something would happen “over the next two years”. A US plan for top Cuban officials to go into exile in Türkiye was reported to have hit significant obstacles.",
+   "Cuba has reinforced defence zones and readied reservists and militia. The country faces widespread blackouts and food shortages and is turning to solar power with Chinese help. The State Department sanctioned five people and 11 entities, including a Cuban-Chinese solar panel importer. A journalist told Democracy Now that most Cubans get a couple of hours of electricity a day."
   ],
   "rakam": [
    {
-    "k": "Evening peak power shortfall (UNE, 28 November)",
-    "v": "1,767 MW"
+    "k": "US fuel blockade",
+    "v": "Since January 2026"
    },
    {
-    "k": "2026 budget deficit ceiling",
-    "v": "~138bn pesos (+85%)"
+    "k": "Latest sanctions (people / entities)",
+    "v": "5 / 11"
    },
    {
-    "k": "2026 contraction forecast (ECLAC)",
-    "v": "10.3%"
+    "k": "Forecast 2026 contraction (ECLAC)",
+    "v": "11.5%"
    },
    {
-    "k": "US aid programme",
-    "v": "$100m"
+    "k": "US troops being sent to Guantánamo (NYT)",
+    "v": "Hundreds"
    }
   ],
   "gecmis": [
@@ -2226,59 +2106,51 @@ const H = [
    {
     "t": "4–7 December 2026",
     "d": "Row over an aircraft dropping leaflets over Havana; Ratcliffe said the team behind the Maduro operation is focused on Cuba."
+   },
+   {
+    "t": "13–22 December 2026",
+    "d": "The US was reported to have stepped up strike planning and to be sending troops to Guantánamo; Cuba increased its defence preparations."
    }
   ],
   "gelecek": [
    {
     "ad": "A prolonged humanitarian crisis",
     "ol": "More likely",
-    "d": "The blockade continues; the power shortfall, budget deficit and migration pressure deepen."
+    "d": "Fuel pressure continues; blackouts, the budget deficit and migration pressure deepen."
    },
    {
-    "ad": "Easing in exchange for economic concessions",
+    "ad": "A limited US strike or covert operation",
     "ol": "Possible",
-    "d": "The government broadens economic liberalisation and expands aid channels to survive."
+    "d": "Planning and deployments have raised the likelihood; officials say no decision has been made, and the preparations may also be part of a pressure campaign."
    },
    {
-    "ad": "US military operation",
-    "ol": "Low probability",
-    "d": "The most radical option; Trump has voiced a wish to “take care of” the issue during his term, but objections in public opinion and Congress persist."
+    "ad": "Easing in return for economic concessions",
+    "ol": "Possible",
+    "d": "To survive, the government widens economic liberalisation and expands aid channels."
    }
   ],
   "izle": [
-   "Possible US steps on Cuba and follow-up to Ratcliffe’s warning",
-   "Airspace violations and leaflet flights",
-   "Fuel supply and jet fuel at airports",
-   "UNE’s daily shortfall data"
+   "Trump’s decision on Cuba and the build-up at Guantánamo",
+   "Developments around the 1 January revolution anniversary",
+   "Fuel supply and blackouts",
+   "A possible US–Cuba dialogue"
   ],
   "kaynak": [
    {
-    "ad": "aNews (AA): Cuba denounces airspace violation (4 December)",
-    "u": "https://anews.com.tr/world/2026/12/04/cuba-denounces-airspace-violation-after-aircraft-drops-leaflets-over-havana"
+    "ad": "Inquirer (NYT): US strike planning (22 December)",
+    "u": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
    },
    {
-    "ad": "Khanlist (AP): Ratcliffe says the team is now focused on Cuba (7 December)",
-    "u": "https://khanlist.com/story/cia-director-says-cuba-now-focus-of-us-team-that-captured-4d0ce53b"
+    "ad": "Democracy Now: humanitarian conditions in Cuba (22 December)",
+    "u": "https://www.democracynow.org/2026/12/22/us_pressure_campaign_cuba"
    },
    {
-    "ad": "Latin Times: jet fuel NOTAMs (14 November)",
-    "u": "https://www.latintimes.com/cuba-extends-jet-fuel-blackout-major-airports-601338"
+    "ad": "Diario de Cuba: ECLAC growth forecasts (17 December)",
+    "u": "https://diariodecuba.com/economia/1797535913_70308.html"
    },
    {
-    "ad": "CiberCuba (citing CNN): the US official’s warning (26 November)",
-    "u": "https://en.cibercuba.com/noticias/2026-11-26-u1-e129488-s27061-nid346687-funcionario-estados-unidos-lanza-advertencia-al"
-   },
-   {
-    "ad": "Directorio Cubano: UNE forecast for 29 November",
-    "u": "https://www.directoriocubano.info/noticias/apagones-cuba-pronostico-une-29-noviembre-2026/"
-   },
-   {
-    "ad": "Latin Times: deficit ceiling raised (28 November)",
-    "u": "https://latintimes.com/cuba-raises-2026-fiscal-deficit-ceiling-601900"
-   },
-   {
-    "ad": "Newsweek: can Cuba outlast Trump’s two years (14 November)",
-    "u": "https://newsweek.com/can-cuba-survive-two-more-years-of-trump-12713534"
+    "ad": "Fox News: new sanctions and Trump’s remarks (18 December)",
+    "u": "https://foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
    }
   ]
  },
@@ -2297,29 +2169,28 @@ const H = [
   "ulke": [
    "840"
   ],
-  "guncel": "4 December 2026",
-  "ozet": "The AP called Minnesota’s 1st district for Democrat Jake Johnson on 3 December after the recount; according to the AP, Democrats reached 260 seats in the House. Senate Democrats re-elected Schumer as leader on 1 December; government funding runs out on 11 December.",
+  "guncel": "23 December 2026",
+  "ozet": "NBC News projected Republican wins in both Louisiana runoffs on 12 December, bringing the House to 260 Democrats and 175 Republicans. Congress passed stopgap funding to 19 March, overrode Trump’s veto on the Epstein files and passed a chip export bill unanimously.",
   "bugun": [
-   "After the recount was completed, the AP called the Minnesota 1st district race for Democrat Jake Johnson on 3 December; Johnson leads incumbent Republican Brad Finstad by 317 votes out of about 325,000 (324 before the recount). According to the AP report carried by CP24, this was the last uncalled House race from the 3 November election and Democrats reached 260 seats; Louisiana’s 5th and 6th districts go to runoffs on 12 December. The AP count of 24 November gave Republicans 173 seats, which means 433 of 435 seats are decided. In the Senate, the split based on AP calls is Democrats 56 (including two independents), Republicans 44. Figures may change as results are certified.",
-   "Senate Democrats re-elected Chuck Schumer as leader for the new Congress by secret ballot in a closed session on 1 December; a challenge from Chris Van Hollen, backed by progressive groups, failed, and the vote count was not released. House Democrats had nominated Hakeem Jeffries for Speaker; the vote is on 3 January 2027, when the new Congress convenes. Republicans had chosen Jim Jordan as their House leader and John Thune in the Senate.",
-   "Federal government funding runs out on 11 December and none of the 12 annual appropriations bills has been completed; according to Newsweek a continuing resolution is the most likely path. Republican Senator Mike Rounds said he expected an extension running to February or March; the White House wants funding extended to 31 March, plus extra defence and Golden Dome money; some Democrats prefer a shorter extension ending in February, and four senators are demanding limits on Iran war funding. A shutdown would be the third funding lapse this year."
+   "Gabe Firment won Louisiana’s 5th district and Blake Miguez the 6th; results are unofficial until certified. In the Senate the split based on AP calls is 56 Democrats (including two independents) and 44 Republicans. The new Congress takes office in early January.",
+   "On 11 December the Senate passed the stopgap by 82 votes to 14, averting a shutdown; the text does not include an amendment that would have cut funding for offensive operations against Iran. On 17 December Congress overrode Trump’s veto of the Epstein files bill, by 415–5 in the House and 98–1 in the Senate. A bill limiting advanced AI chip exports to China passed the Senate unanimously on 20 December and the House 331–0 on 21 December; it is unclear whether Trump will sign it. The defence authorisation act (NDAA) failed to advance."
   ],
   "rakam": [
    {
-    "k": "House: Democrats (AP, 3 December)",
-    "v": "260"
+    "k": "House: Democrats / Republicans (NBC News)",
+    "v": "260 / 175"
    },
    {
-    "k": "House: Republicans (AP count of 24 November)",
-    "v": "173"
-   },
-   {
-    "k": "Senate: Democrats / Republicans (AP calls, including two independents)",
+    "k": "Senate: Democrats / Republicans (AP calls)",
     "v": "56 / 44"
    },
    {
-    "k": "End of stopgap funding",
-    "v": "11 December 2026"
+    "k": "Stopgap funding expires",
+    "v": "19 March 2027"
+   },
+   {
+    "k": "Chip export bill, House vote",
+    "v": "331–0"
    }
   ],
   "gecmis": [
@@ -2346,65 +2217,57 @@ const H = [
    {
     "t": "1–3 December 2026",
     "d": "Schumer was re-elected Senate Democratic leader; the AP called Minnesota’s 1st district for the Democrats after the recount."
+   },
+   {
+    "t": "11–21 December 2026",
+    "d": "Funding was extended to 19 March; the Louisiana runoffs completed the midterms; Congress overrode the Epstein veto and passed the chip export bill."
    }
   ],
   "gelecek": [
    {
     "ad": "An era of vetoes and oversight",
     "ol": "More likely",
-    "d": "On the count’s split, a period of contention over oversight, budget and vetoes is expected between the Congress taking office in January 2027 and the White House."
+    "d": "A period of disputes over oversight, budgets and vetoes is expected between the White House and the Congress taking office in January."
    },
    {
-    "ad": "A short-term budget extension in December",
+    "ad": "A new budget crisis in March",
     "ol": "Possible",
-    "d": "A new stopgap may be passed before 11 December, leaving the real bargaining to the new Congress; the defence package and the Iran debate keep the shutdown risk alive."
+    "d": "As 19 March approaches, Iran war funding and spending priorities could revive the risk of a shutdown."
    },
    {
-    "ad": "Acceleration in foreign policy",
+    "ad": "Faster moves in foreign policy",
     "ol": "Possible",
-    "d": "The administration may try to get results on Iran, Ukraine and Cuba before the new Congress convenes."
+    "d": "The administration may move towards decisions on Iran and Cuba in January."
    }
   ],
   "izle": [
-   "The 11 December funding deadline and a possible stopgap",
-   "Louisiana runoffs (12 December)",
-   "The new Congress convening on 3 January 2027 and the Speaker vote",
-   "The debate on limiting Iran war funding"
+   "Trump’s decision on the chip export bill",
+   "The new Congress and the vote for Speaker",
+   "The debate over Iran war funding",
+   "The 19 March funding deadline"
   ],
   "kaynak": [
    {
-    "ad": "PBS (AP): Schumer re-elected leader (1 December)",
-    "u": "https://www.pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen"
+    "ad": "Nacionale (NBC News): Louisiana runoffs (12 December)",
+    "u": "https://www.nacionale.com/en/articles/when-do-polls-close-louisiana-runoff-today-december-12-house-district-5-6"
    },
    {
-    "ad": "CP24 (AP): Minnesota 1st district after the recount (3 December)",
-    "u": "https://www.cp24.com/news/world/2026/12/04/democrat-wins-minnesota-us-house-district-following-recount-flipping-gop-held-seat/"
+    "ad": "Government Executive: stopgap passes (11 December)",
+    "u": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/"
    },
    {
-    "ad": "Newsweek: the 11 December funding deadline (30 November)",
-    "u": "https://www.newsweek.com/us-government-shutdown-december-deadline-12778991"
+    "ad": "ABC News: chip export bill (21 December)",
+    "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    },
    {
-    "ad": "GSM Global News: AP calls Tennessee 4th district (24 November)",
-    "u": "https://gsmglobalnews.com/article/d20261124-broderick1.html"
-   },
-   {
-    "ad": "Fox 17: Broderick’s win, AP (24 November)",
-    "u": "https://fox17.com/news/election/victoria-broderick-officially-wins-tennessees-4th-congressional-district-per-ap"
-   },
-   {
-    "ad": "Yahoo News: races still open (25 November)",
-    "u": "https://www.yahoo.com/news/politics/article/lots-of-2026-midterm-races-still-havent-been-called-heres-where-things-stand-205425643.html"
-   },
-   {
-    "ad": "PBS: Jeffries’ nomination (18 November)",
-    "u": "https://www.pbs.org/newshour/politics/democrats-nominate-hakeem-jeffries-to-become-house-speaker-a-historic-first"
+    "ad": "ABC News: Epstein veto overridden (18 December)",
+    "u": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/"
    }
   ]
  },
  {
   "id": "cin-abd",
-  "ad": "US–China: a new tariff threat after Shenzhen",
+  "ad": "US–China: trade truce extended",
   "bolge": "Asia-Pacific",
   "reg": "asya",
   "lon": 114.06,
@@ -2418,29 +2281,28 @@ const H = [
    "156",
    "840"
   ],
-  "guncel": "4 December 2026",
-  "ozet": "USTR’s overcapacity proposal for China was published in the Federal Register on 3 December: tariffs of up to 20% on most goods and 10% on one list; comments are due by 5 January and a hearing is set for 25 January 2027. The trade truce runs to 10 January; the Miami G20 summit is on 14–15 December.",
+  "guncel": "24 December 2026",
+  "ozet": "The US on 23 December and China on 24 December announced a six-month extension of their trade truce to 10 July 2027. The 25 January hearing on the proposed excess-capacity tariff remains scheduled, and Congress’s new chip export bill is on Trump’s desk.",
   "bugun": [
-   "On 25 November the Office of the US Trade Representative (USTR) found in the Section 301 investigation it launched in March that “structural overcapacity” practices by 14 economies burden US commerce and proposed new tariffs. For China the proposal is up to 20% after deducting the existing forced-labour 301 tariff; 10% on some products and an exemption for one product list. If commitments are judged inadequate there is an option of up to 40% on all Chinese goods. The rates could take effect only after public comment and hearings in January 2027. The move aims to rebuild tariffs after the Supreme Court struck down most emergency-power tariffs in February.",
-   "The proposal was published in the Federal Register on 3 December; according to Skadden’s summary it provides for tariffs of up to 20% on most Chinese goods and 10% on goods in Annex A, with goods in Annex B excluded. Proposed rates for the other 13 economies range from 15% (including MFN for the EU, Japan, South Korea, Switzerland and Taiwan) to 35% (Vietnam); written comments will be accepted until 5 January 2027 and the hearing is on 25 January. China’s commerce ministry said it firmly opposed the additional tariffs and reserved the right to retaliate.",
-   "On 4 December the US began applying a 15% tariff and minimum import prices to polysilicon, wafers, solar cells and modules under a Section 232 measure announced in August; for the EU, Japan, Korea, Taiwan and Switzerland the tariff is 15% including MFN, and 10% for the UK. On 9 November China had extended the suspension of some critical mineral restrictions and of its additional 24% tariff on US goods to 10 January. It is not clear whether the leaders will meet at the G20 summit in Miami (14–15 December)."
+   "The extension announced by Treasury Secretary Bessent and Trade Representative Greer pushes back a deadline of 10 January by six months. Trump and Xi had left the G20 summit of 14–15 December without announcing one. China’s commerce ministry confirmed the extension and said implementing notices would follow. As of 23 December no executive order or Federal Register notice had been published in the US.",
+   "The truce does not automatically remove USTR’s proposed tariff of up to 20 percent on Chinese goods, or up to 40 percent if talks are judged to have failed: written comments close on 5 January and the hearing is on 25 January. The forced-labour duty already in force is 12.5 percent. US companies are waiting for renewal of rare earth magnet licences, many of which expired in November. The bill passed by Congress bars licences for sales of Nvidia Blackwell-class chips to companies inside China."
   ],
   "rakam": [
    {
-    "k": "Proposed new tariff on China (Federal Register, 3 December)",
-    "v": "Up to 20% (10% on Annex A)"
+    "k": "New end of the truce",
+    "v": "10 July 2027"
    },
    {
-    "k": "End of the trade truce",
-    "v": "10 January 2027"
+    "k": "Forced-labour duty in force",
+    "v": "12.5%"
+   },
+   {
+    "k": "Proposed excess-capacity tariff",
+    "v": "Up to 20% (fallback: 40%)"
    },
    {
     "k": "Comment deadline / hearing",
     "v": "5 January / 25 January 2027"
-   },
-   {
-    "k": "Section 232 tariff on polysilicon and solar products (from 4 December)",
-    "v": "15% + minimum price"
    }
   ],
   "gecmis": [
@@ -2479,59 +2341,47 @@ const H = [
    {
     "t": "3–4 December 2026",
     "d": "The overcapacity proposal was published in the Federal Register; the Section 232 tariff on polysilicon and solar products took effect."
+   },
+   {
+    "t": "14–24 December 2026",
+    "d": "Trump and Xi met in Miami; Congress passed the chip export bill; the truce was extended to 10 July 2027."
    }
   ],
   "gelecek": [
    {
-    "ad": "Truce extended through bargaining",
+    "ad": "Managed rivalry under the truce",
     "ol": "More likely",
-    "d": "The new tariff proposal is used as leverage; the truce is extended at the G20 or in early January and rates may be softened during the hearings."
+    "d": "The extension buys time until July; the tariff proposal serves as leverage, and rates may be softened or delayed."
    },
    {
-    "ad": "Mutual escalation",
+    "ad": "Escalation over the chip law or new tariffs",
     "ol": "Possible",
-    "d": "If the tariffs take effect China could reimpose restrictions on rare earths and other critical minerals."
+    "d": "If the bill becomes law or the excess-capacity tariff is applied, China could tighten rare earth restrictions again."
    },
    {
-    "ad": "Deadlock on structural issues",
-    "ol": "Possible",
-    "d": "A lasting compromise on chip export controls, rare earth supply and Taiwan looks distant."
+    "ad": "A structural settlement",
+    "ol": "Low probability",
+    "d": "A lasting settlement on chip controls, rare earth supply and Taiwan looks remote."
    }
   ],
   "izle": [
-   "Miami G20 summit (14–15 December) and a possible Trump–Xi meeting",
-   "End of the truce on 10 January 2027 and extension",
-   "Comment period on the Section 301 proposal and January 2027 hearings",
-   "Possible Chinese retaliation and rare earth licences"
+   "The formal texts of the truce extension",
+   "Trump’s decision on the chip export bill",
+   "The 5 January comment deadline and 25 January hearing",
+   "Renewal of rare earth licences"
   ],
   "kaynak": [
    {
-    "ad": "Skadden: overcapacity tariffs on 14 economies (December)",
-    "u": "https://www.skadden.com/insights/publications/2026/12/ustr-announces-intent-to-impose-overcapacity-tariffs-on-fourteen-countries"
+    "ad": "Al Jazeera: truce extended by six months (24 December)",
+    "u": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
    },
    {
-    "ad": "Federal Register (GovInfo): China notice (3 December)",
-    "u": "https://www.govinfo.gov/content/pkg/FR-2026-12-03/pdf/2026-24549.pdf"
+    "ad": "Business Upturn: truce to July, tariff hearing in January (23 December)",
+    "u": "https://businessupturn.com/trade-policy/china/us-china-truce-extended-july-2027-section-301-january-hearing/"
    },
    {
-    "ad": "Customs & International Trade Law: polysilicon tariff in effect (4 December)",
-    "u": "https://customsandinternationaltradelaw.com/2026/12/04/section-232-polysilicon-tariff-implementation/"
-   },
-   {
-    "ad": "EY: Section 232 rates for polysilicon",
-    "u": "https://taxnews.ey.com/news/2026-1695-us-section-232-proclamation-establishes-minimum-import-prices-and-a-15-percent-tariff-on-polysilicon-and-derivative-products"
-   },
-   {
-    "ad": "SCIO: China’s commerce ministry responds (27 November)",
-    "u": "http://english.scio.gov.cn/pressroom/2026-11/27/content_118791390.html"
-   },
-   {
-    "ad": "International Trade Insights: USTR’s 14-economy proposal (25 November)",
-    "u": "https://www.internationaltradeinsights.com/2026/11/ustr-announces-proposed-section-301-excess-capacity-tariffs-on-fourteen-economies/"
-   },
-   {
-    "ad": "Al Jazeera: the arithmetic of Trump’s new tariffs (27 November)",
-    "u": "https://www.aljazeera.com/features/2026/11/27/trump-embraced-xi-then-slapped-new-tariffs-on-china-whats-his-game-plan"
+    "ad": "ABC News: chip export bill (21 December)",
+    "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
    }
   ]
  },
@@ -2555,29 +2405,28 @@ const H = [
    "208",
    "304"
   ],
-  "guncel": "4 December 2026",
-  "ozet": "EU leaders will return to the additional €45 billion Ukraine loan at the 17–18 December summit; the Commission estimates Ukraine’s 2027 financing gap at about €70 billion. On 2 December Poland urged NATO to consider destroying Russian missiles and drones before they reach Europe; the EU’s 22nd sanctions package goes to the Foreign Affairs Council on 14 December.",
+  "guncel": "18 December 2026",
+  "ozet": "On 17 December the EU adopted its 22nd sanctions package and extended economic sanctions on Russia by three years, to the end of December 2029. The decision on a €45 billion loan for Ukraine was put off to a special summit on 21–22 January.",
   "bugun": [
-   "The European Council will return at its 17–18 December summit to the additional Ukraine loan on which no agreement was reached at the special summit of 26–27 November. The €45 billion loan, backed by 24 of 27 members, would supplement the €90 billion loan covering 2026–27; the Commission proposes financing it through market borrowing backed by EU budget guarantees, with principal repaid once Russia pays reparations. The Commission estimates Ukraine’s 2027 financing gap at about €70 billion, and how it will be closed is unclear. German Chancellor Merz had tied the loan to the 2028–34 budget.",
-   "On 2 December Poland urged NATO to consider destroying Russian missiles and drones before they reach Europe; UK Defence Secretary Wes Streeting said on 4 December that he favoured allowing NATO countries to shoot down Russian missiles. NATO deployed an AWACS aircraft to Poland after Russian missiles fell there in November. In a Russian attack on Kyiv on 3 December a drone damaged the German embassy; German Defence Minister Pistorius condemned the strike.",
-   "On 23 November the Commission proposed a 22nd sanctions package against Russia: a transaction ban on about 60 Russian banks and their removal from SWIFT, an extension of the energy services ban to electricity, the listing of more than 70 shadow fleet vessels and a ban on tankers insured in Russia. Member states aim to agree in December, at the Foreign Affairs Council on 14 December. ISW assesses that the Kremlin is using a fake transcript of a Burnham–Macron call, circulated on 1 December, to divide the UK and France and the Coalition of the Willing; both countries denied the transcript on 3 December."
+   "The package contains 163 new listings: a transaction ban on 64 Russian banks and financial institutions, asset freezes on six banks, 74 more shadow fleet vessels (735 in total), two Russian ports and two refineries. The crypto anti-circumvention tool was used for the first time, against Kyrgyzstan, and current and former Russian combatants face a visa ban.",
+   "The loan will be taken up together with the 2028–34 budget. In November 24 of the 27 members backed it, with Hungary, Slovakia and Czechia staying out. The Commission meanwhile paid Ukraine about €3 billion; the last negotiating clusters in the accession talks with Ukraine and Moldova were due to open at a conference on 18 December. On 18 December three commercial ships were hit by drones in Romanian waters; Romania’s president blamed Russian drones launched from Crimea, which Moscow denied."
   ],
   "rakam": [
    {
-    "k": "Members backing the additional Ukraine loan",
-    "v": "24 / 27"
+    "k": "New listings in the 22nd package",
+    "v": "163"
    },
    {
-    "k": "Proposed additional loan (2027)",
+    "k": "Shadow fleet vessels listed (total)",
+    "v": "735"
+   },
+   {
+    "k": "New end of economic sanctions",
+    "v": "December 2029"
+   },
+   {
+    "k": "Ukraine loan put off to January",
     "v": "€45bn"
-   },
-   {
-    "k": "Ukraine’s 2027 financing gap (Commission estimate)",
-    "v": "~€70bn"
-   },
-   {
-    "k": "Shadow fleet vessels to be listed in the 22nd package",
-    "v": "70+"
    }
   ],
   "gecmis": [
@@ -2612,6 +2461,10 @@ const H = [
    {
     "t": "1–4 December 2026",
     "d": "Poland asked NATO to consider intercepting Russian missiles early; the fake Burnham–Macron transcript was denied; the Ukraine loan was left to the 17–18 December summit."
+   },
+   {
+    "t": "16–18 December 2026",
+    "d": "The 22nd sanctions package was adopted and sanctions extended to the end of 2029; the Ukraine loan slipped to January; three ships were hit in Romanian waters."
    }
   ],
   "gelecek": [
@@ -2621,52 +2474,39 @@ const H = [
     "d": "Joint projects and loans advance, but dependence on the US nuclear umbrella and intelligence lasts for years."
    },
    {
-    "ad": "A Ukraine loan compromise in December",
+    "ad": "A deal on the Ukraine loan in January",
     "ol": "Possible",
-    "d": "Merz tying the budget to the loan puts pressure on the abstaining countries; still, Hungary, Slovakia and Czechia are expected to seek opt-outs or partial participation."
+    "d": "At the 21–22 January summit the loan is negotiated together with the long-term budget; some countries may stay out."
    },
    {
-    "ad": "Europe sidelined in Ukraine peace",
+    "ad": "More direct friction with Russia",
     "ol": "Possible",
-    "d": "Moscow invites Europeans to bilateral consultations but does not want Europe at the trilateral table; if Washington and Moscow reach a deal Europe may have to settle for implementing the outcome."
+    "d": "The attacks in Romanian waters and missiles falling on Poland could add pressure to toughen NATO’s air defence rules."
    }
   ],
   "izle": [
-   "The 17–18 December EU summit: the €45 billion loan and the 2028–34 budget",
-   "The 22nd sanctions package and the 14 December Foreign Affairs Council",
-   "Air defence on NATO’s eastern flank and Poland’s proposal",
-   "Kremlin disinformation campaigns aimed at Europe"
+   "The special EU summit of 21–22 January",
+   "The response to the attacks in Romanian waters",
+   "Negotiations on the 2028–34 budget",
+   "Accession talks with Ukraine and Moldova"
   ],
   "kaynak": [
    {
-    "ad": "Wisevoter: the EU delays the loan decision (1 December)",
-    "u": "https://wisevoter.com/world/2026/12/01/eu-delays-45-billion-ukraine-financing-decision"
+    "ad": "Council of the EU: 22nd sanctions package (17 December)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
    },
    {
-    "ad": "Steptoe: weekly sanctions update (1 December)",
-    "u": "https://www.steptoe.com/en/news-publications/international-compliance-blog/weekly-sanctions-update-december-1-2026.html"
+    "ad": "Edge Consultancy: EU summit conclusions (17 December)",
+    "u": "https://edgeconsultancykw.com/european-council-ukraine-financing-sanctions-december-2026/"
    },
    {
-    "ad": "ITV (AP): Poland’s call to NATO (2 December)",
-    "u": "https://www.itv.com/news/2026-12-02/poland-urges-nato-to-counter-russian-missiles-and-drones-before-they-hit-europe"
+    "ad": "Eastern Herald: €45bn loan put off to January (17 December)",
+    "u": "https://easternherald.com/2026/12/17/zelensky-brussels-3-billion-45-billion-loan-january/"
    },
    {
-    "ad": "ISW, 3 December assessment",
-    "u": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-3-2026"
-   },
-   {
-    "ad": "Kyiv Independent: Streeting’s remarks and Zelensky’s visit (6 December)",
-    "u": "https://kyivindependent.com/zelensky-arrives-in-uk-for-surprise-visit-teases-important-joint-decisions-with-london/"
-   },
-   {
-    "ad": "Euromaidan Press: EU summit postponed the loan to December (27 November)",
-    "u": "https://euromaidanpress.com/2026/11/27/eu-leaders-push-ukraines-e45-billion-loan-to-december-as-three-of-27-states-hold-out-germanys-merz-ties-the-blocs-budget-to-it/"
-   },
-   {
-    "ad": "Notes from Poland: NATO sends AWACS to Poland (24 November)",
-    "u": "https://notesfrompoland.com/2026/11/24/nato-to-send-surveillance-aircraft-to-poland-after-russian-missile-strikes/"
+    "ad": "Irish Examiner: ships in Romanian waters (21 December)",
+    "u": "https://www.irishexaminer.com/world/arid-41952874.html"
    }
   ]
  }
 ];
-

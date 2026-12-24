@@ -1,6 +1,22 @@
-const GUNCELLEME = "23 Aralık 2026";
+const GUNCELLEME = "24 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "24 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+ },
+ {
+  "t": "24 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): US and China agree to extend trade truce by six months."
+ },
+ {
+  "t": "24 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Musk's SpaceX says it restricted Starlink in Ukraine over drone use."
+ },
+ {
+  "t": "24 Aralık 2026",
+  "d": "Günlük küresel akış (BBC World): Severe weather sweeps across US on busiest travel day before Christmas."
+ },
  {
   "t": "23 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Trump confirms deal to sell historic property near White House to his library foundation."
@@ -44,22 +60,6 @@ const DEGISIKLIK = [
  {
   "t": "21 Aralık 2026",
   "d": "Günlük küresel akış (BBC World): Stanford student charged with rape is back in class - many on campus want to know why."
- },
- {
-  "t": "21 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): US braces for storm that could bring Christmas travel disruption."
- },
- {
-  "t": "20 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Dozens injured as Israel anti-government protests turn violent."
- },
- {
-  "t": "20 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Serbia seeks international help to investigate factory explosion."
- },
- {
-  "t": "20 Aralık 2026",
-  "d": "Günlük küresel akış (BBC World): Australia's Home Affairs department hit in latest wave of cyber-attacks."
  }
 ];
 

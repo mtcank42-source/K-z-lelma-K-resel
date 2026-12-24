@@ -1,7 +1,23 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "23 December 2026";
+const GUNCELLEME = "24 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "24 December 2026",
+  "d": "Daily world briefing: Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment."
+ },
+ {
+  "t": "24 December 2026",
+  "d": "Daily world briefing: US and China agree to extend trade truce by six months."
+ },
+ {
+  "t": "24 December 2026",
+  "d": "Daily world briefing: Musk's SpaceX says it restricted Starlink in Ukraine over drone use."
+ },
+ {
+  "t": "24 December 2026",
+  "d": "Daily world briefing: Severe weather sweeps across US on busiest travel day before Christmas."
+ },
  {
   "t": "23 December 2026",
   "d": "Daily world briefing: Trump confirms deal to sell historic property near White House to his library foundation."
@@ -45,22 +61,6 @@ const DEGISIKLIK = [
  {
   "t": "21 December 2026",
   "d": "Daily world briefing: Stanford student charged with rape is back in class - many on campus want to know why."
- },
- {
-  "t": "21 December 2026",
-  "d": "Daily world briefing: US braces for storm that could bring Christmas travel disruption."
- },
- {
-  "t": "20 December 2026",
-  "d": "Daily world briefing: Dozens injured as Israel anti-government protests turn violent."
- },
- {
-  "t": "20 December 2026",
-  "d": "Daily world briefing: Serbia seeks international help to investigate factory explosion."
- },
- {
-  "t": "20 December 2026",
-  "d": "Daily world briefing: Australia's Home Affairs department hit in latest wave of cyber-attacks."
  }
 ];
 

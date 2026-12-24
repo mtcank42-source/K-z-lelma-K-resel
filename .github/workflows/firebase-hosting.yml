@@ -2,12 +2,28 @@ name: Firebase Hosting'e yayınla
 on:
   push:
     branches: [main]
+  schedule:
+    # Canlı akış başlıklarını tazelemek için üç saatte bir
+    - cron: '17 */3 * * *'
   workflow_dispatch:
+concurrency:
+  group: firebase-hosting
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Firebase CLI Node 22 veya üstünü istiyor
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Veri dosyalarının sözdizimini doğrula
+        run: |
+          for f in data data_en risk risk_en; do node --check "public/kuresel/$f.js"; done
+      # Zamanlanmış çalışmada başlık alınamazsa yayın yapılmaz, önceki başlıklar sitede kalır
+      - name: Canlı akış başlıklarını topla
+        continue-on-error: ${{ github.event_name != 'schedule' }}
+        run: python3 araclar/canli_akis.py
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}

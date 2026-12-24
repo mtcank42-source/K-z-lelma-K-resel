@@ -41,3 +41,7 @@ Gerekli gizli anahtar: `FIREBASE_SERVICE_ACCOUNT_KYZYLALMA_25EEF` (bir kez `fire
 Kızılelma Küresel'in veri dosyaları (`public/kuresel/data.js`, `data_en.js`, `risk.js`, `risk_en.js`) zamanlanmış görevlerle
 Claude'daki sayfadan buraya kopyalanır; `public/kuresel/index.html` sitenin ortak dil anahtarını (`salon_lang`) kullandığı için
 görevler bu dosyaya dokunmaz.
+
+Aynı iş akışı üç saatte bir de çalışır: `araclar/canli_akis.py` resmî ve haber akışlarından başlıkları toplayıp
+`public/kuresel/live.json` dosyasını üretir ve site yeniden yayımlanır. Bu dosya depoya eklenmez. Betik kriz ve risk
+verilerine ya da onların güncelleme tarihlerine dokunmaz; bu tarihler yalnızca içerik yenilendiğinde değiştirilir.

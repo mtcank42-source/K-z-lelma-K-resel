@@ -1,0 +1,47 @@
+/* Harekât alanı ekranı; renkler ve ortak parçalar ../wargame.css'ten gelir */
+.wrap.genis{max-width:1360px}
+.alan{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}
+.harita{padding:0;overflow:hidden}
+.kaydir{overflow:auto;-webkit-overflow-scrolling:touch}
+.kaydir svg{display:block;width:100%;min-width:960px;height:auto;background:var(--sea);user-select:none;-webkit-user-select:none}
+.ulke{fill:var(--land);stroke:var(--sea);stroke-width:1}
+.ulke.ir{fill:color-mix(in srgb,var(--b) 26%,var(--land))}
+.hx{fill:transparent;stroke:var(--ink);stroke-opacity:.09;stroke-width:.7}
+.hx.kr{fill:var(--land)} .hx.kr.ir{fill:color-mix(in srgb,var(--b) 26%,var(--land))}
+.hx.hedef{stroke:var(--acc);stroke-opacity:.9;stroke-width:1.6;stroke-dasharray:4 3}
+.hx.git{fill:var(--acc);fill-opacity:.26;stroke:var(--acc);stroke-opacity:.6;cursor:pointer}
+.hx.git:hover{fill-opacity:.5}
+.hx.menzil{stroke:var(--ink);stroke-opacity:.38}
+.hx.cikis{fill:var(--u);fill-opacity:.14}
+.yer{font:600 11px var(--f-body);fill:var(--mut);text-anchor:middle;paint-order:stroke;stroke:var(--sea);stroke-width:3px;pointer-events:none}
+.br{cursor:pointer}
+.br rect.k{stroke:var(--sea);stroke-width:1.5;rx:3px}
+.br.s0 rect.k{fill:var(--a)} .br.s1 rect.k{fill:var(--b)} .br.tk rect.k{fill:var(--u)}
+.br .sm{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round} .br .smf{fill:#fff}
+.br .hp{fill:#fff} .br .hp.x{fill:#000;fill-opacity:.35}
+.br.bitti{opacity:.55} .br.sec rect.k{stroke:#fff;stroke-width:2.6}
+.br.vur rect.k{stroke:var(--acc);stroke-width:3}
+.vurhalka{fill:none;stroke:var(--acc);stroke-width:2;stroke-dasharray:3 3;pointer-events:none}
+.ok{stroke:var(--bad);stroke-width:2;stroke-linecap:round;opacity:.8;pointer-events:none} .okuc{fill:var(--bad);pointer-events:none}
+.ok.s0{stroke:var(--a)} .okuc.s0{fill:var(--a)}
+.my{fill:var(--bad);stroke:var(--sea);stroke-width:1.5;pointer-events:none}
+.alt{display:flex;flex-wrap:wrap;gap:6px 16px;padding:9px 14px;font-size:12.5px;color:var(--mut)}
+.puan{display:flex;gap:18px;align-items:baseline;font-size:14px;color:var(--mut)}
+.puan b{font:700 26px/1 var(--f-display);color:var(--ink);font-variant-numeric:tabular-nums;margin-left:6px}
+.yan{display:grid;gap:12px;position:sticky;top:64px;max-height:calc(100vh - 76px);overflow:auto}
+.yan .panel{padding:14px 16px}
+.yan h2{font-size:20px;margin-bottom:6px}
+.ozl{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0;font-size:12.5px;color:var(--mut)}
+.ozl b{display:block;color:var(--ink);font-size:16px;font-variant-numeric:tabular-nums}
+.hdf{display:grid;gap:6px;margin-top:8px}
+.hdf button,.lst button{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;width:100%;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:13.5px;cursor:pointer;min-height:40px}
+.hdf button:hover,.lst button:hover{border-color:var(--acc)}
+.hdf small{color:var(--mut);display:block;font-size:12.5px} .hdf .v{color:var(--acc);font-weight:700;white-space:nowrap}
+.lst{display:grid;gap:5px} .lst .h{color:var(--mut);font-size:12.5px;white-space:nowrap}
+.dgm{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px} .dgm .sec,.dgm .cta{padding:8px 14px;font-size:14.5px}
+.gun{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:13.5px;max-height:240px;overflow:auto}
+.gun li{padding-left:10px;border-left:3px solid var(--line)} .gun li.s0{border-color:var(--a)} .gun li.s1{border-color:var(--b)}
+.kural{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:24px}
+.kural h3{font-size:18px;margin-bottom:4px} .kural p{font-size:14px;color:var(--mut)}
+.skor{width:100%;border-collapse:collapse;font-size:14.5px} .skor td{padding:7px 0;border-top:1px solid var(--line)} .skor td+td{text-align:right;font-variant-numeric:tabular-nums} .skor th{font-weight:600;text-align:right;padding-bottom:7px} .skor th:first-child{text-align:left}
+@media(max-width:980px){.alan{grid-template-columns:minmax(0,1fr)}.yan{position:static;max-height:none}.kural{grid-template-columns:1fr}.kaydir{max-height:62vh}}

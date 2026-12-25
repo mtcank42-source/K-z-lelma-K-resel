@@ -7,6 +7,7 @@ public/
   kuresel/                     ← Kızılelma Küresel (değiştirilmedi)
   harp/                        ← HİBRİT-SİM Harekât Masası (değiştirilmedi)
   wargame/                     ← Wargaming: kriz dosyalarına dayanan strateji oyunu (durum düzeyini kuresel/data.js'ten okur)
+  wargame/harekat/             ← Harekât alanı: Hürmüz (harita.js araclar/harekat_harita.mjs ile üretilir)
   vekalet/                     ← Vekalet Savaşları Atlası: bulgular, grafikler, veri indirme
   vekalet/harita/              ← etkileşimli harita (dünya sınırlarını /kuresel/geo.js'ten alır)
   assets/site.css              ← vekalet sayfalarının stili

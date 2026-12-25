@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kızılelma — Wargaming</title>
+<meta name="description" content="Güncel kriz dosyalarına dayanan strateji oyunu: tarafını seç, hamleni yap, rakibin karşılığını ve olası sonuçları gör.">
+<meta property="og:title" content="Kızılelma — Wargaming">
+<meta property="og:description" content="Hürmüz, Ukrayna, Tayvan ve Kızıldeniz krizlerini iki taraftan da oyna.">
+<meta property="og:image" content="/assets/images/hero_atlas_desk_1796935461018.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="wargame.css">
+<script>
+(function(){
+  var l='tr'; try{ l=localStorage.getItem('salon_lang')||'tr'; }catch(e){}
+  document.documentElement.lang=l;
+  window.getLang=function(){ return l; };
+  // Oyun sessionStorage'da durduğu için sayfa yenilense de kaldığı yerden sürer
+  window.setLang=function(n){ try{ localStorage.setItem('salon_lang',n); }catch(e){} location.reload(); };
+  if(l==='en') document.title='Kızılelma — Wargaming (EN)';
+})();
+</script>
+<script src="/assets/shell.js" defer></script>
+</head>
+<body>
+<main class="wrap" id="app"><noscript>Bu bölüm JavaScript gerektirir. / This section requires JavaScript.</noscript></main>
+<div class="tip" id="tip" hidden></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
+<script src="../kuresel/geo.js"></script>
+<script>document.write('<script src="../kuresel/'+(getLang()==='en'?'data_en.js':'data.js')+'"><\/script>')</script>
+<script src="motor.js"></script>
+<script src="senaryolar.js"></script>
+<script src="wargame.js"></script>
+</body>
+</html>

@@ -20,6 +20,7 @@ jobs:
       - name: Veri dosyalarının sözdizimini doğrula
         run: |
           for f in data data_en risk risk_en; do node --check "public/kuresel/$f.js"; done
+          for f in motor senaryolar wargame; do node --check "public/wargame/$f.js"; done
       # Zamanlanmış çalışmada başlık alınamazsa yayın yapılmaz, önceki başlıklar sitede kalır
       - name: Canlı akış başlıklarını topla
         continue-on-error: ${{ github.event_name != 'schedule' }}

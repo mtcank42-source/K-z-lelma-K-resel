@@ -1,6 +1,10 @@
-const RISK_GUNCELLEME = "24 Aralık 2026";
+const RISK_GUNCELLEME = "25 Aralık 2026";
 
 const RISK_DEGISIKLIK = [
+ {
+  "t": "25 Aralık 2026",
+  "d": "Seyahat uyarılarında değişiklik yok (ABD akışı ve İngiltere sayfaları okundu; Almanya verisine yalnızca eski önbellek kopyası üzerinden ulaşılabildi). Hürmüz’de 24 Aralık’ta Umman Körfezi’nde Suhar ve Şinas açıklarında iki tanker olayı yaşandı; kayıp ve yaralı sayıları kaynaklara göre farklı."
+ },
  {
   "t": "24 Aralık 2026",
   "d": "ABD ve Almanya listeleri yeniden okundu: ABD BAE (21 Aralık) ve Umman (11 Aralık) uyarılarını Seviye 3’te yeniledi; Almanya Nijer, Etiyopya, Kenya ve Kongo Demokratik Cumhuriyeti uyarılarını 11 Aralık’ta güncelledi. Hürmüz’de 21 Aralık’ta Suhar açığında bir ADNOC tankeri vuruldu."
@@ -28,10 +32,6 @@ const RISK_DEGISIKLIK = [
  {
   "t": "8 Aralık 2026",
   "d": "Seyahat uyarılarında seviye değişikliği yok: ABD akışında 2 Aralık’tan sonra yeni güncelleme yok; Almanya Suudi Arabistan tam uyarısını 7 Aralık’ta yeniledi; İngiltere kayıtlarında değişiklik görülmedi. Hürmüz’de UKMTO 7 Aralık’ta iki tankerin kimliği belirsiz mermilerle vurulduğunu bildirdi; biri Hasab’ın 9 deniz mili kuzeydoğusunda yanan bir LNG tankeri. Devrim Muhafızları üç tankerin daha mayına çarptığını öne sürdü (doğrulanmadı); Brent gün içinde 93,73 $’a çıktı."
- },
- {
-  "t": "7 Aralık 2026",
-  "d": "Haftalık tam tarama: ABD ve Almanya uyarılarında seviye değişikliği yok. İngiltere kapsamına Ürdün, Nijerya, Etiyopya ve Kenya eklendi; İsrail (1 Aralık) ve Lübnan (4 Aralık) tavsiyeleri güncellendi; Katar, BAE, Kuveyt, Bahreyn ve Umman’da bölgesel gerilim uyarısı var ama seyahat kısıtı yok. Ticarette polisilikon ve güneş ürünlerine %15’lik Section 232 vergisi 4 Aralık’ta yürürlüğe girdi. Panama Kanalı rekor kurak kasım nedeniyle 27 Aralık’tan itibaren su çekimini 49 fite düşürüyor (“kısıtlı”); Süveyş’te kasım geliri yıllık %105 arttı; Hürmüz’de 4–6 Aralık’ta altı tanker olayı yaşandı."
  }
 ];
 
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı.",
+  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı. 24 Aralık’ta Umman Körfezi’nde iki olay bildirildi: UKMTO’ya göre Suhar’ın 22 deniz mili kuzeyinde demirli bir tanker kimliği belirsiz bir mermiyle vuruldu ve çok sayıda yaralı var; aynı sabah Şinas açığında Nikaragua bayraklı Al Tarf tankeri olaya karıştı. Hindistan Denizcilik Bakanı iki Hintli denizcinin kayıp, üçünün yaralı olduğunu açıkladı; UKMTO ise önce tankerin vurulduğunu söyleyip sonra isabetin tankere bağlı bir römorköre olduğunu ve tanker mürettebatının güvende olduğunu bildirdi.",
   "rakam": [
    {
     "k": "Geçiş, 10–16 Aralık (UKMTO)",
@@ -72,6 +72,10 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "IBTimes Singapur (UKMTO): Umman açığında iki tanker olayı (24 Aralık)",
+    "u": "https://www.ibtimes.sg/oman-tanker-attacks-multiple-casualties-reported-gulf-shipping-crisis-escalates-98022"
+   },
    {
     "ad": "Seatrade Maritime: ADNOC tankeri Suhar açığında vuruldu (22 Aralık)",
     "u": "https://seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar"
@@ -487,7 +491,7 @@ const RISK_KAYNAK = {
    "ad": "ABD Dışişleri Bakanlığı",
    "d": "Seviye 1–4 · resmî açık veri servisi (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "24 Aralık 2026"
+   "t": "25 Aralık 2026"
   },
   {
    "ad": "Almanya Dışişleri (Auswärtiges Amt)",
@@ -499,7 +503,7 @@ const RISK_KAYNAK = {
    "ad": "İngiltere Dışişleri (FCDO)",
    "d": "“Seyahat etmeyin” / “zorunlu olmadıkça gitmeyin” · GOV.UK ülke sayfaları",
    "u": "https://www.gov.uk/foreign-travel-advice",
-   "t": "24 Aralık 2026"
+   "t": "25 Aralık 2026"
   },
   {
    "ad": "T.C. Dışişleri Bakanlığı",

@@ -1,6 +1,10 @@
-const RISK_GUNCELLEME = "24 December 2026";
+const RISK_GUNCELLEME = "25 December 2026";
 
 const RISK_DEGISIKLIK = [
+ {
+  "t": "25 December 2026",
+  "d": "No change in travel advisories (the US feed and UK pages were read; German data was only available as an old cached copy). In Hormuz, two tanker incidents occurred off Sohar and Shinas in the Gulf of Oman on 24 December; casualty figures differ between sources."
+ },
  {
   "t": "24 December 2026",
   "d": "US and German lists re-read: the US reissued its UAE (21 December) and Oman (11 December) advisories at Level 3; Germany updated its warnings for Niger, Ethiopia, Kenya and the Democratic Republic of the Congo on 11 December. In Hormuz, an ADNOC tanker was hit off Sohar on 21 December."
@@ -28,10 +32,6 @@ const RISK_DEGISIKLIK = [
  {
   "t": "8 December 2026",
   "d": "No change in advisory levels: no new US feed updates since 2 December; Germany renewed its full warning for Saudi Arabia on 7 December; no change seen in UK entries. In Hormuz, UKMTO reported on 7 December that two tankers were struck by unidentified projectiles, one an LNG tanker set ablaze 9 nautical miles northeast of Khasab. The IRGC claimed three more tankers hit mines (unverified); Brent rose to $93.73 intraday."
- },
- {
-  "t": "7 December 2026",
-  "d": "Weekly full scan: no change in US or German advisory levels. Jordan, Nigeria, Ethiopia and Kenya added to UK coverage; Israel (1 December) and Lebanon (4 December) advice updated; Qatar, the UAE, Kuwait, Bahrain and Oman carry a regional tensions warning but no travel restriction. In trade, a 15% Section 232 tariff on polysilicon and solar products took effect on 4 December. The Panama Canal is cutting its draft to 49 feet from 27 December after a record-dry November (“restricted”); Suez revenue rose 105% year on year in November; six tanker incidents occurred around Hormuz on 4–6 December."
  }
 ];
 
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar.",
+  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar. Two incidents were reported in the Gulf of Oman on 24 December: according to UKMTO, an anchored tanker 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; the same morning the Nicaragua-flagged tanker Al Tarf was involved in an incident off Shinas. India’s shipping minister said two Indian seafarers were missing and three injured; UKMTO first said the tanker had been hit, then said a tug attached to it was struck and the tanker’s crew were safe.",
   "rakam": [
    {
     "k": "Transits, 10–16 December (UKMTO)",
@@ -72,6 +72,10 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "IBTimes Singapore (UKMTO): two tanker incidents off Oman (24 December)",
+    "u": "https://www.ibtimes.sg/oman-tanker-attacks-multiple-casualties-reported-gulf-shipping-crisis-escalates-98022"
+   },
    {
     "ad": "Seatrade Maritime: ADNOC tanker struck off Sohar (22 December)",
     "u": "https://seatrade-maritime.com/security/andoc-tanker-attacked-off-sohar"
@@ -487,7 +491,7 @@ const RISK_KAYNAK = {
    "ad": "US Department of State",
    "d": "Levels 1–4 · official open data service (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "24 December 2026"
+   "t": "25 December 2026"
   },
   {
    "ad": "German Federal Foreign Office (Auswärtiges Amt)",
@@ -499,7 +503,7 @@ const RISK_KAYNAK = {
    "ad": "UK Foreign Office (FCDO)",
    "d": "“Advise against all travel” / “all but essential travel” · GOV.UK country pages",
    "u": "https://www.gov.uk/foreign-travel-advice",
-   "t": "24 December 2026"
+   "t": "25 December 2026"
   },
   {
    "ad": "Turkish Ministry of Foreign Affairs",

@@ -52,9 +52,10 @@
   function kurulum() {
     var c = secim.sc && sen(secim.sc);
     app.innerHTML =
-      '<h1>Wargaming</h1><p class="lead">' + L(['Güncel bir kriz seç, taraflardan birinin yerine geç ve hamlelerini yap. Rakip kendi hesabına göre karşılık verir. Oyun sonunda kararlarının nereye götürdüğünü ve başka koşullarda ne olabileceğini görürsün.',
-        'Pick a current crisis, take one side and make your moves. The rival responds by its own calculus. At the end you see where your decisions led and what might have happened under other conditions.']) + '</p>' +
-      '<section class="step"><h2>' + L(['Kriz', 'Crisis']) + '</h2><div class="sen">' + SEN.map(function (s) {
+      '<h1>Wargaming</h1><p class="lead">' + L(['İki oyun var: harekât alanında birlikleri yönetirsin, kriz masasında ise güncel bir krizde siyasi ve askerî kararları verirsin.',
+        'Two games: command units in the theatre, or make the political and military calls in a current crisis at the crisis desk.']) + '</p>' +
+      '<a class="harp" href="/wargame/harekat/"><span><b>' + L(['Harekât alanı: Hürmüz', 'Theatre: Hormuz']) + '</b>' + L(['Birliklerini altıgen harita üzerinde ilerlettiğin harp oyunu: menzil, ikmal, mayın ve muharebe.', 'A hex-map wargame where you move units: range, supply, mines and combat.']) + '</span><span class="cta">' + L(['Oyna', 'Play']) + '</span></a>' +
+      '<section class="step"><h2>' + L(['Kriz masası', 'Crisis desk']) + '</h2><div class="sen">' + SEN.map(function (s) {
         var h = dosya[s.id];
         return '<button type="button" data-sc="' + s.id + '" aria-pressed="' + (secim.sc === s.id) + '"><h3>' + esc(h.ad) + '</h3><div class="meta"><b>' + esc(SEV[h.sev] ? SEV[h.sev].ad : '') + '</b><span>' + esc(h.guncel) + '</span></div><p>' + esc(h.ozet) + '</p></button>';
       }).join('') + '</div></section>' +

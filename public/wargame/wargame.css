@@ -50,6 +50,10 @@ select{background:var(--surface);border:1px solid var(--line);border-radius:8px;
 .sec{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:10px 16px;min-height:42px;font-weight:600;cursor:pointer;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center}
 .sec:hover{border-color:var(--acc)}
 
+.harp{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;margin-bottom:30px;color:var(--mut);text-decoration:none}
+.harp:hover{border-color:var(--acc)} .harp b{display:block;font:700 26px/1.15 var(--f-display);color:var(--ink);margin-bottom:4px}
+.harp .cta{display:inline-flex;align-items:center}
+
 /* oyun */
 .bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:10px 20px;margin-bottom:16px}
 .bar h1{font-size:clamp(26px,3.4vw,36px)}

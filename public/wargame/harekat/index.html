@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kızılelma — Harekât Alanı: Hürmüz</title>
+<meta name="description" content="Hürmüz ve Körfez üzerinde altıgen bölmeli harp oyunu: birliklerini ilerlet, menzil ve ikmali hesapla, boğazı aç ya da kapat.">
+<meta property="og:title" content="Kızılelma — Harekât Alanı: Hürmüz">
+<meta property="og:description" content="Boğazı aç ya da kapat: altıgen bölmeli harp oyunu.">
+<meta property="og:image" content="/assets/images/hero_atlas_desk_1796935461018.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../wargame.css">
+<link rel="stylesheet" href="harekat.css">
+<script>
+(function(){
+  var l='tr'; try{ l=localStorage.getItem('salon_lang')||'tr'; }catch(e){}
+  document.documentElement.lang=l;
+  window.getLang=function(){ return l; };
+  // Oyun sessionStorage'da durduğu için sayfa yenilense de kaldığı yerden sürer
+  window.setLang=function(n){ try{ localStorage.setItem('salon_lang',n); }catch(e){} location.reload(); };
+  if(l==='en') document.title='Kızılelma — Theatre of Operations: Hormuz';
+})();
+</script>
+<script src="/assets/shell.js" defer></script>
+</head>
+<body>
+<main class="wrap" id="app"><noscript>Bu bölüm JavaScript gerektirir. / This section requires JavaScript.</noscript></main>
+<script src="harita.js"></script>
+<script src="motor.js"></script>
+<script src="harekat.js"></script>
+</body>
+</html>

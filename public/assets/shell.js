@@ -44,6 +44,7 @@
       { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p === '/vekalet/' || p === '/vekalet/index.html'; } },
       { href: '/vekalet/harita/', label: en ? 'Proxy Map' : 'Vekalet Haritası', match: function (p) { return p.indexOf('/vekalet/harita') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
+      { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];
 
     // Remove legacy header.site or floating langBtn if shell replaces it
@@ -53,7 +54,8 @@
     if (oldBtn) oldBtn.remove();
     window.I18N_NOBTN = true;
 
-    var style = document.createElement('style');
+    var style = document.getElementById('klTopBarStyle') || document.createElement('style');
+    style.id = 'klTopBarStyle';
     style.textContent = [
       '.kl-topbar{position:sticky;top:0;z-index:900;background:color-mix(in srgb,var(--surface,#18232a) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line,var(--border,#2a3a44));font-family:var(--body,var(--f-body,var(--font,system-ui,sans-serif)))}',
       '.kl-topbar-in{max-width:1240px;margin:0 auto;padding:0 16px;height:52px;display:flex;align-items:center;justify-content:space-between;gap:20px}',
@@ -103,6 +105,9 @@
     document.getElementById('klLangBtn').addEventListener('click', function () {
       if (window.setLang) {
         window.setLang(lang === 'en' ? 'tr' : 'en');
+        // Sayfa yenilenmeden dil değiştiren bölümlerde menüyü yeni dille kur; yoksa düğme eski dilde takılı kalır
+        bar.remove();
+        injectBar();
       } else {
         try { localStorage.setItem('salon_lang', lang === 'en' ? 'tr' : 'en'); } catch (e) {}
         location.reload();

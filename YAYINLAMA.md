@@ -6,6 +6,7 @@ public/
   index.html, en.js, i18n.js   ← Kızılelma giriş sayfası (TR/EN)
   kuresel/                     ← Kızılelma Küresel (değiştirilmedi)
   harp/                        ← HİBRİT-SİM Harekât Masası (değiştirilmedi)
+  wargame/                     ← Wargaming: kriz dosyalarına dayanan strateji oyunu (durum düzeyini kuresel/data.js'ten okur)
   vekalet/                     ← Vekalet Savaşları Atlası: bulgular, grafikler, veri indirme
   vekalet/harita/              ← etkileşimli harita (dünya sınırlarını /kuresel/geo.js'ten alır)
   assets/site.css              ← vekalet sayfalarının stili

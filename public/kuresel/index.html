@@ -372,6 +372,7 @@ footer p{margin:0 0 6px}
   const byId = Object.fromEntries(H.map(h => [h.id, h]));
   const bzById = Object.fromEntries(BOGAZLAR.map(b => [b.id, b]));
   const st = {mode:'kriz', view:'dosya', id:'iran', ulke:null, bz:null, tab:'bugun', kat:'tum', reg:'dunya', sey:'us', tic:'abd', trFocus:false, cmpType:'dosya', cmpA:'iran', cmpB:'ukrayna'};
+  const OYUN = new Set(['iran','ukrayna','tayvan','yemen']); // wargame/senaryolar.js ile aynı
   const TR_DOSYA = new Set(['turkiye','iran','ukrayna','suriye','gazze','lubnan','avrupa','cin-abd','yemen','abd']);
   const TR_BZ = new Set(['hurmuz','kizildeniz','karadeniz']);
   const $ = id => document.getElementById(id);
@@ -488,7 +489,7 @@ footer p{margin:0 0 6px}
     const h = byId[st.id];
     return '<div class="meta"><span class="pill '+h.sev+'">'+ico(h.sev)+esc(SEV[h.sev].ad)+'</span><span>'+esc(h.bolge)+'</span><span>Son doğrulanan gelişme: '+esc(h.guncel)+'</span></div>' +
       '<h2>'+esc(h.ad)+'</h2><p class="lead">'+esc(h.ozet)+'</p>' +
-      '<div class="tags">'+h.kat.map(k => '<span class="tag">'+esc(KAT[k])+'</span>').join('')+'<button type="button" class="linkbtn" style="margin-left:auto;font-size:12.5px" data-cmpdosya="'+h.id+'">Başka dosya ile karşılaştır</button></div>' +
+      '<div class="tags">'+h.kat.map(k => '<span class="tag">'+esc(KAT[k])+'</span>').join('')+''+(OYUN.has(h.id)?'<a class="linkbtn" style="margin-left:auto;font-size:12.5px" href="/wargame/#'+h.id+'">'+(KLANG==='en'?'Play this crisis':'Bu krizi oyna')+'</a>':'')+'<button type="button" class="linkbtn" style="'+(OYUN.has(h.id)?'':'margin-left:auto;')+'font-size:12.5px" data-cmpdosya="'+h.id+'">Başka dosya ile karşılaştır</button></div>' +
       '<div class="tabs" role="tablist">'+TABS.map(t => '<button type="button" role="tab" id="tab-'+t[0]+'" data-tab="'+t[0]+'" aria-selected="'+(st.tab===t[0])+'">'+t[1]+'</button>').join('')+'</div>' +
       '<div class="pane" role="tabpanel">'+pane(h)+'</div>' + countryLinks(h);
   }

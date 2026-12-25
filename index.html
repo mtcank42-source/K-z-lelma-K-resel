@@ -6,7 +6,7 @@
 <title>Kızılelma</title>
 <meta name="description" content="Kriz, çatışma ve harekât: küresel risk haritası, vekalet savaşları atlası ve hibrit harekât simülatörü.">
 <meta property="og:title" content="Kızılelma — Kriz, Çatışma ve Harekât Analizi">
-<meta property="og:description" content="Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve HİBRİT-SİM harekât simülatörü tek çalışma masasında.">
+<meta property="og:description" content="Küresel risk haritası, 1946–2017 vekalet savaşları atlası, HİBRİT-SİM harekât simülatörü ve wargaming tek çalışma masasında.">
 <meta property="og:image" content="/assets/images/hero_atlas_desk_1796935461018.jpg">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -69,6 +69,11 @@ a.card:hover .media img{transform:scale(1.02)}
 .body p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
 .go{margin-top:auto;padding-top:12px;color:var(--acc);font-weight:600;font-size:14.5px;white-space:nowrap}
 
+a.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.ladder{display:flex;align-items:flex-end;gap:6px;padding:24px;background:var(--surface-2);border-left:1px solid var(--line)}
+.ladder i{flex:1;background:var(--acc);border-radius:3px 3px 0 0;height:14%;opacity:.35}
+.ladder i:nth-child(2){height:30%;opacity:.5}.ladder i:nth-child(3){height:48%;opacity:.65}.ladder i:nth-child(4){height:70%;opacity:.8}.ladder i:nth-child(5){height:100%;opacity:1}
+
 footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border-top:1px solid var(--line)}
 
 @media(max-width:940px){
@@ -78,6 +83,8 @@ footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border
 @media(max-width:620px){
   .stats{grid-template-columns:1fr;gap:12px}
   a.card{grid-column:span 12}
+  a.card.wide{grid-template-columns:1fr}
+  .ladder{height:90px;border-left:0;border-top:1px solid var(--line)}
 }
 @media(prefers-reduced-motion:reduce){
   .cta,a.card,.media img{transition:none}
@@ -105,7 +112,7 @@ footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border
     <div class="stat"><b>19</b><span>Kriz dosyası</span></div>
     <div class="stat"><b>190+</b><span>Ülke risk puanı</span></div>
     <div class="stat"><b>1946–2017</b><span>Vekalet dönemi</span></div>
-    <div class="stat"><b>3</b><span>Harekât senaryosu</span></div>
+    <div class="stat"><b>7</b><span>Oynanabilir senaryo</span></div>
   </section>
 
   <div class="sec-head">
@@ -159,6 +166,16 @@ footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border
         <p>Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.</p>
         <span class="go">Aç →</span>
       </div>
+    </a>
+
+    <a class="card wide" href="wargame/">
+      <div class="body">
+        <span class="card-kicker">05 · Strateji Oyunu</span>
+        <h3>Wargaming</h3>
+        <p>Hürmüz, Ukrayna, Tayvan ve Kızıldeniz krizlerini iki taraftan da oyna: hamleni seç, rakibin karşılığını gör, kararlarının nereye götürdüğünü raporda incele.</p>
+        <span class="go">Oyna →</span>
+      </div>
+      <div class="ladder" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
     </a>
   </div>
 

@@ -1,6 +1,10 @@
-const RISK_GUNCELLEME = "25 December 2026";
+const RISK_GUNCELLEME = "26 December 2026";
 
 const RISK_DEGISIKLIK = [
+ {
+  "t": "26 December 2026",
+  "d": "No change in travel advisories (US feed read). In the Gulf, a tanker was hit off Jubail on the night of 25 December (crew safe); Iran’s mine claims have not been verified."
+ },
  {
   "t": "25 December 2026",
   "d": "No change in travel advisories (the US feed and UK pages were read; German data was only available as an old cached copy). In Hormuz, two tanker incidents occurred off Sohar and Shinas in the Gulf of Oman on 24 December; casualty figures differ between sources."
@@ -28,10 +32,6 @@ const RISK_DEGISIKLIK = [
  {
   "t": "9 December 2026",
   "d": "No change in travel advisories: no new US feed updates since 2 December; the German and Turkish Foreign Ministry lists are unchanged. In Hormuz, the LNG tanker that caught fire on 7 December was identified as Qatar’s Umm Slal; on 8 December Qatar blamed Iran for the attack. Iran’s navy claimed on 8 December that another tanker had hit a mine (unverified); Brent closed 7 December at $89.89. Russia said it struck a cargo ship at Odesa port on 6 December (unverified)."
- },
- {
-  "t": "8 December 2026",
-  "d": "No change in advisory levels: no new US feed updates since 2 December; Germany renewed its full warning for Saudi Arabia on 7 December; no change seen in UK entries. In Hormuz, UKMTO reported on 7 December that two tankers were struck by unidentified projectiles, one an LNG tanker set ablaze 9 nautical miles northeast of Khasab. The IRGC claimed three more tankers hit mines (unverified); Brent rose to $93.73 intraday."
  }
 ];
 
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar. Two incidents were reported in the Gulf of Oman on 24 December: according to UKMTO, an anchored tanker 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; the same morning the Nicaragua-flagged tanker Al Tarf was involved in an incident off Shinas. India’s shipping minister said two Indian seafarers were missing and three injured; UKMTO first said the tanker had been hit, then said a tug attached to it was struck and the tanker’s crew were safe.",
+  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar. Two incidents were reported in the Gulf of Oman on 24 December: according to UKMTO, an anchored tanker 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; the same morning the Nicaragua-flagged tanker Al Tarf was involved in an incident off Shinas. India’s shipping minister said two Indian seafarers were missing and three injured; UKMTO first said the tanker had been hit, then said a tug attached to it was struck and the tanker’s crew were safe. Oman’s coast guard is still searching for the two missing seafarers from the Al Tarf. According to UKMTO, a tanker was hit by an unknown projectile 66 nautical miles northeast of Jubail, Saudi Arabia, on the night of 25 December; the fire was put out and the crew are safe. The same day the Revolutionary Guards claimed two tankers hit mines north of Ghanam Island, and Iran’s military claimed 14 vessels had struck mines in two days; US Treasury Secretary Bessent rejected this and said the strait is open to vessels not belonging to the Revolutionary Guards. None of the claims have been independently verified.",
   "rakam": [
    {
     "k": "Transits, 10–16 December (UKMTO)",
@@ -72,6 +72,10 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "Gulf News live blog: tanker off Jubail, mine claims and US statements (25 December)",
+    "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
+   },
    {
     "ad": "IBTimes Singapore (UKMTO): two tanker incidents off Oman (24 December)",
     "u": "https://www.ibtimes.sg/oman-tanker-attacks-multiple-casualties-reported-gulf-shipping-crisis-escalates-98022"
@@ -491,7 +495,7 @@ const RISK_KAYNAK = {
    "ad": "US Department of State",
    "d": "Levels 1–4 · official open data service (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "25 December 2026"
+   "t": "26 December 2026"
   },
   {
    "ad": "German Federal Foreign Office (Auswärtiges Amt)",

@@ -1,4 +1,4 @@
-const RISK_GUNCELLEME = "26 Aralık 2026";
+const RISK_GUNCELLEME = "27 Aralık 2026";
 
 const RISK_DEGISIKLIK = [
  {
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı. 24 Aralık’ta Umman Körfezi’nde iki olay bildirildi: UKMTO’ya göre Suhar’ın 22 deniz mili kuzeyinde demirli bir tanker kimliği belirsiz bir mermiyle vuruldu ve çok sayıda yaralı var; aynı sabah Şinas açığında Nikaragua bayraklı Al Tarf tankeri olaya karıştı. Hindistan Denizcilik Bakanı iki Hintli denizcinin kayıp, üçünün yaralı olduğunu açıkladı; UKMTO ise önce tankerin vurulduğunu söyleyip sonra isabetin tankere bağlı bir römorköre olduğunu ve tanker mürettebatının güvende olduğunu bildirdi. Al Tarf’tan kayıp iki denizci için Umman Sahil Güvenliği arama sürdürüyor. UKMTO’ya göre 25 Aralık gecesi Suudi Arabistan’ın Cübeyl kentinin 66 deniz mili kuzeydoğusunda bir tanker kimliği belirsiz bir mermiyle vuruldu; yangın söndürüldü, mürettebat güvende. Devrim Muhafızları aynı gün iki tankerin Ganem Adası’nın kuzeyinde mayına çarptığını, İran ordusu da iki günde 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Bessent bunu reddetti ve boğazın Devrim Muhafızları’na ait olmayan gemilere açık olduğunu söyledi. İddiaların hiçbiri bağımsız olarak doğrulanmadı.",
+  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı. 24 Aralık’ta Umman Körfezi’nde iki olay bildirildi: UKMTO’ya göre Suhar’ın 22 deniz mili kuzeyinde demirli bir tanker kimliği belirsiz bir mermiyle vuruldu ve çok sayıda yaralı var; aynı sabah Şinas açığında Nikaragua bayraklı Al Tarf tankeri olaya karıştı. Hindistan Denizcilik Bakanı iki Hintli denizcinin kayıp, üçünün yaralı olduğunu açıkladı; UKMTO ise önce tankerin vurulduğunu söyleyip sonra isabetin tankere bağlı bir römorköre olduğunu ve tanker mürettebatının güvende olduğunu bildirdi. Al Tarf’tan kayıp iki denizci için Umman Sahil Güvenliği arama sürdürüyor. UKMTO’ya göre 25 Aralık gecesi Suudi Arabistan’ın Cübeyl kentinin 66 deniz mili kuzeydoğusunda bir tanker kimliği belirsiz bir mermiyle vuruldu; yangın söndürüldü, mürettebat güvende. Devrim Muhafızları aynı gün iki tankerin Ganem Adası’nın kuzeyinde mayına çarptığını, İran ordusu da iki günde 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Bessent bunu reddetti ve boğazın Devrim Muhafızları’na ait olmayan gemilere açık olduğunu söyledi. İddiaların hiçbiri bağımsız olarak doğrulanmadı. Marisks’e göre 22 Aralık’ta Hor Fakkan’ın 10 deniz mili doğusunda demirli Charlotte Maersk konteyner gemisi kimliği belirsiz bir cisimle (büyük olasılıkla enkaz) vuruldu; mürettebat güvende, Maersk hasarın yüzeysel olduğunu söyledi. Devrim Muhafızları 25 Aralık için dört tankerin daha mayına çarptığını öne sürdü (doğrulanmadı).",
   "rakam": [
    {
     "k": "Geçiş, 10–16 Aralık (UKMTO)",
@@ -72,6 +72,10 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "Riviera: Maersk gemisi isabet aldı, Cizan’da tanker mürettebatı öldü, ABD Ken G’yi durdurdu (20–22 Aralık)",
+    "u": "https://www.rivieramm.com/news-content-hub/maersk-box-ship-reportedly-hit-tanker-crew-killed-and-injured-us-strikes-bulker-90962"
+   },
    {
     "ad": "Gulf News canlı akış: Cübeyl açığında tanker, mayın iddiaları ve ABD açıklamaları (25 Aralık)",
     "u": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
@@ -495,7 +499,7 @@ const RISK_KAYNAK = {
    "ad": "ABD Dışişleri Bakanlığı",
    "d": "Seviye 1–4 · resmî açık veri servisi (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "26 Aralık 2026"
+   "t": "27 Aralık 2026"
   },
   {
    "ad": "Almanya Dışişleri (Auswärtiges Amt)",

@@ -10,7 +10,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const acikMi = () => document.documentElement.getAttribute("data-theme") === "light";
 
-  fetch("../data/atlas.json").then((r) => r.json()).then(basla);
+  Promise.all([fetch("../data/atlas.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(D));
 
   function basla(D) {
     const O = D.olay;
@@ -54,12 +54,16 @@
       baglar = [...b.values()];
     }
     const deger = (n) => (st.mod === "hedef" ? hedef : veren).get(n) || 0;
-    const renk = (v) => { if (!v) return css("--bos"); let i = 0; while (i < ESIK.length - 1 && v >= ESIK[i + 1]) i++; return (acikMi() ? ACIK : KOYU)[i]; };
+    const kirik = () => st.mod === "kirilgan";
+    const renk = (n) => {
+      const R = acikMi() ? ACIK : KOYU; if (kirik()) return KIRIK.renk(n, st.y1, R, css("--bos"));
+      const v = deger(n); if (!v) return css("--bos"); let i = 0; while (i < ESIK.length - 1 && v >= ESIK[i + 1]) i++; return R[i];
+    };
 
     const uSec = gU.selectAll("path").data(ulkeler).join("path").attr("class", "country")
       .on("pointermove", (ev, f) => {
         if (ev.pointerType === "touch") return;
-        G.ipucu(`<b>${esc(fAd(f))}</b><div class="muted">${deger(f.id)} ${st.mod === "hedef" ? L("çatışma", "conflicts") : L("çatışmada destek", "conflicts supported")} · ${st.y0}–${st.y1}</div>`, ev);
+        G.ipucu(`<b>${esc(fAd(f))}</b><div class="muted">${kirik() ? KIRIK.metin(f.id, st.y1) : `${deger(f.id)} ${st.mod === "hedef" ? L("çatışma", "conflicts") : L("çatışmada destek", "conflicts supported")} · ${st.y0}–${st.y1}`}</div>`, ev);
       })
       .on("pointerleave", () => G.ipucu(null))
       .on("click", (ev, f) => sec(st.sec === f.id ? null : f.id, true));
@@ -84,7 +88,7 @@
 
     function ciz() {
       hesapla();
-      uSec.attr("fill", (f) => renk(deger(f.id))).classed("sel", (f) => f.id === st.sec);
+      uSec.attr("fill", (f) => renk(f.id)).classed("sel", (f) => f.id === st.sec);
       uSec.filter((f) => f.id === st.sec).raise();
       const ilgili = (l) => !st.sec || l.s === st.sec || l.t === st.sec;
       gY.selectAll("path").data(st.yay ? baglar.filter((l) => merkez(l.s) && merkez(l.t)) : [], (l) => l.k).join("path").attr("class", "arc")
@@ -99,7 +103,9 @@
       gY.selectAll("circle").data(st.yay ? baglar.filter((l) => merkez(l.s) && merkez(l.t)) : [], (l) => l.k).join("circle").attr("pointer-events", "none")
         .attr("r", host.clientWidth < 600 ? 1.4 : 2.4).attr("fill", "var(--s2)").attr("cx", (l) => merkez(l.t)[0]).attr("cy", (l) => merkez(l.t)[1]).attr("opacity", (l) => (ilgili(l) ? 1 : .08));
       $("scale").innerHTML = [css("--bos"), ...(acikMi() ? ACIK : KOYU)].map((c) => `<span style="background:${c}"></span>`).join("");
-      $("scaleL").innerHTML = ["0", "1", "2", "3–4", "5–7", "8+"].map((t) => `<span>${t}</span>`).join("");
+      $("kNot").hidden = !kirik();
+      $("kNot").textContent = KIRIK.not(st.y1);
+      $("scaleL").innerHTML = (kirik() ? KIRIK.olcek() : ["0", "1", "2", "3–4", "5–7", "8+"]).map((t) => `<span>${t}</span>`).join("");
       panel();
     }
 
@@ -127,6 +133,7 @@
         p.innerHTML = `<h2>${esc(fAd(kimlik.get(st.sec)))}</h2>
           <div class="small muted">${ic.length} ${L("çatışma", "conflicts")} · ${dis.length} ${L("çatışmada destek", "conflicts supported")} · ${st.y0}–${st.y1} · <a href="#" id="temizle">${L("seçimi kaldır", "clear selection")}</a></div>
           ${serit(st.sec)}
+          ${KIRIK.kutu(st.sec)}
           ${ic.length ? `<h2>${L("Bu ülkedeki çatışmalar", "Conflicts in this country")}</h2>${ic.map((o) => satir(o)).join("")}` : ""}
           ${dis.length ? `<h2>${L("Bu devletin desteklediği isyancılar", "Insurgents this state supported")}</h2>${dis.map((o) => satir(o, true)).join("")}` : ""}
           ${!ic.length && !dis.length ? `<div class="rel muted">${L("Bu seçimde kayıtlı çatışma yok.", "No conflicts recorded for this selection.")}</div>` : ""}`;

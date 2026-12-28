@@ -23,7 +23,7 @@
     return out.join(", ");
   };
 
-  Promise.all([fetch("../data/harita.json").then((r) => r.json()), fetch("../data/yurtlar.json").then((r) => r.json())])
+  Promise.all([fetch("../data/harita.json").then((r) => r.json()), fetch("../data/yurtlar.json").then((r) => r.json()), KIRIK.yukle()])
     .then(([D, Y]) => init(D, Y));
 
   function init(D, Y) {
@@ -48,8 +48,8 @@
     const countries = gC.selectAll("path").data(feats).join("path").attr("class", "country")
       .on("pointermove", (ev, f) => {
         const v = value(f.id);
-        showTip(`<b>${esc(f.properties.name)}</b><div class="muted">${state.mode === "hedef"
-          ? `${v} vekalet dyad-yılı` : `${v} yıl rakip isyancılara destek`} · ${state.y0}–${state.y1}</div>`, ev);
+        showTip(`<b>${esc(f.properties.name)}</b><div class="muted">${kirik() ? KIRIK.metin(f.id, state.y1) : state.mode === "hedef"
+          ? `${v} vekalet dyad-yılı · ${state.y0}–${state.y1}` : `${v} yıl rakip isyancılara destek · ${state.y0}–${state.y1}`}</div>`, ev);
       })
       .on("pointerleave", hideTip)
       .on("click", (ev, f) => { state.sel = state.sel === f.id ? null : f.id; render(); });
@@ -70,6 +70,7 @@
     document.getElementById("zout").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
     document.getElementById("zreset").onclick = () => svg.transition().call(zoom.transform, d3.zoomIdentity);
 
+    const kirik = () => state.mode === "kirilgan";
     const inRange = (y) => y >= state.y0 && y <= state.y1;
     const linkYears = (l) => l.yrs.filter(inRange);
     const activeLinks = () => D.links.filter((l) => linkYears(l).length && (!state.heavy || l.heavy));
@@ -84,7 +85,7 @@
     const color = (v) => { if (!v) return ZERO; let i = 0; while (i < BINS.length - 1 && v >= BINS[i + 1]) i++; return COLORS[i]; };
 
     function render() {
-      countries.attr("fill", (f) => color(value(f.id))).classed("sel", (f) => f.id === state.sel);
+      countries.attr("fill", (f) => (kirik() ? KIRIK.renk(f.id, state.y1, COLORS, ZERO) : color(value(f.id)))).classed("sel", (f) => f.id === state.sel);
       yurt.attr("display", (f) => state.yurt && f.properties.son >= state.y0 && f.properties.bas <= state.y1 ? null : "none");
       const L = state.arcs ? activeLinks() : [];
       gA.selectAll("path").data(L, (l) => l.s + ">" + l.t).join("path").attr("class", "arc")
@@ -106,8 +107,9 @@
     }
 
     function legend() {
+      const not = document.getElementById("kNot"); not.hidden = !kirik(); not.textContent = KIRIK.not(state.y1);
       document.getElementById("scale").innerHTML = [ZERO, ...COLORS].map((c) => `<span style="background:${c}"></span>`).join("");
-      document.getElementById("scaleL").innerHTML = ["0", "1", "3", "6", "11", "21+"].map((t) => `<span>${t}</span>`).join("");
+      document.getElementById("scaleL").innerHTML = (kirik() ? KIRIK.olcek() : ["0", "1", "3", "6", "11", "21+"]).map((t) => `<span>${t}</span>`).join("");
     }
 
     function renderCountryTimeline(iso) {
@@ -184,9 +186,10 @@
       const out = L.filter((l) => l.s === state.sel), inn = L.filter((l) => l.t === state.sel);
       const row = (l, who) => `<div class="rel"><b>${esc(who)}</b> <span class="muted">· ${fmtYrs(linkYears(l))}</span><br>${esc(l.reb.join(", "))}<br><span class="muted small">${esc(l.loc)} · ${esc(l.riv)}</span></div>`;
       el.innerHTML = `<h2>${esc(name)}</h2>
-        <div class="small muted">${value(state.sel)} ${state.mode === "hedef" ? "vekalet dyad-yılı" : "yıl destek"} · ${state.y0}–${state.y1} · <a href="#" id="clr">seçimi kaldır</a></div>
+        <div class="small muted">${kirik() ? "" : `${value(state.sel)} ${state.mode === "hedef" ? "vekalet dyad-yılı" : "yıl destek"} · `}${state.y0}–${state.y1} · <a href="#" id="clr">seçimi kaldır</a></div>
         ${renderCountryTimeline(state.sel)}
         ${renderCountryNetwork(state.sel, name, inn, out)}
+        ${KIRIK.kutu(state.sel)}
         ${inn.length ? `<h2>Bu ülkedeki isyancılara destek verenler</h2>${inn.map((l) => row(l, l.sup)).join("")}` : ""}
         ${out.length ? `<h2>Bu ülkenin desteklediği isyancılar</h2>${out.map((l) => row(l, "→ " + l.loc.split(":")[0])).join("")}` : ""}
         ${!inn.length && !out.length ? `<div class="rel muted">Bu dönemde kayıtlı vekalet ilişkisi yok.</div>` : ""}`;

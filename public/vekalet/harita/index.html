@@ -72,9 +72,11 @@
       <div class="seg" role="group" aria-label="Renklendirme">
         <button data-mode="hedef" aria-pressed="true">Vekalet yaşanan</button>
         <button data-mode="destekci" aria-pressed="false">Destek veren</button>
+        <button data-mode="kirilgan" aria-pressed="false">Kırılganlık</button>
       </div>
       <div class="scale" id="scale"></div>
       <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
     </div>
 
     <div class="ctl">
@@ -100,13 +102,14 @@
 
     <div id="panel"></div>
     <p class="small muted" style="margin-top:24px">KCK/PKK/HPG/PYD/YPG/YPJ/PJAK/SDG, PKK ile bağlantılı yapıları birlikte gösterir (SDG, YPG öncülüğündeki koalisyondur). Türkiye kayıtlarındaki destek 1984–1999 dönemine ve PKK'ya aittir; diğer yapılar sonradan kuruldu.</p>
-    <p class="small muted">Kaynak: UCDP ESD (1975–2017), NSA v3.4 (1946–1974), UCDP Dyadic, Thompson stratejik rekabetler, GeoEPR 2021, Natural Earth. <a href="../">Yöntem, bulgular ve veri →</a></p>
+    <p class="small muted">Kaynak: UCDP ESD (1975–2017), NSA v3.4 (1946–1974), UCDP Dyadic, Thompson stratejik rekabetler, GeoEPR 2021, <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. <a href="../">Yöntem, bulgular ve veri →</a></p>
   </aside>
 </div>
 <div class="tip" id="tip" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script src="/kuresel/geo.js"></script>
+<script src="/assets/kirilganlik.js"></script>
 <script src="harita.js"></script>
 </body>
 </html>

@@ -28,3 +28,5 @@ An editorial selection of irregular conflicts since 1808, compiled by Kızılelm
 UCDP kaynakları / UCDP sources: UCDP Dyadic v26.1, UCDP External Support v18.1, UCDP Conflict Termination v4-2024 (CC BY 4.0); 1946–1974 desteği / support: NSA v3.4. Ayrıntı / details: `/vekalet/indir/OKUBENI.md`.
 
 Çatışma seçimi, amaçlar ve notlar editoryal değerlendirmedir. Hata görürseniz bildirin. / Selection, aims and notes are an editorial judgement. Please report errors.
+
+Haritadaki ülke kırılganlık puanları (`/assets/kirilganlik.json`) The Fund for Peace, Fragile States Index 2006–2023 dosyalarından alındı ve CC BY-NC-SA 4.0 lisanslıdır; yukarıdaki CSV dosyalarında yer almaz. / Country fragility scores on the map (`/assets/kirilganlik.json`) come from The Fund for Peace, Fragile States Index 2006–2023, licensed CC BY-NC-SA 4.0; they are not part of the CSV files above.

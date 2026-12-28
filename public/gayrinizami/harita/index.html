@@ -81,9 +81,11 @@
       <div class="seg" role="group">
         <button data-mode="hedef" aria-pressed="true" data-i="mHedef">Çatışma yaşanan</button>
         <button data-mode="destekci" aria-pressed="false" data-i="mDestek">Destek veren</button>
+        <button data-mode="kirilgan" aria-pressed="false" data-i="mKirik">Kırılganlık</button>
       </div>
       <div class="scale" id="scale"></div>
       <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
     </div>
 
     <div class="ctl">
@@ -95,13 +97,14 @@
     </div>
 
     <div id="panel" aria-live="polite"></div>
-    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: UCDP (1946–2017 eşleştirmesi), açık kaynaklar, Kızılelma derlemesi, Natural Earth. Harita geçmişteki çatışmaları da bugünkü sınırlarla gösterir. <a href="../">Yöntem, bulgular ve veri →</a></p>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: UCDP (1946–2017 eşleştirmesi), açık kaynaklar, Kızılelma derlemesi, <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Harita geçmişteki çatışmaları da bugünkü sınırlarla gösterir. <a href="../">Yöntem, bulgular ve veri →</a></p>
   </aside>
 </div>
 <div class="tip" id="tip" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script src="/kuresel/geo.js"></script>
+<script src="/assets/kirilganlik.js"></script>
 <script src="harita.js"></script>
 </body>
 </html>

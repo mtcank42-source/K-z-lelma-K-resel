@@ -43,6 +43,7 @@
       { href: '/risk/', label: en ? 'Risk Analysis' : 'Risk Analizi', match: function (p) { return p.indexOf('/risk') === 0; } },
       { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p.indexOf('/vekalet') === 0; } },
       { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
+      { href: '/hibrit/', label: en ? 'Hybrid Warfare Atlas' : 'Hibrit Harp Atlası', match: function (p) { return p.indexOf('/hibrit') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];

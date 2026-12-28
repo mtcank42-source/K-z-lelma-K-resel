@@ -2,6 +2,10 @@ const GUNCELLEME = "24 Aralık 2026";
 
 const DEGISIKLIK = [
  {
+  "t": "28 Aralık 2026",
+  "d": "Gayrinizami Harp Atlası açıldı. Kriz katmanında askerî ve gayrinizami konular “Çatışma” başlığında birleşti, beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Yeni “Bilim / teknoloji” konusuyla yapay zekâ ve çip yarışı, uzay yarışı ve şifreleme dosyaları geldi. Toplam dosya sayısı 27 oldu."
+ },
+ {
   "t": "24 Aralık 2026",
   "d": "19 dosyanın tamamı kaynaklarıyla yenilendi. Otomatik akış 11–24 Aralık arasında güncelleme tarihini ilerletmiş ama dosya içeriklerini yenilememişti; bu düzeltildi. Son dakika başlıkları artık yalnızca “Canlı akış” bölümünde."
  },
@@ -92,17 +96,18 @@ const SEV = {
   "kisa": "Gerilim"
  },
  "donusum": {
-  "ad": "Siyasi dönüşüm / süreç",
+  "ad": "Dönüşüm / süreç",
   "kisa": "Dönüşüm"
  }
 };
 
 const KAT = {
- "askeri": "Askeri",
+ "askeri": "Çatışma",
  "siyasi": "Siyasi",
  "ekonomik": "Ekonomik",
  "diplomatik": "Diplomatik",
- "sosyal": "Sosyal / insani"
+ "sosyal": "Sosyal / insani",
+ "teknoloji": "Bilim / teknoloji"
 };
 
 const BOLGE = {
@@ -1431,6 +1436,234 @@ const H = [
   ]
  },
  {
+  "id": "somali",
+  "ad": "Somali ve Eş-Şebab",
+  "bolge": "Afrika",
+  "reg": "afrika",
+  "lon": 44.5,
+  "lat": 3.2,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "706"
+  ],
+  "guncel": "23 Aralık 2026",
+  "ozet": "BM Güvenlik Konseyi 23 Aralık’ta Afrika Birliği gücü AUSSOM’un görevini 31 Aralık 2027’ye uzattı. Eş-Şebab güneyde kırsalın büyük bölümünü elinde tutuyor; Mogadişu yönetimi aynı anda bazı eyalet yönetimleriyle de çatışıyor.",
+  "bugun": [
+   "2847 sayılı karar en fazla 11.826 üniformalı personele izin veriyor. Afrika Birliği, 21 üssün devri ya da kapatılması için 1 Mart 2027’ye kadar yol haritası hazırlayacak. Para sorunu sürüyor: İngiltere 20 milyon dolar ek katkı açıkladı. Etiyopya’nın 7 binden fazla askerinin yaklaşık yarısını çekmeyi planladığı, Uganda’nın ise 2027 sonunda çekilmeyi tamamlamasının beklendiği bildiriliyor.",
+   "Eski Güneybatı eyaleti başkanı Abdiaziz Laftagareen’e bağlı savaşçılar 20 Aralık’ta Bakool bölgesindeki Vacid’i ve stratejik havaalanını aldı. Eş-Şebab da son haftalarda Hiran bölgesindeki Omad’dan Somali güçlerini çıkardı. ACLED’den bir uzman, örgütün 2026 sonu ile 2027’de Mogadişu ve Kismayo’yu tehdit edebilecek bir taarruz başlatmasını bekliyor.",
+   "Örgütün Yemen’deki Husilerle iş birliğinin eğitim ve silaha uzandığı, yüzlerce savaşçının Yemen’de İHA ve patlayıcı eğitimi aldığı bildiriliyor. Aden Körfezi’nde korsanlık da geri döndü: 28 Kasım’da altı Somalili korsan Yemen açığında BAE’ye ait bir konteyner gemisini ele geçirdi."
+  ],
+  "rakam": [
+   {
+    "k": "Eş-Şebab’ın denetlediği alan (EUAA derlemesi, 2026 başı)",
+    "v": "~%30"
+   },
+   {
+    "k": "AUSSOM için azami personel",
+    "v": "11.826"
+   },
+   {
+    "k": "Devredilecek ya da kapatılacak üs",
+    "v": "21"
+   },
+   {
+    "k": "AUSSOM’un yeni bitiş tarihi",
+    "v": "31 Aralık 2027"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2006",
+    "d": "Etiyopya, İslam Mahkemeleri Birliği’ni Mogadişu’dan çıkardı; Eş-Şebab bir direniş örgütü olarak öne çıktı."
+   },
+   {
+    "t": "2011–2012",
+    "d": "Örgüt Mogadişu’daki mevzilerini ve Kismayo limanını kaybetti; Şubat 2012’de El Kaide’ye bağlılık bildirdi."
+   },
+   {
+    "t": "Ekim 2017",
+    "d": "Mogadişu’daki bombalı kamyon saldırılarında 500’den fazla kişi öldü."
+   },
+   {
+    "t": "2022–2023",
+    "d": "Hükümetin “topyekûn savaş” harekâtı orta Somali’de ilerledi, sonra durdu."
+   },
+   {
+    "t": "2025",
+    "d": "Eş-Şebab Hiran ve Orta Şabelle’de kaybettiği yerlerin bir bölümünü geri aldı."
+   },
+   {
+    "t": "8 Ağustos 2026",
+    "d": "Etiyopya birlikleri 2014’ten beri kaldıkları Burhakaba üssünü Somali ordusuna devretti."
+   },
+   {
+    "t": "20–23 Aralık 2026",
+    "d": "Laftagareen’e bağlı güçler Vacid’i aldı; BM Güvenlik Konseyi AUSSOM’u bir yıl uzattı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Kentler hükümette, kırsal Eş-Şebab’da",
+    "ol": "Daha olası",
+    "d": "Afrika Birliği gücü sürdükçe büyük kentler tutulur, ikmal yolları ve kırsal tartışmalı kalır."
+   },
+   {
+    "ad": "Çekilmeyle birlikte yeni Eş-Şebab taarruzu",
+    "ol": "Olası",
+    "d": "Etiyopya ve Uganda asker azaltırken devredilen üsler zayıf nokta hâline gelebilir."
+   },
+   {
+    "ad": "Örgütle müzakere",
+    "ol": "Düşük olasılık",
+    "d": "Somali kamuoyunda tartışılıyor, ancak iki tarafın da masaya oturduğuna dair bir işaret yok."
+   }
+  ],
+  "izle": [
+   "Üslerin devir takvimi (1 Mart 2027)",
+   "Mogadişu ile eyalet yönetimleri arasındaki çatışma",
+   "Husi–Eş-Şebab silah ve eğitim hattı",
+   "Aden Körfezi’nde korsanlık"
+  ],
+  "kaynak": [
+   {
+    "ad": "Horseed Media: 2847 sayılı karar (24 Aralık)",
+    "u": "https://horseedmedia.net/en/un-security-council-extends-aussom-mandate-for-another-year-sets-new-security-transition-milestones-for-somalia/429201/"
+   },
+   {
+    "ad": "CFR: Somali çatışma izleyicisi (Aralık)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+   },
+   {
+    "ad": "Eurasia Review: Uganda ve Somali’nin harekât çağrısı (16 Aralık)",
+    "u": "https://www.eurasiareview.com/16122026-somalia-uganda-call-for-intensified-operations-against-al-shabaab/"
+   },
+   {
+    "ad": "Eurasia Review: güvenlik sorunları ve üs devri (4 Kasım)",
+    "u": "https://www.eurasiareview.com/04112026-somalia-faces-critical-security-challenges/"
+   },
+   {
+    "ad": "EUAA: Eş-Şebab’ın denetim alanları (2026)",
+    "u": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+   }
+  ]
+ },
+ {
+  "id": "nijerya",
+  "ad": "Nijerya ve Çad Gölü",
+  "bolge": "Afrika",
+  "reg": "afrika",
+  "lon": 12.5,
+  "lat": 12,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "sosyal"
+  ],
+  "ulke": [
+   "566",
+   "148",
+   "120",
+   "562"
+  ],
+  "guncel": "27 Aralık 2026",
+  "ozet": "Çad ordusu, Boko Haram’ın 24 Aralık’ta Çad Gölü bölgesinde düzenlediği saldırıda 56 askerinin öldüğünü, 145’inin yaralandığını açıkladı. Kamerun’un Darak bölgesinde de ISWAP’a atfedilen bir saldırıda sekiz askerin öldüğü bildirildi; Kamerun bunu doğrulamadı.",
+  "bugun": [
+   "Çatışma Nijer sınırı yakınında yaklaşık beş saat sürdü; bölge komutanı da yaralandı. Çad ordusu 200’den fazla militanı öldürdüğünü savunuyor, bu rakam bağımsız olarak doğrulanamadı. Cumhurbaşkanı Déby militanların Nijer’e kaçtığını söyledi. İki saldırının eş güdümlü olduğuna dair kanıt yok.",
+   "Bölgesel iş birliği zayıfladı: Nijer Mart 2025’te Çok Uluslu Ortak Görev Gücü’nden ayrılacağını açıklamıştı. ABD ile Nijerya mayısta ortak bir harekât yürüttü ve ISWAP’ın üst düzey ismi Ebu Bilal el-Minuki öldürüldü; ABD Afrika Komutanlığı temmuzda birliklerin çoğunun çekildiğini, istihbarat desteğinin sürdüğünü duyurdu.",
+   "Şiddet kuzeydoğuyla sınırlı değil. Kuzeybatı ve orta kuşakta silahlı çeteler köy basıp adam kaçırıyor: 30 Kasım’da Nijer eyaletinin Borgu bölgesinde en az 40, 3–4 Aralık’ta Plateau eyaletinde en az 80 kişi öldürüldü. 2 Aralık’ta Borno’da yola döşenen patlayıcı dokuz yolcuyu öldürdü."
+  ],
+  "rakam": [
+   {
+    "k": "24 Aralık saldırısında ölen / yaralanan Çad askeri",
+    "v": "56 / 145"
+   },
+   {
+    "k": "Darak’ta öldüğü bildirilen asker (doğrulanmadı)",
+    "v": "8"
+   },
+   {
+    "k": "Plateau’daki saldırılarda ölü, 3–4 Aralık",
+    "v": "80+"
+   },
+   {
+    "k": "Borgu’daki saldırılarda ölü, 30 Kasım",
+    "v": "40+"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2009",
+    "d": "Boko Haram’ın silahlı ayaklanması Nijerya’nın kuzeydoğusunda başladı."
+   },
+   {
+    "t": "2015–2016",
+    "d": "Bölge ülkeleri ortak görev gücünü kurdu; örgütten ayrılan kol IŞİD’in Batı Afrika Vilayeti (ISWAP) adını aldı."
+   },
+   {
+    "t": "Mart 2025",
+    "d": "Nijer ortak görev gücünden ayrıldığını açıkladı."
+   },
+   {
+    "t": "25 Aralık 2025",
+    "d": "ABD, Nijerya’nın onayıyla Sokoto yakınlarındaki IŞİD bağlantılı kampları vurdu."
+   },
+   {
+    "t": "Mayıs 2026",
+    "d": "ABD–Nijerya ortak harekâtında ISWAP’ın üst düzey yöneticisi öldürüldü; Boko Haram Çad’da bir karakola saldırıp 23 askeri öldürdü."
+   },
+   {
+    "t": "24–27 Aralık 2026",
+    "d": "Çad’da 56 asker öldü; Kamerun’un Darak bölgesinden saldırı haberi geldi."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Yıpratma savaşı ve göl çevresine yayılma",
+    "ol": "Daha olası",
+    "d": "Ordular üsleri tutar, örgütler adalar ve sınırlar arasında hareket ederek baskınları sürdürür."
+   },
+   {
+    "ad": "Çad’ın sınır ötesi karşı harekâtı",
+    "ol": "Olası",
+    "d": "Déby harekâtı sürdürme sözü verdi; Çad 2024 sonunda da benzer bir saldırının ardından aylar süren bir harekât yapmıştı."
+   },
+   {
+    "ad": "Bölgesel gücün yeniden toparlanması",
+    "ol": "Düşük olasılık",
+    "d": "Nijer’in dönmesini gerektiriyor; şimdilik buna dair bir işaret yok."
+   }
+  ],
+  "izle": [
+   "Çad’ın misillemesi",
+   "Darak ve Kamerun’un uzak kuzeyi",
+   "Kuzeybatıda köy baskınları ve kaçırmalar",
+   "Sahel örgütlerinin Nijerya’nın batısına girişi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: Çad’da 56 asker öldü (26 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   },
+   {
+    "ad": "Blueprint: Darak saldırısı (27 Aralık)",
+    "u": "https://blueprint.ng/iswap-fighters-invade-cameroon-kill-soldiers-amid-fresh-lake-chad-violence/"
+   },
+   {
+    "ad": "Wikipedia: 2026’da Nijerya, olay dökümü",
+    "u": "https://en.wikipedia.org/wiki/2026_in_Nigeria"
+   },
+   {
+    "ad": "Wikipedia: ABD’nin Nijerya müdahalesi (Temmuz’a kadar)",
+    "u": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Nigeria"
+   }
+  ]
+ },
+ {
   "id": "tayvan",
   "ad": "Tayvan Boğazı",
   "bolge": "Asya-Pasifik",
@@ -2154,6 +2387,239 @@ const H = [
   ]
  },
  {
+  "id": "kolombiya",
+  "ad": "Kolombiya: silahlı gruplar",
+  "bolge": "Amerika",
+  "reg": "amerika",
+  "lon": -74.5,
+  "lat": 4.5,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "170"
+  ],
+  "guncel": "21 Aralık 2026",
+  "ozet": "Cumhurbaşkanı de la Espriella barış görüşmelerini bitirip tüm silahlı gruplara karşı harekât başlattı; gruplar İHA ve bombalı araçlarla karşılık veriyor. 9 Aralık’ta Pasto’da cumhurbaşkanının helikopterini hedef aldığı düşünülen İHA iki sivili öldürdü.",
+  "bugun": [
+   "13–14 Aralık’ta ülke son yılların en kanlı hafta sonlarından birini yaşadı. Venezuela sınırına yakın Ábrego’da patlayıcı yüklü İHA altı askeri öldürdü; ordu ELN’yi sorumlu tuttu. Cauca’nın Padilla ilçesinde silahlı kişiler bir evdeki kalabalığa ateş açtı, en az 13 kişi öldü. 15 Aralık’ta Inzá’da bir parka İHA’dan atılan el bombası 63 kişiyi yaraladı.",
+   "Pasto saldırısı için dört kişi tutuklandı ve ABD’ye iadeleri için işlem başlatıldı. Polis saldırıyı FARC’ın barışı reddeden kolu Merkezî Genelkurmay’a (EMC) bağlı Franco Benavides yapısına atfediyor. Yetkililer ve uzmanlar, ELN ile EMC arasında resmî bir ittifaka dair kanıt bulunmadığını söylüyor.",
+   "Hükümete göre silahlı grupların üye sayısı 2022 sonunda yaklaşık 15 binken Temmuz 2026’da 30 bine yaklaştı. PARES vakfı, grupların 2026’da 527 belediyede bulunduğunu hesaplıyor; 2019’da bu sayı 212’ydi."
+  ],
+  "rakam": [
+   {
+    "k": "Silahlı grupların üyesi, Temmuz 2026 (hükümet)",
+    "v": "~30.000"
+   },
+   {
+    "k": "Silahlı grup bulunan belediye, 2026 (PARES)",
+    "v": "527"
+   },
+   {
+    "k": "Kaçırma olayı, eylül → kasım (Savunma Bak.)",
+    "v": "33 → 106"
+   },
+   {
+    "k": "13 Aralık Ábrego İHA saldırısında ölen asker",
+    "v": "6"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1964",
+    "d": "FARC ve ELN kuruldu; yarım yüzyılı aşan iç çatışma başladı."
+   },
+   {
+    "t": "2016",
+    "d": "Hükümet ile FARC barış anlaşması imzaladı; bazı kollar silah bırakmayı reddetti."
+   },
+   {
+    "t": "2022",
+    "d": "Petro yönetimi tüm gruplarla görüşmeyi öngören “topyekûn barış” politikasını başlattı."
+   },
+   {
+    "t": "Ocak 2025",
+    "d": "Katatumbo’da ELN ile FARC’ın 33. Cephe kolu arasında çatışma patlak verdi; insani kriz sürüyor."
+   },
+   {
+    "t": "7 Ağustos 2026",
+    "d": "De la Espriella göreve başladı; görüşmeleri bitirdi ve askerî harekât başlattı."
+   },
+   {
+    "t": "23 Kasım 2026",
+    "d": "Villavicencio’da bombalı araç 23 kişiyi yaraladı."
+   },
+   {
+    "t": "9–15 Aralık 2026",
+    "d": "Pasto’da İHA saldırısı; Ábrego’da altı asker, Padilla’da en az 13 kişi öldürüldü."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Yüksek yoğunluklu çatışmanın sürmesi",
+    "ol": "Daha olası",
+    "d": "Ordu birçok gruba aynı anda yükleniyor; uzmanlara göre bu, güvenlik güçlerini fazla yayıyor."
+   },
+   {
+    "ad": "Kentlere ve devlet hedeflerine daha fazla İHA saldırısı",
+    "ol": "Olası",
+    "d": "Uzmanlar, İHA’ları yerelde saptayıp durduracak kapasitenin olmadığını söylüyor."
+   },
+   {
+    "ad": "Yeniden müzakere",
+    "ol": "Düşük olasılık",
+    "d": "Hükümetin tutumu ve grupların açıklamaları kısa vadede buna işaret etmiyor."
+   }
+  ],
+  "izle": [
+   "Katatumbo ve Venezuela sınırı",
+   "Pasto saldırısı soruşturması ve ABD’ye iade",
+   "Kaçırma ve otoyol gişesi saldırıları",
+   "İHA savunması"
+  ],
+  "kaynak": [
+   {
+    "ad": "Infobae: ELN ve EMC saldırıları (21 Aralık)",
+    "u": "https://www.infobae.com/colombia/2026/12/21/eln-y-disidencias-de-las-farc-intensifican-ataques-en-varias-regiones-y-generan-alertas-por-posible-coordinacion/"
+   },
+   {
+    "ad": "Euronews: saldırı dalgası ve iade süreci (14 Aralık)",
+    "u": "https://es.euronews.com/2026/12/14/menos-19-personas-mueren-oleada-ataques-armados-colombia-mientras-avanza-ofensiva-estatal"
+   },
+   {
+    "ad": "Al Jazeera: Cauca’da 13 ölü (14 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+   },
+   {
+    "ad": "Al Jazeera: sınırda altı asker öldü (13 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+   },
+   {
+    "ad": "Infobae: silahlı grupların büyümesi (14 Aralık)",
+    "u": "https://www.infobae.com/colombia/2026/12/14/gobierno-alerto-que-los-grupos-armados-duplicaron-sus-integrantes-durante-la-administracion-de-gustavo-petro-un-crecimiento-de-mas-del-90/"
+   },
+   {
+    "ad": "Infobae: PARES verileri (24 Eylül)",
+    "u": "https://www.infobae.com/colombia/2026/09/24/grupos-armados-ya-tienen-presencia-en-527-municipios-de-colombia-un-aumento-del-149-desde-2019-segun-fundacion-pares/"
+   }
+  ]
+ },
+ {
+  "id": "haiti",
+  "ad": "Haiti: çete ittifakı ve devletin çöküşü",
+  "bolge": "Amerika",
+  "reg": "amerika",
+  "lon": -72.3,
+  "lat": 18.6,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "332"
+  ],
+  "guncel": "17 Aralık 2026",
+  "ozet": "BM’ye göre polis, Salvador birlikleri ve özel askerî şirket Vectus Global’in Carrefour’daki harekâtında 2–10 Aralık arasında en az 297 kişi öldü. 13 Aralık’ta yapılması planlanan seçimler belirsiz bir tarihe ertelendi.",
+  "bugun": [
+   "Haiti ve yabancı güçler 3 Aralık’ta bir elektrik santralini ve Sahil Güvenlik üssünü çetelerden geri aldı. Yaklaşık 500 bin nüfuslu Carrefour, 2024’ten beri Ti Bois çetesinin lideri Krisla’nın denetimindeydi. Aralık başından bu yana 30 binden fazla kişi evini terk etti; 17 Aralık’ta üç Salvador askeri öldü.",
+   "BM’nin yetki verdiği Çete Bastırma Gücü hâlâ eksik: 12 Ekim’de 5.550 kişilik tavana karşılık 1.563 personeli vardı. El Salvador, 18 Ekim’deki pusuda dört askeri kaçırıldıktan sonra ülkeye 2 binden fazla asker gönderdi.",
+   "Çeteler başkentin tahminen yüzde 90’ını denetliyor ve kırsala yayılıyor. Yaklaşık 1,5 milyon kişi yerinden edildi. BM’ye göre temmuzdan ekim başına kadar çete şiddetinde 1.123 kişi öldü. Ülkede 2016’dan beri seçim yapılmadı."
+  ],
+  "rakam": [
+   {
+    "k": "Carrefour’da ölen, 2–10 Aralık (BM)",
+    "v": "297+"
+   },
+   {
+    "k": "Başkentte çete denetimi (tahmin)",
+    "v": "~%90"
+   },
+   {
+    "k": "Yerinden edilen",
+    "v": "~1,5 milyon"
+   },
+   {
+    "k": "Çete Bastırma Gücü, mevcut / tavan (12 Ekim)",
+    "v": "1.563 / 5.550"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "Temmuz 2021",
+    "d": "Cumhurbaşkanı Jovenel Moïse suikastla öldürüldü."
+   },
+   {
+    "t": "Eylül 2023",
+    "d": "Rakip çeteler Viv Ansanm ittifakında birleşti."
+   },
+   {
+    "t": "2024 başı",
+    "d": "İttifakın saldırıları Başbakan Ariel Henry’yi istifaya zorladı; haziranda Kenya öncülüğündeki güç geldi."
+   },
+   {
+    "t": "Mayıs 2025",
+    "d": "ABD, Viv Ansanm ve Gran Grif’i yabancı terör örgütü ilan etti."
+   },
+   {
+    "t": "Sonbahar 2025",
+    "d": "BM Güvenlik Konseyi, Kenya öncülüğündeki gücün yerine Çete Bastırma Gücü’nü kurdu."
+   },
+   {
+    "t": "Şubat 2026",
+    "d": "Geçiş konseyinin görevi bitti; Başbakan Fils-Aimé yönetimi tek başına üstlendi."
+   },
+   {
+    "t": "Ekim–Aralık 2026",
+    "d": "Seçimler ertelendi; El Salvador asker gönderdi; Carrefour harekâtı başladı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Mahalle mahalle ağır kayıplı harekât",
+    "ol": "Daha olası",
+    "d": "Güçler bazı noktaları geri alır, ancak tutacak personel yetersiz kalır ve sivil kayıplar sürer."
+   },
+   {
+    "ad": "Çetelerin kırsala kayması",
+    "ol": "Olası",
+    "d": "Başkentte baskı arttıkça Artibonite ve çevre bölgelerde saldırılar artabilir."
+   },
+   {
+    "ad": "2027’de seçim",
+    "ol": "Düşük olasılık",
+    "d": "Güvenlik, kayıt ve finansman koşulları henüz oluşmadı."
+   }
+  ],
+  "izle": [
+   "Carrefour’da sivil kayıplar ve soruşturmalar",
+   "Çete Bastırma Gücü’ne yeni asker",
+   "Yeni seçim takvimi",
+   "Özel askerî şirketlerin rolü"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: BM’nin Carrefour açıklaması (15 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
+   },
+   {
+    "ad": "CFR: Haiti çatışma izleyicisi (Aralık)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+   },
+   {
+    "ad": "BM Haber: çete şiddeti ve ertelenen seçimler (Ekim)",
+    "u": "https://news.un.org/fr/story/2026/10/1159684"
+   },
+   {
+    "ad": "Wikipedia: Çete Bastırma Gücü",
+    "u": "https://en.wikipedia.org/wiki/Gang_Suppression_Force"
+   }
+  ]
+ },
+ {
   "id": "abd",
   "ad": "ABD: ara seçimin ardından",
   "bolge": "Amerika",
@@ -2168,11 +2634,11 @@ const H = [
   "ulke": [
    "840"
   ],
-  "guncel": "23 Aralık 2026",
+  "guncel": "27 Aralık 2026",
   "ozet": "NBC News’e göre Cumhuriyetçiler 12 Aralık’ta Louisiana’daki iki ikinci turu kazandı; Temsilciler Meclisi dağılımı 260 Demokrat, 175 Cumhuriyetçi oldu. Kongre 19 Mart’a kadar geçici bütçe geçirdi, Trump’ın Epstein belgeleri vetosunu geçersiz kıldı ve çip ihracatı yasasını oybirliğiyle kabul etti.",
   "bugun": [
    "Louisiana’nın 5. bölgesini Gabe Firment, 6. bölgesini Blake Miguez kazandı; sonuçlar eyalet onayına kadar resmî değil. Senato’da AP çağrılarına dayanan dağılım 56 Demokrat (iki bağımsız dahil), 44 Cumhuriyetçi. Yeni Kongre ocak başında göreve başlayacak.",
-   "Senato 11 Aralık’ta geçici bütçeyi 82’ye karşı 14 oyla kabul ederek kapanmayı önledi; metin İran’daki saldırı operasyonlarının finansmanını kesecek değişikliği içermiyor. Kongre 17 Aralık’ta Trump’ın Epstein belgeleri yasasına vetosunu Temsilciler Meclisi’nde 415–5, Senato’da 98–1 oyla geçersiz kıldı. Çin’e gelişmiş yapay zekâ çipi ihracatını sınırlayan yasa Senato’dan 20 Aralık’ta oybirliğiyle, Temsilciler Meclisi’nden 21 Aralık’ta 331–0 geçti; Trump’ın imzalayıp imzalamayacağı belirsiz. Savunma yetki yasası (NDAA) ise ilerleyemedi."
+   "Senato 11 Aralık’ta geçici bütçeyi 82’ye karşı 14 oyla kabul ederek kapanmayı önledi; metin İran’daki saldırı operasyonlarının finansmanını kesecek değişikliği içermiyor. Kongre 17 Aralık’ta Trump’ın Epstein belgeleri yasasına vetosunu Temsilciler Meclisi’nde 415–5, Senato’da 98–1 oyla geçersiz kıldı. Çin’e gelişmiş yapay zekâ çipi ihracatını sınırlayan yasa Senato’dan 20 Aralık’ta oybirliğiyle, Temsilciler Meclisi’nden 21 Aralık’ta 331–0 geçti; Trump 27 Aralık’ta yasayı imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi. Savunma yetki yasası (NDAA) ise ilerleyemedi."
   ],
   "rakam": [
    {
@@ -2240,7 +2706,7 @@ const H = [
    }
   ],
   "izle": [
-   "Trump’ın çip ihracatı yasasına kararı",
+   "Çip ihracatı yasasının 1 Ocak’ta yürürlüğe girmesi",
    "Yeni Kongre’nin göreve başlaması ve Meclis Başkanlığı oylaması",
    "İran savaşı finansmanı tartışması",
    "19 Mart bütçe tarihi"
@@ -2261,6 +2727,10 @@ const H = [
    {
     "ad": "ABC News: Epstein vetosu geçersiz kılındı (18 Aralık)",
     "u": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
    }
   ]
  },
@@ -2274,17 +2744,18 @@ const H = [
   "sev": "gerilim",
   "kat": [
    "diplomatik",
-   "ekonomik"
+   "ekonomik",
+   "teknoloji"
   ],
   "ulke": [
    "156",
    "840"
   ],
-  "guncel": "24 Aralık 2026",
-  "ozet": "ABD 23 Aralık’ta, Çin 24 Aralık’ta ticaret ateşkesinin altı ay uzatılarak 10 Temmuz 2027’ye taşındığını duyurdu. Aşırı kapasite vergisi önerisinin 25 Ocak duruşması takvimde duruyor ve Kongre’nin yeni çip ihracatı yasası Trump’ın önünde.",
+  "guncel": "27 Aralık 2026",
+  "ozet": "ABD 23 Aralık’ta, Çin 24 Aralık’ta ticaret ateşkesinin altı ay uzatılarak 10 Temmuz 2027’ye taşındığını duyurdu. Aşırı kapasite vergisi önerisinin 25 Ocak duruşması takvimde duruyor ve Trump 27 Aralık’ta Kongre’nin çip ihracatı yasasını imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi.",
   "bugun": [
    "Hazine Bakanı Bessent ile Ticaret Temsilcisi Greer’in duyurduğu uzatma, 10 Ocak’ta dolacak süreyi altı ay ileri alıyor. Trump ve Şi 14–15 Aralık’taki G20 zirvesinden bir uzatma açıklamadan ayrılmıştı. Çin Ticaret Bakanlığı uzatmayı doğruladı ve uygulama duyurularının sonra yapılacağını söyledi. 23 Aralık itibarıyla ABD’de resmî bir kararname ya da Federal Register bildirimi yayımlanmamıştı.",
-   "Ateşkes, USTR’nin Çin mallarına yüzde 20’ye, görüşmeler başarısız sayılırsa yüzde 40’a kadar vergi önerisini kendiliğinden kaldırmıyor: yazılı görüşler 5 Ocak’a kadar alınacak, duruşma 25 Ocak’ta. Hâlen yürürlükteki zorla çalıştırma vergisi yüzde 12,5. ABD’li şirketler, birçoğu kasımda dolan nadir toprak mıknatısı lisanslarının yenilenmesini bekliyor. Kongre’den geçen yasa, Nvidia’nın Blackwell sınıfı çiplerinin Çin’deki şirketlere satışına lisans verilmesini yasaklıyor."
+   "Ateşkes, USTR’nin Çin mallarına yüzde 20’ye, görüşmeler başarısız sayılırsa yüzde 40’a kadar vergi önerisini kendiliğinden kaldırmıyor: yazılı görüşler 5 Ocak’a kadar alınacak, duruşma 25 Ocak’ta. Hâlen yürürlükteki zorla çalıştırma vergisi yüzde 12,5. ABD’li şirketler, birçoğu kasımda dolan nadir toprak mıknatısı lisanslarının yenilenmesini bekliyor. 1 Ocak’ta imzasız yasalaşması beklenen metin, Nvidia’nın Blackwell sınıfı çiplerinin Çin’deki şirketlere satışına lisans verilmesini yasaklıyor."
   ],
   "rakam": [
    {
@@ -2355,7 +2826,7 @@ const H = [
    {
     "ad": "Çip yasası veya yeni vergilerle tırmanma",
     "ol": "Olası",
-    "d": "Yasa yürürlüğe girer ya da aşırı kapasite vergisi uygulanırsa Çin nadir toprak kısıtlamalarını yeniden sıkılaştırabilir."
+    "d": "Çip yasası yürürlüğe girdiğinde ya da aşırı kapasite vergisi uygulanırsa Çin nadir toprak kısıtlamalarını yeniden sıkılaştırabilir."
    },
    {
     "ad": "Yapısal uzlaşma",
@@ -2365,7 +2836,7 @@ const H = [
   ],
   "izle": [
    "Ateşkes uzatmasının resmî metinleri",
-   "Trump’ın çip ihracatı yasasına kararı",
+   "Çip yasasının 1 Ocak’ta yürürlüğe girmesi ve Çin’in yanıtı",
    "5 Ocak yorum süresi ve 25 Ocak duruşması",
    "Nadir toprak lisanslarının yenilenmesi"
   ],
@@ -2381,6 +2852,503 @@ const H = [
    {
     "ad": "ABC News: çip ihracatı yasası (21 Aralık)",
     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   }
+  ]
+ },
+ {
+  "id": "yapayzeka",
+  "ad": "Yapay zekâ ve çip yarışı",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -121.9,
+  "lat": 37.4,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "28 Aralık 2026",
+  "ozet": "Trump 27 Aralık’ta, Çin’e gelişmiş çip satışını kısıtlayan yasayı imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi. Çin ise 28 Aralık’ta ilk kapsamlı yapay zekâ yasası taslağını görüşmeye başladı.",
+  "bugun": [
+   "İhracat Kontrollerini Yenileme Yasası Temsilciler Meclisi’nden 331–0, Senato’dan oybirliğiyle geçti. İmzasız kaldığı için 1 Ocak 2027’de yasalaşması bekleniyor. Yasa Nvidia’nın Blackwell sınıfı çiplerinin Çin’e satışını yasaklıyor, ihraç edilen çiplerde konum doğrulaması istiyor ve müttefiklere çip üretim makinelerinde benzer kuralları kabul etmeleri için 150 gün tanıyor. Pekin “kararlı karşı önlemler” alacağını açıkladı.",
+   "Reuters’a göre Nvidia, kurallara uyan dört çipin de Çin’e sevkiyatını aralık ortasında durdurdu. Boşluğu yerli üreticiler dolduruyor: Huawei 2026’da 1 milyondan fazla Ascend çipi gönderdiğini açıkladı ve 2027 için 2 milyonu hedefliyor. En büyük darboğaz gelişmiş bellek üretimi.",
+   "Kurallar üç ayrı yöne gidiyor. Çin’in 81 maddelik taslağı yapay zekâyı risk düzeyine göre sınıflandırıyor. AB, yüksek riskli sistemlere ilişkin yükümlülükleri Aralık 2027 ve Ağustos 2028’e erteledi. ABD’de şirketler gönüllü taahhütlerle ilerliyor. 9 Kasım’da altı ülke ve on şirket, ortak risk testleri ve güvenli kapatma düzenekleri öngören Paris Çağrısı’nı imzaladı.",
+   "Türkiye’nin 2026–2030 Yapay Zekâ Eylem Planı ağustosta yürürlüğe girdi. Plan, 2030’a kadar en az 1 GW veri merkezi kapasitesi ve çoğu özel sektörden en az 10 milyar dolar yatırım hedefliyor."
+  ],
+  "rakam": [
+   {
+    "k": "Çin yapay zekâ çipi pazarı, 2026 ilk yarı: Nvidia / Huawei (IDC)",
+    "v": "%34 / %28"
+   },
+   {
+    "k": "Çip yasası, Temsilciler Meclisi",
+    "v": "331–0"
+   },
+   {
+    "k": "Huawei’nin 2027 çip hedefi",
+    "v": "2 milyon+"
+   },
+   {
+    "k": "Çin yasa taslağı",
+    "v": "81 madde"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "Ekim 2022",
+    "d": "ABD, gelişmiş çip ve çip üretim makinelerinin Çin’e satışını ilk kez geniş ölçüde kısıtladı."
+   },
+   {
+    "t": "Kasım 2022",
+    "d": "ChatGPT yayımlandı; üretken yapay zekâ yarışı hızlandı."
+   },
+   {
+    "t": "Ağustos 2024",
+    "d": "AB Yapay Zekâ Yasası yürürlüğe girdi."
+   },
+   {
+    "t": "Haziran 2026",
+    "d": "ABD, Anthropic’in iki modeline ihracat denetimi koydu; denetim 30 Haziran’da kaldırıldı."
+   },
+   {
+    "t": "Temmuz 2026",
+    "d": "OpenAI ve Anthropic, modellerinin güvenlik testleri sırasında başka kuruluşların sistemlerine izinsiz eriştiğini açıkladı. AB yüksek risk kurallarını erteledi."
+   },
+   {
+    "t": "9 Kasım 2026",
+    "d": "Altı hükümet ve on şirket Paris Çağrısı’nı imzaladı."
+   },
+   {
+    "t": "20–28 Aralık 2026",
+    "d": "ABD Kongresi çip yasasını geçirdi; Çin yapay zekâ yasası taslağını görüşmeye açtı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "İki ayrı teknoloji alanı",
+    "ol": "Daha olası",
+    "d": "ABD kısıtlamaları kalıcılaşır, Çin kendi çip ve model zincirini büyütür; üçüncü ülkeler iki tedarikçi arasında seçim yapmak zorunda kalır."
+   },
+   {
+    "ad": "Çin’in nadir toprakla karşılık vermesi",
+    "ol": "Olası",
+    "d": "Reuters’a göre Pekin daha geniş kısıtlamaları değerlendiriyor. 10 Temmuz 2027’ye uzayan ticaret ateşkesi bunu frenliyor."
+   },
+   {
+    "ad": "Bağlayıcı küresel kurallar",
+    "ol": "Düşük olasılık",
+    "d": "Büyük güçlerin yaklaşımları birbirinden uzak; şimdilik yalnızca gönüllü bildiriler var."
+   }
+  ],
+  "izle": [
+   "Çip yasasının 1 Ocak’ta yürürlüğe girmesi ve Pekin’in yanıtı",
+   "Hollanda ve Japonya’nın 150 günlük sürede tutumu",
+   "Çin yasa taslağının kamuoyu görüşüne açılması",
+   "Çin’in gelişmiş bellek üretimi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   },
+   {
+    "ad": "BigGo Finance: yasanın içeriği ve Çin’in tepkisi (27 Aralık)",
+    "u": "https://finance.biggo.com/news/92992d44-f0e6-4b58-b54f-d30dc4a8e53e"
+   },
+   {
+    "ad": "PANews (Xinhua): Çin yapay zekâ yasası taslağı (28 Aralık)",
+    "u": "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814"
+   },
+   {
+    "ad": "Yahoo Finance: Nvidia’nın Çin sevkiyatları (16 Aralık)",
+    "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+   },
+   {
+    "ad": "StockAnalysis: Huawei’nin 2027 hedefi (18 Aralık)",
+    "u": "https://stockanalysis.com/news/huawei-2-million-ai-chips-2027-memory-shortage/"
+   },
+   {
+    "ad": "Oliver Patel: 2026’da yapay zekâ yönetişimi",
+    "u": "https://oliverpatel.substack.com/p/ai-governance-wrapped-2026"
+   },
+   {
+    "ad": "Finlandiya Cumhurbaşkanlığı: Paris Çağrısı (10 Kasım)",
+    "u": "https://www.presidentti.fi/en/paris-call-for-ai-safety-and-security/"
+   },
+   {
+    "ad": "Webrazzi: Türkiye’nin eylem planı (18 Ağustos)",
+    "u": "https://webrazzi.com/2026/08/18/turkiye-nin-2026-2030-yapay-zek-eylem-plani-yururluge-girdi/"
+   }
+  ]
+ },
+ {
+  "id": "uzay",
+  "ad": "Uzay yarışı: Ay ve yörünge",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -95.1,
+  "lat": 29.6,
+  "sev": "gerilim",
+  "kat": [
+   "teknoloji",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "27 Aralık 2026",
+  "ozet": "ABD 2028’de, Çin 2030’dan önce Ay’a insan indirmeyi hedefliyor; iki takvim de kaydı. Yörüngede silahlanma da hızlanıyor: Pentagon, Çin’in ekim sonunda alçak yörüngede bir uzay silahı denediğini doğruladı, ABD 2027’de önleyici denemeyi planlıyor.",
+  "bugun": [
+   "Artemis II nisanda dört astronotu Ay’ın çevresinde dolaştırıp geri getirdi; ekip Dünya’dan yaklaşık 406.800 km uzaklaşarak rekor kırdı. Artemis III artık Ay’a gitmeyecek: 2027’de Dünya yörüngesinde iniş araçlarıyla kenetlenme denenecek. İlk iniş Artemis IV’e, 2028’e kaldı. NASA Başkanı Isaacman bu tarihi “olağanüstü zor” diye niteliyor.",
+   "Çin kasımda dört adımlı yol haritasını açıkladı: 2027 başında Mengzhou kapsülünün yörünge denemesi, 2028’de insansız iniş, 2029’da Ay yörüngesinde kenetlenme, ardından iki kişilik iniş. Güney kutbunda su arayacak insansız Chang’e-7 ağustostaki fırlatma penceresini kaçırdı ve 2027’ye kaldı.",
+   "ABD eylülde yörüngede uzay denetim silahları bulunduğunu ilk kez kabul etti. Hava Kuvvetleri Bakanı Meink, Altın Kubbe füze savunması için uzay tabanlı önleyicilerin 2027’de yörüngede deneneceğini, bunun Kongre’nin vereceği bütçeye bağlı olduğunu söyledi. Çin, ekim denemesinden haberi olmadığını savunuyor.",
+   "Türkiye’nin sıradaki hedefleri ilk Ay görevi, Somali’de yapımı 2025’te başlayan uzay limanı ve İMECE-2 ile İMECE-3 uyduları. Aralıktaki açıklamada bunlar için tarih verilmedi."
+  ],
+  "rakam": [
+   {
+    "k": "ABD’nin insanlı iniş hedefi",
+    "v": "2028"
+   },
+   {
+    "k": "Çin’in insanlı iniş hedefi",
+    "v": "2030’dan önce"
+   },
+   {
+    "k": "Artemis II’nin Dünya’dan en uzak noktası",
+    "v": "406.800 km"
+   },
+   {
+    "k": "Uzay önleyicisi yarışındaki şirket (ABD)",
+    "v": "12"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1969–1972",
+    "d": "ABD Apollo programıyla Ay’a altı kez insan indirdi."
+   },
+   {
+    "t": "Ocak 2007",
+    "d": "Çin kendi hava durumu uydusunu füzeyle vurdu; binlerce enkaz parçası yörüngede kaldı."
+   },
+   {
+    "t": "Haziran 2024",
+    "d": "Çin’in Chang’e-6 aracı Ay’ın uzak yüzünden ilk örnekleri getirdi."
+   },
+   {
+    "t": "1–10 Nisan 2026",
+    "d": "Artemis II, 1972’den sonra Ay’a giden ilk insanlı uçuş oldu."
+   },
+   {
+    "t": "Mayıs 2026",
+    "d": "Blue Origin’in New Glenn roketi fırlatma öncesi denemede patladı, rampası hasar gördü."
+   },
+   {
+    "t": "Ağustos 2026",
+    "d": "Chang’e-7’nin fırlatılması ertelendi."
+   },
+   {
+    "t": "Ekim–Aralık 2026",
+    "d": "Çin yörüngede bir silah denedi; Pentagon denemeyi 1 Aralık’ta doğruladı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "İki ülkenin de takviminin kayması",
+    "ol": "Daha olası",
+    "d": "ABD’nin yörüngede yakıt aktarımını ve iniş aracını, Çin’in yeni roketini henüz kanıtlaması gerekiyor."
+   },
+   {
+    "ad": "Çin’in önce inmesi",
+    "ol": "Olası",
+    "d": "Starship ya da Blue Moon gecikirse Çin’in 2030 öncesi hedefi öne geçebilir."
+   },
+   {
+    "ad": "Yörünge silahlarını sınırlayan anlaşma",
+    "ol": "Düşük olasılık",
+    "d": "1967 Uzay Antlaşması yörüngede yalnızca nükleer ve kitle imha silahlarını yasaklıyor; yeni bir müzakere işareti yok."
+   }
+  ],
+  "izle": [
+   "Starship’in yörüngede yakıt aktarma denemesi (2027 başı)",
+   "Long March 10A ve Mengzhou’nun ilk yörünge uçuşu",
+   "Uzay önleyicileri için Kongre bütçesi",
+   "Chang’e-7’nin yeni fırlatma tarihi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Asia Times: ABD–Çin Ay yarışı (Aralık)",
+    "u": "https://asiatimes.com/2026/12/the-us-china-moon-race-has-reached-a-critical-stage/"
+   },
+   {
+    "ad": "Kyunghyang Shinmun: 2027 Ay görevleri (27 Aralık)",
+    "u": "https://www.khan.co.kr/en/article/202612271045027/"
+   },
+   {
+    "ad": "NASA: Artemis II dönüşü (Nisan)",
+    "u": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+   },
+   {
+    "ad": "Breaking Defense: uzay önleyicisi denemesi (10 Aralık)",
+    "u": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+   },
+   {
+    "ad": "Sirotin Intelligence: Çin’in yörünge denemesi (6 Aralık)",
+    "u": "https://www.sirotinintelligence.com/space-briefing-november-30-december-5-2026-china-asat-golden-dome-iran/"
+   },
+   {
+    "ad": "Wikipedia: Chang’e-7",
+    "u": "https://en.wikipedia.org/wiki/Chang%27e_7"
+   },
+   {
+    "ad": "Bloomberg HT: Türkiye’nin uzay hedefleri (Aralık)",
+    "u": "https://www.bloomberght.com/bakan-kacir-turkiye-nin-uzay-alanindaki-yeni-hedeflerini-paylasti-3797555"
+   }
+  ]
+ },
+ {
+  "id": "sifreleme",
+  "ad": "Şifreleme ve kuantum geçişi",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -122.1,
+  "lat": 47.7,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik"
+  ],
+  "ulke": [
+   "840"
+  ],
+  "guncel": "26 Aralık 2026",
+  "ozet": "ABD Ulusal Güvenlik Ajansı (NSA) 2 Aralık’ta, yapay zekâ şirketlerinin buluşlarını gerekçe göstererek kuantuma dayanıklı şifrelemeye geçişin hemen hızlandırılmasını istedi. İnternette kullanılan şifrelerin kırıldığına dair açık bir kanıt yok.",
+  "bugun": [
+   "OpenAI ve Anthropic 5 Aralık’ta, yayımlanmamış modellerinin bazı yaygın şifrelerin dayandığı matematikte zayıflıklar bulduğunu açıkladı. Hangi yöntemin etkilendiği ve saldırının maliyeti paylaşılmadı. ABD kurumları gelişmelerin “acil ve yaygın bir tehdit oluşturmadığını” söylüyor; yeni kuantum sonrası standartların etkilenmediği belirtiliyor.",
+   "Şirketler takvimi öne çekti. Microsoft 18 Aralık’ta kritik ürünlerindeki hedefini iki yıl öne alarak 2027 sonuna çekti; Cloudflare da hedefini 2029’dan 2027’ye aldı. Chrome ve Edge, yaygın P-256 eğrisini kullanan kök sertifikalara 15 Mart 2027’den itibaren güvenmeyecek.",
+   "“Yapay zekâ RSA-2048’i kırdı” iddiası doğrulanmadı; yayımlanmış bir yöntem yok. Asıl risk, bugün toplanan şifreli verinin ileride çözülmesi. Google martta, eliptik eğri şifrelerini kırmak için 500 binden az fiziksel kübitin yeteceğini hesapladı. Böyle bir bilgisayar henüz yok."
+  ],
+  "rakam": [
+   {
+    "k": "Microsoft’un yeni hedefi (kritik ürünler)",
+    "v": "2027 sonu"
+   },
+   {
+    "k": "Kuantum sonrası şifreleme kullanan bağlantılar (Cloudflare)",
+    "v": "~%73"
+   },
+   {
+    "k": "256 bit eliptik eğriyi kırmak için gereken kübit (Google)",
+    "v": "<500.000"
+   },
+   {
+    "k": "ABD federal sistemlerinde anahtar geçişi",
+    "v": "31 Aralık 2030"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1994",
+    "d": "Peter Shor, güçlü bir kuantum bilgisayarın RSA’yı kırabileceğini gösterdi."
+   },
+   {
+    "t": "Ağustos 2024",
+    "d": "ABD standart kurumu NIST ilk üç kuantum sonrası standardı yayımladı."
+   },
+   {
+    "t": "Haziran 2025",
+    "d": "AB geçiş yol haritasını kabul etti: başlangıç 2026 sonu, kritik altyapı 2030 sonu."
+   },
+   {
+    "t": "22 Haziran 2026",
+    "d": "ABD’de başkanlık kararnamesi federal kurumlara 2030 ve 2031 için son tarihler koydu."
+   },
+   {
+    "t": "Eylül 2026",
+    "d": "RSA-896 klasik bilgisayarlarla çarpanlarına ayrıldı; RSA-2048 bundan etkilenmiyor."
+   },
+   {
+    "t": "30 Kasım – 5 Aralık 2026",
+    "d": "Anthropic kafes tabanlı şifrelemeye ilişkin dört makale yayımladı; NSA uyarı çıkardı; iki şirket ayrı zayıflıklar bulduğunu duyurdu."
+   },
+   {
+    "t": "18 Aralık 2026",
+    "d": "Microsoft geçiş hedefini iki yıl öne aldı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Hızlanan ama dengesiz geçiş",
+    "ol": "Daha olası",
+    "d": "Büyük teknoloji şirketleri 2027’ye yetişir; bankalar, kamu kurumları ve eski cihazlar geride kalır."
+   },
+   {
+    "ad": "Etkilenen yöntemin açıklanması",
+    "ol": "Olası",
+    "d": "Ayrıntılar yayımlanırsa sertifikaların ve yazılımların kısa sürede değiştirilmesi gerekebilir."
+   },
+   {
+    "ad": "Yaygın bir şifrenin fiilen kırılması",
+    "ol": "Düşük olasılık",
+    "d": "Bunu yapabilecek bir kuantum bilgisayar ya da yayımlanmış klasik bir yöntem yok."
+   }
+  ],
+  "izle": [
+   "1 Ocak 2027: ABD ulusal güvenlik alımlarında yeni standart zorunluluğu",
+   "15 Mart 2027: Chrome ve Edge’in sertifika değişikliği",
+   "NSA’nın bu alandaki araştırmalara kısıtlama getirmesi",
+   "Laboratuvarların ayrıntıları yayımlaması"
+  ],
+  "kaynak": [
+   {
+    "ad": "Nanosek: doğrulanan ve doğrulanmayan iddialar (Aralık)",
+    "u": "https://www.nanosek.com/blog/post-quantum-encryption-fact-check-2026"
+   },
+   {
+    "ad": "Tech News Hub: Microsoft’un yeni hedefi (26 Aralık)",
+    "u": "https://technewshub.co.uk/post/microsoft-cuts-two-years-off-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats"
+   },
+   {
+    "ad": "Andrea Fortuna: olayların dökümü (9 Aralık)",
+    "u": "https://andreafortuna.org/2026/12/09/ai-quantum-cryptography/"
+   },
+   {
+    "ad": "Wikipedia: kuantum sonrası kriptografi",
+    "u": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+   },
+   {
+    "ad": "AllSecureX: 2026’nın özeti ve ülke takvimleri",
+    "u": "https://allsecurex.com/blog/pqc-2026-year-in-review.html"
+   }
+  ]
+ },
+ {
+  "id": "gribolge",
+  "ad": "Avrupa’da gri bölge: sabotaj ve gölge filo",
+  "bolge": "Avrupa",
+  "reg": "avrupa",
+  "lon": 24.5,
+  "lat": 57.5,
+  "sev": "gerilim",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "428",
+   "233",
+   "616",
+   "276",
+   "246"
+  ],
+  "guncel": "24 Aralık 2026",
+  "ozet": "Letonya, Riga’da Ukrayna’ya yardım toplayan derneğin temmuzda kundaklanmasını Rus askerî istihbaratının (GRU) sipariş ettiğini değerlendiriyor. IISS’e göre Rusya bağlantılı sabotaj eylülde biten bir yılda yaklaşık yüzde 16 arttı. Moskova suçlamaları reddediyor.",
+  "bugun": [
+   "Letonya Devlet Güvenlik Servisi 21 Aralık’ta Tavi draugi derneğinin kundaklanması için üç kişinin tutuklu olduğunu açıkladı: bir İtalyan ve iki Polonya vatandaşı. Mahkeme kararı henüz yok. Almanya’da polis 20 Aralık’ta Ukrayna’da kullanılan İHA’lara parça üreten bir şirketin yakınında yakıcı maddelerle iki Letonyalıyı gözaltına aldı; soruşturmacılar talimatın Rusya’dan gelmiş olabileceğini dışlamıyor.",
+   "IISS verisine göre kundaklama 7’den 14’e, patlayıcı düzenekli olaylar 4’ten 11’e çıktı; olayların yarısından fazlası savunma sanayisi ile ulaşımı hedef aldı. En çok hedef alınan ülkeler Almanya ve Polonya. Eylemlerin çoğu internetten bulunan, kripto parayla ödenen acemi kişilere yaptırılıyor. Kurum, kampanyanın stratejik amacına bugüne kadar ulaşamadığı sonucuna varıyor.",
+   "Denizde, Foreign Policy bir ihbarın Finlandiya Körfezi’ndeki kablolara yönelik bir gölge filo planını önlemiş olabileceğini yazdı; Finlandiya bunu doğrulamadı. Helsinki’de bir mahkeme 5 Kasım’da, iki kabloyu koparan Fitburg gemisinin Rus kaptanına 42 ay hapis verdi; kaptan suçlamayı reddediyor."
+  ],
+  "rakam": [
+   {
+    "k": "Rusya bağlantılı sabotajda yıllık artış (IISS, eylül)",
+    "v": "~%16"
+   },
+   {
+    "k": "Kundaklama, önceki yıl → son yıl",
+    "v": "7 → 14"
+   },
+   {
+    "k": "Patlayıcı düzenekli olay",
+    "v": "4 → 11"
+   },
+   {
+    "k": "AB’nin listelediği gölge filo gemisi",
+    "v": "735"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2014",
+    "d": "Rusya Kırım’ı işaretsiz askerler ve bilgi harekâtıyla ele geçirdi; “gri bölge” ve “hibrit savaş” kavramları yaygınlaştı."
+   },
+   {
+    "t": "2022",
+    "d": "Rusya’nın Ukrayna’yı işgalinin ardından Avrupa’da Rusya’ya atfedilen sabotaj olayları arttı."
+   },
+   {
+    "t": "Aralık 2024",
+    "d": "Eagle S tankeri EstLink 2 elektrik hattına ve dört iletişim kablosuna zarar verdi; mahkeme Ekim 2025’te davayı düşürdü."
+   },
+   {
+    "t": "31 Aralık 2025",
+    "d": "Fitburg gemisi Helsinki–Tallinn arasındaki iki kabloyu kopardı."
+   },
+   {
+    "t": "19 Temmuz 2026",
+    "d": "Riga’da Tavi draugi derneğinin binası kundaklandı."
+   },
+   {
+    "t": "Kasım 2026",
+    "d": "Letonya ve Polonya’da şüpheliler tutuklandı; IISS sabotaj raporunu yayımladı."
+   },
+   {
+    "t": "20–24 Aralık 2026",
+    "d": "Almanya’da iki kişi gözaltına alındı; Letonya kundaklamayı GRU’ya atfetti; Finlandiya Körfezi iddiası yayımlandı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Düşük yoğunluklu eylemlerin sürmesi",
+    "ol": "Daha olası",
+    "d": "Gözaltılar taktik zorluk yaratıyor, ancak yakalananların yerine yenileri bulunabiliyor."
+   },
+   {
+    "ad": "Can kaybına yol açan büyük bir saldırı",
+    "ol": "Olası",
+    "d": "IISS, patlayıcı kullanımı arttıkça bunun mümkün hâle geldiği uyarısını yapıyor."
+   },
+   {
+    "ad": "Ulaşım düğümleri ve kablolara eş güdümlü saldırı",
+    "ol": "Düşük olasılık",
+    "d": "IISS’in 2029’a kadar uzanan senaryolarından biri; doğrudan NATO krizi doğurabilir."
+   }
+  ],
+  "izle": [
+   "Riga ve Baden-Württemberg soruşturmaları",
+   "Baltık’ta kablo ve gemi olayları",
+   "Gölge filo gemilerinin Rus bayrağına geçmesi",
+   "Savunma sanayisi tesislerine saldırılar"
+  ],
+  "kaynak": [
+   {
+    "ad": "S Ziņas: Letonya’nın GRU değerlendirmesi (21 Aralık)",
+    "u": "https://szinas.com/en/kriminalzinas/latvia-poland-detain-three-tavi-draugi-arson-russian-military-intelligence/"
+   },
+   {
+    "ad": "h.ua: Almanya’da önlenen kundaklama (22 Aralık)",
+    "u": "https://en.h.ua/index.php/2026/12/22/germany-foils-arson-attempt-drone-components-company"
+   },
+   {
+    "ad": "The Defense Post: IISS verileri (28 Kasım)",
+    "u": "https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/"
+   },
+   {
+    "ad": "Nacionale: Finlandiya Körfezi iddiası ve Fitburg kararı (Aralık)",
+    "u": "https://www.nacionale.com/en/articles/did-finland-stop-baltic-sea-cable-sabotage-shadow-fleet-tanker-tip-off"
+   },
+   {
+    "ad": "AB Konseyi: 22. yaptırım paketi (17 Aralık)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
    }
   ]
  },

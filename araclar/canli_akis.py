@@ -9,6 +9,7 @@ dokunmaz: o tarihler yalnızca içerik gerçekten yenilendiğinde değişir.
 """
 
 import datetime
+import html
 import json
 import sys
 import urllib.request
@@ -18,7 +19,14 @@ FEEDS = [
     ("UK FCDO Travel", "https://www.gov.uk/foreign-travel-advice.atom"),
     ("US State Dept", "https://travel.state.gov/_res/rss/TAsTWs.xml"),
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("VeryansınTV Dünya", "https://www.veryansintv.com/dunya/feed"),
+    # Erdem Atay'ın kendi kanalı (@erdemataytv); haber değil, yorum yayını
+    ("Erdem Atay (YouTube, yorum)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA"),
 ]
+# YouTube'un akış servisi zaman zaman 503 veriyor; o durumda kanalın kendisine bağlantı gösterilir
+YEDEK = {
+    "Erdem Atay (YouTube, yorum)": ("Erdem Atay’ın son yayınları", "https://www.youtube.com/@erdemataytv/videos"),
+}
 PER_FEED = 5
 OUT = "public/kuresel/live.json"
 
@@ -38,7 +46,7 @@ def parse_feed(xml_data: bytes, source: str) -> list[dict]:
             name = local(child)
             text = " ".join((child.text or "").split())
             if name == "title":
-                title = text
+                title = html.unescape(text)  # WordPress CDATA içinde &#8217; gibi kodlar bırakabiliyor
             elif name == "link" and child.get("rel", "alternate") == "alternate":
                 link = link or child.get("href") or text
             elif name in ("pubDate", "updated", "published"):
@@ -70,6 +78,12 @@ def main() -> int:
     if not items:
         print("Hiçbir kaynaktan başlık alınamadı; live.json yazılmadı.", file=sys.stderr)
         return 1
+
+    # Yedek bağlantı gerçek başlık sayılmaz: yukarıdaki boşluk denetiminden sonra eklenir
+    for s in sources:
+        if not s["ok"] and s["name"] in YEDEK:
+            title, link = YEDEK[s["name"]]
+            items.append({"source": s["name"], "title": title, "link": link, "date": ""})
 
     now = datetime.datetime.now(datetime.timezone.utc)
     payload = {

@@ -47,7 +47,7 @@
   fetch("data/atlas.json").then((r) => r.json()).then((d) => {
     O = d.olay; U = d.ucdp;
     O.forEach((o) => { o.son = o.s || G.SON; o.ulkeAd = o.u.map((n) => (G.en ? d.ulke[n].en : d.ulke[n].tr)).join(", "); });
-    const sonra = O.filter((o) => o.b >= 1946), say = { hepsi: O.length, sonra: sonra.length, ucdp: sonra.filter((o) => o.uc).length, epizot: Object.values(U.var).concat(Object.values(U.yok)).reduce((a, b) => a + b) };
+    const sonra = O.filter((o) => o.b >= 1946), say = { hepsi: O.length, once: O.length - sonra.length, sonra: sonra.length, ucdp: sonra.filter((o) => o.uc).length, epizot: Object.values(U.var).concat(Object.values(U.yok)).reduce((a, b) => a + b) };
     document.querySelectorAll("[data-say]").forEach((n) => (n.textContent = say[n.dataset.say]));
     kur();
     ciz();

@@ -1,8 +1,8 @@
 # Gayrinizami Harp Atlası veri seti (sürüm 0.2)
 
-1808'den bugüne seçilmiş gayrinizami çatışmalar. Kızılelma derlemesidir; eksiksiz bir döküm değildir. 1946 sonrası, UCDP verisindeki (1946–2017) kayıtlarla eşleştirildi.
+1808'den bugüne seçilmiş gayrinizami çatışmalar. Kızılelma derlemesidir; eksiksiz bir döküm değildir. 1946 sonrası, UCDP verisindeki (1946–2017) kayıtlarla eşleştirildi. 1808–1945 listesi Correlates of War savaş listesiyle karşılaştırıldı; COW verisi bu dosyalarda yer almaz.
 
-An editorial selection of irregular conflicts since 1808, compiled by Kızılelma. It is not a complete list. Conflicts after 1946 are matched to records in the UCDP data (1946–2017).
+An editorial selection of irregular conflicts since 1808, compiled by Kızılelma. It is not a complete list. Conflicts after 1946 are matched to records in the UCDP data (1946–2017). The 1808–1945 list was compared with the Correlates of War war list; these files contain no COW data.
 
 ## Dosyalar / Files
 

@@ -3,6 +3,10 @@ const GUNCELLEME = "24 December 2026";
 
 const DEGISIKLIK = [
  {
+  "t": "28 December 2026",
+  "d": "An “Irregular” layer and five new files were added to the map: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. The total is now 24 files."
+ },
+ {
   "t": "24 December 2026",
   "d": "All 19 files were renewed with their sources. Between 11 and 24 December the automatic feed moved the update date forward without refreshing the files; this has been corrected. Breaking headlines now appear only in the “Live feed” section."
  },
@@ -1432,6 +1436,234 @@ const H = [
   ]
  },
  {
+  "id": "somali",
+  "ad": "Somalia and al-Shabaab",
+  "bolge": "Africa",
+  "reg": "afrika",
+  "lon": 44.5,
+  "lat": 3.2,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "706"
+  ],
+  "guncel": "23 December 2026",
+  "ozet": "On 23 December the UN Security Council extended the African Union force AUSSOM until 31 December 2027. Al-Shabaab holds much of the rural south, while Mogadishu is also in conflict with some state administrations.",
+  "bugun": [
+   "Resolution 2847 allows up to 11,826 uniformed personnel. The African Union must present a roadmap for handing over or closing 21 bases by 1 March 2027. Funding remains a problem: the UK announced an extra $20 million. Ethiopia reportedly plans to withdraw about half of its more than 7,000 troops, and Uganda is expected to complete its withdrawal by the end of 2027.",
+   "On 20 December fighters loyal to former South West state president Abdiaziz Laftagareen seized Wajid in Bakool region, which has a strategic airfield. Al-Shabaab also drove Somali forces out of Omad in Hiraan region in recent weeks. An ACLED analyst expects the group to launch an offensive in late 2026 and 2027 that could threaten Mogadishu and Kismayo.",
+   "The group’s cooperation with the Houthis in Yemen has reportedly grown to include training and weapons, with hundreds of fighters trained in drones and explosives in Yemen. Piracy has also returned to the Gulf of Aden: on 28 November six Somali pirates seized an Emirati container ship off Yemen."
+  ],
+  "rakam": [
+   {
+    "k": "Area held by al-Shabaab (EUAA compilation, early 2026)",
+    "v": "~30%"
+   },
+   {
+    "k": "AUSSOM personnel ceiling",
+    "v": "11,826"
+   },
+   {
+    "k": "Bases to be handed over or closed",
+    "v": "21"
+   },
+   {
+    "k": "New AUSSOM end date",
+    "v": "31 December 2027"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2006",
+    "d": "Ethiopia drove the Islamic Courts Union out of Mogadishu; al-Shabaab emerged as an insurgency."
+   },
+   {
+    "t": "2011–2012",
+    "d": "The group lost its positions in Mogadishu and the port of Kismayo; in February 2012 it pledged allegiance to al-Qaeda."
+   },
+   {
+    "t": "October 2017",
+    "d": "Truck bombings in Mogadishu killed more than 500 people."
+   },
+   {
+    "t": "2022–2023",
+    "d": "The government’s “total war” offensive advanced in central Somalia, then stalled."
+   },
+   {
+    "t": "2025",
+    "d": "Al-Shabaab regained some of the ground it had lost in Hiraan and Middle Shabelle."
+   },
+   {
+    "t": "8 August 2026",
+    "d": "Ethiopian troops handed the Burhakaba base, held since 2014, to the Somali army."
+   },
+   {
+    "t": "20–23 December 2026",
+    "d": "Forces loyal to Laftagareen took Wajid; the UN Security Council extended AUSSOM by one year."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Government holds the cities, al-Shabaab the countryside",
+    "ol": "More likely",
+    "d": "While the African Union force stays, the main cities hold, but supply routes and rural areas remain contested."
+   },
+   {
+    "ad": "New al-Shabaab offensive as troops leave",
+    "ol": "Possible",
+    "d": "As Ethiopia and Uganda reduce troops, the bases being handed over could become weak points."
+   },
+   {
+    "ad": "Talks with the group",
+    "ol": "Low probability",
+    "d": "It is debated in Somalia, but there is no sign of either side coming to the table."
+   }
+  ],
+  "izle": [
+   "Base handover timetable (1 March 2027)",
+   "Conflict between Mogadishu and state administrations",
+   "Houthi–al-Shabaab weapons and training link",
+   "Piracy in the Gulf of Aden"
+  ],
+  "kaynak": [
+   {
+    "ad": "Horseed Media: resolution 2847 (24 December)",
+    "u": "https://horseedmedia.net/en/un-security-council-extends-aussom-mandate-for-another-year-sets-new-security-transition-milestones-for-somalia/429201/"
+   },
+   {
+    "ad": "CFR: Somalia conflict tracker (December)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+   },
+   {
+    "ad": "Eurasia Review: Uganda and Somalia call for operations (16 December)",
+    "u": "https://www.eurasiareview.com/16122026-somalia-uganda-call-for-intensified-operations-against-al-shabaab/"
+   },
+   {
+    "ad": "Eurasia Review: security challenges and base handover (4 November)",
+    "u": "https://www.eurasiareview.com/04112026-somalia-faces-critical-security-challenges/"
+   },
+   {
+    "ad": "EUAA: al-Shabaab control areas (2026)",
+    "u": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+   }
+  ]
+ },
+ {
+  "id": "nijerya",
+  "ad": "Nigeria and Lake Chad",
+  "bolge": "Africa",
+  "reg": "afrika",
+  "lon": 12.5,
+  "lat": 12,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "sosyal"
+  ],
+  "ulke": [
+   "566",
+   "148",
+   "120",
+   "562"
+  ],
+  "guncel": "27 December 2026",
+  "ozet": "Chad’s army said 56 of its soldiers were killed and 145 wounded in a Boko Haram attack in the Lake Chad region on 24 December. Eight soldiers were also reported killed in Darak, Cameroon, in an attack attributed to ISWAP; Cameroon has not confirmed this.",
+  "bugun": [
+   "The fighting near the Niger border lasted about five hours, and the area commander was among the wounded. Chad’s army says it killed more than 200 militants; the figure could not be independently verified. President Déby said the militants fled towards Niger. There is no evidence that the two attacks were coordinated.",
+   "Regional cooperation has weakened: Niger announced in March 2025 that it was leaving the Multinational Joint Task Force. The US and Nigeria ran a joint operation in May that killed senior ISWAP figure Abu-Bilal al-Minuki; in July US Africa Command said most troops had left while intelligence support continued.",
+   "The violence is not limited to the northeast. In the northwest and central belt, armed gangs raid villages and abduct people: at least 40 were killed in Borgu, Niger State, on 30 November and at least 80 in Plateau State on 3–4 December. On 2 December a roadside bomb killed nine travellers in Borno."
+  ],
+  "rakam": [
+   {
+    "k": "Chadian soldiers killed / wounded, 24 December",
+    "v": "56 / 145"
+   },
+   {
+    "k": "Soldiers reported killed in Darak (unconfirmed)",
+    "v": "8"
+   },
+   {
+    "k": "Killed in Plateau attacks, 3–4 December",
+    "v": "80+"
+   },
+   {
+    "k": "Killed in Borgu attacks, 30 November",
+    "v": "40+"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2009",
+    "d": "Boko Haram’s armed uprising began in northeastern Nigeria."
+   },
+   {
+    "t": "2015–2016",
+    "d": "Countries in the region set up a joint task force; a breakaway wing became Islamic State West Africa Province (ISWAP)."
+   },
+   {
+    "t": "March 2025",
+    "d": "Niger announced its withdrawal from the joint task force."
+   },
+   {
+    "t": "25 December 2025",
+    "d": "The US struck IS-linked camps near Sokoto with Nigeria’s approval."
+   },
+   {
+    "t": "May 2026",
+    "d": "A joint US–Nigerian operation killed a senior ISWAP leader; Boko Haram attacked an outpost in Chad, killing 23 soldiers."
+   },
+   {
+    "t": "24–27 December 2026",
+    "d": "Fifty-six soldiers were killed in Chad; an attack was reported in Darak, Cameroon."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Attrition and spread around the lake",
+    "ol": "More likely",
+    "d": "Armies hold bases while the groups move between islands and borders and keep up raids."
+   },
+   {
+    "ad": "Chadian cross-border counter-offensive",
+    "ol": "Possible",
+    "d": "Déby has vowed to continue operations; Chad ran a months-long campaign after a similar attack in late 2024."
+   },
+   {
+    "ad": "Revival of the regional force",
+    "ol": "Low probability",
+    "d": "It would require Niger to return; there is no sign of that yet."
+   }
+  ],
+  "izle": [
+   "Chad’s response",
+   "Darak and Cameroon’s Far North",
+   "Village raids and kidnappings in the northwest",
+   "Sahel groups moving into western Nigeria"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: 56 soldiers killed in Chad (26 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   },
+   {
+    "ad": "Blueprint: Darak attack (27 December)",
+    "u": "https://blueprint.ng/iswap-fighters-invade-cameroon-kill-soldiers-amid-fresh-lake-chad-violence/"
+   },
+   {
+    "ad": "Wikipedia: 2026 in Nigeria, event list",
+    "u": "https://en.wikipedia.org/wiki/2026_in_Nigeria"
+   },
+   {
+    "ad": "Wikipedia: US intervention in Nigeria (to July)",
+    "u": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Nigeria"
+   }
+  ]
+ },
+ {
   "id": "tayvan",
   "ad": "The Taiwan Strait",
   "bolge": "Asia-Pacific",
@@ -2155,6 +2387,239 @@ const H = [
   ]
  },
  {
+  "id": "kolombiya",
+  "ad": "Colombia: armed groups",
+  "bolge": "Americas",
+  "reg": "amerika",
+  "lon": -74.5,
+  "lat": 4.5,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "170"
+  ],
+  "guncel": "21 December 2026",
+  "ozet": "President de la Espriella ended peace talks and launched operations against all armed groups, which are responding with drones and car bombs. On 9 December a drone believed to be aimed at the president’s helicopter killed two civilians in Pasto.",
+  "bugun": [
+   "On 13–14 December the country saw one of its bloodiest weekends in years. In Ábrego, near the Venezuelan border, an explosive-laden drone killed six soldiers; the army blamed the ELN. In Padilla, Cauca, gunmen fired on a crowd at a house, killing at least 13 people. On 15 December a grenade dropped from a drone injured 63 people in a park in Inzá.",
+   "Four people were detained over the Pasto attack and extradition proceedings to the US have begun. Police attribute it to the Franco Benavides structure of the Central General Staff (EMC), a FARC faction that rejected the peace deal. Officials and analysts say there is no evidence of a formal alliance between the ELN and the EMC.",
+   "The government says armed groups grew from about 15,000 members in late 2022 to almost 30,000 in July 2026. The PARES foundation counts groups in 527 municipalities in 2026, up from 212 in 2019."
+  ],
+  "rakam": [
+   {
+    "k": "Armed group members, July 2026 (government)",
+    "v": "~30,000"
+   },
+   {
+    "k": "Municipalities with armed groups, 2026 (PARES)",
+    "v": "527"
+   },
+   {
+    "k": "Kidnappings, September → November (Defence Min.)",
+    "v": "33 → 106"
+   },
+   {
+    "k": "Soldiers killed in Ábrego drone attack, 13 December",
+    "v": "6"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1964",
+    "d": "The FARC and ELN were founded, starting an internal conflict lasting more than half a century."
+   },
+   {
+    "t": "2016",
+    "d": "The government and the FARC signed a peace deal; some factions refused to disarm."
+   },
+   {
+    "t": "2022",
+    "d": "The Petro government launched its “total peace” policy of talks with all groups."
+   },
+   {
+    "t": "January 2025",
+    "d": "Fighting broke out in Catatumbo between the ELN and the FARC faction Frente 33; the humanitarian crisis continues."
+   },
+   {
+    "t": "7 August 2026",
+    "d": "De la Espriella took office, ended talks and launched military operations."
+   },
+   {
+    "t": "23 November 2026",
+    "d": "A car bomb in Villavicencio injured 23 people."
+   },
+   {
+    "t": "9–15 December 2026",
+    "d": "Drone attack in Pasto; six soldiers killed in Ábrego and at least 13 people in Padilla."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "High-intensity conflict continues",
+    "ol": "More likely",
+    "d": "The army is hitting many groups at once; analysts say this spreads security forces too thin."
+   },
+   {
+    "ad": "More drone attacks on cities and state targets",
+    "ol": "Possible",
+    "d": "Analysts say there is no local capacity to detect and stop drones."
+   },
+   {
+    "ad": "Return to talks",
+    "ol": "Low probability",
+    "d": "Neither the government’s stance nor the groups’ statements point to this in the short term."
+   }
+  ],
+  "izle": [
+   "Catatumbo and the Venezuelan border",
+   "The Pasto attack inquiry and extraditions to the US",
+   "Kidnappings and attacks on toll stations",
+   "Counter-drone capability"
+  ],
+  "kaynak": [
+   {
+    "ad": "Infobae: ELN and EMC attacks (21 December)",
+    "u": "https://www.infobae.com/colombia/2026/12/21/eln-y-disidencias-de-las-farc-intensifican-ataques-en-varias-regiones-y-generan-alertas-por-posible-coordinacion/"
+   },
+   {
+    "ad": "Euronews: wave of attacks and extraditions (14 December)",
+    "u": "https://es.euronews.com/2026/12/14/menos-19-personas-mueren-oleada-ataques-armados-colombia-mientras-avanza-ofensiva-estatal"
+   },
+   {
+    "ad": "Al Jazeera: 13 killed in Cauca (14 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+   },
+   {
+    "ad": "Al Jazeera: six soldiers killed near the border (13 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+   },
+   {
+    "ad": "Infobae: growth of armed groups (14 December)",
+    "u": "https://www.infobae.com/colombia/2026/12/14/gobierno-alerto-que-los-grupos-armados-duplicaron-sus-integrantes-durante-la-administracion-de-gustavo-petro-un-crecimiento-de-mas-del-90/"
+   },
+   {
+    "ad": "Infobae: PARES data (24 September)",
+    "u": "https://www.infobae.com/colombia/2026/09/24/grupos-armados-ya-tienen-presencia-en-527-municipios-de-colombia-un-aumento-del-149-desde-2019-segun-fundacion-pares/"
+   }
+  ]
+ },
+ {
+  "id": "haiti",
+  "ad": "Haiti: gang alliance and state collapse",
+  "bolge": "Americas",
+  "reg": "amerika",
+  "lon": -72.3,
+  "lat": 18.6,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "332"
+  ],
+  "guncel": "17 December 2026",
+  "ozet": "The UN says at least 297 people were killed between 2 and 10 December in an operation in Carrefour by police, Salvadoran troops and the private military company Vectus Global. Elections planned for 13 December have been postponed indefinitely.",
+  "bugun": [
+   "On 3 December Haitian and foreign forces retook a power plant and a Coast Guard base from gangs. Carrefour, home to about 500,000 people, had been controlled by Krisla, leader of the Ti Bois gang, since 2024. More than 30,000 people have fled since early December, and three Salvadoran soldiers were killed on 17 December.",
+   "The UN-authorised Gang Suppression Force is still short of troops: on 12 October it had 1,563 personnel against a ceiling of 5,550. El Salvador sent more than 2,000 troops after four of its personnel were seized in an ambush on 18 October.",
+   "Gangs control an estimated 90 percent of the capital and are spreading into rural areas. About 1.5 million people are displaced. The UN says gang violence killed 1,123 people from July to early October. Haiti has not held elections since 2016."
+  ],
+  "rakam": [
+   {
+    "k": "Killed in Carrefour, 2–10 December (UN)",
+    "v": "297+"
+   },
+   {
+    "k": "Gang control of the capital (estimate)",
+    "v": "~90%"
+   },
+   {
+    "k": "Displaced",
+    "v": "~1.5 million"
+   },
+   {
+    "k": "Gang Suppression Force, actual / ceiling (12 October)",
+    "v": "1,563 / 5,550"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "July 2021",
+    "d": "President Jovenel Moïse was assassinated."
+   },
+   {
+    "t": "September 2023",
+    "d": "Rival gangs united in the Viv Ansanm alliance."
+   },
+   {
+    "t": "Early 2024",
+    "d": "The alliance’s offensive forced Prime Minister Ariel Henry out; a Kenyan-led force arrived in June."
+   },
+   {
+    "t": "May 2025",
+    "d": "The US designated Viv Ansanm and Gran Grif as foreign terrorist organisations."
+   },
+   {
+    "t": "Autumn 2025",
+    "d": "The UN Security Council replaced the Kenyan-led mission with the Gang Suppression Force."
+   },
+   {
+    "t": "February 2026",
+    "d": "The transitional council’s term ended; Prime Minister Fils-Aimé took sole charge of government."
+   },
+   {
+    "t": "October–December 2026",
+    "d": "Elections were postponed; El Salvador sent troops; the Carrefour operation began."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Costly neighbourhood-by-neighbourhood operations",
+    "ol": "More likely",
+    "d": "Forces retake some points but lack the personnel to hold them, and civilian casualties continue."
+   },
+   {
+    "ad": "Gangs shift to the countryside",
+    "ol": "Possible",
+    "d": "As pressure grows in the capital, attacks could rise in Artibonite and surrounding areas."
+   },
+   {
+    "ad": "Elections in 2027",
+    "ol": "Low probability",
+    "d": "The security, registration and funding conditions are not yet in place."
+   }
+  ],
+  "izle": [
+   "Civilian casualties in Carrefour and inquiries",
+   "New troops for the Gang Suppression Force",
+   "A new election timetable",
+   "The role of private military companies"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: UN statement on Carrefour (15 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
+   },
+   {
+    "ad": "CFR: Haiti conflict tracker (December)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+   },
+   {
+    "ad": "UN News: gang violence and postponed elections (October)",
+    "u": "https://news.un.org/fr/story/2026/10/1159684"
+   },
+   {
+    "ad": "Wikipedia: Gang Suppression Force",
+    "u": "https://en.wikipedia.org/wiki/Gang_Suppression_Force"
+   }
+  ]
+ },
+ {
   "id": "abd",
   "ad": "US: after the midterms",
   "bolge": "Americas",
@@ -2382,6 +2847,126 @@ const H = [
    {
     "ad": "ABC News: chip export bill (21 December)",
     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   }
+  ]
+ },
+ {
+  "id": "gribolge",
+  "ad": "Europe’s grey zone: sabotage and the shadow fleet",
+  "bolge": "Europe",
+  "reg": "avrupa",
+  "lon": 24.5,
+  "lat": 57.5,
+  "sev": "gerilim",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "428",
+   "233",
+   "616",
+   "276",
+   "246"
+  ],
+  "guncel": "24 December 2026",
+  "ozet": "Latvia assesses that Russian military intelligence (GRU) ordered the July arson of a Riga charity collecting aid for Ukraine. The IISS says Russia-linked sabotage rose about 16 percent in the year to September. Moscow denies the accusations.",
+  "bugun": [
+   "On 21 December Latvia’s State Security Service said three people were in custody over the arson at the Tavi draugi charity: an Italian and two Polish citizens. No court has ruled yet. In Germany, police on 20 December detained two Latvians with incendiary material near a company making parts for drones used in Ukraine; investigators do not rule out that the organisers are in Russia.",
+   "IISS data show arson rising from 7 to 14 cases and explosive-device incidents from 4 to 11; more than half of incidents targeted the defence industry and transport. Germany and Poland are the most targeted. Most attacks use unskilled recruits found online and paid in cryptocurrency. The institute concludes the campaign has so far failed in its strategic purpose.",
+   "At sea, Foreign Policy reported that a tip-off may have foiled a shadow-fleet plan against cables in the Gulf of Finland; Finland has not confirmed this. On 5 November a Helsinki court sentenced the Russian captain of the Fitburg, which cut two cables, to 42 months in prison; the captain denies wrongdoing."
+  ],
+  "rakam": [
+   {
+    "k": "Annual rise in Russia-linked sabotage (IISS, September)",
+    "v": "~16%"
+   },
+   {
+    "k": "Arson cases, previous year → latest year",
+    "v": "7 → 14"
+   },
+   {
+    "k": "Explosive-device incidents",
+    "v": "4 → 11"
+   },
+   {
+    "k": "Shadow-fleet ships listed by the EU",
+    "v": "735"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2014",
+    "d": "Russia seized Crimea using unmarked soldiers and information operations; the terms “grey zone” and “hybrid war” spread."
+   },
+   {
+    "t": "2022",
+    "d": "After Russia’s invasion of Ukraine, sabotage attributed to Russia increased across Europe."
+   },
+   {
+    "t": "December 2024",
+    "d": "The tanker Eagle S damaged the EstLink 2 power link and four telecom cables; a court dismissed the case in October 2025."
+   },
+   {
+    "t": "31 December 2025",
+    "d": "The ship Fitburg cut two Helsinki–Tallinn cables."
+   },
+   {
+    "t": "19 July 2026",
+    "d": "The Tavi draugi charity building in Riga was set on fire."
+   },
+   {
+    "t": "November 2026",
+    "d": "Suspects were detained in Latvia and Poland; the IISS published its sabotage report."
+   },
+   {
+    "t": "20–24 December 2026",
+    "d": "Two people were detained in Germany; Latvia attributed the arson to the GRU; the Gulf of Finland report was published."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Low-level attacks continue",
+    "ol": "More likely",
+    "d": "Arrests cause tactical difficulty, but those caught can be replaced."
+   },
+   {
+    "ad": "A major attack with casualties",
+    "ol": "Possible",
+    "d": "The IISS warns this is becoming possible as the use of explosives grows."
+   },
+   {
+    "ad": "Coordinated attack on transport hubs and cables",
+    "ol": "Low probability",
+    "d": "One of the IISS scenarios to 2029; it could trigger a direct NATO crisis."
+   }
+  ],
+  "izle": [
+   "The Riga and Baden-Württemberg inquiries",
+   "Cable and ship incidents in the Baltic",
+   "Shadow-fleet ships moving to the Russian flag",
+   "Attacks on defence-industry sites"
+  ],
+  "kaynak": [
+   {
+    "ad": "S Ziņas: Latvia’s GRU assessment (21 December)",
+    "u": "https://szinas.com/en/kriminalzinas/latvia-poland-detain-three-tavi-draugi-arson-russian-military-intelligence/"
+   },
+   {
+    "ad": "h.ua: arson foiled in Germany (22 December)",
+    "u": "https://en.h.ua/index.php/2026/12/22/germany-foils-arson-attempt-drone-components-company"
+   },
+   {
+    "ad": "The Defense Post: IISS data (28 November)",
+    "u": "https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/"
+   },
+   {
+    "ad": "Nacionale: Gulf of Finland report and Fitburg ruling (December)",
+    "u": "https://www.nacionale.com/en/articles/did-finland-stop-baltic-sea-cable-sabotage-shadow-fleet-tanker-tip-off"
+   },
+   {
+    "ad": "EU Council: 22nd sanctions package (17 December)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
    }
   ]
  },

@@ -2,6 +2,10 @@ const GUNCELLEME = "24 Aralık 2026";
 
 const DEGISIKLIK = [
  {
+  "t": "28 Aralık 2026",
+  "d": "Haritaya “Gayrinizami” katmanı ve beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Toplam dosya sayısı 24 oldu."
+ },
+ {
   "t": "24 Aralık 2026",
   "d": "19 dosyanın tamamı kaynaklarıyla yenilendi. Otomatik akış 11–24 Aralık arasında güncelleme tarihini ilerletmiş ama dosya içeriklerini yenilememişti; bu düzeltildi. Son dakika başlıkları artık yalnızca “Canlı akış” bölümünde."
  },
@@ -1431,6 +1435,234 @@ const H = [
   ]
  },
  {
+  "id": "somali",
+  "ad": "Somali ve Eş-Şebab",
+  "bolge": "Afrika",
+  "reg": "afrika",
+  "lon": 44.5,
+  "lat": 3.2,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "706"
+  ],
+  "guncel": "23 Aralık 2026",
+  "ozet": "BM Güvenlik Konseyi 23 Aralık’ta Afrika Birliği gücü AUSSOM’un görevini 31 Aralık 2027’ye uzattı. Eş-Şebab güneyde kırsalın büyük bölümünü elinde tutuyor; Mogadişu yönetimi aynı anda bazı eyalet yönetimleriyle de çatışıyor.",
+  "bugun": [
+   "2847 sayılı karar en fazla 11.826 üniformalı personele izin veriyor. Afrika Birliği, 21 üssün devri ya da kapatılması için 1 Mart 2027’ye kadar yol haritası hazırlayacak. Para sorunu sürüyor: İngiltere 20 milyon dolar ek katkı açıkladı. Etiyopya’nın 7 binden fazla askerinin yaklaşık yarısını çekmeyi planladığı, Uganda’nın ise 2027 sonunda çekilmeyi tamamlamasının beklendiği bildiriliyor.",
+   "Eski Güneybatı eyaleti başkanı Abdiaziz Laftagareen’e bağlı savaşçılar 20 Aralık’ta Bakool bölgesindeki Vacid’i ve stratejik havaalanını aldı. Eş-Şebab da son haftalarda Hiran bölgesindeki Omad’dan Somali güçlerini çıkardı. ACLED’den bir uzman, örgütün 2026 sonu ile 2027’de Mogadişu ve Kismayo’yu tehdit edebilecek bir taarruz başlatmasını bekliyor.",
+   "Örgütün Yemen’deki Husilerle iş birliğinin eğitim ve silaha uzandığı, yüzlerce savaşçının Yemen’de İHA ve patlayıcı eğitimi aldığı bildiriliyor. Aden Körfezi’nde korsanlık da geri döndü: 28 Kasım’da altı Somalili korsan Yemen açığında BAE’ye ait bir konteyner gemisini ele geçirdi."
+  ],
+  "rakam": [
+   {
+    "k": "Eş-Şebab’ın denetlediği alan (EUAA derlemesi, 2026 başı)",
+    "v": "~%30"
+   },
+   {
+    "k": "AUSSOM için azami personel",
+    "v": "11.826"
+   },
+   {
+    "k": "Devredilecek ya da kapatılacak üs",
+    "v": "21"
+   },
+   {
+    "k": "AUSSOM’un yeni bitiş tarihi",
+    "v": "31 Aralık 2027"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2006",
+    "d": "Etiyopya, İslam Mahkemeleri Birliği’ni Mogadişu’dan çıkardı; Eş-Şebab bir direniş örgütü olarak öne çıktı."
+   },
+   {
+    "t": "2011–2012",
+    "d": "Örgüt Mogadişu’daki mevzilerini ve Kismayo limanını kaybetti; Şubat 2012’de El Kaide’ye bağlılık bildirdi."
+   },
+   {
+    "t": "Ekim 2017",
+    "d": "Mogadişu’daki bombalı kamyon saldırılarında 500’den fazla kişi öldü."
+   },
+   {
+    "t": "2022–2023",
+    "d": "Hükümetin “topyekûn savaş” harekâtı orta Somali’de ilerledi, sonra durdu."
+   },
+   {
+    "t": "2025",
+    "d": "Eş-Şebab Hiran ve Orta Şabelle’de kaybettiği yerlerin bir bölümünü geri aldı."
+   },
+   {
+    "t": "8 Ağustos 2026",
+    "d": "Etiyopya birlikleri 2014’ten beri kaldıkları Burhakaba üssünü Somali ordusuna devretti."
+   },
+   {
+    "t": "20–23 Aralık 2026",
+    "d": "Laftagareen’e bağlı güçler Vacid’i aldı; BM Güvenlik Konseyi AUSSOM’u bir yıl uzattı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Kentler hükümette, kırsal Eş-Şebab’da",
+    "ol": "Daha olası",
+    "d": "Afrika Birliği gücü sürdükçe büyük kentler tutulur, ikmal yolları ve kırsal tartışmalı kalır."
+   },
+   {
+    "ad": "Çekilmeyle birlikte yeni Eş-Şebab taarruzu",
+    "ol": "Olası",
+    "d": "Etiyopya ve Uganda asker azaltırken devredilen üsler zayıf nokta hâline gelebilir."
+   },
+   {
+    "ad": "Örgütle müzakere",
+    "ol": "Düşük olasılık",
+    "d": "Somali kamuoyunda tartışılıyor, ancak iki tarafın da masaya oturduğuna dair bir işaret yok."
+   }
+  ],
+  "izle": [
+   "Üslerin devir takvimi (1 Mart 2027)",
+   "Mogadişu ile eyalet yönetimleri arasındaki çatışma",
+   "Husi–Eş-Şebab silah ve eğitim hattı",
+   "Aden Körfezi’nde korsanlık"
+  ],
+  "kaynak": [
+   {
+    "ad": "Horseed Media: 2847 sayılı karar (24 Aralık)",
+    "u": "https://horseedmedia.net/en/un-security-council-extends-aussom-mandate-for-another-year-sets-new-security-transition-milestones-for-somalia/429201/"
+   },
+   {
+    "ad": "CFR: Somali çatışma izleyicisi (Aralık)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/al-shabab-somalia"
+   },
+   {
+    "ad": "Eurasia Review: Uganda ve Somali’nin harekât çağrısı (16 Aralık)",
+    "u": "https://www.eurasiareview.com/16122026-somalia-uganda-call-for-intensified-operations-against-al-shabaab/"
+   },
+   {
+    "ad": "Eurasia Review: güvenlik sorunları ve üs devri (4 Kasım)",
+    "u": "https://www.eurasiareview.com/04112026-somalia-faces-critical-security-challenges/"
+   },
+   {
+    "ad": "EUAA: Eş-Şebab’ın denetim alanları (2026)",
+    "u": "https://www.euaa.europa.eu/somalia-security-situation/122-al-shabaab-control-areas-presence-and-influence"
+   }
+  ]
+ },
+ {
+  "id": "nijerya",
+  "ad": "Nijerya ve Çad Gölü",
+  "bolge": "Afrika",
+  "reg": "afrika",
+  "lon": 12.5,
+  "lat": 12,
+  "sev": "savas",
+  "kat": [
+   "askeri",
+   "sosyal"
+  ],
+  "ulke": [
+   "566",
+   "148",
+   "120",
+   "562"
+  ],
+  "guncel": "27 Aralık 2026",
+  "ozet": "Çad ordusu, Boko Haram’ın 24 Aralık’ta Çad Gölü bölgesinde düzenlediği saldırıda 56 askerinin öldüğünü, 145’inin yaralandığını açıkladı. Kamerun’un Darak bölgesinde de ISWAP’a atfedilen bir saldırıda sekiz askerin öldüğü bildirildi; Kamerun bunu doğrulamadı.",
+  "bugun": [
+   "Çatışma Nijer sınırı yakınında yaklaşık beş saat sürdü; bölge komutanı da yaralandı. Çad ordusu 200’den fazla militanı öldürdüğünü savunuyor, bu rakam bağımsız olarak doğrulanamadı. Cumhurbaşkanı Déby militanların Nijer’e kaçtığını söyledi. İki saldırının eş güdümlü olduğuna dair kanıt yok.",
+   "Bölgesel iş birliği zayıfladı: Nijer Mart 2025’te Çok Uluslu Ortak Görev Gücü’nden ayrılacağını açıklamıştı. ABD ile Nijerya mayısta ortak bir harekât yürüttü ve ISWAP’ın üst düzey ismi Ebu Bilal el-Minuki öldürüldü; ABD Afrika Komutanlığı temmuzda birliklerin çoğunun çekildiğini, istihbarat desteğinin sürdüğünü duyurdu.",
+   "Şiddet kuzeydoğuyla sınırlı değil. Kuzeybatı ve orta kuşakta silahlı çeteler köy basıp adam kaçırıyor: 30 Kasım’da Nijer eyaletinin Borgu bölgesinde en az 40, 3–4 Aralık’ta Plateau eyaletinde en az 80 kişi öldürüldü. 2 Aralık’ta Borno’da yola döşenen patlayıcı dokuz yolcuyu öldürdü."
+  ],
+  "rakam": [
+   {
+    "k": "24 Aralık saldırısında ölen / yaralanan Çad askeri",
+    "v": "56 / 145"
+   },
+   {
+    "k": "Darak’ta öldüğü bildirilen asker (doğrulanmadı)",
+    "v": "8"
+   },
+   {
+    "k": "Plateau’daki saldırılarda ölü, 3–4 Aralık",
+    "v": "80+"
+   },
+   {
+    "k": "Borgu’daki saldırılarda ölü, 30 Kasım",
+    "v": "40+"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2009",
+    "d": "Boko Haram’ın silahlı ayaklanması Nijerya’nın kuzeydoğusunda başladı."
+   },
+   {
+    "t": "2015–2016",
+    "d": "Bölge ülkeleri ortak görev gücünü kurdu; örgütten ayrılan kol IŞİD’in Batı Afrika Vilayeti (ISWAP) adını aldı."
+   },
+   {
+    "t": "Mart 2025",
+    "d": "Nijer ortak görev gücünden ayrıldığını açıkladı."
+   },
+   {
+    "t": "25 Aralık 2025",
+    "d": "ABD, Nijerya’nın onayıyla Sokoto yakınlarındaki IŞİD bağlantılı kampları vurdu."
+   },
+   {
+    "t": "Mayıs 2026",
+    "d": "ABD–Nijerya ortak harekâtında ISWAP’ın üst düzey yöneticisi öldürüldü; Boko Haram Çad’da bir karakola saldırıp 23 askeri öldürdü."
+   },
+   {
+    "t": "24–27 Aralık 2026",
+    "d": "Çad’da 56 asker öldü; Kamerun’un Darak bölgesinden saldırı haberi geldi."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Yıpratma savaşı ve göl çevresine yayılma",
+    "ol": "Daha olası",
+    "d": "Ordular üsleri tutar, örgütler adalar ve sınırlar arasında hareket ederek baskınları sürdürür."
+   },
+   {
+    "ad": "Çad’ın sınır ötesi karşı harekâtı",
+    "ol": "Olası",
+    "d": "Déby harekâtı sürdürme sözü verdi; Çad 2024 sonunda da benzer bir saldırının ardından aylar süren bir harekât yapmıştı."
+   },
+   {
+    "ad": "Bölgesel gücün yeniden toparlanması",
+    "ol": "Düşük olasılık",
+    "d": "Nijer’in dönmesini gerektiriyor; şimdilik buna dair bir işaret yok."
+   }
+  ],
+  "izle": [
+   "Çad’ın misillemesi",
+   "Darak ve Kamerun’un uzak kuzeyi",
+   "Kuzeybatıda köy baskınları ve kaçırmalar",
+   "Sahel örgütlerinin Nijerya’nın batısına girişi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: Çad’da 56 asker öldü (26 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack"
+   },
+   {
+    "ad": "Blueprint: Darak saldırısı (27 Aralık)",
+    "u": "https://blueprint.ng/iswap-fighters-invade-cameroon-kill-soldiers-amid-fresh-lake-chad-violence/"
+   },
+   {
+    "ad": "Wikipedia: 2026’da Nijerya, olay dökümü",
+    "u": "https://en.wikipedia.org/wiki/2026_in_Nigeria"
+   },
+   {
+    "ad": "Wikipedia: ABD’nin Nijerya müdahalesi (Temmuz’a kadar)",
+    "u": "https://en.wikipedia.org/wiki/2026_United_States_intervention_in_Nigeria"
+   }
+  ]
+ },
+ {
   "id": "tayvan",
   "ad": "Tayvan Boğazı",
   "bolge": "Asya-Pasifik",
@@ -2154,6 +2386,239 @@ const H = [
   ]
  },
  {
+  "id": "kolombiya",
+  "ad": "Kolombiya: silahlı gruplar",
+  "bolge": "Amerika",
+  "reg": "amerika",
+  "lon": -74.5,
+  "lat": 4.5,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "170"
+  ],
+  "guncel": "21 Aralık 2026",
+  "ozet": "Cumhurbaşkanı de la Espriella barış görüşmelerini bitirip tüm silahlı gruplara karşı harekât başlattı; gruplar İHA ve bombalı araçlarla karşılık veriyor. 9 Aralık’ta Pasto’da cumhurbaşkanının helikopterini hedef aldığı düşünülen İHA iki sivili öldürdü.",
+  "bugun": [
+   "13–14 Aralık’ta ülke son yılların en kanlı hafta sonlarından birini yaşadı. Venezuela sınırına yakın Ábrego’da patlayıcı yüklü İHA altı askeri öldürdü; ordu ELN’yi sorumlu tuttu. Cauca’nın Padilla ilçesinde silahlı kişiler bir evdeki kalabalığa ateş açtı, en az 13 kişi öldü. 15 Aralık’ta Inzá’da bir parka İHA’dan atılan el bombası 63 kişiyi yaraladı.",
+   "Pasto saldırısı için dört kişi tutuklandı ve ABD’ye iadeleri için işlem başlatıldı. Polis saldırıyı FARC’ın barışı reddeden kolu Merkezî Genelkurmay’a (EMC) bağlı Franco Benavides yapısına atfediyor. Yetkililer ve uzmanlar, ELN ile EMC arasında resmî bir ittifaka dair kanıt bulunmadığını söylüyor.",
+   "Hükümete göre silahlı grupların üye sayısı 2022 sonunda yaklaşık 15 binken Temmuz 2026’da 30 bine yaklaştı. PARES vakfı, grupların 2026’da 527 belediyede bulunduğunu hesaplıyor; 2019’da bu sayı 212’ydi."
+  ],
+  "rakam": [
+   {
+    "k": "Silahlı grupların üyesi, Temmuz 2026 (hükümet)",
+    "v": "~30.000"
+   },
+   {
+    "k": "Silahlı grup bulunan belediye, 2026 (PARES)",
+    "v": "527"
+   },
+   {
+    "k": "Kaçırma olayı, eylül → kasım (Savunma Bak.)",
+    "v": "33 → 106"
+   },
+   {
+    "k": "13 Aralık Ábrego İHA saldırısında ölen asker",
+    "v": "6"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1964",
+    "d": "FARC ve ELN kuruldu; yarım yüzyılı aşan iç çatışma başladı."
+   },
+   {
+    "t": "2016",
+    "d": "Hükümet ile FARC barış anlaşması imzaladı; bazı kollar silah bırakmayı reddetti."
+   },
+   {
+    "t": "2022",
+    "d": "Petro yönetimi tüm gruplarla görüşmeyi öngören “topyekûn barış” politikasını başlattı."
+   },
+   {
+    "t": "Ocak 2025",
+    "d": "Katatumbo’da ELN ile FARC’ın 33. Cephe kolu arasında çatışma patlak verdi; insani kriz sürüyor."
+   },
+   {
+    "t": "7 Ağustos 2026",
+    "d": "De la Espriella göreve başladı; görüşmeleri bitirdi ve askerî harekât başlattı."
+   },
+   {
+    "t": "23 Kasım 2026",
+    "d": "Villavicencio’da bombalı araç 23 kişiyi yaraladı."
+   },
+   {
+    "t": "9–15 Aralık 2026",
+    "d": "Pasto’da İHA saldırısı; Ábrego’da altı asker, Padilla’da en az 13 kişi öldürüldü."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Yüksek yoğunluklu çatışmanın sürmesi",
+    "ol": "Daha olası",
+    "d": "Ordu birçok gruba aynı anda yükleniyor; uzmanlara göre bu, güvenlik güçlerini fazla yayıyor."
+   },
+   {
+    "ad": "Kentlere ve devlet hedeflerine daha fazla İHA saldırısı",
+    "ol": "Olası",
+    "d": "Uzmanlar, İHA’ları yerelde saptayıp durduracak kapasitenin olmadığını söylüyor."
+   },
+   {
+    "ad": "Yeniden müzakere",
+    "ol": "Düşük olasılık",
+    "d": "Hükümetin tutumu ve grupların açıklamaları kısa vadede buna işaret etmiyor."
+   }
+  ],
+  "izle": [
+   "Katatumbo ve Venezuela sınırı",
+   "Pasto saldırısı soruşturması ve ABD’ye iade",
+   "Kaçırma ve otoyol gişesi saldırıları",
+   "İHA savunması"
+  ],
+  "kaynak": [
+   {
+    "ad": "Infobae: ELN ve EMC saldırıları (21 Aralık)",
+    "u": "https://www.infobae.com/colombia/2026/12/21/eln-y-disidencias-de-las-farc-intensifican-ataques-en-varias-regiones-y-generan-alertas-por-posible-coordinacion/"
+   },
+   {
+    "ad": "Euronews: saldırı dalgası ve iade süreci (14 Aralık)",
+    "u": "https://es.euronews.com/2026/12/14/menos-19-personas-mueren-oleada-ataques-armados-colombia-mientras-avanza-ofensiva-estatal"
+   },
+   {
+    "ad": "Al Jazeera: Cauca’da 13 ölü (14 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks"
+   },
+   {
+    "ad": "Al Jazeera: sınırda altı asker öldü (13 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border"
+   },
+   {
+    "ad": "Infobae: silahlı grupların büyümesi (14 Aralık)",
+    "u": "https://www.infobae.com/colombia/2026/12/14/gobierno-alerto-que-los-grupos-armados-duplicaron-sus-integrantes-durante-la-administracion-de-gustavo-petro-un-crecimiento-de-mas-del-90/"
+   },
+   {
+    "ad": "Infobae: PARES verileri (24 Eylül)",
+    "u": "https://www.infobae.com/colombia/2026/09/24/grupos-armados-ya-tienen-presencia-en-527-municipios-de-colombia-un-aumento-del-149-desde-2019-segun-fundacion-pares/"
+   }
+  ]
+ },
+ {
+  "id": "haiti",
+  "ad": "Haiti: çete ittifakı ve devletin çöküşü",
+  "bolge": "Amerika",
+  "reg": "amerika",
+  "lon": -72.3,
+  "lat": 18.6,
+  "sev": "kirilgan",
+  "kat": [
+   "askeri",
+   "siyasi",
+   "sosyal"
+  ],
+  "ulke": [
+   "332"
+  ],
+  "guncel": "17 Aralık 2026",
+  "ozet": "BM’ye göre polis, Salvador birlikleri ve özel askerî şirket Vectus Global’in Carrefour’daki harekâtında 2–10 Aralık arasında en az 297 kişi öldü. 13 Aralık’ta yapılması planlanan seçimler belirsiz bir tarihe ertelendi.",
+  "bugun": [
+   "Haiti ve yabancı güçler 3 Aralık’ta bir elektrik santralini ve Sahil Güvenlik üssünü çetelerden geri aldı. Yaklaşık 500 bin nüfuslu Carrefour, 2024’ten beri Ti Bois çetesinin lideri Krisla’nın denetimindeydi. Aralık başından bu yana 30 binden fazla kişi evini terk etti; 17 Aralık’ta üç Salvador askeri öldü.",
+   "BM’nin yetki verdiği Çete Bastırma Gücü hâlâ eksik: 12 Ekim’de 5.550 kişilik tavana karşılık 1.563 personeli vardı. El Salvador, 18 Ekim’deki pusuda dört askeri kaçırıldıktan sonra ülkeye 2 binden fazla asker gönderdi.",
+   "Çeteler başkentin tahminen yüzde 90’ını denetliyor ve kırsala yayılıyor. Yaklaşık 1,5 milyon kişi yerinden edildi. BM’ye göre temmuzdan ekim başına kadar çete şiddetinde 1.123 kişi öldü. Ülkede 2016’dan beri seçim yapılmadı."
+  ],
+  "rakam": [
+   {
+    "k": "Carrefour’da ölen, 2–10 Aralık (BM)",
+    "v": "297+"
+   },
+   {
+    "k": "Başkentte çete denetimi (tahmin)",
+    "v": "~%90"
+   },
+   {
+    "k": "Yerinden edilen",
+    "v": "~1,5 milyon"
+   },
+   {
+    "k": "Çete Bastırma Gücü, mevcut / tavan (12 Ekim)",
+    "v": "1.563 / 5.550"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "Temmuz 2021",
+    "d": "Cumhurbaşkanı Jovenel Moïse suikastla öldürüldü."
+   },
+   {
+    "t": "Eylül 2023",
+    "d": "Rakip çeteler Viv Ansanm ittifakında birleşti."
+   },
+   {
+    "t": "2024 başı",
+    "d": "İttifakın saldırıları Başbakan Ariel Henry’yi istifaya zorladı; haziranda Kenya öncülüğündeki güç geldi."
+   },
+   {
+    "t": "Mayıs 2025",
+    "d": "ABD, Viv Ansanm ve Gran Grif’i yabancı terör örgütü ilan etti."
+   },
+   {
+    "t": "Sonbahar 2025",
+    "d": "BM Güvenlik Konseyi, Kenya öncülüğündeki gücün yerine Çete Bastırma Gücü’nü kurdu."
+   },
+   {
+    "t": "Şubat 2026",
+    "d": "Geçiş konseyinin görevi bitti; Başbakan Fils-Aimé yönetimi tek başına üstlendi."
+   },
+   {
+    "t": "Ekim–Aralık 2026",
+    "d": "Seçimler ertelendi; El Salvador asker gönderdi; Carrefour harekâtı başladı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Mahalle mahalle ağır kayıplı harekât",
+    "ol": "Daha olası",
+    "d": "Güçler bazı noktaları geri alır, ancak tutacak personel yetersiz kalır ve sivil kayıplar sürer."
+   },
+   {
+    "ad": "Çetelerin kırsala kayması",
+    "ol": "Olası",
+    "d": "Başkentte baskı arttıkça Artibonite ve çevre bölgelerde saldırılar artabilir."
+   },
+   {
+    "ad": "2027’de seçim",
+    "ol": "Düşük olasılık",
+    "d": "Güvenlik, kayıt ve finansman koşulları henüz oluşmadı."
+   }
+  ],
+  "izle": [
+   "Carrefour’da sivil kayıplar ve soruşturmalar",
+   "Çete Bastırma Gücü’ne yeni asker",
+   "Yeni seçim takvimi",
+   "Özel askerî şirketlerin rolü"
+  ],
+  "kaynak": [
+   {
+    "ad": "Al Jazeera: BM’nin Carrefour açıklaması (15 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
+   },
+   {
+    "ad": "CFR: Haiti çatışma izleyicisi (Aralık)",
+    "u": "https://www.cfr.org/global-conflict-tracker/conflict/instability-haiti"
+   },
+   {
+    "ad": "BM Haber: çete şiddeti ve ertelenen seçimler (Ekim)",
+    "u": "https://news.un.org/fr/story/2026/10/1159684"
+   },
+   {
+    "ad": "Wikipedia: Çete Bastırma Gücü",
+    "u": "https://en.wikipedia.org/wiki/Gang_Suppression_Force"
+   }
+  ]
+ },
+ {
   "id": "abd",
   "ad": "ABD: ara seçimin ardından",
   "bolge": "Amerika",
@@ -2381,6 +2846,126 @@ const H = [
    {
     "ad": "ABC News: çip ihracatı yasası (21 Aralık)",
     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   }
+  ]
+ },
+ {
+  "id": "gribolge",
+  "ad": "Avrupa’da gri bölge: sabotaj ve gölge filo",
+  "bolge": "Avrupa",
+  "reg": "avrupa",
+  "lon": 24.5,
+  "lat": 57.5,
+  "sev": "gerilim",
+  "kat": [
+   "askeri",
+   "siyasi"
+  ],
+  "ulke": [
+   "428",
+   "233",
+   "616",
+   "276",
+   "246"
+  ],
+  "guncel": "24 Aralık 2026",
+  "ozet": "Letonya, Riga’da Ukrayna’ya yardım toplayan derneğin temmuzda kundaklanmasını Rus askerî istihbaratının (GRU) sipariş ettiğini değerlendiriyor. IISS’e göre Rusya bağlantılı sabotaj eylülde biten bir yılda yaklaşık yüzde 16 arttı. Moskova suçlamaları reddediyor.",
+  "bugun": [
+   "Letonya Devlet Güvenlik Servisi 21 Aralık’ta Tavi draugi derneğinin kundaklanması için üç kişinin tutuklu olduğunu açıkladı: bir İtalyan ve iki Polonya vatandaşı. Mahkeme kararı henüz yok. Almanya’da polis 20 Aralık’ta Ukrayna’da kullanılan İHA’lara parça üreten bir şirketin yakınında yakıcı maddelerle iki Letonyalıyı gözaltına aldı; soruşturmacılar talimatın Rusya’dan gelmiş olabileceğini dışlamıyor.",
+   "IISS verisine göre kundaklama 7’den 14’e, patlayıcı düzenekli olaylar 4’ten 11’e çıktı; olayların yarısından fazlası savunma sanayisi ile ulaşımı hedef aldı. En çok hedef alınan ülkeler Almanya ve Polonya. Eylemlerin çoğu internetten bulunan, kripto parayla ödenen acemi kişilere yaptırılıyor. Kurum, kampanyanın stratejik amacına bugüne kadar ulaşamadığı sonucuna varıyor.",
+   "Denizde, Foreign Policy bir ihbarın Finlandiya Körfezi’ndeki kablolara yönelik bir gölge filo planını önlemiş olabileceğini yazdı; Finlandiya bunu doğrulamadı. Helsinki’de bir mahkeme 5 Kasım’da, iki kabloyu koparan Fitburg gemisinin Rus kaptanına 42 ay hapis verdi; kaptan suçlamayı reddediyor."
+  ],
+  "rakam": [
+   {
+    "k": "Rusya bağlantılı sabotajda yıllık artış (IISS, eylül)",
+    "v": "~%16"
+   },
+   {
+    "k": "Kundaklama, önceki yıl → son yıl",
+    "v": "7 → 14"
+   },
+   {
+    "k": "Patlayıcı düzenekli olay",
+    "v": "4 → 11"
+   },
+   {
+    "k": "AB’nin listelediği gölge filo gemisi",
+    "v": "735"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "2014",
+    "d": "Rusya Kırım’ı işaretsiz askerler ve bilgi harekâtıyla ele geçirdi; “gri bölge” ve “hibrit savaş” kavramları yaygınlaştı."
+   },
+   {
+    "t": "2022",
+    "d": "Rusya’nın Ukrayna’yı işgalinin ardından Avrupa’da Rusya’ya atfedilen sabotaj olayları arttı."
+   },
+   {
+    "t": "Aralık 2024",
+    "d": "Eagle S tankeri EstLink 2 elektrik hattına ve dört iletişim kablosuna zarar verdi; mahkeme Ekim 2025’te davayı düşürdü."
+   },
+   {
+    "t": "31 Aralık 2025",
+    "d": "Fitburg gemisi Helsinki–Tallinn arasındaki iki kabloyu kopardı."
+   },
+   {
+    "t": "19 Temmuz 2026",
+    "d": "Riga’da Tavi draugi derneğinin binası kundaklandı."
+   },
+   {
+    "t": "Kasım 2026",
+    "d": "Letonya ve Polonya’da şüpheliler tutuklandı; IISS sabotaj raporunu yayımladı."
+   },
+   {
+    "t": "20–24 Aralık 2026",
+    "d": "Almanya’da iki kişi gözaltına alındı; Letonya kundaklamayı GRU’ya atfetti; Finlandiya Körfezi iddiası yayımlandı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Düşük yoğunluklu eylemlerin sürmesi",
+    "ol": "Daha olası",
+    "d": "Gözaltılar taktik zorluk yaratıyor, ancak yakalananların yerine yenileri bulunabiliyor."
+   },
+   {
+    "ad": "Can kaybına yol açan büyük bir saldırı",
+    "ol": "Olası",
+    "d": "IISS, patlayıcı kullanımı arttıkça bunun mümkün hâle geldiği uyarısını yapıyor."
+   },
+   {
+    "ad": "Ulaşım düğümleri ve kablolara eş güdümlü saldırı",
+    "ol": "Düşük olasılık",
+    "d": "IISS’in 2029’a kadar uzanan senaryolarından biri; doğrudan NATO krizi doğurabilir."
+   }
+  ],
+  "izle": [
+   "Riga ve Baden-Württemberg soruşturmaları",
+   "Baltık’ta kablo ve gemi olayları",
+   "Gölge filo gemilerinin Rus bayrağına geçmesi",
+   "Savunma sanayisi tesislerine saldırılar"
+  ],
+  "kaynak": [
+   {
+    "ad": "S Ziņas: Letonya’nın GRU değerlendirmesi (21 Aralık)",
+    "u": "https://szinas.com/en/kriminalzinas/latvia-poland-detain-three-tavi-draugi-arson-russian-military-intelligence/"
+   },
+   {
+    "ad": "h.ua: Almanya’da önlenen kundaklama (22 Aralık)",
+    "u": "https://en.h.ua/index.php/2026/12/22/germany-foils-arson-attempt-drone-components-company"
+   },
+   {
+    "ad": "The Defense Post: IISS verileri (28 Kasım)",
+    "u": "https://thedefensepost.com/2026/11/28/iiss-russian-sabotage-europe/"
+   },
+   {
+    "ad": "Nacionale: Finlandiya Körfezi iddiası ve Fitburg kararı (Aralık)",
+    "u": "https://www.nacionale.com/en/articles/did-finland-stop-baltic-sea-cable-sabotage-shadow-fleet-tanker-tip-off"
+   },
+   {
+    "ad": "AB Konseyi: 22. yaptırım paketi (17 Aralık)",
+    "u": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
    }
   ]
  },

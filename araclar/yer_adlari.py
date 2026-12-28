@@ -1,28 +1,42 @@
 #!/usr/bin/env python3
 """
-Sitede gösterilen yer adlarını proje yazımına çevirir.
+Vekalet sayfalarında gösterilen adları proje yazımına çevirir.
 
-"Turkey" yerine "Türkiye" yazılır; Türkiye için "Kurdistan" yerine "Southeast"
-kullanılır. Irak ve İran'da "Kurdistan" resmî bölge/eyalet adı olduğundan kalır.
-UCDP/ESD kaynaklı ham adlar (indirilebilir CSV'ler) olduğu gibi kalır; bu betik
-yalnızca vekalet sayfalarının okuduğu JSON'ları değiştirir. O dosyalar yeniden
+"Turkey" yerine "Türkiye" yazılır. UCDP'nin "Ülke: Kurdistan" biçimindeki çatışma
+adlarında bölge yerine kayıttaki isyancı örgütler yazılır ("Türkiye: PKK").
+İndirilebilir CSV'lerdeki ham adlar olduğu gibi kalır. JSON'lar yeniden
 üretildiğinde en son bu çalıştırılır: python3 araclar/yer_adlari.py
 """
+import json
 import pathlib
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "public/vekalet/data"
-ADLAR = [
-    ("Turkey: Kurdistan", "Türkiye: Southeast"),
-    ("Turkey", "Türkiye"),
-]
 
-for ad in ("harita.json", "vekalet.json", "yurtlar.json"):
-    p = DATA / ad
-    eski = metin = p.read_text(encoding="utf-8")
-    for a, b in ADLAR:
-        metin = metin.replace(a, b)
-    if "Türkiye: Kurdistan" in metin:
-        raise SystemExit(f"{ad}: Türkiye için 'Kurdistan' ifadesi kaldı")
-    if metin != eski:
-        p.write_text(metin, encoding="utf-8")
-    print(ad, "güncellendi" if metin != eski else "değişmedi")
+
+def yaz(ad, veri, ayrac):
+    metin = json.dumps(veri, ensure_ascii=False, separators=ayrac).replace("Turkey", "Türkiye")
+    if "Kurdistan" in metin:
+        raise SystemExit(f"{ad}: 'Kurdistan' ifadesi kaldı")
+    (DATA / ad).write_text(metin, encoding="utf-8")
+
+
+def oku(ad):
+    return json.loads((DATA / ad).read_text(encoding="utf-8"))
+
+
+def orgutle(konum, orgutler):
+    ulke, _, bolge = konum.partition(": ")
+    return f"{ulke}: {orgutler}" if bolge == "Kurdistan" else konum
+
+
+harita = oku("harita.json")
+for r in harita["links"]:
+    r["loc"] = orgutle(r["loc"], ", ".join(r["reb"]))
+yaz("harita.json", harita, (",", ":"))
+
+vekalet = oku("vekalet.json")
+for r in vekalet["relations"]:
+    r["location"] = orgutle(r["location"], r["isyancilar"])
+yaz("vekalet.json", vekalet, (", ", ": "))
+
+yaz("yurtlar.json", oku("yurtlar.json"), (",", ":"))

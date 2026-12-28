@@ -1,7 +1,11 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "24 December 2026";
+const GUNCELLEME = "28 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "28 December 2026",
+  "d": "Weekly update: the Iran, Ukraine, Lebanon, Yemen and Sudan files were refreshed. In Lebanon, Israel killed Hezbollah’s military commander and struck the Bekaa; the file stays at “fragile”, but the risk of escalation has risen. In Ukraine, the Christmas ceasefire ended with a missile strike on Kyiv. Brent was updated to the 24 December close."
+ },
  {
   "t": "28 December 2026",
   "d": "The Irregular Warfare Atlas is now open. In the Crisis layer, military and irregular topics are now combined under “Conflict”, and there are five new files: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. A new “Science / technology” topic brings files on the AI and chip race, the space race and encryption. The total is now 27 files."
@@ -45,14 +49,6 @@ const DEGISIKLIK = [
  {
   "t": "30 November 2026",
   "d": "The US–China file was raised from “Transition” to “Tension”: on 25 November the USTR proposed new tariffs on China of up to 20% (40% if commitments fall short) over excess capacity; Beijing reserved the right to retaliate."
- },
- {
-  "t": "30 November 2026",
-  "d": "In Yemen the coalition struck Ras Isa and the Houthis declared all Saudi Red Sea ports targets; in Sudan the drone war spread to the Blue Nile. The Kidal information in the Mali file was corrected (the army retook the town on 6–7 October)."
- },
- {
-  "t": "30 November 2026",
-  "d": "Indicators: Brent recorded November’s first weekly gain on 27 November at $95.4; a year error in the IMF inflation note was corrected (4.1%, 2027 forecast)."
  }
 ];
 
@@ -71,9 +67,9 @@ const KURESEL = [
  },
  {
   "k": "Brent crude",
-  "v": "$90.65",
-  "n": "Close on 23 December 2026, ICE February contract · WTI $81.29",
-  "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+  "v": "$90.80",
+  "n": "Close on 24 December 2026, ICE February contract · WTI $80.93 · markets were closed on 25 December",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
  },
  {
   "k": "Türkiye annual CPI",
@@ -174,17 +170,17 @@ const H = [
   "ulke": [
    "364"
   ],
-  "guncel": "24 December 2026",
-  "ozet": "After meeting Eisenkot on 22 December, Trump said there was “no immediate plan” for new strikes on Iran, but that he would decide in January if Iran does not “surrender”. Tanker attacks have spread from Hormuz to waters off Basra; whether Iraq has halted exports is disputed.",
+  "guncel": "28 December 2026",
+  "ozet": "Iran’s nuclear chief Eslami said on 27 December that nuclear work would continue “stronger than before”; Trump questioned the remark. Tanker attacks in the Gulf continue: tankers were hit off Jubail on 25 December and off the Saudi coast and in Hormuz on 27 December.",
   "bugun": [
-   "Attacks at sea have been intense since mid-December. Palaemon Maritime logged 14 incidents in Hormuz, the Gulf of Oman and the Gulf in the week of 14–20 December. Qatar’s Nakilat said its jointly owned LNG carrier Al Shamal was hit by an unidentified object on 22 December; Qatar blamed Iran. On 23 December the tankers Floria, Wildbeast and Stella were hit by drones off Basra. An Iraqi security official said exports had stopped, while oil and port sources said the southern terminals were still working. Iran’s claim that four tankers struck mines the same day has not been independently confirmed.",
+   "Attacks at sea have been intense since mid-December. UKMTO said a Saudi tanker was hit 66 nautical miles northeast of Jubail on 25 December; the fire was put out and the crew are safe. On 27 December two more tankers were struck by unknown projectiles, one off Saudi Arabia and one while transiting Hormuz. The Revolutionary Guards claimed four more tankers hit mines on 25 December; Washington disputes Iran’s earlier mine claims. Qatar has written to the UN Secretary-General and the Security Council over the Al Shamal LNG carrier, hit on 22 December.",
    "US Central Command (CENTCOM) disabled the Panama-flagged Ken G in the Gulf of Oman on 22 December, saying it was trying to run the blockade; since July 175 ships have been turned back and eight disabled. On 21 December a strike on a vehicle in Iraq’s Dhi Qar province killed four people, including Iranians and a Kataeb Hezbollah commander. Tehran blamed the US and the Revolutionary Guards promised a “decisive and harsh” response; Washington has not claimed responsibility.",
-   "Diplomacy shows limited movement: the UN reported “progress” on a mechanism for safe passage through Hormuz, and Qatar continues to mediate. Eisenkot said the US and Israel will set up a joint strategic team on Iran. Brent rose to $93.90 on 22 December, then settled at $90.65 on 23 December."
+   "There is no movement in diplomacy. Mohammad Eslami, head of Iran’s Atomic Energy Organisation, said on 27 December that nuclear work would continue “stronger than before”, with no cut in pace or scale; Trump asked on Truth Social, “What is that all about?” Iran condemned Israel’s killing of a Hezbollah commander as a “terrorist act”. Brent settled at $90.80 on 24 December before markets closed for Christmas."
   ],
   "rakam": [
    {
-    "k": "Length of the war (23 December)",
-    "v": "299 days"
+    "k": "Length of the war (28 December)",
+    "v": "304 days"
    },
    {
     "k": "Ship incidents in the Gulf and Hormuz, 14–20 December",
@@ -195,8 +191,8 @@ const H = [
     "v": "175 / 8"
    },
    {
-    "k": "Brent (23 December settlement)",
-    "v": "$90.65"
+    "k": "Brent (24 December settlement)",
+    "v": "$90.80"
    }
   ],
   "gecmis": [
@@ -243,6 +239,10 @@ const H = [
    {
     "t": "14–23 December 2026",
     "d": "Tanker attacks spread to waters off Basra; a strike in Iraq that killed Iranians drew threats of retaliation; Trump put off his decision on Iran to January."
+   },
+   {
+    "t": "24–27 December 2026",
+    "d": "New tanker attacks off Jubail and in Hormuz; Iran claimed four tankers hit mines; Eslami said nuclear work would speed up."
    }
   ],
   "gelecek": [
@@ -270,6 +270,14 @@ const H = [
   ],
   "kaynak": [
    {
+    "ad": "Khaleej Times: developments on 27 December",
+    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
+   },
+   {
+    "ad": "Gulf News: Kuwait drone attacks and Hormuz (26 December)",
+    "u": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+   },
+   {
     "ad": "Gulf News: key updates (23 December)",
     "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
    },
@@ -288,10 +296,6 @@ const H = [
    {
     "ad": "Palaemon Maritime: 14–20 December report",
     "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
-   },
-   {
-    "ad": "Global Oil Shock: Brent and Basra (23 December)",
-    "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
    }
   ]
  },
@@ -312,29 +316,29 @@ const H = [
    "804",
    "643"
   ],
-  "guncel": "24 December 2026",
-  "ozet": "A US-brokered 48-hour Christmas ceasefire began overnight into 24 December and runs to the end of 25 December; two more pauses are planned for New Year and Orthodox Christmas. Russian attacks killed at least 20 people in the roughly 24 hours before it began; talks on a lasting peace have made no progress.",
+  "guncel": "28 December 2026",
+  "ozet": "The first holiday ceasefire ended as 26 December began, and Russia immediately struck Kyiv with ballistic missiles, cutting power and water in parts of the city. Each side accused the other of thousands of violations during the truce; the next pauses are on 31 December–1 January and 6–7 January.",
   "bugun": [
-   "The truce was agreed after Trump spoke separately with Putin and Zelensky on 11 December; it covers the front line and long-range strikes. Both sides say they will respond to violations. Kyiv and its Western allies had wanted a single uninterrupted truce, which Moscow rejected. On the day before it began, 11 people were killed in Zaporizhzhia and at least five in Kyiv; Russia claimed to have shot down more than 850 Ukrainian drones.",
-   "On 15 December the largest prisoner exchange of the war began with 500 from each side; it is due to cover 3,404 people in total. At the G20 summit in Miami (14–15 December) Trump accused Zelensky of dragging out the war; Putin took part remotely. On 16 December Zelensky said Trump was “taking Russia’s side”. The EU put off its decision on a €45 billion loan to 21 January but paid out about €3 billion.",
-   "ISW says Russia has been systematically striking bridges over the Dnipro since October; traffic on the Kremenchuk bridge was temporarily halted on 22 December. The Kostiantynivka direction saw 43 assaults in one day, the most since late September. Ukraine struck the Kerch Bridge on 20 December, for the second time in three days; Russia suspended rail traffic, and limited commuter trains resumed on 21 December."
+   "Russia and Ukraine agreed to three separate holiday ceasefires: 24–25 December, 31 December–1 January and 6–7 January. Kyiv had proposed one unbroken truce from 24 December to 8 January; Moscow said it never received the proposal. Ukraine’s General Staff said Russia violated the ceasefire 7,383 times on 24–25 December, 6,213 of them with drone strikes. Russia’s Defence Ministry claimed Ukraine committed 3,556 violations.",
+   "The truce ended as 26 December began; air-raid alerts sounded across the country within an hour and Kyiv was hit by ballistic missiles. One person was killed and 13 injured in the Desnianskyi district; Mayor Klitschko said power and water were cut in parts of the city. Russia said it struck Kyiv’s Darnytsia combined heat and power plant. One person was killed in Zaporizhzhia; Russia claimed it downed 87 Ukrainian drones overnight.",
+   "On 15 December the largest prisoner exchange of the war began with 500 from each side; it is due to cover 3,404 people in total. At the G20 summit in Miami (14–15 December) Trump accused Zelensky of dragging out the war; Putin took part remotely. On 16 December Zelensky said Trump was “taking Russia’s side”. The EU put off its decision on a €45 billion loan to 21 January but paid out about €3 billion."
   ],
   "rakam": [
    {
-    "k": "Christmas ceasefire",
-    "v": "48 hours (to end of 25 December)"
+    "k": "Truce violations counted by Ukraine (24–25 December)",
+    "v": "7,383"
    },
    {
-    "k": "Killed in the ~24 hours before the truce",
-    "v": "20+"
+    "k": "Violations counted by Russia",
+    "v": "3,556"
    },
    {
     "k": "Prisoners covered by the exchange (total)",
     "v": "3,404"
    },
    {
-    "k": "Assaults in one day, Kostiantynivka direction (22 December)",
-    "v": "43"
+    "k": "Next ceasefires",
+    "v": "31 December–1 January, 6–7 January"
    }
   ],
   "gecmis": [
@@ -377,6 +381,10 @@ const H = [
    {
     "t": "11–24 December 2026",
     "d": "Three holiday ceasefires were agreed through Trump’s mediation and the first began; the largest prisoner exchange of the war got under way; the Kerch Bridge was hit again."
+   },
+   {
+    "t": "25–26 December 2026",
+    "d": "The Christmas ceasefire ended amid mutual accusations of violations; Russia then struck Kyiv with missiles, cutting power and water."
    }
   ],
   "gelecek": [
@@ -408,6 +416,10 @@ const H = [
    "Strikes on the Dnipro bridges and the Kerch Bridge"
   ],
   "kaynak": [
+   {
+    "ad": "Meduza: Kyiv attacked as soon as the truce ended (26 December)",
+    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+   },
    {
     "ad": "Al Jazeera: Christmas ceasefire begins (24 December)",
     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
@@ -576,20 +588,21 @@ const H = [
   "ulke": [
    "422"
   ],
-  "guncel": "23 December 2026",
-  "ozet": "Hezbollah held its largest anti-government rally yet in Beirut on 20 December; two people were killed when shots were fired at supporters on their way home. On 18 December the UN Security Council adopted Resolution 2844, ending UNIFIL’s mandate on 31 December and setting terms for its withdrawal.",
+  "guncel": "28 December 2026",
+  "ozet": "Israel killed Hezbollah’s military commander Mohammad Ali Sharaf (Hajj Abu Issa) south of Beirut on the night of 26 December and launched a wave of air strikes on the Bekaa on 27 December. President Aoun called the attacks a “dangerous escalation”; Hezbollah said it would announce its response later.",
   "bugun": [
-   "The protests that began on 1 December entered their 23rd day. Hezbollah wants the government to reverse decisions banning its military activities and sending the explosives case to the Judicial Council. People returning from the 20 December rally were shot at near the Cola roundabout; two security officials said two were killed and five wounded, and the army said it had arrested the gunman. Roads were blocked again on 23 December; Prime Minister Salam held an emergency meeting and ordered a firmer approach. The Amal Movement did not join the 20 December rally.",
-   "Euronews reports that Israel warned through mediators that it would respond harshly if Hezbollah tried to seize state institutions. Asharq Al-Awsat wrote that negotiations with Israel are expected to resume in January. Resolution 2844 passed with 13 votes, China and Russia abstaining: UNIFIL’s liquidation must begin by 31 December 2027, and the Council intends to decide on future support by 31 March 2027."
+   "An Israeli air strike south of Beirut on the night of 26 December killed Hezbollah’s military commander Mohammad Ali Sharaf and two other people; Lebanon’s health ministry said a child and his mother were wounded. Israel describes Sharaf as Hezbollah’s chief of staff; Al Jazeera says he is the first commander of that rank killed since Abu Ali Tabatabai in 2025. On 27 December Israel issued its first displacement warning in months and destroyed a building in Nabi Chit in the Bekaa; shelling also continued in the Tyre and Nabatieh districts.",
+   "President Aoun condemned the attacks as a breach of sovereignty and a “dangerous escalation”, and restated Lebanon’s commitment to diplomacy. Hezbollah suspended the sit-in blocking the Beirut airport road so supporters could attend the funeral; the blockade had halted flights until midday. Prime Minister Eisenkot said assassinations would continue in Gaza and Lebanon; Israel’s Channel 14 said troops were moved to an offensive posture. UNIFIL’s mandate ends on 31 December.",
+   "The protests that began on 1 December entered their 23rd day. Hezbollah wants the government to reverse decisions banning its military activities and sending the explosives case to the Judicial Council. People returning from the 20 December rally were shot at near the Cola roundabout; two security officials said two were killed and five wounded, and the army said it had arrested the gunman. Roads were blocked again on 23 December; Prime Minister Salam held an emergency meeting and ordered a firmer approach. The Amal Movement did not join the 20 December rally."
   ],
   "rakam": [
    {
-    "k": "Length of the protests (23 December)",
-    "v": "23 days"
+    "k": "Hezbollah commander killed",
+    "v": "Mohammad Ali Sharaf (26 December)"
    },
    {
-    "k": "Killed / wounded in the 20 December shooting",
-    "v": "2 / 5"
+    "k": "Length of anti-government protests (27 December)",
+    "v": "27 days"
    },
    {
     "k": "End of UNIFIL’s mandate",
@@ -640,6 +653,10 @@ const H = [
    {
     "t": "18–23 December 2026",
     "d": "The UN Security Council set terms for UNIFIL’s withdrawal; Hezbollah held its largest rally and two people were killed; the government ordered a firmer approach."
+   },
+   {
+    "t": "26–27 December 2026",
+    "d": "Israel killed Hezbollah’s military commander south of Beirut and struck the Bekaa; Aoun called it a “dangerous escalation”."
    }
   ],
   "gelecek": [
@@ -666,6 +683,14 @@ const H = [
    "The Security Council decision due by 31 March 2027"
   ],
   "kaynak": [
+   {
+    "ad": "Al Jazeera: Hezbollah commander killed, Bekaa struck (27 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+   },
+   {
+    "ad": "NPR: Israel kills Hezbollah’s military chief (27 December)",
+    "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+   },
    {
     "ad": "Euronews: Hezbollah protests and Israeli warning (23 December)",
     "u": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
@@ -704,9 +729,10 @@ const H = [
    "887",
    "682"
   ],
-  "guncel": "24 December 2026",
-  "ozet": "On 24 December the Houthis claimed hits on the Yanbu refinery and energy sites in Riyadh; the coalition said it shot down a ballistic missile and several drones. The siege of Taiz is tightening; ACLED has recorded at least 13,000 deaths this year.",
+  "guncel": "28 December 2026",
+  "ozet": "The coalition said on 27 December that the Houthis targeted a power transformer in Jeddah, and the Houthis claimed the attack; the coalition hit back with air strikes. According to a UAE statement condemning it, an attack on Riyadh on 26 December killed two people and injured 24.",
   "bugun": [
+   "The attacks have spread to western Saudi Arabia. The coalition said on 27 December that the Houthis targeted a power transformer in Jeddah and that it downed two drones; the Houthis claimed the attack that night. The coalition released footage of strikes on Houthi targets the same day; Houthi television said a Saudi strike killed 11 people, Reuters reported. The UAE condemned an attack on Riyadh on 26 December that it said killed two people and injured 24. Etihad extended its cancellation of flights to Riyadh and Dammam.",
    "The exchange of strikes has hardened. On 20 December a projectile hit the refinery pier at Jazan, killing one person. On 24 December the Houthis claimed to have started a fire at the Yanbu refinery; the coalition said it intercepted drones heading for Riyadh and a missile fired at the east of the country, with debris injuring no one. The Houthis say Saudi aircraft carried out 156 airstrikes in Yemen; Al Jazeera could not verify either side’s claims. On 22 December the Houthis said at least 19 people were killed in a strike on an encampment outside Sana’a.",
    "On the ground, military sources say the Houthis took al-Arous at the summit of Jabal Sabr, overlooking Taiz; government forces hold the surrounding hills. The UN says one million people in Taiz are cut off from basic supplies; more than 400,000 have been displaced since August. The US approved a $12 billion missile-warning system sale to Saudi Arabia."
   ],
@@ -764,6 +790,10 @@ const H = [
    {
     "t": "19–24 December 2026",
     "d": "The Jazan pier was hit, killing one; the Houthis said they targeted energy sites in Yanbu and Riyadh; they were reported to have taken the summit of Jabal Sabr at Taiz."
+   },
+   {
+    "t": "26–27 December 2026",
+    "d": "An attack on Riyadh killed two people; the Houthis struck a power facility in Jeddah and the coalition answered with air strikes."
    }
   ],
   "gelecek": [
@@ -795,6 +825,10 @@ const H = [
    "How diplomacy with Iran affects the Houthis"
   ],
   "kaynak": [
+   {
+    "ad": "Khaleej Times: Houthis hit Jeddah power facility (27 December)",
+    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
+   },
    {
     "ad": "Al Jazeera: Houthis claim hits on energy sites (24 December)",
     "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
@@ -1082,11 +1116,11 @@ const H = [
   "ulke": [
    "729"
   ],
-  "guncel": "23 December 2026",
+  "guncel": "28 December 2026",
   "ozet": "The army says it is advancing in North and West Kordofan and that senior RSF commanders have defected; Chief of Staff Yasir al-Atta said in Ed Damazin on 21 December that it would fight until the RSF is defeated. The UN Security Council extended the Darfur sanctions regime to 12 February 2027.",
   "bugun": [
    "The army said it retook Abu Zaeima in North Kordofan on 8 December and is advancing towards En Nahud, Abu Zabad and Ghubaysh in West Kordofan. These are army claims. A local emergency group said 24 civilians were killed in En Nahud in two days. In Blue Nile the army says the RSF has lost ground it had captured in the south, and that a new phase of operations is being prepared.",
-   "The army closed a 265 km stretch of the border with Ethiopia; the RSF renewed drone attacks on an army unit in Basinda. A rights group said drone strikes on Nyala on 19 December killed at least 13 civilians. The UN human rights office says drones killed more than 1,630 civilians between January and October, over 70 percent of documented conflict-related civilian deaths.",
+   "The army closed a 265 km stretch of the border with Ethiopia; the RSF renewed drone attacks on an army unit in Basinda. A rights group said drone strikes on Nyala on 19 December killed at least 13 civilians. The UN human rights office says drones killed more than 1,630 civilians between January and October, over 70 percent of documented conflict-related civilian deaths. Sudan Tribune reported that a drone strike on two commercial vehicles in Um Kaddada, North Darfur, on 23 December killed 16 civilians, according to the RSF-affiliated health ministry, which blamed the army; the figure has not been independently verified. The army has stepped up air operations in Darfur and Kordofan in recent weeks.",
    "The Council adopted Resolution 2841 unanimously, but proposed curbs on drone supplies were dropped from the text. Neither side has accepted the humanitarian truce sought by the US."
   ],
   "rakam": [
@@ -1143,6 +1177,10 @@ const H = [
    {
     "t": "8–23 December 2026",
     "d": "The army said it retook Abu Zaeima; the UN sanctions regime was extended by two months; the border with Ethiopia was closed; drone strikes on Nyala killed at least 13 civilians."
+   },
+   {
+    "t": "23 December 2026",
+    "d": "A drone strike at Um Kaddada in North Darfur killed 16 civilians, according to the RSF."
    }
   ],
   "gelecek": [
@@ -1169,6 +1207,10 @@ const H = [
    "The sanctions regime expiring on 12 February"
   ],
   "kaynak": [
+   {
+    "ad": "Sudan Tribune: drone strike at Um Kaddada (23 December)",
+    "u": "https://sudantribune.com/article/322681"
+   },
    {
     "ad": "The Guardian Nigeria: army advances and defections (22 December)",
     "u": "https://guardian.ng/news/world/africa/army-advances-in-kordofan-blue-nile-as-senior-rsf-officers-defect/"

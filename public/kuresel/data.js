@@ -1,6 +1,10 @@
-const GUNCELLEME = "24 Aralık 2026";
+const GUNCELLEME = "28 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "28 Aralık 2026",
+  "d": "Haftalık güncelleme: İran, Ukrayna, Lübnan, Yemen ve Sudan dosyaları yenilendi. Lübnan’da İsrail Hizbullah’ın askerî komutanını öldürdü ve Bekaa’yı vurdu; dosya “kırılgan” düzeyinde tutuldu, ancak tırmanma riski yükseldi. Ukrayna’da Noel ateşkesi Kiev’e füze saldırısıyla bitti. Brent 24 Aralık kapanışıyla güncellendi."
+ },
  {
   "t": "28 Aralık 2026",
   "d": "Gayrinizami Harp Atlası açıldı. Kriz katmanında askerî ve gayrinizami konular “Çatışma” başlığında birleşti, beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Yeni “Bilim / teknoloji” konusuyla yapay zekâ ve çip yarışı, uzay yarışı ve şifreleme dosyaları geldi. Toplam dosya sayısı 27 oldu."
@@ -44,14 +48,6 @@ const DEGISIKLIK = [
  {
   "t": "30 Kasım 2026",
   "d": "ABD–Çin dosyasının düzeyi “Dönüşüm”den “Gerilim”e yükseltildi: USTR 25 Kasım’da aşırı kapasite gerekçesiyle Çin’e %20’ye (taahhüt yetersizse %40’a) kadar yeni vergi önerdi, Pekin misilleme hakkını saklı tuttu."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "Yemen’de koalisyon Ras İsa’yı vurdu, Husiler tüm Suudi Kızıldeniz limanlarını hedef ilan etti; Sudan’da İHA savaşı Mavi Nil’e yayıldı. Mali dosyasındaki Kidal bilgisi düzeltildi (ordu kenti 6–7 Ekim’de geri aldı)."
- },
- {
-  "t": "30 Kasım 2026",
-  "d": "Göstergeler: Brent 27 Kasım’da 95,4 $ ile kasımın ilk haftalık yükselişini kaydetti; IMF enflasyon notundaki yıl hatası düzeltildi (%4,1, 2027 tahmini)."
  }
 ];
 
@@ -70,9 +66,9 @@ const KURESEL = [
  },
  {
   "k": "Brent petrol",
-  "v": "90,65 $",
-  "n": "23 Aralık 2026 kapanışı, ICE şubat vadeli · WTI 81,29 $",
-  "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+  "v": "90,80 $",
+  "n": "24 Aralık 2026 kapanışı, ICE şubat vadeli · WTI 80,93 $ · piyasalar 25 Aralık’ta kapalıydı",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
  },
  {
   "k": "Türkiye yıllık TÜFE",
@@ -173,17 +169,17 @@ const H = [
   "ulke": [
    "364"
   ],
-  "guncel": "24 Aralık 2026",
-  "ozet": "Trump 22 Aralık’ta Eisenkot’la görüşmesinin ardından İran’a yeni saldırı için “acil plan olmadığını” söyledi, ancak İran “teslim olmazsa” ocakta karar vereceğini belirtti. Tanker saldırıları Hürmüz’den Basra açıklarına yayıldı; Irak’ın ihracatı durdurup durdurmadığı tartışmalı.",
+  "guncel": "28 Aralık 2026",
+  "ozet": "İran Atom Enerjisi Kurumu Başkanı Eslami 27 Aralık’ta nükleer çalışmaların “eskisinden güçlü” süreceğini söyledi; Trump bu sözleri sorguladı. Körfez’de tanker saldırıları sürüyor: 25 Aralık’ta Cübeyl açığında, 27 Aralık’ta Suudi kıyısında ve Hürmüz’de birer tanker vuruldu.",
   "bugun": [
-   "Denizdeki saldırılar aralık ortasından beri yoğun. Palaemon Maritime 14–20 Aralık haftasında Hürmüz, Umman Körfezi ve Basra Körfezi’nde 14 olay kaydetti. Katarlı Nakilat, 22 Aralık’ta ortak sahibi olduğu Al Shamal LNG tankerinin kimliği belirsiz bir cisimle vurulduğunu açıkladı; Katar İran’ı sorumlu tuttu. 23 Aralık’ta Basra açığında Floria, Wildbeast ve Stella tankerleri İHA’larla vuruldu. Iraklı bir güvenlik yetkilisi ihracatın durduğunu, petrol ve liman kaynakları ise güney terminallerinin çalıştığını söyledi. İran’ın aynı gün dört tankerin mayına çarptığı iddiası bağımsız olarak doğrulanmadı.",
+   "Denizdeki saldırılar aralık ortasından beri yoğun. UKMTO’ya göre 25 Aralık’ta Cübeyl’in 66 deniz mili kuzeydoğusunda bir Suudi tankeri vuruldu, yangın söndürüldü ve mürettebat güvende. 27 Aralık’ta biri Suudi Arabistan açığında, biri Hürmüz’den geçerken iki tanker daha kimliği belirsiz cisimlerle vuruldu. Devrim Muhafızları 25 Aralık’ta dört tankerin daha mayına çarptığını öne sürdü; Washington İran’ın önceki mayın iddialarına itiraz ediyor. Katar, 22 Aralık’ta vurulan Al Shamal LNG tankeri için BM Genel Sekreteri’ne ve Güvenlik Konseyi’ne başvurdu.",
    "ABD Merkez Kuvvetler Komutanlığı (CENTCOM) 22 Aralık’ta ablukayı delmeye çalıştığını söylediği Panama bayraklı Ken G’yi Umman Körfezi’nde etkisiz hâle getirdi; temmuzdan bu yana 175 gemi geri çevrildi, sekizi etkisiz hâle getirildi. 21 Aralık’ta Irak’ın Zikar ilinde bir araca düzenlenen saldırıda İranlılar ve Ketaib Hizbullah’tan bir komutan dahil dört kişi öldü. Tahran ABD’yi suçladı, Devrim Muhafızları “kararlı ve sert” yanıt sözü verdi; Washington sorumluluğu üstlenmedi.",
-   "Diplomaside sınırlı hareket var: BM, Hürmüz’de güvenli geçiş mekanizması için “ilerleme” bildirdi ve Katar arabuluculuğu sürdürüyor. Eisenkot ABD ile İsrail’in İran için ortak bir stratejik ekip kuracağını söyledi. Brent 22 Aralık’ta 93,90 dolara çıktıktan sonra 23 Aralık’ta 90,65 dolardan kapandı."
+   "Diplomaside hareket yok. İran Atom Enerjisi Kurumu Başkanı Muhammed Eslami 27 Aralık’ta nükleer çalışmaların hız ve ölçek kaybetmeden “eskisinden güçlü” süreceğini söyledi; Trump Truth Social’da “Bu da ne demek?” diye sordu. İran, İsrail’in Hizbullah komutanını öldürmesini “terör eylemi” olarak kınadı. Brent piyasalar Noel’de kapanmadan önce 24 Aralık’ta 90,80 dolardan kapandı."
   ],
   "rakam": [
    {
-    "k": "Savaşın süresi (23 Aralık)",
-    "v": "299 gün"
+    "k": "Savaşın süresi (28 Aralık)",
+    "v": "304 gün"
    },
    {
     "k": "Körfez ve Hürmüz’de gemi olayı, 14–20 Aralık",
@@ -194,8 +190,8 @@ const H = [
     "v": "175 / 8"
    },
    {
-    "k": "Brent (23 Aralık kapanışı)",
-    "v": "90,65 $"
+    "k": "Brent (24 Aralık kapanışı)",
+    "v": "90,80 $"
    }
   ],
   "gecmis": [
@@ -242,6 +238,10 @@ const H = [
    {
     "t": "14–23 Aralık 2026",
     "d": "Tanker saldırıları Basra açıklarına yayıldı; Irak’ta İranlıların öldüğü saldırı misilleme tehdidi doğurdu; Trump İran kararını ocağa bıraktı."
+   },
+   {
+    "t": "24–27 Aralık 2026",
+    "d": "Cübeyl açığında ve Hürmüz’de yeni tanker saldırıları; İran dört tankerin mayına çarptığını iddia etti; Eslami nükleer çalışmaların hızlanacağını söyledi."
    }
   ],
   "gelecek": [
@@ -269,6 +269,14 @@ const H = [
   ],
   "kaynak": [
    {
+    "ad": "Khaleej Times: 27 Aralık gelişmeleri",
+    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
+   },
+   {
+    "ad": "Gulf News: Kuveyt’e İHA saldırıları ve Hürmüz (26 Aralık)",
+    "u": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
+   },
+   {
     "ad": "Gulf News: günün gelişmeleri (23 Aralık)",
     "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
    },
@@ -287,10 +295,6 @@ const H = [
    {
     "ad": "Palaemon Maritime: 14–20 Aralık raporu",
     "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
-   },
-   {
-    "ad": "Global Oil Shock: Brent ve Basra (23 Aralık)",
-    "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
    }
   ]
  },
@@ -311,29 +315,29 @@ const H = [
    "804",
    "643"
   ],
-  "guncel": "24 Aralık 2026",
-  "ozet": "ABD’nin aracılık ettiği 48 saatlik Noel ateşkesi 24 Aralık’a girerken başladı ve 25 Aralık sonuna kadar sürecek; yılbaşı ve Ortodoks Noeli için iki ara daha planlanıyor. Ateşkesten önceki yaklaşık 24 saatte Rus saldırılarında en az 20 kişi öldü; kalıcı barış görüşmelerinde ilerleme yok.",
+  "guncel": "28 Aralık 2026",
+  "ozet": "İlk bayram ateşkesi 26 Aralık’a girerken sona erdi ve Rusya hemen Kiev’i balistik füzelerle vurdu; şehrin bir bölümünde elektrik ve su kesildi. Taraflar ateşkes boyunca binlerce ihlal yapıldığını birbirine yükledi; sıradaki aralar 31 Aralık–1 Ocak ve 6–7 Ocak’ta.",
   "bugun": [
-   "Ateşkes, Trump’ın 11 Aralık’ta Putin ve Zelenski ile ayrı ayrı görüşmesinin ardından kararlaştırıldı; cephe hattını ve uzun menzilli saldırıları kapsıyor. Taraflar ihlale karşılık vereceklerini açıkladı. Kiev ve Batılı müttefikler tek ve kesintisiz bir ateşkes istemiş, Moskova bunu reddetmişti. Ateşkesten önceki günde Zaporijya’da 11, Kiev’de en az 5 kişi öldü; Rusya 850’den fazla Ukrayna İHA’sını düşürdüğünü öne sürdü.",
-   "15 Aralık’ta 500’er esirle, toplam 3.404 kişiyi kapsaması öngörülen savaşın en büyük takası başladı. Miami’deki G20 zirvesinde (14–15 Aralık) Trump, Zelenski’yi savaşı uzatmakla suçladı; Putin zirveye uzaktan katıldı. Zelenski 16 Aralık’ta Trump’ın “Rusya’nın tarafını tuttuğunu” söyledi. AB 45 milyar euroluk kredi kararını 21 Ocak’a bıraktı, ancak yaklaşık 3 milyar euroluk ödeme yaptı.",
-   "ISW’ye göre Rusya ekimden bu yana Dinyeper köprülerini sistematik olarak vuruyor; 22 Aralık’ta Kremençuk köprüsünde trafik geçici olarak durdu. Kostiantınivka yönünde bir günde 43 saldırı kaydedildi; bu, eylül sonundan beri en yüksek sayı. Ukrayna Kerç Köprüsü’nü 20 Aralık’ta üç gün içinde ikinci kez vurdu; Rusya demiryolu geçişini askıya aldı, sınırlı banliyö seferleri 21 Aralık’ta yeniden başladı."
+   "Rusya ile Ukrayna üç ayrı bayram ateşkesinde anlaştı: 24–25 Aralık, 31 Aralık–1 Ocak ve 6–7 Ocak. Kiev 24 Aralık’tan 8 Ocak’a kesintisiz bir ateşkes önermişti; Moskova bu öneriyi almadığını söyledi. Ukrayna Genelkurmayı Rusya’nın 24–25 Aralık’ta ateşkesi 7.383 kez ihlal ettiğini, bunların 6.213’ünün İHA saldırısı olduğunu açıkladı. Rusya Savunma Bakanlığı ise Ukrayna’nın 3.556 ihlal yaptığını öne sürdü.",
+   "Ateşkes 26 Aralık’a girerken bitti; bir saat içinde ülke genelinde hava alarmı verildi ve Kiev balistik füzelerle vuruldu. Desnianskiy ilçesinde bir kişi öldü, 13 kişi yaralandı; Belediye Başkanı Kliçko kentin bir bölümünde elektrik ve su kesildiğini söyledi. Rusya Kiev’deki Darnitsa termik santralini vurduğunu açıkladı. Zaporijya’da bir kişi öldü; Rusya bir gecede 87 Ukrayna İHA’sı düşürdüğünü öne sürdü.",
+   "15 Aralık’ta 500’er esirle, toplam 3.404 kişiyi kapsaması öngörülen savaşın en büyük takası başladı. Miami’deki G20 zirvesinde (14–15 Aralık) Trump, Zelenski’yi savaşı uzatmakla suçladı; Putin zirveye uzaktan katıldı. Zelenski 16 Aralık’ta Trump’ın “Rusya’nın tarafını tuttuğunu” söyledi. AB 45 milyar euroluk kredi kararını 21 Ocak’a bıraktı, ancak yaklaşık 3 milyar euroluk ödeme yaptı."
   ],
   "rakam": [
    {
-    "k": "Noel ateşkesi",
-    "v": "48 saat (25 Aralık sonuna dek)"
+    "k": "Ukrayna’nın saydığı ateşkes ihlali (24–25 Aralık)",
+    "v": "7.383"
    },
    {
-    "k": "Ateşkesten önceki ~24 saatte ölü",
-    "v": "20+"
+    "k": "Rusya’nın saydığı ihlal",
+    "v": "3.556"
    },
    {
     "k": "Takas kapsamındaki esir (toplam)",
     "v": "3.404"
    },
    {
-    "k": "Kostiantınivka yönünde bir günde saldırı (22 Aralık)",
-    "v": "43"
+    "k": "Sıradaki ateşkesler",
+    "v": "31 Aralık–1 Ocak, 6–7 Ocak"
    }
   ],
   "gecmis": [
@@ -376,6 +380,10 @@ const H = [
    {
     "t": "11–24 Aralık 2026",
     "d": "Trump’ın aracılığıyla üç bayram ateşkesi kararlaştırıldı ve ilki başladı; savaşın en büyük esir takası başladı; Kerç Köprüsü yeniden vuruldu."
+   },
+   {
+    "t": "25–26 Aralık 2026",
+    "d": "Noel ateşkesi karşılıklı ihlal suçlamalarıyla sona erdi; Rusya hemen ardından Kiev’i füzelerle vurdu, kentte elektrik ve su kesildi."
    }
   ],
   "gelecek": [
@@ -407,6 +415,10 @@ const H = [
    "Dinyeper köprülerine ve Kerç Köprüsü’ne saldırılar"
   ],
   "kaynak": [
+   {
+    "ad": "Meduza: ateşkes biter bitmez Kiev’e saldırı (26 Aralık)",
+    "u": "https://meduza.io/en/feature/2026/12/26/russia-attacks-kyiv-immediately-after-first-christmas-ceasefire-ends"
+   },
    {
     "ad": "Al Jazeera: Noel ateşkesi başladı (24 Aralık)",
     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes"
@@ -575,20 +587,21 @@ const H = [
   "ulke": [
    "422"
   ],
-  "guncel": "23 Aralık 2026",
-  "ozet": "Hizbullah 20 Aralık’ta Beyrut’ta hükümete karşı bugüne kadarki en büyük gösterisini yaptı; dönüş yolunda açılan ateşte iki kişi öldü. BM Güvenlik Konseyi 18 Aralık’ta UNIFIL’in görevini 31 Aralık’ta bitiren ve çekilmeyi düzenleyen 2844 sayılı kararı kabul etti.",
+  "guncel": "28 Aralık 2026",
+  "ozet": "İsrail 26 Aralık gecesi Beyrut’un güneyinde Hizbullah’ın askerî komutanı Muhammed Ali Şeref’i (Hacı Ebu İsa) öldürdü, 27 Aralık’ta Bekaa’ya bir dizi hava saldırısı yaptı. Cumhurbaşkanı Avn saldırıları “tehlikeli tırmanma” olarak nitelendirdi; Hizbullah yanıtını sonra açıklayacağını söyledi.",
   "bugun": [
-   "1 Aralık’ta başlayan eylemler 23. gününe girdi. Hizbullah, askerî faaliyetlerini yasaklayan kararların ve patlayıcı sevkiyatı dosyasının Adalet Divanı’na gönderilmesinin geri alınmasını istiyor. 20 Aralık’taki gösteriden dönenlere Cola kavşağında ateş açıldı; iki güvenlik yetkilisine göre iki kişi öldü, beş kişi yaralandı, ordu saldırganı yakaladığını açıkladı. 23 Aralık’ta yollar yeniden kapatıldı; Başbakan Selam acil toplantı yapıp daha sert tutum talimatı verdi. Emel Hareketi 20 Aralık’taki gösteriye katılmadı.",
-   "Euronews’e göre İsrail, Hizbullah’ın devlet kurumlarını ele geçirmeye çalışması hâlinde sert karşılık vereceği uyarısını arabulucularla iletti. Şarku’l Avsat, İsrail’le müzakerelerin ocakta yeniden başlamasının beklendiğini yazdı. 2844 sayılı karar 13 oyla, Çin ve Rusya’nın çekimserliğiyle geçti: UNIFIL’in tasfiyesi en geç 31 Aralık 2027’de başlayacak, Konsey sonraki destek biçimine 31 Mart 2027’ye kadar karar verecek."
+   "İsrail 26 Aralık gecesi Beyrut’un güneyine düzenlediği hava saldırısında Hizbullah’ın askerî komutanı Muhammed Ali Şeref’i ve iki kişiyi öldürdü; Lübnan Sağlık Bakanlığı’na göre bir çocuk ve annesi yaralandı. İsrail Şeref’i Hizbullah’ın genelkurmay başkanı olarak tanımlıyor; Al Jazeera’ya göre bu, 2025’teki Ebu Ali Tabatabai’den sonra bu rütbede öldürülen ilk komutan. 27 Aralık’ta İsrail aylardır ilk kez tahliye uyarısı verdi ve Bekaa’daki Nebi Şit’te bir binayı yıktı; Sur ve Nebatiye ilçelerinde de bombardıman sürdü.",
+   "Cumhurbaşkanı Avn saldırıları egemenlik ihlali ve “tehlikeli tırmanma” olarak kınadı, diplomasiye bağlılığı yineledi. Hizbullah, cenazeye katılım için Beyrut havalimanı yolunu kapatan oturma eylemini askıya aldı; eylem uçuşları öğlene kadar durdurmuştu. Başbakan Eisenkot suikastların Gazze ve Lübnan’da süreceğini söyledi; İsrail’in Kanal 14’üne göre birlikler saldırı düzenine geçirildi. UNIFIL’in görevi 31 Aralık’ta bitiyor.",
+   "1 Aralık’ta başlayan eylemler 23. gününe girdi. Hizbullah, askerî faaliyetlerini yasaklayan kararların ve patlayıcı sevkiyatı dosyasının Adalet Divanı’na gönderilmesinin geri alınmasını istiyor. 20 Aralık’taki gösteriden dönenlere Cola kavşağında ateş açıldı; iki güvenlik yetkilisine göre iki kişi öldü, beş kişi yaralandı, ordu saldırganı yakaladığını açıkladı. 23 Aralık’ta yollar yeniden kapatıldı; Başbakan Selam acil toplantı yapıp daha sert tutum talimatı verdi. Emel Hareketi 20 Aralık’taki gösteriye katılmadı."
   ],
   "rakam": [
    {
-    "k": "Eylemlerin süresi (23 Aralık)",
-    "v": "23 gün"
+    "k": "Öldürülen Hizbullah komutanı",
+    "v": "Muhammed Ali Şeref (26 Aralık)"
    },
    {
-    "k": "20 Aralık saldırısında ölü / yaralı",
-    "v": "2 / 5"
+    "k": "Hükümete karşı eylemlerin süresi (27 Aralık)",
+    "v": "27 gün"
    },
    {
     "k": "UNIFIL görevinin sonu",
@@ -639,6 +652,10 @@ const H = [
    {
     "t": "18–23 Aralık 2026",
     "d": "BM Güvenlik Konseyi UNIFIL’in çekilmesini düzenledi; Hizbullah en büyük gösterisini yaptı, iki kişi öldürüldü; hükümet daha sert tutum kararı aldı."
+   },
+   {
+    "t": "26–27 Aralık 2026",
+    "d": "İsrail Hizbullah’ın askerî komutanını Beyrut’un güneyinde öldürdü ve Bekaa’ya saldırdı; Avn “tehlikeli tırmanma” dedi."
    }
   ],
   "gelecek": [
@@ -665,6 +682,14 @@ const H = [
    "Güvenlik Konseyi’nin 31 Mart 2027’ye kadar vereceği karar"
   ],
   "kaynak": [
+   {
+    "ad": "Al Jazeera: Hizbullah komutanı öldürüldü, Bekaa vuruldu (27 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander"
+   },
+   {
+    "ad": "NPR: İsrail Hizbullah’ın askerî şefini öldürdü (27 Aralık)",
+    "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+   },
    {
     "ad": "Euronews: Hizbullah eylemleri ve İsrail uyarısı (23 Aralık)",
     "u": "https://www.euronews.com/2026/12/23/hezbollah-plans-further-escalation-amid-israeli-warnings-sources-tell-euronews"
@@ -703,9 +728,10 @@ const H = [
    "887",
    "682"
   ],
-  "guncel": "24 Aralık 2026",
-  "ozet": "Husiler 24 Aralık’ta Yanbu rafinerisini ve Riyad’daki enerji tesislerini vurduklarını öne sürdü; koalisyon bir balistik füze ve birkaç İHA düşürdüğünü açıkladı. Taiz’de kuşatma daralıyor; ACLED bu yıl en az 13 bin ölüm kaydetti.",
+  "guncel": "28 Aralık 2026",
+  "ozet": "Koalisyon 27 Aralık’ta Husilerin Cidde’de bir elektrik trafosunu hedef aldığını açıkladı, Husiler saldırıyı üstlendi; koalisyon karşılık olarak hava saldırıları yaptı. BAE’nin kınama açıklamasına göre 26 Aralık’ta Riyad’a yönelik saldırıda iki kişi öldü, 24 kişi yaralandı.",
   "bugun": [
+   "Saldırılar Suudi Arabistan’ın batısına yayıldı. Koalisyon 27 Aralık’ta Husilerin Cidde’deki bir elektrik trafosunu hedef aldığını, iki İHA’yı düşürdüğünü açıkladı; Husiler gece saldırıyı üstlendi. Koalisyon aynı gün Husi hedeflerine hava saldırılarının görüntülerini yayımladı; Reuters’ın aktardığına göre Husi televizyonu bir Suudi saldırısında 11 kişinin öldüğünü bildirdi. BAE, 26 Aralık’ta Riyad’a yönelik saldırıda iki kişinin öldüğünü, 24 kişinin yaralandığını açıklayarak kınadı. Etihad Riyad ve Dammam uçuşlarının iptalini uzattı.",
    "Karşılıklı saldırılar sertleşti. 20 Aralık’ta Cizan’daki rafineri iskelesine isabet eden bir mermi bir kişiyi öldürdü. Husiler 24 Aralık’ta Yanbu rafinerisinde yangın çıkardıklarını öne sürdü; koalisyon Riyad’a yönelen İHA’ları ve ülkenin doğusuna atılan bir füzeyi önlediğini, enkazın kimseyi yaralamadığını açıkladı. Husilere göre Suudi uçakları Yemen’de 156 hava saldırısı yaptı; Al Jazeera iki tarafın iddialarını da doğrulayamadı. Husiler 22 Aralık’ta Sana dışındaki bir yerleşime saldırıda en az 19 kişinin öldüğünü bildirdi.",
    "Kara cephesinde askerî kaynaklar Husilerin Taiz’e hâkim Sabir Dağı’nın zirvesindeki El-Arus’u aldığını söylüyor; hükümet güçleri çevredeki tepeleri tutuyor. BM’ye göre Taiz’de bir milyon kişi temel ihtiyaçlardan kopuk; ağustostan beri 400 binden fazla kişi yerinden edildi. ABD, Suudi Arabistan’a 12 milyar dolarlık füze uyarı sistemi satışına onay verdi."
   ],
@@ -763,6 +789,10 @@ const H = [
    {
     "t": "19–24 Aralık 2026",
     "d": "Cizan iskelesi vuruldu, bir kişi öldü; Husiler Yanbu ve Riyad’daki enerji tesislerini hedef aldıklarını açıkladı; Taiz’de Sabir Dağı’nın zirvesini aldıkları bildirildi."
+   },
+   {
+    "t": "26–27 Aralık 2026",
+    "d": "Riyad’a saldırıda iki kişi öldü; Husiler Cidde’de bir elektrik tesisini vurdu, koalisyon hava saldırılarıyla karşılık verdi."
    }
   ],
   "gelecek": [
@@ -794,6 +824,10 @@ const H = [
    "İran hattındaki diplomasinin Husilere etkisi"
   ],
   "kaynak": [
+   {
+    "ad": "Khaleej Times: Husiler Cidde’deki elektrik tesisini vurdu (27 Aralık)",
+    "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
+   },
    {
     "ad": "Al Jazeera: Husiler enerji tesislerini vurduklarını öne sürdü (24 Aralık)",
     "u": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
@@ -1081,11 +1115,11 @@ const H = [
   "ulke": [
    "729"
   ],
-  "guncel": "23 Aralık 2026",
+  "guncel": "28 Aralık 2026",
   "ozet": "Ordu Kuzey ve Batı Kordofan’da ilerlediğini, üst düzey HDK komutanlarının saf değiştirdiğini açıkladı; Genelkurmay Başkanı Yasir el-Atta 21 Aralık’ta Ed-Damazin’de HDK yenilene kadar savaşacaklarını söyledi. BM Güvenlik Konseyi Darfur yaptırım rejimini 12 Şubat 2027’ye uzattı.",
   "bugun": [
    "Ordu 8 Aralık’ta Kuzey Kordofan’daki Ebu Zaima’yı geri aldığını, Batı Kordofan’da En-Nuhud, Ebu Zebed ve Gubeyş yönünde ilerlediğini bildirdi. Bu açıklamalar ordu kaynaklı. Yerel bir acil yardım birimine göre En-Nuhud’da iki günde 24 sivil öldü. Mavi Nil’de ordu HDK’nin güneyde ele geçirdiği yerlerin bir kısmını kaybettiğini belirtiyor ve yeni bir harekât aşamasına hazırlandığını söylüyor.",
-   "Ordu, Etiyopya sınırının 265 kilometrelik bölümünü kapattı; HDK, Basinda’daki ordu birliğine İHA saldırılarını yeniledi. Nyala’da 19 Aralık’taki İHA saldırılarında bir hak örgütüne göre en az 13 sivil öldü. BM insan hakları ofisi, ocak–ekim arasında İHA’ların 1.630’dan fazla sivili öldürdüğünü bildiriyor; bu, belgelenen çatışma kaynaklı sivil ölümlerin yüzde 70’inden fazlası.",
+   "Ordu, Etiyopya sınırının 265 kilometrelik bölümünü kapattı; HDK, Basinda’daki ordu birliğine İHA saldırılarını yeniledi. Nyala’da 19 Aralık’taki İHA saldırılarında bir hak örgütüne göre en az 13 sivil öldü. BM insan hakları ofisi, ocak–ekim arasında İHA’ların 1.630’dan fazla sivili öldürdüğünü bildiriyor; bu, belgelenen çatışma kaynaklı sivil ölümlerin yüzde 70’inden fazlası. Sudan Tribune’a göre 23 Aralık’ta Kuzey Darfur’un Um Keddade bölgesinde iki ticari araca isabet eden İHA saldırısında, HDK’ye bağlı sağlık bakanlığının açıklamasına göre 16 sivil öldü; bakanlık orduyu suçladı, rakam bağımsız olarak doğrulanmadı. Ordu son haftalarda Darfur ve Kordofan’da hava harekâtını artırdı.",
    "Konsey 2841 sayılı kararı oybirliğiyle kabul etti, ancak İHA tedarikine yönelik kısıtlama önerileri metinden çıkarıldı. ABD’nin istediği insani ateşkes için taraflardan kabul gelmedi."
   ],
   "rakam": [
@@ -1142,6 +1176,10 @@ const H = [
    {
     "t": "8–23 Aralık 2026",
     "d": "Ordu Ebu Zaima’yı geri aldığını açıkladı; BM yaptırım rejimi iki ay uzatıldı; Etiyopya sınırı kapatıldı; Nyala’ya İHA saldırılarında en az 13 sivil öldü."
+   },
+   {
+    "t": "23 Aralık 2026",
+    "d": "Kuzey Darfur’da Um Keddade’de İHA saldırısında HDK’ye göre 16 sivil öldü."
    }
   ],
   "gelecek": [
@@ -1168,6 +1206,10 @@ const H = [
    "12 Şubat’ta sona erecek yaptırım rejimi"
   ],
   "kaynak": [
+   {
+    "ad": "Sudan Tribune: Um Keddade’de İHA saldırısı (23 Aralık)",
+    "u": "https://sudantribune.com/article/322681"
+   },
    {
     "ad": "The Guardian Nigeria: ordunun ilerleyişi ve saf değiştirmeler (22 Aralık)",
     "u": "https://guardian.ng/news/world/africa/army-advances-in-kordofan-blue-nile-as-senior-rsf-officers-defect/"

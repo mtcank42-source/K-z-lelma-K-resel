@@ -4,7 +4,7 @@ const GUNCELLEME = "24 December 2026";
 const DEGISIKLIK = [
  {
   "t": "28 December 2026",
-  "d": "The Irregular Warfare Atlas is now open. The Crisis layer gained an “Irregular warfare” topic and five new files: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. The total is now 24 files."
+  "d": "The Irregular Warfare Atlas is now open. In the Crisis layer, military and irregular topics are now combined under “Violence”, and there are five new files: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. The total is now 24 files."
  },
  {
   "t": "24 December 2026",
@@ -103,7 +103,7 @@ const SEV = {
 };
 
 const KAT = {
- "askeri": "Military",
+ "askeri": "Violence",
  "siyasi": "Political",
  "ekonomik": "Economic",
  "diplomatik": "Diplomatic",

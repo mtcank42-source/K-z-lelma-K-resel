@@ -1,4 +1,4 @@
-/* Kriz katmanındaki Gayrinizami harp konusu. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
+/* Kriz katmanındaki Şiddet konusu. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
    Denetim düzeyleri kaynaklardan türetilmiş editoryal değerlendirmedir. gayri.js ve gayri_en.js aynı yapıda tutulur. */
 const GAYRI_GUNCELLEME = "28 December 2026";
 

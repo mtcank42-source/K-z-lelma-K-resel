@@ -111,6 +111,28 @@ input[type=range] { width: 100%; accent-color: var(--accent) }
 .kv small { display: block; font: 500 10px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
 .kv b { font: 600 17px var(--mono); font-variant-numeric: tabular-nums }
 
+#result { border-left: 5px solid var(--warn); scroll-margin-top: 70px; gap: 14px }
+#result.blue { border-left-color: var(--blue) } #result.red { border-left-color: var(--red) }
+#result .verdict { display: grid; gap: 4px }
+#result .verdict h2 { font-size: 24px; font-weight: 700; line-height: 1.15; text-transform: none; letter-spacing: .01em; color: var(--ink) }
+#result .verdict p { margin: 0; max-width: 75ch }
+#result h3 { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted) }
+.res-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 24px; align-items: start }
+@media (max-width: 860px) { .res-cols { grid-template-columns: minmax(0, 1fr) } }
+.res-cols > div { display: grid; gap: 10px; min-width: 0 }
+.why { display: grid; gap: 3px; font-size: 13px }
+.why .top { display: flex; justify-content: space-between; gap: 8px }
+.why .top b { font: 600 13px var(--mono); white-space: nowrap }
+.why .axis { position: relative; height: 8px; background: var(--grid); border-radius: 4px; overflow: hidden }
+.why .axis::after { content: ""; position: absolute; inset: 0 auto 0 50%; width: 1px; background: var(--ink) }
+.why .axis i { position: absolute; top: 0; bottom: 0 }
+.why .axis i.blue { left: 50%; background: var(--blue) } .why .axis i.red { right: 50%; background: var(--red) }
+.res-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 13px }
+.res-list li { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 8px }
+.res-list .t { font: 500 12px/1.65 var(--mono); color: var(--muted) }
+.res-list .x { display: grid; gap: 1px }
+.res-act { display: flex; flex-wrap: wrap; gap: 8px }
+#aar { scroll-margin-top: 70px }
 #aar[hidden] { display: none }
 #aar ul { margin: 0; padding-left: 18px; display: grid; gap: 4px }
 .unit-card { position: absolute; left: 8px; bottom: 8px; right: 8px; max-width: 320px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; font-size: 12px; display: grid; gap: 2px; box-shadow: 0 4px 14px rgb(0 0 0 / .12) }
@@ -147,6 +169,16 @@ footer { font-size: 12px; color: var(--muted) }
     <span class="clock" id="clock">T+0 <small>/ 72 saat</small></span>
     <div class="progress"><i id="prog"></i></div>
   </div>
+
+  <section class="panel" id="result" aria-label="Senaryonun sonucu" hidden>
+    <div class="verdict"><span class="eyebrow" id="resWhen"></span><h2 id="resHead"></h2><p id="resLead"></p><p class="hint" id="resCost"></p></div>
+    <div class="res-cols">
+      <div><h3>Neden böyle bitti?</h3><div id="resWhy" style="display:grid;gap:10px"></div><p class="hint">Çubuk sağa uzarsa Mavi, sola uzarsa Kırmızı lehine. Üçünün toplamı farkı verir.</p></div>
+      <div><h3>Kırılma anları</h3><ul class="res-list" id="resTurn"></ul></div>
+      <div><h3>Kararların etkisi</h3><ul class="res-list" id="resDec"></ul><p class="hint" id="resDecNote"></p></div>
+    </div>
+    <div class="res-act"><button type="button" class="primary" id="resDecPlay">Kararları vererek oyna</button><button type="button" id="resDetail">Ayrıntılı değerlendirme</button></div>
+  </section>
 
   <div class="main">
     <section class="panel" aria-label="Durum haritası">
@@ -605,6 +637,7 @@ const SELECTS = [
 
 let current = 0, data = null, sim = null, timer = null, selected = null;
 let editMode = false, wargameMode = false, mcRef = null, mcLast = null, triggeredDecisions = new Set();
+let decisions = [], resultFor = null;
 
 try {
   const saved = JSON.parse(localStorage.getItem("hibrit_custom_scenarios") || "[]");
@@ -648,7 +681,7 @@ function loadScenario(i) {
 
 function restart() {
   stop(); selected = null; $("unitCard").hidden = true;
-  triggeredDecisions = new Set(); $("decisionBox").hidden = true;
+  triggeredDecisions = new Set(); decisions = []; resultFor = null; $("decisionBox").hidden = true; $("result").hidden = true;
   if ($("edDelUnit")) $("edDelUnit").disabled = true;
   sim = new H.Simulation(H.loadScenario(data), Math.max(1, +$("seed").value || 42));
   const t = data.terrain; $("mapMeta").textContent = `${Math.round(sim.sc.size)}×${Math.round(sim.sc.size)} km · ${t.type} · ${t.weather} · kentsel %${t.urban_ratio}`;
@@ -663,25 +696,25 @@ function checkWargameDecision() {
     key = "t18";
     prompt = "T+18 saat harekât değerlendirmesi: sahadaki önceliği nasıl güncelliyorsunuz?";
     choices = [
-      { label: "ROE sıkılaştır (Meşruiyet +10, Sivil etki baskısı ↓)", fn: () => { st.roe = Math.max(0.4, st.roe - 0.15); st.legitimacy = Math.min(1, st.legitimacy + 0.10); sim.log("decision", "blue", "Karar: ROE sıkılaştırıldı, meşruiyet güçlendirildi", 2); } },
-      { label: "Taarruz temposunu artır (ROE +12, Halk desteği -4)", fn: () => { st.roe = Math.min(1, st.roe + 0.12); st.support = Math.max(0, st.support - 0.04); sim.log("decision", "blue", "Karar: Taarruz temposu artırıldı", 2); } },
-      { label: "Stratejik iletişim ve siber savunma önceliği (C2 +10, Bilgi +10)", fn: () => { st.comms = Math.min(1, st.comms + 0.10); st.info = Math.min(1, st.info + 0.10); sim.log("decision", "blue", "Karar: Siber savunma ve karşı-bilgi önceliklendirildi", 2); } },
+      { label: "ROE sıkılaştır (Meşruiyet +10, Sivil etki baskısı ↓)", fn: (sim, st) => { st.roe = Math.max(0.4, st.roe - 0.15); st.legitimacy = Math.min(1, st.legitimacy + 0.10); sim.log("decision", "blue", "Karar: ROE sıkılaştırıldı, meşruiyet güçlendirildi", 2); } },
+      { label: "Taarruz temposunu artır (ROE +12, Halk desteği -4)", fn: (sim, st) => { st.roe = Math.min(1, st.roe + 0.12); st.support = Math.max(0, st.support - 0.04); sim.log("decision", "blue", "Karar: Taarruz temposu artırıldı", 2); } },
+      { label: "Stratejik iletişim ve siber savunma önceliği (C2 +10, Bilgi +10)", fn: (sim, st) => { st.comms = Math.min(1, st.comms + 0.10); st.info = Math.min(1, st.info + 0.10); sim.log("decision", "blue", "Karar: Siber savunma ve karşı-bilgi önceliklendirildi", 2); } },
     ];
   } else if (st.comms < 0.55 && !triggeredDecisions.has("c2")) {
     key = "c2";
     prompt = "Mavi C2/iletişim bütünlüğü %55 altına geriledi. Acil müdahale seçin:";
     choices = [
-      { label: "Yedek uydu/HF ağına geç (C2 +18, Kaynak -5)", fn: () => { st.comms = Math.min(1, st.comms + 0.18); st.resources = Math.max(0, st.resources - 0.05); sim.log("decision", "blue", "Karar: Yedek muhabere ağı devreye alındı", 2); } },
-      { label: "Yerel inisiyatif yetkisi ver (ROE +10, C2 +6)", fn: () => { st.roe = Math.min(1, st.roe + 0.10); st.comms = Math.min(1, st.comms + 0.06); sim.log("decision", "blue", "Karar: Görev tipi komuta (yerel inisiyatif) uygulandı", 2); } },
-      { label: "Diplomatik ateşkes çağrısı yap (Meşruiyet +8)", fn: () => { st.legitimacy = Math.min(1, st.legitimacy + 0.08); sim.log("decision", "blue", "Karar: Diplomatik gerilim düşürme çağrısı yapıldı", 2); } },
+      { label: "Yedek uydu/HF ağına geç (C2 +18, Kaynak -5)", fn: (sim, st) => { st.comms = Math.min(1, st.comms + 0.18); st.resources = Math.max(0, st.resources - 0.05); sim.log("decision", "blue", "Karar: Yedek muhabere ağı devreye alındı", 2); } },
+      { label: "Yerel inisiyatif yetkisi ver (ROE +10, C2 +6)", fn: (sim, st) => { st.roe = Math.min(1, st.roe + 0.10); st.comms = Math.min(1, st.comms + 0.06); sim.log("decision", "blue", "Karar: Görev tipi komuta (yerel inisiyatif) uygulandı", 2); } },
+      { label: "Diplomatik ateşkes çağrısı yap (Meşruiyet +8)", fn: (sim, st) => { st.legitimacy = Math.min(1, st.legitimacy + 0.08); sim.log("decision", "blue", "Karar: Diplomatik gerilim düşürme çağrısı yapıldı", 2); } },
     ];
   } else if (sim.t >= 36 && !triggeredDecisions.has("t36")) {
     key = "t36";
     prompt = "T+36 saat: İkinci aşama kuvvet ve bilgi ortamı yönlendirmesi:";
     choices = [
-      { label: "İhtiyat unsurlarını takviye et (Mavi birlik gücü +%12)", fn: () => { sim.actors.filter(a => a.side === "blue" && H.KINETIC.has(a.kind) && a.strength > 0).forEach(a => a.strength = Math.min(a.initial * 1.15, a.strength * 1.12)); st.resources = Math.max(0, st.resources - 0.06); sim.log("decision", "blue", "Karar: İhtiyat kuvvetleri muharebe sahasına sürüldü", 2); } },
-      { label: "Kapsamlı karşı-dezenformasyon dalgası (Bilgi +15, Halk desteği +8)", fn: () => { st.info = Math.min(1, st.info + 0.15); st.support = Math.min(1, st.support + 0.08); sim.log("decision", "blue", "Karar: Karşı-dezenformasyon harekâtı başlatıldı", 2); } },
-      { label: "Mevziyi koru ve ikmal toparla (Kaynak +10)", fn: () => { st.resources = Math.min(1, st.resources + 0.10); sim.log("decision", "blue", "Karar: Lojistik ikmal ve toparlanma önceliklendirildi", 2); } },
+      { label: "İhtiyat unsurlarını takviye et (Mavi birlik gücü +%12)", fn: (sim, st) => { sim.actors.filter(a => a.side === "blue" && H.KINETIC.has(a.kind) && a.strength > 0).forEach(a => a.strength = Math.min(a.initial * 1.15, a.strength * 1.12)); st.resources = Math.max(0, st.resources - 0.06); sim.log("decision", "blue", "Karar: İhtiyat kuvvetleri muharebe sahasına sürüldü", 2); } },
+      { label: "Kapsamlı karşı-dezenformasyon dalgası (Bilgi +15, Halk desteği +8)", fn: (sim, st) => { st.info = Math.min(1, st.info + 0.15); st.support = Math.min(1, st.support + 0.08); sim.log("decision", "blue", "Karar: Karşı-dezenformasyon harekâtı başlatıldı", 2); } },
+      { label: "Mevziyi koru ve ikmal toparla (Kaynak +10)", fn: (sim, st) => { st.resources = Math.min(1, st.resources + 0.10); sim.log("decision", "blue", "Karar: Lojistik ikmal ve toparlanma önceliklendirildi", 2); } },
     ];
   }
   if (!key) return false;
@@ -690,13 +723,14 @@ function checkWargameDecision() {
   $("decMeta").textContent = `T+${Math.round(sim.t)} saat`;
   $("decPrompt").textContent = prompt;
   const box = $("decChoices"); box.innerHTML = "";
-  choices.forEach(c => {
+  choices.forEach((c, i) => {
     const b = document.createElement("button");
     b.type = "button";
     b.style.textAlign = "left";
     b.textContent = c.label;
     b.onclick = () => {
-      c.fn();
+      c.fn(sim, sim.states.blue);
+      decisions.push({ step: sim.step_, t: sim.t, choices, pick: i });
       $("decisionBox").hidden = true;
       render();
       play();
@@ -704,6 +738,7 @@ function checkWargameDecision() {
     box.appendChild(b);
   });
   $("decisionBox").hidden = false;
+  $("decisionBox").scrollIntoView({ block: "nearest" });
   return true;
 }
 
@@ -821,13 +856,110 @@ function render() {
   $("nk").innerHTML = sim.actors.filter(a => !H.KINETIC.has(a.kind) && a.kind !== "civilian").map(a =>
     `<div class="${a.side}"><span>${a.name} <span class="hint">· ${KIND_TR[a.kind]}</span></span><em>${INTENT_TR[sim.agents[a.id]?.intention] || "—"}</em></div>`).join("") || `<p class="hint">Bu senaryoda kinetik olmayan unsur yok.</p>`;
   const pill = $("pill");
-  if (sim.done) { const o = sim.outcome; pill.className = "pill " + (o.result === "blue" ? "blue" : o.result === "red" ? "red" : "draw"); pill.textContent = { blue: "Mavi üstünlüğü", red: "Kırmızı üstünlüğü", stalemate: "Çıkmaz" }[o.result]; showAAR(); }
+  if (sim.done) { const o = sim.outcome; pill.className = "pill " + (o.result === "blue" ? "blue" : o.result === "red" ? "red" : "draw"); pill.textContent = { blue: "Mavi üstünlüğü", red: "Kırmızı üstünlüğü", stalemate: "Çıkmaz" }[o.result]; showResult(); showAAR(); }
   else { pill.className = "pill" + (timer ? " run" : ""); pill.textContent = sim.step_ ? (timer ? "Koşuyor" : "Duraklatıldı") : "Hazır"; }
   const log = $("log"); const ev = sim.events.slice().reverse();
   log.innerHTML = ev.map(e => `<li class="s${e.sev} ${e.side || ""}"><span class="t">T+${e.t}</span><span class="x">${e.text}</span></li>`).join("");
   $("logCount").textContent = `${sim.events.length} kayıt`;
   if (selected) showUnit(selected);
 }
+
+// ------------------------------------------------------------------ sonuç
+const signed = v => { const s = v.toFixed(2); return /^-?0\.00$/.test(s) ? "0.00" : (v > 0 ? "+" : "") + s; };
+const shortLabel = c => c.label.replace(/\s*\(.*\)$/, "");
+
+function verdict() {
+  const o = sim.outcome;
+  if (o.remaining.blue < 0.3) return { cls: "red", head: "Mavi çöktü" };
+  if (o.result === "blue") return { cls: "blue", head: "Mavi ayakta kaldı" };
+  if (o.result === "red") return { cls: "red", head: "Mavi zayıfladı, üstünlük Kırmızıda" };
+  return { cls: "draw", head: "Çıkmaz: iki taraf da üstün gelemedi" };
+}
+
+// Motorun puanındaki ağırlıklar (finish): 0.4 kuvvet, 0.3 kilit arazi, 0.3 meşruiyet ve destek.
+function marginParts() {
+  const o = sim.outcome, b = sim.states.blue, r = sim.states.red;
+  const cb = (b.legitimacy + b.support) / 2, cr = (r.legitimacy + r.support) / 2;
+  return [
+    { name: "Kalan kuvvet", blue: o.remaining.blue, red: o.remaining.red, v: 0.4 * (o.remaining.blue - o.remaining.red) },
+    { name: "Kilit arazi kontrolü", blue: o.control.blue, red: o.control.red, v: 0.3 * (o.control.blue - o.control.red) },
+    { name: "Meşruiyet ve halk desteği", blue: cb, red: cr, v: 0.3 * (cb - cr) },
+  ].sort((x, y) => Math.abs(y.v) - Math.abs(x.v));
+}
+
+function showResult() {
+  if (resultFor === sim) return;
+  resultFor = sim;
+  $("decisionBox").hidden = true;
+  const o = sim.outcome, v = verdict(), parts = marginParts(), gap = Math.abs(o.margin).toFixed(2);
+  $("result").className = "panel " + v.cls;
+  $("resWhen").textContent = `Sonuç · T+${Math.round(o.t)}`;
+  $("resHead").textContent = v.head;
+  const fallen = o.remaining.blue < 0.3 ? "Mavi" : "Kırmızı";
+  const lead = [o.reason === "collapse" ? `${fallen} kuvvet %30 çöküş eşiğinin altına indi, senaryo erken bitti.` : `${sim.sc.durationH} saatlik süre doldu.`];
+  if (o.result === "stalemate") lead.push(`Aradaki fark ${gap}; üstünlük için en az 0.06 gerekiyordu.`);
+  else {
+    const top = parts.reduce((x, y) => (o.margin > 0 ? y.v > x.v : y.v < x.v) ? y : x);
+    lead.push(`${o.result === "blue" ? "Mavi" : "Kırmızı"} ${gap} farkla önde bitirdi.`, `Farkı en çok açan: ${top.name}.`);
+  }
+  $("resLead").innerHTML = lead.map(x => `<span>${x}</span>`).join(" ");
+  const first = sim.history[0].states.blue, end = sim.states.blue;
+  const cost = PM.filter(([k]) => k !== "roe" && k !== "morale").map(([k, , name]) => ({ name, a: Math.round(first[k] * 100), z: Math.round(end[k] * 100) })).sort((x, y) => (x.z - x.a) - (y.z - y.a))[0];
+  $("resCost").innerHTML = cost.z < cost.a ? `<span>Mavi için en büyük aşınma:</span> <span>${cost.name}</span> ${cost.a} → ${cost.z}` : "";
+  const max = Math.max(0.1, ...parts.map(p => Math.abs(p.v)));
+  $("resWhy").innerHTML = parts.map(p => `<div class="why"><div class="top"><span>${p.name}</span><b>${signed(p.v)}</b></div><div class="axis"><i class="${p.v >= 0 ? "blue" : "red"}" style="width:${50 * Math.abs(p.v) / max}%"></i></div><span class="hint">Mavi ${Math.round(p.blue * 100)} · Kırmızı ${Math.round(p.red * 100)}</span></div>`).join("");
+  const turns = sim.events.filter(e => ["break", "destroyed", "cyber", "civilian", "collapse"].includes(e.kind));
+  $("resTurn").innerHTML = turns.slice(-6).map(e => `<li><span class="t">T+${Math.round(e.t)}</span><span class="x">${e.text}</span></li>`).join("") || `<li style="display:block" class="hint">Hiçbir birlik dağılmadı, hiçbir eşik aşılmadı.</li>`;
+  $("resDecPlay").textContent = decisions.length ? "Yeniden dene" : "Kararları vererek oyna";
+  $("resDec").innerHTML = ""; $("resDecNote").textContent = decisions.length ? "Hesaplanıyor…" : "Bu koşuda karar verilmedi; senaryo kendi akışında ilerledi.";
+  $("result").hidden = false;
+  // Ekrana sığmıyorsa (telefon) başlığından göster.
+  $("result").scrollIntoView({ block: $("result").offsetHeight > innerHeight - 80 ? "start" : "nearest" });
+  if (decisions.length) rateDecisions(sim, decisions.slice());
+}
+
+// Her kararın etkisi: aynı senaryo, aynı tohumlar, diğer kararlar sabit; yalnızca o karar değişir (pick -1: karar yok).
+const REPLAYS = 40;
+function replayMargins(picks, seed0) {
+  const out = [], sc = JSON.stringify(data);
+  for (let i = 0; i < REPLAYS; i++) {
+    const s = new H.Simulation(H.loadScenario(JSON.parse(sc)), seed0 + i);
+    while (!s.done) { s.step(); if (!s.done) for (const d of picks) if (d.step === s.step_ && d.pick >= 0) d.choices[d.pick].fn(s, s.states.blue); }
+    out.push(s.outcome.margin);
+  }
+  return out;
+}
+function pairedDiff(a, b) {
+  const d = a.map((x, i) => x - b[i]), mean = d.reduce((x, y) => x + y, 0) / d.length;
+  const se = Math.sqrt(d.reduce((x, y) => x + (y - mean) ** 2, 0) / (d.length - 1) / d.length);
+  return { mean, clear: Math.abs(mean) >= 0.005 && Math.abs(mean) > 2 * se };
+}
+async function rateDecisions(run, ds) {
+  const pause = () => new Promise(r => setTimeout(r, 0)), rows = [];
+  for (const [i, d] of ds.entries()) {
+    const m = [];
+    for (const pick of [-1, 0, 1, 2]) {
+      await pause(); if (sim !== run) return;
+      m.push(replayMargins(ds.map((x, j) => j === i ? { ...x, pick } : x), run.seed));
+    }
+    const effect = pairedDiff(m[d.pick + 1], m[0]);
+    const alt = [0, 1, 2].filter(p => p !== d.pick).map(p => ({ p, ...pairedDiff(m[p + 1], m[d.pick + 1]) })).sort((x, y) => y.mean - x.mean)[0];
+    rows.push({ d, effect, better: alt.clear && alt.mean > 0 ? alt : null });
+  }
+  if (sim !== run) return;
+  run.rated = rows;
+  const best = rows.filter(r => r.effect.clear && r.effect.mean > 0).sort((x, y) => y.effect.mean - x.effect.mean)[0];
+  $("resDec").innerHTML = rows.map(r => `<li><span class="t">T+${Math.round(r.d.t)}</span><span class="x"><b>${shortLabel(r.d.choices[r.d.pick])}</b><span>${effectText(r)}</span>${r === best ? `<span style="color:var(--accent);font-weight:600">En etkili kararın</span>` : ""}${r.better ? `<span class="hint"><span>Daha iyisi:</span> <span>${shortLabel(r.d.choices[r.better.p])}</span> (${signed(r.better.mean)})</span>` : ""}</span></li>`).join("");
+  $("resDecNote").textContent = `Her karar ${REPLAYS} tekrar koşuda, o karar hiç verilmemiş haliyle karşılaştırıldı. Artı değer Mavi lehine.` + (rows.some(r => r.better) ? " Daha iyisi satırındaki değer, verdiğin karara göre kazançtır." : "");
+}
+function effectText(r) { return r.effect.clear ? `Farka etkisi ${signed(r.effect.mean)}` : "Sonuca belirgin etkisi olmadı"; }
+
+$("resDecPlay").addEventListener("click", () => {
+  if (!wargameMode) $("wargameBtn").click();
+  restart(); play(); render();
+  document.querySelector(".toolbar").scrollIntoView({ block: "center" });
+});
+$("resDetail").addEventListener("click", () => $("aar").scrollIntoView({ block: "start" }));
 
 function showAAR() {
   const o = sim.outcome; $("aar").hidden = false;
@@ -947,11 +1079,14 @@ $("aarExport").addEventListener("click", () => {
     `# HİBRİT-SİM Tatbikat Sonrası Değerlendirme (AAR)`,
     `- **Senaryo:** ${data.name}`,
     `- **Tohum:** ${o.seed} | **Süre:** T+${Math.round(o.t)} saat (${o.steps} adım)`,
-    `- **Sonuç:** ${o.result} (Fark: ${o.margin >= 0 ? "+" : ""}${o.margin.toFixed(2)})`,
+    `- **Sonuç:** ${verdict().head} (Fark: ${o.margin >= 0 ? "+" : ""}${o.margin.toFixed(2)})`,
     `- **Kalan Kuvvet:** Mavi %${Math.round(o.remaining.blue * 100)} / Kırmızı %${Math.round(o.remaining.red * 100)}`,
     `- **Kilit Arazi (Mavi):** %${Math.round(o.control.blue * 100)} | **Sivil Etki:** ${o.civ.toFixed(1)}`,
     ``, `## PMESII Son Durumu (Mavi / Kırmızı)`,
     ...PM.map(([k, code, name]) => `- **${code} (${name}):** ${Math.round(last.states.blue[k] * 100)} / ${Math.round(last.states.red[k] * 100)}`),
+    ``, `## Neden`,
+    ...marginParts().map(p => `- **${p.name}:** ${signed(p.v)} (Mavi ${Math.round(p.blue * 100)} / Kırmızı ${Math.round(p.red * 100)})`),
+    ...(sim.rated ? [``, `## Kararların Etkisi`, ...sim.rated.map(r => `- [T+${Math.round(r.d.t)}] ${shortLabel(r.d.choices[r.d.pick])}: ${effectText(r)}${r.better ? `; daha iyisi: ${shortLabel(r.d.choices[r.better.p])} (${signed(r.better.mean)})` : ""}`)] : []),
     ``, `## Gözlemler`,
     ...sim.observations().map(x => `- ${x}`),
     ``, `## Olay Günlüğü`,
@@ -1002,7 +1137,7 @@ $("mcBtn").addEventListener("click", () => {
 refreshScenarioSelect();
 $("scenario").addEventListener("change", e => loadScenario(+e.target.value));
 $("play").addEventListener("click", () => { play(); render(); });
-$("stepBtn").addEventListener("click", () => { stop(); if (sim.done) restart(); sim.step(); checkWargameDecision(); render(); });
+$("stepBtn").addEventListener("click", () => { if (!$("decisionBox").hidden) return; stop(); if (sim.done) restart(); sim.step(); checkWargameDecision(); render(); });
 $("reset").addEventListener("click", restart);
 $("seed").addEventListener("change", restart);
 $("speed").addEventListener("change", () => { if (timer) { stop(); play(); } });

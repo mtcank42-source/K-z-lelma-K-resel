@@ -41,12 +41,19 @@
       { href: '/', label: en ? 'Home' : 'Ana Sayfa', match: function (p) { return p === '/' || p === '/index.html'; } },
       { href: '/kuresel/', label: en ? 'Global' : 'Küresel', match: function (p) { return p.indexOf('/kuresel') === 0; } },
       { href: '/risk/', label: en ? 'Risk Analysis' : 'Risk Analizi', match: function (p) { return p.indexOf('/risk') === 0; } },
-      { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p === '/vekalet/' || p === '/vekalet/index.html'; } },
-      { href: '/vekalet/harita/', label: en ? 'Proxy Map' : 'Vekalet Haritası', match: function (p) { return p.indexOf('/vekalet/harita') === 0; } },
+      { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p.indexOf('/vekalet') === 0; } },
       { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];
+
+    // Pano ve haritası olan atlaslar üst menüde tek bağlantıdır; ikisi arasında bu alt sekmelerle geçilir
+    var atlas = ['/vekalet/', '/gayrinizami/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
+    var haritada = !!atlas && path.indexOf(atlas + 'harita') === 0;
+    var tabs = atlas ? [
+      { href: atlas, label: en ? 'Overview' : 'Genel bakış', on: !haritada },
+      { href: atlas + 'harita/', label: en ? 'Map' : 'Harita', on: haritada },
+    ] : [];
 
     // Remove legacy header.site or floating langBtn if shell replaces it
     var legacyHeader = document.querySelector('header.site');
@@ -66,11 +73,16 @@
       '.kl-nav a{color:var(--muted,var(--ink-2,#a9b7b5));text-decoration:none;font-size:13.5px;font-weight:500;white-space:nowrap;flex-shrink:0;padding:4px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}',
       '.kl-nav a:hover{color:var(--ink,#eef2ef)}',
       '.kl-nav a[aria-current="page"]{color:var(--ink,#eef2ef);border-bottom-color:var(--accent,#e3b23c);font-weight:600}',
+      '.kl-tabs{max-width:1240px;margin:0 auto;padding:0 16px;display:flex;gap:4px}',
+      '.kl-tabs a{color:var(--muted,var(--ink-2,#a9b7b5));text-decoration:none;font-size:13.5px;font-weight:500;padding:9px 12px;border-bottom:2px solid transparent}',
+      '.kl-tabs a:first-child{margin-left:-12px}',
+      '.kl-tabs a:hover{color:var(--ink,#eef2ef)}',
+      '.kl-tabs a[aria-current="page"]{color:var(--ink,#eef2ef);border-bottom-color:var(--accent,#e3b23c);font-weight:600}',
       '.kl-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}',
       '.kl-btn{border:1px solid var(--line,var(--border,#2a3a44));background:var(--surface-2,var(--surface,#18232a));color:var(--ink,#eef2ef);border-radius:6px;padding:5px 10px;font-size:12.5px;font-weight:600;cursor:pointer;white-space:nowrap;min-height:32px;line-height:1}',
       '.kl-btn:hover{border-color:var(--accent,#e3b23c)}',
       ':root[data-theme="light"] body.kl-site-dark-override{--page:#edf0f3;--surface:#ffffff;--surface-2:#f5f7f9;--ink:#15212c;--ink-2:#56646f;--grid:#dce2e8;--axis:#7e8b95;--border:#d3dae0;--line:#d3dae0;--accent:#9c1730}',
-      '@media(max-width:640px){.kl-topbar-in{gap:10px;padding:0 12px}.kl-nav{gap:12px}.kl-brand{font-size:15px}}'
+      '@media(max-width:640px){.kl-topbar-in{gap:10px;padding:0 12px}.kl-nav{gap:12px}.kl-brand{font-size:15px}.kl-tabs{padding:0 12px}}'
     ].join('\n');
     document.head.appendChild(style);
 
@@ -94,7 +106,11 @@
           '<button type="button" class="kl-btn" id="klThemeBtn"></button>' +
           '<button type="button" class="kl-btn" id="klLangBtn">' + (en ? 'TR' : 'EN') + '</button>' +
         '</div>' +
-      '</div>';
+      '</div>' +
+      (tabs.length ? '<nav class="kl-tabs" aria-label="' + (en ? 'Atlas sections' : 'Atlas bölümleri') + '">' +
+        tabs.map(function (t) {
+          return '<a href="' + t.href + '"' + (t.on ? ' aria-current="page"' : '') + '>' + t.label + '</a>';
+        }).join('') + '</nav>' : '');
 
     document.body.insertBefore(bar, document.body.firstChild);
     applyTheme(getStoredTheme());

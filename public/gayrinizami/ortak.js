@@ -38,7 +38,7 @@
     k0: "The selection, notes and outcome codes are compiled by Kızılelma. UCDP active years and support years were calculated from the UCDP files below (CC BY 4.0). Developments in 2026 come from the sources in the <a href=\"/kuresel/#catisma\">Kızılelma Global</a> files and the news reports below.",
     k1: "286 insurgencies, 1800–2005", k2: "intra-state and extra-state wars since 1816", k3: "matching for 1946–2017 and the outcome chart",
     k4: "Ministry of Foreign Affairs of Türkiye: the KCK and linked groups",
-    alt: "Irregular Warfare Atlas · dataset v0.2 · Kızılelma · 2026",
+    alt: "Irregular Warfare Atlas · dataset v0.3 · Kızılelma · 2026",
     mBaslik: "Irregular Warfare Map",
     mGiris: "Irregular conflicts since 1808, by today’s borders. Tap a country for details.",
     mRenk: "Colour countries by", mHedef: "Conflicts there", mDestek: "Support given",

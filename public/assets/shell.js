@@ -49,7 +49,7 @@
     ];
 
     // Pano ve haritası olan atlaslar üst menüde tek bağlantıdır; ikisi arasında bu alt sekmelerle geçilir
-    var atlas = ['/vekalet/', '/gayrinizami/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
+    var atlas = ['/vekalet/', '/gayrinizami/', '/hibrit/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
     var haritada = !!atlas && path.indexOf(atlas + 'harita') === 0;
     var tabs = atlas ? [
       { href: atlas, label: en ? 'Overview' : 'Genel bakış', on: !haritada },

@@ -78,6 +78,8 @@ async function collectLiveFeeds() {
     { name: 'Erdem Atay (YouTube, yorum)', url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA',
       // YouTube akışı 503 verirse kanalın kendisine bağlantı gösterilir
       yedek: { title: 'Erdem Atay’ın son yayınları', link: 'https://www.youtube.com/@erdemataytv/videos' } },
+    { name: 'War on the Rocks (analiz)', url: 'https://warontherocks.com/feed/' },
+    { name: 'Small Wars Journal (analiz)', url: 'https://smallwarsjournal.com/feed/' },
   ];
 
   const results = await Promise.allSettled(

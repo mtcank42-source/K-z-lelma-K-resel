@@ -22,6 +22,8 @@ FEEDS = [
     ("VeryansınTV Dünya", "https://www.veryansintv.com/dunya/feed"),
     # Erdem Atay'ın kendi kanalı (@erdemataytv); haber değil, yorum yayını
     ("Erdem Atay (YouTube, yorum)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA"),
+    ("War on the Rocks (analiz)", "https://warontherocks.com/feed/"),
+    ("Small Wars Journal (analiz)", "https://smallwarsjournal.com/feed/"),
 ]
 # YouTube'un akış servisi zaman zaman 503 veriyor; o durumda kanalın kendisine bağlantı gösterilir
 YEDEK = {

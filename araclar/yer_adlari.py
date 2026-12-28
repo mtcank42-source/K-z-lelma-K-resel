@@ -13,7 +13,7 @@ import json
 import pathlib
 
 DATA = pathlib.Path(__file__).resolve().parent.parent / "public/vekalet/data"
-PKK = "KCK/PKK/HPG/PYD/YPG/YPJ"
+PKK = "KCK/PKK/HPG/PYD/YPG/YPJ/PJAK"
 
 
 def yaz(ad, veri, ayrac):

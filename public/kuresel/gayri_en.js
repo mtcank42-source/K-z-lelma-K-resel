@@ -1,4 +1,4 @@
-/* Gayrinizami katmanı. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
+/* Kriz katmanındaki Gayrinizami harp konusu. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
    Denetim düzeyleri kaynaklardan türetilmiş editoryal değerlendirmedir. gayri.js ve gayri_en.js aynı yapıda tutulur. */
 const GAYRI_GUNCELLEME = "28 December 2026";
 
@@ -681,50 +681,3 @@ const GAYRI = {
   "kaynak": []
  }
 };
-
-const GAYRI_TARIH = [
- {
-  "t": "1808–1814",
-  "d": "Spaniards resisted Napoleon’s army with small bands. The word “guerrilla”, meaning “little war”, spread from here. The method is far older; this is usually taken as the start of the modern concept."
- },
- {
-  "t": "1916–1918",
-  "d": "The Arab Revolt: sabotage of the Hejaz railway became an early modern example of an externally backed uprising."
- },
- {
-  "t": "1919–1920",
-  "d": "The Kuva-yi Milliye led local resistance to occupation in Anatolia; by the end of 1920 it gave way to a regular army."
- },
- {
-  "t": "1937",
-  "d": "Mao set out a theory of guerrilla war: first popular support, then attrition, finally regular war."
- },
- {
-  "t": "1939–1945",
-  "d": "Partisan and resistance networks in Yugoslavia, France and Soviet territory; Britain and the US set up covert operations agencies."
- },
- {
-  "t": "1946",
-  "d": "The yearly data in the Proxy Wars Atlas starts here. In the Cold War, rival states fought indirectly by backing rebels."
- },
- {
-  "t": "1954–1975",
-  "d": "Algeria and Vietnam: the militarily stronger side lost by losing its political will."
- },
- {
-  "t": "1979–1989",
-  "d": "In Afghanistan the mujahideen wore down the Soviet army with US, Pakistani and Saudi support."
- },
- {
-  "t": "2001–2021",
-  "d": "After 9/11, the era of counterinsurgency in Afghanistan and Iraq; the Taliban returned to Kabul in 2021."
- },
- {
-  "t": "2014",
-  "d": "The annexation of Crimea brought the “grey zone” to the fore, and Islamic State’s capture of Mosul the model of a group holding territory."
- },
- {
-  "t": "2022–2026",
-  "d": "Cheap drones gave non-state groups air power; sabotage by people hired online spread in Europe."
- }
-];

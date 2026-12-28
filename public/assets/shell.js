@@ -43,6 +43,7 @@
       { href: '/risk/', label: en ? 'Risk Analysis' : 'Risk Analizi', match: function (p) { return p.indexOf('/risk') === 0; } },
       { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p === '/vekalet/' || p === '/vekalet/index.html'; } },
       { href: '/vekalet/harita/', label: en ? 'Proxy Map' : 'Vekalet Haritası', match: function (p) { return p.indexOf('/vekalet/harita') === 0; } },
+      { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];

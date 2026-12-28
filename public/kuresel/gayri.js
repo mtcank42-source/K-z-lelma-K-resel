@@ -1,4 +1,4 @@
-/* Gayrinizami katmanı. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
+/* Kriz katmanındaki Gayrinizami harp konusu. GAYRI anahtarları data.js içindeki dosya id'leridir; DENETIM anahtarları ülke kodlarıdır.
    Denetim düzeyleri kaynaklardan türetilmiş editoryal değerlendirmedir. gayri.js ve gayri_en.js aynı yapıda tutulur. */
 const GAYRI_GUNCELLEME = "28 Aralık 2026";
 
@@ -681,50 +681,3 @@ const GAYRI = {
   "kaynak": []
  }
 };
-
-const GAYRI_TARIH = [
- {
-  "t": "1808–1814",
-  "d": "İspanyollar Napolyon’un ordusuna küçük birliklerle direndi. “Küçük savaş” anlamındaki “gerilla” sözcüğü buradan yayıldı. Yöntem çok daha eskidir; bu tarih modern kavramın başlangıcı sayılır."
- },
- {
-  "t": "1916–1918",
-  "d": "Arap İsyanı: Hicaz demiryoluna sabotajlar, dış destekli ayaklanmanın ilk modern örneklerinden biri oldu."
- },
- {
-  "t": "1919–1920",
-  "d": "Kuvâ-yi Milliye Anadolu’da işgale karşı yerel direnişi yürüttü; 1920 sonunda yerini düzenli orduya bıraktı."
- },
- {
-  "t": "1937",
-  "d": "Mao gerilla savaşını kuramlaştırdı: önce halk desteği, sonra yıpratma, en son düzenli savaş."
- },
- {
-  "t": "1939–1945",
-  "d": "Yugoslavya, Fransa ve Sovyet topraklarında partizan ve direniş ağları; İngiltere ve ABD örtülü harekât örgütleri kurdu."
- },
- {
-  "t": "1946",
-  "d": "Vekalet Savaşları Atlası’ndaki yıllık verinin başlangıcı. Soğuk Savaş’ta rakip devletler isyancıları destekleyerek dolaylı savaştı."
- },
- {
-  "t": "1954–1975",
-  "d": "Cezayir ve Vietnam: askerî olarak güçlü taraf, siyasi iradesini yitirerek kaybetti."
- },
- {
-  "t": "1979–1989",
-  "d": "Afganistan’da mücahitler, ABD, Pakistan ve Suudi desteğiyle Sovyet ordusunu yıprattı."
- },
- {
-  "t": "2001–2021",
-  "d": "11 Eylül’den sonra Afganistan ve Irak’ta ayaklanmaya karşı harekât dönemi; Taliban 2021’de Kabil’e döndü."
- },
- {
-  "t": "2014",
-  "d": "Kırım’ın ilhakı “gri bölge”yi, IŞİD’in Musul’u alması ise alan tutan örgüt modelini öne çıkardı."
- },
- {
-  "t": "2022–2026",
-  "d": "Ucuz İHA’lar devlet dışı örgütlere hava gücü verdi; Avrupa’da internetten kiralanan kişilerle sabotaj yaygınlaştı."
- }
-];

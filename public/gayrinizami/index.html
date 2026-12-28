@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gayrinizami Harp Atlası · Kızılelma</title>
+<meta name="description" content="1808’den bugüne gerilla savaşları, ayaklanmalar ve direniş hareketleri: etkileşimli harita, grafikler, bulgular ve veri.">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="ortak.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .seg button { font: inherit; font-size: 14px; background: none; color: var(--ink-2); border: 0; padding: 7px 12px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--page); font-weight: 600; }
+  .zaman { list-style: none; margin: 16px 0 0; padding: 0; border-left: 2px solid var(--axis); }
+  .zaman li { position: relative; padding: 0 0 18px 20px; max-width: 760px; }
+  .zaman li::before { content: ""; position: absolute; left: -6px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .zaman b { display: block; font-variant-numeric: tabular-nums; }
+  #liste table { min-width: 760px; }
+  #liste td .not { color: var(--ink-2); font-size: 13px; }
+  #liste .no { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  #liste i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; }
+  @media (max-width: 600px) { .filters input[type=search] { width: 100%; min-width: 0 !important; } .filters select { flex: 1 1 60%; min-width: 0; } .filters label { flex: 0 0 60px; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 data-i="baslik">Gayrinizami Harp Atlası</h1>
+  <p class="lede" data-i="giris">Gerilla savaşları, ayaklanmalar, işgale direniş ve sömürge karşıtı mücadeleler. İspanya’da “gerilla” sözcüğünün doğduğu 1808’den bugüne, <span data-say="hepsi"></span> çatışma.</p>
+  <p class="muted small" data-i="surum">Sürüm 0.1 · Kızılelma derlemesi · Seçilmiş çatışmalar; eksiksiz bir döküm değil</p>
+  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters" style="margin-top:32px">
+    <label for="bolge" class="small muted" data-i="bolge">Bölge</label>
+    <select id="bolge"></select>
+    <label for="donem" class="small muted" data-i="donem">Dönem</label>
+    <select id="donem"></select>
+    <span class="small muted" id="ozet"></span>
+  </div>
+
+  <h2 style="margin-top:16px" data-i="h1">Aynı anda kaç çatışma sürüyordu?</h2>
+  <p class="muted small" data-i="p1">Her yıl süren gayrinizami çatışmalar, isyancıların amacına göre. Son yıllar daha iyi belgelendiği için 19. yüzyıl olduğundan az görünür.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg1"></div><button class="ghost" data-tablo="tab1"></button></div>
+    <div id="g1"></div>
+    <div class="table-scroll" id="tab1" hidden></div>
+  </div>
+
+  <h2 data-i="h2">Kim kazandı?</h2>
+  <p class="muted small" data-i="p2">Biten çatışmaların sonucu (%). Dünya savaşları gibi büyük savaşların parçası olan direnişler bu hesaba girmez; onların sonucunu düzenli ordular belirledi.</p>
+  <div class="seg" id="grup" role="group"></div>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg2"></div><button class="ghost" data-tablo="tab2"></button></div>
+    <div id="g2"></div>
+    <div class="table-scroll" id="tab2" hidden></div>
+  </div>
+
+  <h2 data-i="h3">Her çizgi bir çatışma</h2>
+  <p class="muted small" data-i="p3">Çizginin uzunluğu çatışmanın süresi, rengi sonucudur. Ayrıntı için bir çizginin üzerine gel ya da dokun.</p>
+  <div class="card chart-card">
+    <div class="legend" id="leg3"></div>
+    <div id="omur"></div>
+  </div>
+
+  <h2 data-i="h4">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar ham oranlardır, neden-sonuç göstermez: devletler çoğu zaman zaten kazanma şansı olan isyancıları destekler. <a href="/vekalet/">Vekalet Savaşları Atlası</a>’ndaki daha ayrıntılı 1946–2017 modelinde dış destek hükümet zaferini zorlaştırıyor, ama isyancı zaferini tek başına getirmiyor. Ünlü çatışmaların bu listeye girme olasılığı da daha yüksek.</p>
+
+  <h2 data-i="h5">Kavramın kısa tarihi</h2>
+  <ol class="zaman" id="zaman"></ol>
+
+  <h2 data-i="h6">Çatışma dizini</h2>
+  <div class="filters">
+    <input type="search" id="ara" style="min-width:260px">
+    <select id="fTur"></select>
+    <select id="fSonuc"></select>
+    <span class="small muted" id="say"></span>
+  </div>
+  <div class="card"><div class="table-scroll" id="liste" style="max-height:620px"></div></div>
+
+  <h2 data-i="h7">Yöntem</h2>
+  <p data-i="y1">Listeye, düzenli olmayan bir silahlı gücün gerilla, sabotaj, suikast, bombalama ya da paralel yönetim gibi yöntemlerle bir devlete veya işgalciye karşı yürüttüğü örgütlü mücadeleler alındı. Darbeler, kısa süreli isyan ve gösteriler, tümüyle cephe savaşı olarak geçen iç savaşlar ve siyasi amacı olmayan suç örgütleri dışarıda bırakıldı.</p>
+  <p data-i="y2"><b>Sonuç</b>, isyancının asıl siyasi hedefine ulaşıp ulaşmadığına göre kodlandı. Hedefe anlaşma yoluyla ulaşıldıysa isyancı kazandı sayıldı; özerklik, iktidar paylaşımı ya da kısmi kazanım “uzlaşı ya da karma” grubunda. <b>Dış destek</b>, bir devletin isyancıya silah, para, üs, eğitim ya da asker vermesidir; reddedilen veya kanıtı zayıf olanlar “tartışmalı” olarak işaretlendi. Ülkeler bugünkü sınırlara göre gösterilir.</p>
+  <p data-i="y3"><b>Karşılaştırma.</b> 1946–2017 arasına denk gelen kayıtlar Vekalet Atlası’nın dayandığı UCDP verisiyle ülke ve yıl düzeyinde karşılaştırıldı ve eksik görülen çatışmalar eklendi. Eşleşmeyenlerin çoğu Kenya, Kıbrıs ya da Portekiz sömürgeleri gibi, indirilebilir dosyamızın kapsamadığı sömürge savaşları. 1946 öncesi için böyle bir karşılaştırma henüz yapılmadı.</p>
+  <p class="muted small" data-i="y4">Sınırlılıklar: kodlama tek elden yapılmış editoryal bir değerlendirmedir. Başlangıç ve bitiş yılları kaynaklara göre birkaç yıl değişebilir. Can kaybı sayıları güvenilir biçimde karşılaştırılamadığı için eklenmedi.</p>
+
+  <h2 data-i="h8">Veriyi indir</h2>
+  <div class="downloads">
+    <a href="indir/gayrinizami_catismalar.csv" download>gayrinizami_catismalar.csv <span data-i="d1">bütün çatışmalar, iki dilde</span></a>
+    <a href="indir/gayrinizami_yil.csv" download>gayrinizami_yil.csv <span data-i="d2">1808–2026 yıllık sayılar</span></a>
+    <a href="indir/OKUBENI.md">OKUBENI.md <span data-i="d3">sütun açıklamaları</span></a>
+  </div>
+
+  <h2 data-i="h9">Kaynaklar ve ileri okuma</h2>
+  <p class="small muted" data-i="k0">Notlar ve kodlar genel tarih bilgisine dayanan özgün derlemedir; aşağıdaki veri setlerinden satır kopyalanmadı. 2026 gelişmeleri <a href="/kuresel/#gayri">Kızılelma Küresel</a> dosyalarındaki kaynaklardan ve aşağıdaki haberlerden alındı.</p>
+  <ul class="small">
+    <li><a href="https://www.cambridge.org/core/journals/international-organization/article/abs/rage-against-the-machines-explaining-outcomes-in-counterinsurgency-wars/7D087F93A59E7D15931576039C0641BF" target="_blank" rel="noopener">Lyall &amp; Wilson (2009), “Rage Against the Machines”, <i>International Organization</i></a> <span class="muted" data-i="k1">1800–2005 arası 286 ayaklanma</span></li>
+    <li><a href="https://correlatesofwar.org/data-sets/" target="_blank" rel="noopener">Correlates of War</a> <span class="muted" data-i="k2">1816’dan itibaren devlet içi ve devlet dışı savaşlar</span></li>
+    <li><a href="/vekalet/indir/OKUBENI.md">UCDP Dyadic, External Support</a> <span class="muted" data-i="k3">1946 sonrası karşılaştırma</span></li>
+    <li><a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/03/31/india-declares-victory-over-maoist-insurgency" target="_blank" rel="noopener">India declares victory over Maoist insurgency</a> <span class="muted">The Star, 31.03.2026</span></li>
+    <li><a href="https://www.africanews.com/2025/02/25/senegal-signs-historic-peace-deal-with-casamance-separatists/" target="_blank" rel="noopener">Senegal signs peace deal with Casamance separatists</a> <span class="muted">Africanews, 25.02.2025</span></li>
+    <li><a href="https://mei.edu/backgrounder/western-sahara/" target="_blank" rel="noopener">Western Sahara backgrounder</a> <span class="muted">Middle East Institute, 2026</span></li>
+    <li><a href="https://mfa.gov.tr/pkk.en.mfa" target="_blank" rel="noopener">PKK</a> <span class="muted" data-i="k4">T.C. Dışişleri Bakanlığı: KCK ve bağlı yapılar</span></li>
+  </ul>
+</main>
+<footer class="wrap" data-i="alt">Gayrinizami Harp Atlası · veri seti v0.1 · Kızılelma · 2026</footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

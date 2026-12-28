@@ -3,7 +3,7 @@ const GUNCELLEME = "24 Aralık 2026";
 const DEGISIKLIK = [
  {
   "t": "28 Aralık 2026",
-  "d": "Haritaya “Gayrinizami” katmanı ve beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Toplam dosya sayısı 24 oldu."
+  "d": "Gayrinizami Harp Atlası açıldı. Kriz katmanına “Gayrinizami harp” konusu ve beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Toplam dosya sayısı 24 oldu."
  },
  {
   "t": "24 Aralık 2026",

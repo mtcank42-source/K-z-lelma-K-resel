@@ -36,12 +36,19 @@
     ["2022–2026", "Ucuz İHA’lar devlet dışı örgütlere hava gücü verdi; Avrupa’da internetten kiralanan kişilerle sabotaj yaygınlaştı.", "Cheap drones gave non-state groups air power; sabotage by people hired online spread in Europe."],
   ];
   const st = { bolge: "", donem: "hepsi", grup: "donem" };
-  let O = [];
+  const UCDP_SONUC = {
+    D: { c: "--s1", ad: L("Hükümet zaferi", "Government victory") },
+    I: { c: "--s2", ad: L("İsyancı zaferi", "Rebel victory") },
+    U: { c: "--s3", ad: L("Barış anlaşması ya da ateşkes", "Peace deal or ceasefire") },
+    X: { c: "--s4", ad: L("Çatışma duruldu ya da örgüt dağıldı", "Fighting faded or group dissolved") },
+  };
+  let O = [], U = {};
 
   fetch("data/atlas.json").then((r) => r.json()).then((d) => {
-    O = d.olay;
+    O = d.olay; U = d.ucdp;
     O.forEach((o) => { o.son = o.s || G.SON; o.ulkeAd = o.u.map((n) => (G.en ? d.ulke[n].en : d.ulke[n].tr)).join(", "); });
-    document.querySelectorAll('[data-say="hepsi"]').forEach((n) => (n.textContent = O.length));
+    const sonra = O.filter((o) => o.b >= 1946), say = { hepsi: O.length, sonra: sonra.length, ucdp: sonra.filter((o) => o.uc).length, epizot: Object.values(U.var).concat(Object.values(U.yok)).reduce((a, b) => a + b) };
+    document.querySelectorAll("[data-say]").forEach((n) => (n.textContent = say[n.dataset.say]));
     kur();
     ciz();
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", ciz);
@@ -54,7 +61,7 @@
   const lej = (harita) => Object.values(harita).map((s) => `<span><i style="background:var(${s.c})"></i>${s.ad}</span>`).join("");
   const kart = (o) => `<b>${esc(G.ad(o))}</b><div class="muted">${G.yillar(o)} · ${esc(o.ulkeAd)}</div>
     <div><i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)} · ${TUR[o.t].ad}</div>
-    <div class="muted">${L("Dış destek", "Outside support")}: ${esc(G.destek(o))}</div><div style="margin-top:4px">${esc(G.not(o))}</div>`;
+    <div class="muted">${L("Dış destek", "Outside support")}: ${esc(G.destek(o))}</div><div class="muted">${G.kaynak(o)}</div><div style="margin-top:4px">${esc(G.not(o))}</div>`;
   const bolgede = () => O.filter((o) => !st.bolge || o.bo === st.bolge);
   const secili = () => { const { a, b } = DONEM[st.donem]; return bolgede().filter((o) => o.b <= b && o.son >= a); };
   const medyan = (x) => { x = [...x].sort((a, b) => a - b); const m = x.length >> 1; return x.length % 2 ? x[m] : (x[m - 1] + x[m]) / 2; };
@@ -79,12 +86,14 @@
     });
     $("leg1").innerHTML = lej(TUR);
     $("leg2").innerHTML = lej({ D: SONUC.D, I: SONUC.I, U: SONUC.U });
+    $("leg2b").innerHTML = lej(UCDP_SONUC);
     $("leg3").innerHTML = lej(SONUC);
     $("zaman").innerHTML = ZAMAN.map(([t, tr, en]) => `<li><b>${t}</b>${L(tr, en)}</li>`).join("");
     $("ara").placeholder = L("Çatışma, ülke ya da destekçi ara…", "Search conflict, country or supporter…");
     $("ara").setAttribute("aria-label", L("Çatışma dizininde ara", "Search the conflict index"));
     const sec = (id, bos, harita) => { $(id).setAttribute("aria-label", bos); $(id).innerHTML = `<option value="">${bos}</option>` + Object.keys(harita).map((k) => `<option value="${k}">${harita[k].ad}</option>`).join(""); $(id).onchange = dizin; };
     sec("fTur", L("Bütün amaçlar", "All aims"), TUR); sec("fSonuc", L("Bütün sonuçlar", "All outcomes"), SONUC);
+    sec("fKaynak", L("Bütün kaynaklar", "All sources"), { u: { ad: L("UCDP ile eşleşen", "Matched to UCDP") }, k: { ad: L("Yalnızca derleme", "Compilation only") } });
     $("ara").oninput = dizin;
     bulgular(); dizin();
     // Dokunmatik ekranda açık kalan ipucunu başka yere dokununca kapat
@@ -92,7 +101,7 @@
     addEventListener("scroll", () => G.ipucu(null), { passive: true });
   }
 
-  function ciz() { kutular(); sayim(); sonuclar(); omurler(); }
+  function ciz() { kutular(); sayim(); sonuclar(); ucdpSonuclar(); omurler(); }
 
   function kutular() {
     const l = secili(), biten = l.filter((o) => o.s && !o.w), sure = l.filter((o) => o.s).map((o) => o.s - o.b + 1);
@@ -146,9 +155,23 @@
   // ---------- 2. Sonuç dağılımı ----------
   function sonuclar() {
     const S = ["D", "I", "U"], l = secili().filter((o) => o.s && !o.w);
-    const tab = GRUP[st.grup].k.map(([ad, f]) => { const x = l.filter(f); return { ad, n: x.length, c: Object.fromEntries(S.map((s) => [s, x.filter((o) => o.o === s).length])) }; }).filter((r) => r.n);
-    const box = $("g2"); box.innerHTML = "";
-    if (!tab.length) { box.innerHTML = `<p class="small muted">${L("Bu seçimde biten çatışma yok.", "No ended conflicts in this selection.")}</p>`; $("tab2").innerHTML = ""; return; }
+    const tab = GRUP[st.grup].k.map(([ad, f]) => { const x = l.filter(f); return { ad, n: x.length, c: Object.fromEntries(S.map((s) => [s, x.filter((o) => o.o === s).length])) }; });
+    oranlar("g2", "tab2", tab, S, SONUC, GRUP[st.grup].ad, L("çatışma", "conflicts"));
+  }
+
+  function ucdpSonuclar() {
+    const S = Object.keys(UCDP_SONUC), satir = (ad, k) => ({ ad, n: S.reduce((t, s) => t + U[k][s], 0), c: U[k] });
+    oranlar("g2b", "tab2b", [
+      satir(L("1975–1989’da başlayan", "Began 1975–1989"), "once"), satir(L("1990–2017’de başlayan", "Began 1990–2017"), "sonra"),
+      satir(L("İsyancıya devlet desteği var", "State backed the rebels"), "var"), satir(L("Teyitli destek yok", "No confirmed support"), "yok"),
+    ], S, UCDP_SONUC, L("Grup", "Group"), L("dönem", "episodes"));
+  }
+
+  // Yüzde 100'e tamamlanan yatay çubuklar ve tablo karşılığı
+  function oranlar(kutu, tablo, tab, S, AD, baslik, birim) {
+    tab = tab.filter((r) => r.n);
+    const box = $(kutu); box.innerHTML = "";
+    if (!tab.length) { box.innerHTML = `<p class="small muted">${L("Bu seçimde biten çatışma yok.", "No ended conflicts in this selection.")}</p>`; $(tablo).innerHTML = ""; return; }
     const W = box.clientWidth || 800, dar = W < 640, labW = dar ? 0 : 280, bh = 28, gap = dar ? 32 : 16, H = 6 + tab.length * (bh + gap), iw = W - labW - 4;
     const svg = el("svg", { width: W, height: H, viewBox: `0 0 ${W} ${H}`, role: "img", "data-ip": 1, "aria-label": L("Çatışma sonuçlarının dağılımı", "Distribution of conflict outcomes") }, box);
     tab.forEach((r, i) => {
@@ -158,15 +181,15 @@
       let x = labW;
       S.forEach((s) => {
         const v = r.c[s] / r.n, w = v * iw; if (!w) return;
-        const g = el("rect", { x, y, width: Math.max(w - 2, .5), height: bh, rx: 3, fill: css(SONUC[s].c) }, svg);
+        const g = el("rect", { x, y, width: Math.max(w - 2, .5), height: bh, rx: 3, fill: css(AD[s].c) }, svg);
         if (w > 38) el("text", { x: x + w / 2 - 1, y: y + bh / 2 + 4, "text-anchor": "middle", "font-size": 12, "font-weight": 600, fill: "#0b0f12", "pointer-events": "none" }, svg).textContent = yuzde(100 * v);
-        const ip = (ev) => G.ipucu(`<b>${esc(r.ad)}</b><div class="row"><span><i style="background:var(${SONUC[s].c})"></i>${SONUC[s].ad}</span><span>${yuzde(100 * v)}</span></div><div class="muted">${r.c[s]} / ${r.n} ${L("çatışma", "conflicts")}</div>`, ev);
+        const ip = (ev) => G.ipucu(`<b>${esc(r.ad)}</b><div class="row"><span><i style="background:var(${AD[s].c})"></i>${AD[s].ad}</span><span>${yuzde(100 * v)}</span></div><div class="muted">${r.c[s]} / ${r.n} ${birim}</div>`, ev);
         g.addEventListener("pointermove", ip); g.addEventListener("pointerdown", ip);
         g.addEventListener("pointerleave", (e) => { if (e.pointerType !== "touch") G.ipucu(null); });
         x += w;
       });
     });
-    $("tab2").innerHTML = `<table><thead><tr><th>${GRUP[st.grup].ad}</th><th class="num">n</th>${S.map((s) => `<th class="num">${SONUC[s].ad}</th>`).join("")}</tr></thead><tbody>${tab.map((r) => `<tr><td>${esc(r.ad)}</td><td class="num">${r.n}</td>${S.map((s) => `<td class="num">${yuzde(100 * r.c[s] / r.n)} (${r.c[s]})</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+    $(tablo).innerHTML = `<table><thead><tr><th>${baslik}</th><th class="num">n</th>${S.map((s) => `<th class="num">${AD[s].ad}</th>`).join("")}</tr></thead><tbody>${tab.map((r) => `<tr><td>${esc(r.ad)}</td><td class="num">${r.n}</td>${S.map((s) => `<td class="num">${yuzde(100 * r.c[s] / r.n)} (${r.c[s]})</td>`).join("")}</tr>`).join("")}</tbody></table>`;
   }
 
   // ---------- 3. Ömür çizgileri ----------
@@ -198,6 +221,7 @@
     const once = E.filter((o) => o.b < 1946), soguk = E.filter((o) => o.b >= 1946 && o.b < 1990), yeni = E.filter((o) => o.b >= 1990);
     const var_ = E.filter((o) => o.d === "1"), yok = E.filter((o) => o.d === "0"), som = E.filter((o) => o.t === "somurge"), somO = som.filter((o) => o.b < 1946), somS = som.filter((o) => o.b >= 1946);
     const ayr = E.filter((o) => o.t === "ayrilik"), say = (yl) => O.filter((o) => o.b <= yl && o.son >= yl).length;
+    const uo = (g, s) => 100 * U[g][s] / Object.values(U[g]).reduce((a, b) => a + b);
     let tepe = 1808; for (let i = 1808; i <= G.SON; i++) if (say(i) > say(tepe)) tepe = i;
     const med = (l) => fmt(medyan(l.map((o) => o.son - o.b + 1)));
     $("bulgular").innerHTML = [
@@ -207,6 +231,9 @@
       [L("Dış destek alan isyancılar daha sık kazandı.", "Insurgents with outside support won more often."), L(
         `Bir devletten destek alanlarda isyancı zaferi ${y(pay(var_, "I"))} (n=${var_.length}), bilinen desteği olmayanlarda ${y(pay(yok, "I"))} (n=${yok.length}).`,
         `Insurgents won ${y(pay(var_, "I"))} of conflicts where a state backed them (n=${var_.length}) and ${y(pay(yok, "I"))} where no support is known (n=${yok.length}).`)],
+      [L("UCDP verisi de aynı yönü gösteriyor.", "The UCDP data points the same way."), L(
+        `Teyitli devlet desteği alan isyancılara karşı hükümet zaferi ${y(uo("var", "D"))}, destek almayanlara karşı ${y(uo("yok", "D"))}. Anlaşma ya da ateşkes desteklilerde ${y(uo("var", "U"))}, desteksizlerde ${y(uo("yok", "U"))}. İsyancı zaferi iki grupta da seyrek: ${y(uo("var", "I"))} ve ${y(uo("yok", "I"))}.`,
+        `Governments defeated ${y(uo("var", "D"))} of rebels with confirmed state support and ${y(uo("yok", "D"))} of those without. Deals or ceasefires ended ${y(uo("var", "U"))} of supported and ${y(uo("yok", "U"))} of unsupported episodes. Rebel victory is rare in both groups: ${y(uo("var", "I"))} and ${y(uo("yok", "I"))}.`)],
       [L("Sömürge savaşları tersine döndü.", "Colonial wars turned around."), L(
         `Sömürge yönetimine karşı 1946’dan önce başlayan ${somO.length} çatışmada isyancı zaferi ${y(pay(somO, "I"))}, sonrasında başlayan ${somS.length} çatışmada ${y(pay(somS, "I"))}.`,
         `Insurgents won ${y(pay(somO, "I"))} of the ${somO.length} anti-colonial conflicts that began before 1946, and ${y(pay(somS, "I"))} of the ${somS.length} that began later.`)],
@@ -221,10 +248,10 @@
 
   // ---------- 5. Dizin ----------
   function dizin() {
-    const q = $("ara").value.trim().toLocaleLowerCase(G.en ? "en" : "tr"), t = $("fTur").value, s = $("fSonuc").value;
-    const l = O.filter((o) => (!t || o.t === t) && (!s || o.o === s) && (!q || [G.ad(o), o.ulkeAd, G.destek(o), G.not(o), o.b, G.bolgeAd(o.bo)].join(" ").toLocaleLowerCase(G.en ? "en" : "tr").includes(q)));
+    const q = $("ara").value.trim().toLocaleLowerCase(G.en ? "en" : "tr"), t = $("fTur").value, s = $("fSonuc").value, k = $("fKaynak").value;
+    const l = O.filter((o) => (!t || o.t === t) && (!s || o.o === s) && (!k || (k === "u") === !!o.uc) && (!q || [G.ad(o), o.ulkeAd, G.destek(o), G.not(o), o.b, G.bolgeAd(o.bo)].join(" ").toLocaleLowerCase(G.en ? "en" : "tr").includes(q)));
     $("say").textContent = `${l.length} ${L("çatışma", "conflicts")}`;
     $("liste").innerHTML = `<table><thead><tr><th>${L("Yıl", "Years")}</th><th>${L("Çatışma", "Conflict")}</th><th>${L("Ülke", "Country")}</th><th>${L("İsyancıya destek", "Support for insurgents")}</th><th>${L("Sonuç", "Outcome")}</th></tr></thead><tbody>${l.map((o) =>
-      `<tr><td class="no">${G.yillar(o)}</td><td><b>${esc(G.ad(o))}</b><div class="not">${esc(G.not(o))}</div></td><td><a href="harita/#${o.u[0]}">${esc(o.ulkeAd)}</a></td><td class="muted">${esc(G.destek(o))}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)}</td></tr>`).join("")}</tbody></table>`;
+      `<tr><td class="no">${G.yillar(o)}</td><td><b>${esc(G.ad(o))}</b><div class="not">${esc(G.not(o))}</div><div class="muted small">${G.kaynak(o)}</div></td><td><a href="harita/#${o.u[0]}">${esc(o.ulkeAd)}</a></td><td class="muted">${esc(G.destek(o))}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)}</td></tr>`).join("")}</tbody></table>`;
   }
 })();

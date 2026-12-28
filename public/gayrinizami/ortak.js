@@ -11,13 +11,15 @@
   const EN = {
     baslik: "Irregular Warfare Atlas",
     giris: "Guerrilla wars, insurgencies, resistance to occupation and anti-colonial struggles: <span data-say=\"hepsi\"></span> conflicts from 1808, when the word “guerrilla” emerged in Spain, to today.",
-    surum: "Version 0.1 · compiled by Kızılelma · a selection of conflicts, not a complete list",
+    surum: "Version 0.2 · conflicts after 1946 matched to UCDP (1946–2017) · 1808–1945 compiled by Kızılelma · a selection, not a complete list",
     ac: "Open the interactive map →",
     bolge: "Region", donem: "Period",
     h1: "How many conflicts were under way at once?",
     p1: "Irregular conflicts active in each year, by the insurgents’ aim. Recent years are better documented, so the 19th century looks quieter than it was.",
     h2: "Who won?",
     p2: "Outcomes of ended conflicts (%). Resistance movements that were part of larger wars, such as the world wars, are left out because regular armies decided how those ended.",
+    h2b: "Outcomes in the UCDP data",
+    p2b: "The outcomes above are our own assessment. This chart comes directly from UCDP: <span data-say=\"epizot\"></span> rebel–government conflict episodes that began after 1975 and have ended (%). UCDP counts each group separately and opens a new episode if fighting stops and restarts, so the percentages are not directly comparable with those above, but they show the direction.",
     h3: "Each line is a conflict",
     p3: "Line length shows how long the conflict lasted and colour shows the outcome. Hover over or tap a line for details.",
     h4: "Key findings",
@@ -27,15 +29,16 @@
     h7: "Method",
     y1: "The list includes organised struggles in which an irregular armed force used methods such as guerrilla warfare, sabotage, assassination, bombing or parallel government against a state or an occupier. Coups, short riots and protests, civil wars fought entirely as conventional wars, and criminal groups without a political aim are left out.",
     y2: "<b>Outcome</b> is coded by whether the insurgents reached their main political goal. If they reached it through a negotiated deal, it counts as an insurgent win; autonomy, power-sharing and partial gains fall under “settlement or mixed”. <b>Outside support</b> means a state gave the insurgents arms, money, bases, training or troops; support that is denied or weakly evidenced is marked “disputed”. Countries are shown by today’s borders.",
-    y3: "<b>Comparison.</b> Records that overlap 1946–2017 were compared, by country and year, with the UCDP data behind the Proxy Wars Atlas, and missing conflicts were added. Most of those without a match are colonial wars, such as Kenya, Cyprus or the Portuguese colonies, that our downloadable file does not cover. No such comparison has been made yet for the years before 1946.",
-    y4: "Limitations: the coding is a single editorial judgement. Start and end years can differ by a few years between sources. Death tolls are not included because they cannot be compared reliably.",
+    y3: "<b>After 1946: UCDP.</b> Of the <span data-say=\"sonra\"></span> conflicts that began in this period, <span data-say=\"ucdp\"></span> were matched to records in the UCDP data (1946–2017) behind the <a href=\"/vekalet/\">Proxy Wars Atlas</a>. Cards show the years UCDP counts the conflict as active and the number of years with confirmed state support. UCDP counts a conflict as active when at least 25 people are killed in a year, so its dates can be shorter than ours. Support confirmed by UCDP was added; support found only in our compilation was kept. Most of those without a match are colonial wars, such as Algeria and Kenya, that our UCDP file does not cover, and conflicts that began after 2017.",
+    y3b: "<b>1808–1945: our compilation.</b> UCDP starts in 1946. The dates, outcomes and support coded for earlier conflicts are compiled by Kızılelma from general historical knowledge and have not yet been checked against a dataset.",
+    y4: "Limitations: which conflicts are listed, their aims and their outcomes are a single editorial judgement for every period. Start and end years can differ by a few years between sources. Death tolls are not included because they cannot be compared reliably.",
     h8: "Download the data",
     d1: "all conflicts, in both languages", d2: "yearly counts, 1808–2026", d3: "column descriptions",
     h9: "Sources and further reading",
-    k0: "The notes and codes are an original compilation based on general historical knowledge; no rows were copied from the datasets below. Developments in 2026 come from the sources in the <a href=\"/kuresel/#catisma\">Kızılelma Global</a> files and the news reports below.",
-    k1: "286 insurgencies, 1800–2005", k2: "intra-state and extra-state wars since 1816", k3: "comparison after 1946",
+    k0: "The selection, notes and outcome codes are compiled by Kızılelma. UCDP active years and support years were calculated from the UCDP files below (CC BY 4.0). Developments in 2026 come from the sources in the <a href=\"/kuresel/#catisma\">Kızılelma Global</a> files and the news reports below.",
+    k1: "286 insurgencies, 1800–2005", k2: "intra-state and extra-state wars since 1816", k3: "matching for 1946–2017 and the outcome chart",
     k4: "Ministry of Foreign Affairs of Türkiye: the KCK and linked groups",
-    alt: "Irregular Warfare Atlas · dataset v0.1 · Kızılelma · 2026",
+    alt: "Irregular Warfare Atlas · dataset v0.2 · Kızılelma · 2026",
     mBaslik: "Irregular Warfare Map",
     mGiris: "Irregular conflicts since 1808, by today’s borders. Tap a country for details.",
     mRenk: "Colour countries by", mHedef: "Conflicts there", mDestek: "Support given",
@@ -43,7 +46,7 @@
     mOyna: "▶ Play in 10-year steps", mAmac: "Insurgents’ aim",
     mYay: "Lines of state support", mSuren: "Ongoing conflicts only",
     mAnahtar: "From supporting state to conflict (thickness = number of conflicts)",
-    mKaynak: "Source: Kızılelma compilation, Natural Earth. The map shows today’s borders, including for past conflicts. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Source: UCDP (matched for 1946–2017), Kızılelma compilation, Natural Earth. The map shows today’s borders, including for past conflicts. <a href=\"../\">Method, findings and data →</a>",
   };
 
   const TUR = {
@@ -80,6 +83,14 @@
     yillar: (o) => (o.s === o.b ? `${o.b}` : `${o.b}–${o.s || ""}`),
     destek: (o) => (o.d === "1" ? o.ds.map((x) => (en ? x.en : x.tr)).join(", ")
       : o.d === "?" ? L("Tartışmalı ya da sınırlı", "Disputed or limited") : L("Bilinen devlet desteği yok", "No known state support")),
+    kaynak: (o) => {
+      if (!o.uc) return L("Kaynak: Kızılelma derlemesi", "Source: Kızılelma compilation");
+      const { a, b, n, k, d } = o.uc, yil = a === b ? a : `${a}–${b}`;
+      return L(`UCDP: ${yil}, ${n} yıl etkin`, `UCDP: ${yil}, active in ${n} ${n === 1 ? "year" : "years"}`)
+        + (!k ? L(" · destek kodlanmamış", " · support not coded")
+          : d ? L(` · ${d} yılında teyitli devlet desteği`, ` · confirmed state support in ${d}`)
+            : L(" · teyitli devlet desteği yok", " · no confirmed state support"));
+    },
     ipucu(html, ev) {
       const tip = document.getElementById("tip");
       if (!html) { tip.style.display = "none"; return; }

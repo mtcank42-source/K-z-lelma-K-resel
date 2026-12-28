@@ -104,7 +104,7 @@
     }
 
     const satir = (o, ulke) => `<div class="rel"><b>${esc(G.ad(o))}</b> <span class="muted">· ${G.yillar(o)}${ulke ? " · " + esc(o.u.map(ad).join(", ")) : ""}</span><br>
-      <i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)} <span class="muted">· ${TUR[o.t].ad}</span><br>${esc(G.not(o))}<br><span class="muted small">${L("Dış destek", "Outside support")}: ${esc(G.destek(o))}</span></div>`;
+      <i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)} <span class="muted">· ${TUR[o.t].ad}</span><br>${esc(G.not(o))}<br><span class="muted small">${L("Dış destek", "Outside support")}: ${esc(G.destek(o))}<br>${G.kaynak(o)}</span></div>`;
     function serit(n) {
       const l = O.filter((o) => o.u.includes(n)); if (!l.length) return "";
       const W = 310, sh = 8, H = l.length * sh + 24, X = (y) => 4 + (y - BASLA) / (BIT + 1 - BASLA) * (W - 8);

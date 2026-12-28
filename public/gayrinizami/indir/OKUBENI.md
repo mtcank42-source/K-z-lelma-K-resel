@@ -1,8 +1,8 @@
-# Gayrinizami Harp Atlası veri seti (sürüm 0.1)
+# Gayrinizami Harp Atlası veri seti (sürüm 0.2)
 
-1808'den bugüne seçilmiş gayrinizami çatışmalar. Kızılelma derlemesidir; eksiksiz bir döküm değildir.
+1808'den bugüne seçilmiş gayrinizami çatışmalar. Kızılelma derlemesidir; eksiksiz bir döküm değildir. 1946 sonrası, UCDP verisindeki (1946–2017) kayıtlarla eşleştirildi.
 
-An editorial selection of irregular conflicts since 1808, compiled by Kızılelma. It is not a complete list.
+An editorial selection of irregular conflicts since 1808, compiled by Kızılelma. It is not a complete list. Conflicts after 1946 are matched to records in the UCDP data (1946–2017).
 
 ## Dosyalar / Files
 
@@ -20,5 +20,11 @@ An editorial selection of irregular conflicts since 1808, compiled by Kızılelm
 | `outcome` | `D` devlet kazandı, `I` isyancı hedefine ulaştı, `U` uzlaşı ya da karma, `S` sürüyor | `D` state won, `I` insurgents reached their goal, `U` settlement or mixed, `S` ongoing |
 | `state_support` | İsyancıya devlet desteği: `yes`, `no` (bilinen destek yok), `disputed` (iddialı ya da sınırlı) | State support for the insurgents: `yes`, `no` (none known), `disputed` (alleged or limited) |
 | `part_of_larger_war` | 1: büyük bir savaşın parçası, oran hesaplarına girmez | 1: part of a larger war, left out of the percentages |
+| `source` | `UCDP + Kızılelma` eşleşen kayıt, `Kızılelma` yalnızca derleme | `UCDP + Kızılelma` matched record, `Kızılelma` compilation only |
+| `ucdp_conflict_ids` | Eşleşen UCDP çatışma kimlikleri | Matched UCDP conflict ids |
+| `ucdp_first_year`, `ucdp_last_year`, `ucdp_active_years` | UCDP'nin etkin saydığı ilk ve son yıl, etkin yıl sayısı (yılda en az 25 ölüm; en geç 2017) | First and last year UCDP counts as active and number of active years (25+ deaths a year; up to 2017) |
+| `ucdp_state_support_years` | İsyancıya teyitli devlet desteği görülen yıl sayısı | Years with confirmed state support for the rebels |
+
+UCDP kaynakları / UCDP sources: UCDP Dyadic v26.1, UCDP External Support v18.1, UCDP Conflict Termination v4-2024 (CC BY 4.0); 1946–1974 desteği / support: NSA v3.4. Ayrıntı / details: `/vekalet/indir/OKUBENI.md`.
 
 Kodlama editoryal değerlendirmedir. Hata görürseniz bildirin. / The coding is an editorial judgement. Please report errors.

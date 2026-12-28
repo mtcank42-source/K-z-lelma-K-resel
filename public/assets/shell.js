@@ -44,6 +44,7 @@
       { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p === '/vekalet/' || p === '/vekalet/index.html'; } },
       { href: '/vekalet/harita/', label: en ? 'Proxy Map' : 'Vekalet Haritası', match: function (p) { return p.indexOf('/vekalet/harita') === 0; } },
       { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
+      { href: '/hibrit/', label: en ? 'Hybrid Warfare Atlas' : 'Hibrit Harp Atlası', match: function (p) { return p.indexOf('/hibrit') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];

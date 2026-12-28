@@ -1,0 +1,14 @@
+name: Geçici akış denemesi (yayın yapmaz)
+on:
+  push:
+    branches: [claude/project-thread-kjgh1k]
+permissions:
+  contents: read
+jobs:
+  dene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 araclar/canli_akis.py
+          cat public/kuresel/live.json

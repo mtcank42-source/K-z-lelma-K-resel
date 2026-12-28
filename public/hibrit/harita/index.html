@@ -84,21 +84,24 @@
       <div class="seg" role="group">
         <button data-mode="hedef" aria-pressed="true" data-i="mHedef">Hedef alınan</button>
         <button data-mode="kaynak" aria-pressed="false" data-i="mKaynakU">Atfedilen</button>
+        <button data-mode="kirilgan" aria-pressed="false" data-i="mKirik">Kırılganlık</button>
       </div>
       <div class="scale" id="scale"></div>
       <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
       <label class="chk"><input type="checkbox" id="yaylar" checked> <span data-i="mYay">Kaynaktan hedefe çizgiler</span></label>
       <div class="key"><span><i style="height:3px;background:var(--s2);border-radius:2px"></i><span data-i="mAnahtar">Kaynaktan hedefe (kalınlık = olay sayısı)</span></span></div>
     </div>
 
     <div id="panel" aria-live="polite"></div>
-    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), Natural Earth. Atıflar yayımlayan kurumların iddiasıdır. <a href="../">Bulgular, yöntem ve veri →</a></p>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Atıflar yayımlayan kurumların iddiasıdır. <a href="../">Bulgular, yöntem ve veri →</a></p>
   </aside>
 </div>
 <div class="tip" id="tip" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js"></script>
 <script src="/kuresel/geo.js"></script>
+<script src="/assets/kirilganlik.js"></script>
 <script src="harita.js"></script>
 </body>
 </html>

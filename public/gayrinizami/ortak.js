@@ -36,17 +36,17 @@
     d1: "all conflicts, in both languages", d2: "yearly counts, 1808–2026", d3: "column descriptions",
     h9: "Sources and further reading",
     k0: "Links to the open sources used before 1946 are on the cards. Selection, aims and notes are editorial. UCDP active years and support years were calculated from the UCDP files below (CC BY 4.0). Developments in 2026 come from the sources in the <a href=\"/kuresel/#catisma\">Kızılelma Global</a> files and the news reports below.",
-    k1: "286 insurgencies, 1800–2005", k2: "consulted only to find missing wars; its data is not used", k3: "matching for 1946–2017 and the outcome chart",
+    k1: "286 insurgencies, 1800–2005", k2: "consulted only to find missing wars; its data is not used", k5: "country fragility scores, 2006–2023 (CC BY-NC-SA 4.0)", k3: "matching for 1946–2017 and the outcome chart",
     k4: "Ministry of Foreign Affairs of Türkiye: the KCK and linked groups",
     alt: "Irregular Warfare Atlas · dataset v0.4 · Kızılelma · 2026",
     mBaslik: "Irregular Warfare Map",
     mGiris: "Irregular conflicts since 1808, by today’s borders. Tap a country for details.",
-    mRenk: "Colour countries by", mHedef: "Conflicts there", mDestek: "Support given",
+    mRenk: "Colour countries by", mHedef: "Conflicts there", mDestek: "Support given", mKirik: "Fragility",
     mDonem: "Period", mTum: "All", mOnce: "Before 1946", mSoguk: "Cold War", mSonra: "After 1990",
     mOyna: "▶ Play in 10-year steps", mAmac: "Insurgents’ aim",
     mYay: "Lines of state support", mSuren: "Ongoing conflicts only",
     mAnahtar: "From supporting state to conflict (thickness = number of conflicts)",
-    mKaynak: "Source: UCDP (matched for 1946–2017), open sources, Kızılelma compilation, Natural Earth. The map shows today’s borders, including for past conflicts. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Source: UCDP (matched for 1946–2017), open sources, Kızılelma compilation, <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. The map shows today’s borders, including for past conflicts. <a href=\"../\">Method, findings and data →</a>",
   };
 
   const TUR = {

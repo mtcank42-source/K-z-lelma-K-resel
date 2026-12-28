@@ -41,10 +41,10 @@
     mBaslik: "Hybrid Warfare Map",
     mGiris: "Tap a country to see the incidents that targeted it and those attributed to it.",
     mKatman: "Layer", mSiber: "Cyber", mBilgi: "Information", mHava: "Airspace",
-    mDonem: "Period", mRenk: "Colour countries by", mHedef: "Targeted", mKaynakU: "Attributed to",
+    mDonem: "Period", mRenk: "Colour countries by", mHedef: "Targeted", mKaynakU: "Attributed to", mKirik: "Fragility",
     mDevlet: "State or state-linked only", mYay: "Lines from source to target",
     mAnahtar: "From source to target (thickness = number of incidents)",
-    mKaynak: "Sources: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), Natural Earth. Attributions are the claims of the publishing institutions. <a href=\"../\">Findings, method and data →</a>",
+    mKaynak: "Sources: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Attributions are the claims of the publishing institutions. <a href=\"../\">Findings, method and data →</a>",
   };
 
   const FAIL = {

@@ -42,10 +42,10 @@
     U: { c: "--s3", ad: L("Barış anlaşması ya da ateşkes", "Peace deal or ceasefire") },
     X: { c: "--s5", ad: L("Çatışma duruldu ya da örgüt dağıldı", "Fighting faded or group dissolved") },
   };
-  let O = [], U = {}, KT = 0;
+  let O = [], U = {}, KT = 0, K = null;   // K: Fragile States Index puanları
 
-  fetch("data/atlas.json").then((r) => r.json()).then((d) => {
-    O = d.olay; U = d.ucdp; KT = d.kt;
+  Promise.all([fetch("data/atlas.json").then((r) => r.json()), KIRIK.yukle()]).then(([d, k]) => {
+    O = d.olay; U = d.ucdp; KT = d.kt; K = k;
     O.forEach((o) => { o.son = o.s || G.SON; o.ulkeAd = o.u.map((n) => (G.en ? d.ulke[n].en : d.ulke[n].tr)).join(", "); });
     const sonra = O.filter((o) => o.b >= 1946), say = { hepsi: O.length, once: O.length - sonra.length, onceAcik: O.filter((o) => o.b < 1946 && o.yd === "k").length, dayanakli: O.filter(sayilir).length, dayanaksiz: O.filter((o) => o.s && !o.w && o.sd === "d").length, sonra: sonra.length, ucdp: sonra.filter((o) => o.uc).length, epizot: Object.values(U.var).concat(Object.values(U.yok)).reduce((a, b) => a + b) };
     document.querySelectorAll("[data-say]").forEach((n) => (n.textContent = say[n.dataset.say]));
@@ -246,6 +246,7 @@
         `Listede bugün süren ${S.length} çatışma var ve yarısı ${med(S)} yıl ya da daha uzun süredir devam ediyor. En yoğun an ${tepe} yılıydı: aynı anda ${say(tepe)} çatışma.`,
         `The list has ${S.length} ongoing conflicts, and half of them have lasted ${med(S)} years or more. The busiest moment was ${tepe}, with ${say(tepe)} conflicts at once.`)],
       komsular(),
+      ...kirilganlik(),
     ].map(([b, t]) => `<li><b>${b}</b> ${t}</li>`).join("");
   }
 
@@ -256,6 +257,17 @@
     return [L("Destekçilerin yarısı sınır komşusu.", "Half of the supporters were next door."), L(
       `İsyancılara destek veren ${h.n} devlet kaydının ${h.k} tanesi (${h.p}) çatışma ülkesinin kara komşusu. Rastgele seçilen bir ülke için bu oran ${yuzde(100 * KT)} olurdu. UCDP’nin dış desteği teyit ettiği çatışmalarda pay ${u.p} (n=${u.n}). Destekçileri bizim derlememize dayanan diğer çatışmalarda ${g.p} (n=${g.n}); bunlar ayrıca doğrulanmadı.`,
       `Of ${h.n} records of a state backing insurgents, ${h.k} (${h.p}) involve a land neighbour of the country in conflict. For a country picked at random the share would be ${yuzde(100 * KT)}. Where UCDP confirms outside support, it is ${u.p} (n=${u.n}). In the other conflicts, where supporters rest on our own compilation, it is ${g.p} (n=${g.n}); these were not separately verified.`)];
+  }
+
+  // İlk FSI puanına göre, izleyen yıllarda listede yeni çatışma başlayan ülkelerin payı
+  function kirilganlik() {
+    if (!K) return [];
+    const yeni = (n) => O.some((o) => o.b > K.y0 && o.b <= K.y1 && o.u.includes(n));
+    const grup = (a, b) => { const l = Object.keys(K.p).filter((n) => K.p[n][0] !== null && K.p[n][0] >= a && K.p[n][0] < b); return [l.filter(yeni).length, l.length]; };
+    const [y1, n1] = grup(90, 121), [y2, n2] = grup(0, 60);
+    return [[L("Yeni çatışmalar kırılgan ülkelerde başladı.", "New conflicts began in fragile countries."), L(
+      `${K.y0}’da kırılganlık puanı 90 ve üzeri olan ${n1} ülkenin ${y1} tanesinde ${K.y1} sonuna kadar yeni bir gayrinizami çatışma başladı. Puanı 60’ın altındaki ${n2} ülkede bu sayı ${y2}. Puan güvenlik sorunlarını da ölçtüğü için bu bir neden-sonuç kanıtı değil.`,
+      `Of the ${n1} countries scoring 90 or more on fragility in ${K.y0}, ${y1} saw a new irregular conflict begin by the end of ${K.y1}. Among the ${n2} countries scoring below 60, the number is ${y2}. The score also measures security problems, so this does not prove cause and effect.`)]];
   }
 
   // ---------- 5. Dizin ----------

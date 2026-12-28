@@ -14,7 +14,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const acikMi = () => document.documentElement.getAttribute("data-theme") === "light";
 
-  G.yukle("../data/hibrit.json").then(basla).catch(() => { $("panel").textContent = L("Veri yüklenemedi. Sayfayı yenile.", "The data could not be loaded. Please refresh the page."); });
+  Promise.all([G.yukle("../data/hibrit.json"), KIRIK.yukle()]).then(([D]) => basla(D)).catch(() => { $("panel").textContent = L("Veri yüklenemedi. Sayfayı yenile.", "The data could not be loaded. Please refresh the page."); });
 
   function basla(D) {
     const host = $("map");
@@ -53,11 +53,12 @@
       baglar = [...b].map(([k, n]) => ({ k, n, s: k.split(">")[0], t: k.split(">")[1] })).filter((l) => merkez(l.s) && merkez(l.t)).sort((x, y) => y.n - x.n);
     }
     const deger = (n) => (st.mod === "hedef" ? hedef : kaynak).get(n) || 0;
-    const renk = (v) => { const E = KAT[st.kat].esik; if (!v) return css("--bos"); let i = 0; while (i < 4 && v >= E[i + 1]) i++; return (acikMi() ? ACIK : KOYU)[i]; };
+    const kirik = () => st.mod === "kirilgan";
+    const renk = (n) => { if (kirik()) return KIRIK.renk(n, st.y1, acikMi() ? ACIK : KOYU, css("--bos")); const v = deger(n), E = KAT[st.kat].esik; if (!v) return css("--bos"); let i = 0; while (i < 4 && v >= E[i + 1]) i++; return (acikMi() ? ACIK : KOYU)[i]; };
     const etkiles = (s) => s
       .on("pointermove", (ev, f) => {
         if (ev.pointerType === "touch") return;
-        G.ipucu(`<b>${esc(fAd(f.id))}</b><div class="muted">${L("Hedef", "Targeted")}: ${fmt(hedef.get(f.id) || 0)} · ${L("Atfedilen", "Attributed")}: ${fmt(kaynak.get(f.id) || 0)}</div>`, ev);
+        G.ipucu(`<b>${esc(fAd(f.id))}</b><div class="muted">${kirik() ? KIRIK.metin(f.id, st.y1) + "<br>" : ""}${L("Hedef", "Targeted")}: ${fmt(hedef.get(f.id) || 0)} · ${L("Atfedilen", "Attributed")}: ${fmt(kaynak.get(f.id) || 0)}</div>`, ev);
       })
       .on("pointerleave", () => G.ipucu(null))
       .on("click", (ev, f) => sec(st.sec === f.id ? null : f.id, true));
@@ -83,9 +84,9 @@
 
     function ciz() {
       hesapla();
-      uSec.attr("fill", (f) => renk(deger(f.id))).classed("sel", (f) => f.id === st.sec);
+      uSec.attr("fill", (f) => renk(f.id)).classed("sel", (f) => f.id === st.sec);
       uSec.filter((f) => f.id === st.sec).raise();
-      kSec.attr("fill", (f) => renk(deger(f.id))).classed("sel", (f) => f.id === st.sec);
+      kSec.attr("fill", (f) => renk(f.id)).classed("sel", (f) => f.id === st.sec);
       const yay = !st.yay ? [] : st.sec ? baglar.filter((l) => l.s === st.sec || l.t === st.sec) : baglar.slice(0, YAY_SINIRI);
       const enCok = Math.max(1, ...yay.map((l) => l.n)), dar = host.clientWidth < 600 ? .6 : 1;
       gY.selectAll("path").data(yay, (l) => l.k).join("path").attr("class", "arc")
@@ -99,8 +100,9 @@
       gY.selectAll("circle").data(yay, (l) => l.k).join("circle").attr("pointer-events", "none")
         .attr("r", 2.2 * dar).attr("fill", "var(--s2)").attr("cx", (l) => merkez(l.t)[0]).attr("cy", (l) => merkez(l.t)[1]);
       const E = KAT[st.kat].esik;
+      $("kNot").hidden = !kirik(); $("kNot").textContent = KIRIK.not(st.y1);
       $("scale").innerHTML = [css("--bos"), ...(acikMi() ? ACIK : KOYU)].map((c) => `<span style="background:${c}"></span>`).join("");
-      $("scaleL").innerHTML = ["0", ...E.map((e, i) => (i === 4 ? e + "+" : E[i + 1] - 1 === e ? e : `${e}–${E[i + 1] - 1}`))].map((t) => `<span>${t}</span>`).join("");
+      $("scaleL").innerHTML = (kirik() ? KIRIK.olcek() : ["0", ...E.map((e, i) => (i === 4 ? e + "+" : E[i + 1] - 1 === e ? e : `${e}–${E[i + 1] - 1}`))]).map((t) => `<span>${t}</span>`).join("");
       panel();
     }
 
@@ -124,6 +126,7 @@
         const ic = yeni(liste.filter((o) => o.h.includes(st.sec))), dis = yeni(liste.filter((o) => o.k.includes(st.sec)));
         const blok = (ad, l, ters) => (l.length ? `<h2>${ad} · ${fmt(l.length)}</h2>${(st.hepsi ? l : l.slice(0, LISTE_SINIRI)).map(satir(ters)).join("")}` : "");
         p.innerHTML = `<h2>${esc(fAd(st.sec))}</h2><div class="small muted">${donem} · <a href="#" id="temizle">${L("seçimi kaldır", "clear selection")}</a></div>
+          ${KIRIK.kutu(st.sec)}
           ${blok(L("Bu ülkeyi hedef alan", "Targeting this country"), ic)}
           ${blok(st.kat === "hava" ? L("Bu ülke menşeli cisimler", "Objects originating here") : L("Bu ülkeye atfedilen", "Attributed to this country"), dis, true)}
           ${!st.hepsi && Math.max(ic.length, dis.length) > LISTE_SINIRI ? `<button type="button" class="ghost" id="tumu" style="margin-top:12px">${L("Bütün olayları göster", "Show all incidents")}</button>` : ""}

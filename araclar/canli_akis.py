@@ -9,6 +9,7 @@ dokunmaz: o tarihler yalnızca içerik gerçekten yenilendiğinde değişir.
 """
 
 import datetime
+import html
 import json
 import sys
 import urllib.request
@@ -18,6 +19,9 @@ FEEDS = [
     ("UK FCDO Travel", "https://www.gov.uk/foreign-travel-advice.atom"),
     ("US State Dept", "https://travel.state.gov/_res/rss/TAsTWs.xml"),
     ("BBC World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("VeryansınTV Dünya", "https://www.veryansintv.com/dunya/feed"),
+    # Erdem Atay'ın kendi kanalı (@erdemataytv); haber değil, yorum yayını
+    ("Erdem Atay (YouTube, yorum)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA"),
 ]
 PER_FEED = 5
 OUT = "public/kuresel/live.json"
@@ -38,7 +42,7 @@ def parse_feed(xml_data: bytes, source: str) -> list[dict]:
             name = local(child)
             text = " ".join((child.text or "").split())
             if name == "title":
-                title = text
+                title = html.unescape(text)  # WordPress CDATA içinde &#8217; gibi kodlar bırakabiliyor
             elif name == "link" and child.get("rel", "alternate") == "alternate":
                 link = link or child.get("href") or text
             elif name in ("pubDate", "updated", "published"):

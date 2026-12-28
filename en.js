@@ -1,7 +1,7 @@
 window.I18N_EN=[
   ["Kızılelma", "Kızılelma"],
   ["Kriz, çatışma ve harekât analizi", "Crisis, conflict and operations analysis"],
-  ["Küresel risk haritası, 1946–2017 vekalet savaşları atlası ve çok boyutlu hibrit harekât simülatörü tek çalışma masasında.", "Global risk map, 1946–2017 proxy wars atlas and multi-domain hybrid operations simulator on a single desk."],
+  ["Güncel kriz, seyahat ve ticaret haritası, ülke risk analizi, üç harp atlası (vekalet, gayrinizami, hibrit), hibrit harekât simülatörü ve harp oyunları tek çalışma masasında.", "Current crisis, travel and trade map, country risk analysis, three warfare atlases (proxy, irregular, hybrid), a hybrid operations simulator and wargames on a single desk."],
   ["Küresel haritayı aç →", "Open global map →"],
   ["Risk analizi yap →", "Run risk analysis →"],
   ["Kriz dosyası", "Crisis files"],

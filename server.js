@@ -75,7 +75,9 @@ async function collectLiveFeeds() {
     { name: 'BBC World', url: 'https://feeds.bbci.co.uk/news/world/rss.xml' },
     { name: 'VeryansınTV Dünya', url: 'https://www.veryansintv.com/dunya/feed' },
     // Erdem Atay'ın kendi kanalı (@erdemataytv); haber değil, yorum yayını
-    { name: 'Erdem Atay (YouTube, yorum)', url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA' },
+    { name: 'Erdem Atay (YouTube, yorum)', url: 'https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA',
+      // YouTube akışı 503 verirse kanalın kendisine bağlantı gösterilir
+      yedek: { title: 'Erdem Atay’ın son yayınları', link: 'https://www.youtube.com/@erdemataytv/videos' } },
   ];
 
   const results = await Promise.allSettled(
@@ -96,9 +98,16 @@ async function collectLiveFeeds() {
     }
   });
 
+  const online = items.length > 0;
+  if (online) {
+    feeds.forEach((f, idx) => {
+      if (f.yedek && !sources[idx].ok) items.push({ source: f.name, ...f.yedek, date: '' });
+    });
+  }
+
   return {
     fetchedAt: new Date().toISOString(),
-    online: items.length > 0,
+    online,
     sources,
     items,
   };

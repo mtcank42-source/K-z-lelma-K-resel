@@ -23,6 +23,10 @@ FEEDS = [
     # Erdem Atay'ın kendi kanalı (@erdemataytv); haber değil, yorum yayını
     ("Erdem Atay (YouTube, yorum)", "https://www.youtube.com/feeds/videos.xml?channel_id=UCVhWR97enMxtBuxXk5GiwsA"),
 ]
+# YouTube'un akış servisi zaman zaman 503 veriyor; o durumda kanalın kendisine bağlantı gösterilir
+YEDEK = {
+    "Erdem Atay (YouTube, yorum)": ("Erdem Atay’ın son yayınları", "https://www.youtube.com/@erdemataytv/videos"),
+}
 PER_FEED = 5
 OUT = "public/kuresel/live.json"
 
@@ -74,6 +78,12 @@ def main() -> int:
     if not items:
         print("Hiçbir kaynaktan başlık alınamadı; live.json yazılmadı.", file=sys.stderr)
         return 1
+
+    # Yedek bağlantı gerçek başlık sayılmaz: yukarıdaki boşluk denetiminden sonra eklenir
+    for s in sources:
+        if not s["ok"] and s["name"] in YEDEK:
+            title, link = YEDEK[s["name"]]
+            items.append({"source": s["name"], "title": title, "link": link, "date": ""})
 
     now = datetime.datetime.now(datetime.timezone.utc)
     payload = {

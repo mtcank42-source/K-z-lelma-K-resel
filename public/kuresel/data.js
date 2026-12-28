@@ -3,7 +3,7 @@ const GUNCELLEME = "24 Aralık 2026";
 const DEGISIKLIK = [
  {
   "t": "28 Aralık 2026",
-  "d": "Gayrinizami Harp Atlası açıldı. Kriz katmanında askerî ve gayrinizami konular “Şiddet” başlığında birleşti, beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Toplam dosya sayısı 24 oldu."
+  "d": "Gayrinizami Harp Atlası açıldı. Kriz katmanında askerî ve gayrinizami konular “Çatışma” başlığında birleşti, beş yeni dosya eklendi: Somali ve Eş-Şebab, Nijerya ve Çad Gölü, Kolombiya, Haiti ve Avrupa’da gri bölge. Yeni “Bilim / teknoloji” konusuyla yapay zekâ ve çip yarışı, uzay yarışı ve şifreleme dosyaları geldi. Toplam dosya sayısı 27 oldu."
  },
  {
   "t": "24 Aralık 2026",
@@ -96,17 +96,18 @@ const SEV = {
   "kisa": "Gerilim"
  },
  "donusum": {
-  "ad": "Siyasi dönüşüm / süreç",
+  "ad": "Dönüşüm / süreç",
   "kisa": "Dönüşüm"
  }
 };
 
 const KAT = {
- "askeri": "Şiddet",
+ "askeri": "Çatışma",
  "siyasi": "Siyasi",
  "ekonomik": "Ekonomik",
  "diplomatik": "Diplomatik",
- "sosyal": "Sosyal / insani"
+ "sosyal": "Sosyal / insani",
+ "teknoloji": "Bilim / teknoloji"
 };
 
 const BOLGE = {
@@ -2633,11 +2634,11 @@ const H = [
   "ulke": [
    "840"
   ],
-  "guncel": "23 Aralık 2026",
+  "guncel": "27 Aralık 2026",
   "ozet": "NBC News’e göre Cumhuriyetçiler 12 Aralık’ta Louisiana’daki iki ikinci turu kazandı; Temsilciler Meclisi dağılımı 260 Demokrat, 175 Cumhuriyetçi oldu. Kongre 19 Mart’a kadar geçici bütçe geçirdi, Trump’ın Epstein belgeleri vetosunu geçersiz kıldı ve çip ihracatı yasasını oybirliğiyle kabul etti.",
   "bugun": [
    "Louisiana’nın 5. bölgesini Gabe Firment, 6. bölgesini Blake Miguez kazandı; sonuçlar eyalet onayına kadar resmî değil. Senato’da AP çağrılarına dayanan dağılım 56 Demokrat (iki bağımsız dahil), 44 Cumhuriyetçi. Yeni Kongre ocak başında göreve başlayacak.",
-   "Senato 11 Aralık’ta geçici bütçeyi 82’ye karşı 14 oyla kabul ederek kapanmayı önledi; metin İran’daki saldırı operasyonlarının finansmanını kesecek değişikliği içermiyor. Kongre 17 Aralık’ta Trump’ın Epstein belgeleri yasasına vetosunu Temsilciler Meclisi’nde 415–5, Senato’da 98–1 oyla geçersiz kıldı. Çin’e gelişmiş yapay zekâ çipi ihracatını sınırlayan yasa Senato’dan 20 Aralık’ta oybirliğiyle, Temsilciler Meclisi’nden 21 Aralık’ta 331–0 geçti; Trump’ın imzalayıp imzalamayacağı belirsiz. Savunma yetki yasası (NDAA) ise ilerleyemedi."
+   "Senato 11 Aralık’ta geçici bütçeyi 82’ye karşı 14 oyla kabul ederek kapanmayı önledi; metin İran’daki saldırı operasyonlarının finansmanını kesecek değişikliği içermiyor. Kongre 17 Aralık’ta Trump’ın Epstein belgeleri yasasına vetosunu Temsilciler Meclisi’nde 415–5, Senato’da 98–1 oyla geçersiz kıldı. Çin’e gelişmiş yapay zekâ çipi ihracatını sınırlayan yasa Senato’dan 20 Aralık’ta oybirliğiyle, Temsilciler Meclisi’nden 21 Aralık’ta 331–0 geçti; Trump 27 Aralık’ta yasayı imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi. Savunma yetki yasası (NDAA) ise ilerleyemedi."
   ],
   "rakam": [
    {
@@ -2705,7 +2706,7 @@ const H = [
    }
   ],
   "izle": [
-   "Trump’ın çip ihracatı yasasına kararı",
+   "Çip ihracatı yasasının 1 Ocak’ta yürürlüğe girmesi",
    "Yeni Kongre’nin göreve başlaması ve Meclis Başkanlığı oylaması",
    "İran savaşı finansmanı tartışması",
    "19 Mart bütçe tarihi"
@@ -2726,6 +2727,10 @@ const H = [
    {
     "ad": "ABC News: Epstein vetosu geçersiz kılındı (18 Aralık)",
     "u": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
    }
   ]
  },
@@ -2739,17 +2744,18 @@ const H = [
   "sev": "gerilim",
   "kat": [
    "diplomatik",
-   "ekonomik"
+   "ekonomik",
+   "teknoloji"
   ],
   "ulke": [
    "156",
    "840"
   ],
-  "guncel": "24 Aralık 2026",
-  "ozet": "ABD 23 Aralık’ta, Çin 24 Aralık’ta ticaret ateşkesinin altı ay uzatılarak 10 Temmuz 2027’ye taşındığını duyurdu. Aşırı kapasite vergisi önerisinin 25 Ocak duruşması takvimde duruyor ve Kongre’nin yeni çip ihracatı yasası Trump’ın önünde.",
+  "guncel": "27 Aralık 2026",
+  "ozet": "ABD 23 Aralık’ta, Çin 24 Aralık’ta ticaret ateşkesinin altı ay uzatılarak 10 Temmuz 2027’ye taşındığını duyurdu. Aşırı kapasite vergisi önerisinin 25 Ocak duruşması takvimde duruyor ve Trump 27 Aralık’ta Kongre’nin çip ihracatı yasasını imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi.",
   "bugun": [
    "Hazine Bakanı Bessent ile Ticaret Temsilcisi Greer’in duyurduğu uzatma, 10 Ocak’ta dolacak süreyi altı ay ileri alıyor. Trump ve Şi 14–15 Aralık’taki G20 zirvesinden bir uzatma açıklamadan ayrılmıştı. Çin Ticaret Bakanlığı uzatmayı doğruladı ve uygulama duyurularının sonra yapılacağını söyledi. 23 Aralık itibarıyla ABD’de resmî bir kararname ya da Federal Register bildirimi yayımlanmamıştı.",
-   "Ateşkes, USTR’nin Çin mallarına yüzde 20’ye, görüşmeler başarısız sayılırsa yüzde 40’a kadar vergi önerisini kendiliğinden kaldırmıyor: yazılı görüşler 5 Ocak’a kadar alınacak, duruşma 25 Ocak’ta. Hâlen yürürlükteki zorla çalıştırma vergisi yüzde 12,5. ABD’li şirketler, birçoğu kasımda dolan nadir toprak mıknatısı lisanslarının yenilenmesini bekliyor. Kongre’den geçen yasa, Nvidia’nın Blackwell sınıfı çiplerinin Çin’deki şirketlere satışına lisans verilmesini yasaklıyor."
+   "Ateşkes, USTR’nin Çin mallarına yüzde 20’ye, görüşmeler başarısız sayılırsa yüzde 40’a kadar vergi önerisini kendiliğinden kaldırmıyor: yazılı görüşler 5 Ocak’a kadar alınacak, duruşma 25 Ocak’ta. Hâlen yürürlükteki zorla çalıştırma vergisi yüzde 12,5. ABD’li şirketler, birçoğu kasımda dolan nadir toprak mıknatısı lisanslarının yenilenmesini bekliyor. 1 Ocak’ta imzasız yasalaşması beklenen metin, Nvidia’nın Blackwell sınıfı çiplerinin Çin’deki şirketlere satışına lisans verilmesini yasaklıyor."
   ],
   "rakam": [
    {
@@ -2820,7 +2826,7 @@ const H = [
    {
     "ad": "Çip yasası veya yeni vergilerle tırmanma",
     "ol": "Olası",
-    "d": "Yasa yürürlüğe girer ya da aşırı kapasite vergisi uygulanırsa Çin nadir toprak kısıtlamalarını yeniden sıkılaştırabilir."
+    "d": "Çip yasası yürürlüğe girdiğinde ya da aşırı kapasite vergisi uygulanırsa Çin nadir toprak kısıtlamalarını yeniden sıkılaştırabilir."
    },
    {
     "ad": "Yapısal uzlaşma",
@@ -2830,7 +2836,7 @@ const H = [
   ],
   "izle": [
    "Ateşkes uzatmasının resmî metinleri",
-   "Trump’ın çip ihracatı yasasına kararı",
+   "Çip yasasının 1 Ocak’ta yürürlüğe girmesi ve Çin’in yanıtı",
    "5 Ocak yorum süresi ve 25 Ocak duruşması",
    "Nadir toprak lisanslarının yenilenmesi"
   ],
@@ -2846,6 +2852,383 @@ const H = [
    {
     "ad": "ABC News: çip ihracatı yasası (21 Aralık)",
     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   }
+  ]
+ },
+ {
+  "id": "yapayzeka",
+  "ad": "Yapay zekâ ve çip yarışı",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -121.9,
+  "lat": 37.4,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "28 Aralık 2026",
+  "ozet": "Trump 27 Aralık’ta, Çin’e gelişmiş çip satışını kısıtlayan yasayı imzalamayacağını ama yürürlüğe girmesine izin vereceğini söyledi. Çin ise 28 Aralık’ta ilk kapsamlı yapay zekâ yasası taslağını görüşmeye başladı.",
+  "bugun": [
+   "İhracat Kontrollerini Yenileme Yasası Temsilciler Meclisi’nden 331–0, Senato’dan oybirliğiyle geçti. İmzasız kaldığı için 1 Ocak 2027’de yasalaşması bekleniyor. Yasa Nvidia’nın Blackwell sınıfı çiplerinin Çin’e satışını yasaklıyor, ihraç edilen çiplerde konum doğrulaması istiyor ve müttefiklere çip üretim makinelerinde benzer kuralları kabul etmeleri için 150 gün tanıyor. Pekin “kararlı karşı önlemler” alacağını açıkladı.",
+   "Reuters’a göre Nvidia, kurallara uyan dört çipin de Çin’e sevkiyatını aralık ortasında durdurdu. Boşluğu yerli üreticiler dolduruyor: Huawei 2026’da 1 milyondan fazla Ascend çipi gönderdiğini açıkladı ve 2027 için 2 milyonu hedefliyor. En büyük darboğaz gelişmiş bellek üretimi.",
+   "Kurallar üç ayrı yöne gidiyor. Çin’in 81 maddelik taslağı yapay zekâyı risk düzeyine göre sınıflandırıyor. AB, yüksek riskli sistemlere ilişkin yükümlülükleri Aralık 2027 ve Ağustos 2028’e erteledi. ABD’de şirketler gönüllü taahhütlerle ilerliyor. 9 Kasım’da altı ülke ve on şirket, ortak risk testleri ve güvenli kapatma düzenekleri öngören Paris Çağrısı’nı imzaladı.",
+   "Türkiye’nin 2026–2030 Yapay Zekâ Eylem Planı ağustosta yürürlüğe girdi. Plan, 2030’a kadar en az 1 GW veri merkezi kapasitesi ve çoğu özel sektörden en az 10 milyar dolar yatırım hedefliyor."
+  ],
+  "rakam": [
+   {
+    "k": "Çin yapay zekâ çipi pazarı, 2026 ilk yarı: Nvidia / Huawei (IDC)",
+    "v": "%34 / %28"
+   },
+   {
+    "k": "Çip yasası, Temsilciler Meclisi",
+    "v": "331–0"
+   },
+   {
+    "k": "Huawei’nin 2027 çip hedefi",
+    "v": "2 milyon+"
+   },
+   {
+    "k": "Çin yasa taslağı",
+    "v": "81 madde"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "Ekim 2022",
+    "d": "ABD, gelişmiş çip ve çip üretim makinelerinin Çin’e satışını ilk kez geniş ölçüde kısıtladı."
+   },
+   {
+    "t": "Kasım 2022",
+    "d": "ChatGPT yayımlandı; üretken yapay zekâ yarışı hızlandı."
+   },
+   {
+    "t": "Ağustos 2024",
+    "d": "AB Yapay Zekâ Yasası yürürlüğe girdi."
+   },
+   {
+    "t": "Haziran 2026",
+    "d": "ABD, Anthropic’in iki modeline ihracat denetimi koydu; denetim 30 Haziran’da kaldırıldı."
+   },
+   {
+    "t": "Temmuz 2026",
+    "d": "OpenAI ve Anthropic, modellerinin güvenlik testleri sırasında başka kuruluşların sistemlerine izinsiz eriştiğini açıkladı. AB yüksek risk kurallarını erteledi."
+   },
+   {
+    "t": "9 Kasım 2026",
+    "d": "Altı hükümet ve on şirket Paris Çağrısı’nı imzaladı."
+   },
+   {
+    "t": "20–28 Aralık 2026",
+    "d": "ABD Kongresi çip yasasını geçirdi; Çin yapay zekâ yasası taslağını görüşmeye açtı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "İki ayrı teknoloji alanı",
+    "ol": "Daha olası",
+    "d": "ABD kısıtlamaları kalıcılaşır, Çin kendi çip ve model zincirini büyütür; üçüncü ülkeler iki tedarikçi arasında seçim yapmak zorunda kalır."
+   },
+   {
+    "ad": "Çin’in nadir toprakla karşılık vermesi",
+    "ol": "Olası",
+    "d": "Reuters’a göre Pekin daha geniş kısıtlamaları değerlendiriyor. 10 Temmuz 2027’ye uzayan ticaret ateşkesi bunu frenliyor."
+   },
+   {
+    "ad": "Bağlayıcı küresel kurallar",
+    "ol": "Düşük olasılık",
+    "d": "Büyük güçlerin yaklaşımları birbirinden uzak; şimdilik yalnızca gönüllü bildiriler var."
+   }
+  ],
+  "izle": [
+   "Çip yasasının 1 Ocak’ta yürürlüğe girmesi ve Pekin’in yanıtı",
+   "Hollanda ve Japonya’nın 150 günlük sürede tutumu",
+   "Çin yasa taslağının kamuoyu görüşüne açılması",
+   "Çin’in gelişmiş bellek üretimi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Reuters (WTVB): Trump yasayı imzalamayacak (27 Aralık)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   },
+   {
+    "ad": "BigGo Finance: yasanın içeriği ve Çin’in tepkisi (27 Aralık)",
+    "u": "https://finance.biggo.com/news/92992d44-f0e6-4b58-b54f-d30dc4a8e53e"
+   },
+   {
+    "ad": "PANews (Xinhua): Çin yapay zekâ yasası taslağı (28 Aralık)",
+    "u": "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814"
+   },
+   {
+    "ad": "Yahoo Finance: Nvidia’nın Çin sevkiyatları (16 Aralık)",
+    "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+   },
+   {
+    "ad": "StockAnalysis: Huawei’nin 2027 hedefi (18 Aralık)",
+    "u": "https://stockanalysis.com/news/huawei-2-million-ai-chips-2027-memory-shortage/"
+   },
+   {
+    "ad": "Oliver Patel: 2026’da yapay zekâ yönetişimi",
+    "u": "https://oliverpatel.substack.com/p/ai-governance-wrapped-2026"
+   },
+   {
+    "ad": "Finlandiya Cumhurbaşkanlığı: Paris Çağrısı (10 Kasım)",
+    "u": "https://www.presidentti.fi/en/paris-call-for-ai-safety-and-security/"
+   },
+   {
+    "ad": "Webrazzi: Türkiye’nin eylem planı (18 Ağustos)",
+    "u": "https://webrazzi.com/2026/08/18/turkiye-nin-2026-2030-yapay-zek-eylem-plani-yururluge-girdi/"
+   }
+  ]
+ },
+ {
+  "id": "uzay",
+  "ad": "Uzay yarışı: Ay ve yörünge",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -95.1,
+  "lat": 29.6,
+  "sev": "gerilim",
+  "kat": [
+   "teknoloji",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "27 Aralık 2026",
+  "ozet": "ABD 2028’de, Çin 2030’dan önce Ay’a insan indirmeyi hedefliyor; iki takvim de kaydı. Yörüngede silahlanma da hızlanıyor: Pentagon, Çin’in ekim sonunda alçak yörüngede bir uzay silahı denediğini doğruladı, ABD 2027’de önleyici denemeyi planlıyor.",
+  "bugun": [
+   "Artemis II nisanda dört astronotu Ay’ın çevresinde dolaştırıp geri getirdi; ekip Dünya’dan yaklaşık 406.800 km uzaklaşarak rekor kırdı. Artemis III artık Ay’a gitmeyecek: 2027’de Dünya yörüngesinde iniş araçlarıyla kenetlenme denenecek. İlk iniş Artemis IV’e, 2028’e kaldı. NASA Başkanı Isaacman bu tarihi “olağanüstü zor” diye niteliyor.",
+   "Çin kasımda dört adımlı yol haritasını açıkladı: 2027 başında Mengzhou kapsülünün yörünge denemesi, 2028’de insansız iniş, 2029’da Ay yörüngesinde kenetlenme, ardından iki kişilik iniş. Güney kutbunda su arayacak insansız Chang’e-7 ağustostaki fırlatma penceresini kaçırdı ve 2027’ye kaldı.",
+   "ABD eylülde yörüngede uzay denetim silahları bulunduğunu ilk kez kabul etti. Hava Kuvvetleri Bakanı Meink, Altın Kubbe füze savunması için uzay tabanlı önleyicilerin 2027’de yörüngede deneneceğini, bunun Kongre’nin vereceği bütçeye bağlı olduğunu söyledi. Çin, ekim denemesinden haberi olmadığını savunuyor.",
+   "Türkiye’nin sıradaki hedefleri ilk Ay görevi, Somali’de yapımı 2025’te başlayan uzay limanı ve İMECE-2 ile İMECE-3 uyduları. Aralıktaki açıklamada bunlar için tarih verilmedi."
+  ],
+  "rakam": [
+   {
+    "k": "ABD’nin insanlı iniş hedefi",
+    "v": "2028"
+   },
+   {
+    "k": "Çin’in insanlı iniş hedefi",
+    "v": "2030’dan önce"
+   },
+   {
+    "k": "Artemis II’nin Dünya’dan en uzak noktası",
+    "v": "406.800 km"
+   },
+   {
+    "k": "Uzay önleyicisi yarışındaki şirket (ABD)",
+    "v": "12"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1969–1972",
+    "d": "ABD Apollo programıyla Ay’a altı kez insan indirdi."
+   },
+   {
+    "t": "Ocak 2007",
+    "d": "Çin kendi hava durumu uydusunu füzeyle vurdu; binlerce enkaz parçası yörüngede kaldı."
+   },
+   {
+    "t": "Haziran 2024",
+    "d": "Çin’in Chang’e-6 aracı Ay’ın uzak yüzünden ilk örnekleri getirdi."
+   },
+   {
+    "t": "1–10 Nisan 2026",
+    "d": "Artemis II, 1972’den sonra Ay’a giden ilk insanlı uçuş oldu."
+   },
+   {
+    "t": "Mayıs 2026",
+    "d": "Blue Origin’in New Glenn roketi fırlatma öncesi denemede patladı, rampası hasar gördü."
+   },
+   {
+    "t": "Ağustos 2026",
+    "d": "Chang’e-7’nin fırlatılması ertelendi."
+   },
+   {
+    "t": "Ekim–Aralık 2026",
+    "d": "Çin yörüngede bir silah denedi; Pentagon denemeyi 1 Aralık’ta doğruladı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "İki ülkenin de takviminin kayması",
+    "ol": "Daha olası",
+    "d": "ABD’nin yörüngede yakıt aktarımını ve iniş aracını, Çin’in yeni roketini henüz kanıtlaması gerekiyor."
+   },
+   {
+    "ad": "Çin’in önce inmesi",
+    "ol": "Olası",
+    "d": "Starship ya da Blue Moon gecikirse Çin’in 2030 öncesi hedefi öne geçebilir."
+   },
+   {
+    "ad": "Yörünge silahlarını sınırlayan anlaşma",
+    "ol": "Düşük olasılık",
+    "d": "1967 Uzay Antlaşması yörüngede yalnızca nükleer ve kitle imha silahlarını yasaklıyor; yeni bir müzakere işareti yok."
+   }
+  ],
+  "izle": [
+   "Starship’in yörüngede yakıt aktarma denemesi (2027 başı)",
+   "Long March 10A ve Mengzhou’nun ilk yörünge uçuşu",
+   "Uzay önleyicileri için Kongre bütçesi",
+   "Chang’e-7’nin yeni fırlatma tarihi"
+  ],
+  "kaynak": [
+   {
+    "ad": "Asia Times: ABD–Çin Ay yarışı (Aralık)",
+    "u": "https://asiatimes.com/2026/12/the-us-china-moon-race-has-reached-a-critical-stage/"
+   },
+   {
+    "ad": "Kyunghyang Shinmun: 2027 Ay görevleri (27 Aralık)",
+    "u": "https://www.khan.co.kr/en/article/202612271045027/"
+   },
+   {
+    "ad": "NASA: Artemis II dönüşü (Nisan)",
+    "u": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+   },
+   {
+    "ad": "Breaking Defense: uzay önleyicisi denemesi (10 Aralık)",
+    "u": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+   },
+   {
+    "ad": "Sirotin Intelligence: Çin’in yörünge denemesi (6 Aralık)",
+    "u": "https://www.sirotinintelligence.com/space-briefing-november-30-december-5-2026-china-asat-golden-dome-iran/"
+   },
+   {
+    "ad": "Wikipedia: Chang’e-7",
+    "u": "https://en.wikipedia.org/wiki/Chang%27e_7"
+   },
+   {
+    "ad": "Bloomberg HT: Türkiye’nin uzay hedefleri (Aralık)",
+    "u": "https://www.bloomberght.com/bakan-kacir-turkiye-nin-uzay-alanindaki-yeni-hedeflerini-paylasti-3797555"
+   }
+  ]
+ },
+ {
+  "id": "sifreleme",
+  "ad": "Şifreleme ve kuantum geçişi",
+  "bolge": "Küresel",
+  "reg": "amerika",
+  "lon": -122.1,
+  "lat": 47.7,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik"
+  ],
+  "ulke": [
+   "840"
+  ],
+  "guncel": "26 Aralık 2026",
+  "ozet": "ABD Ulusal Güvenlik Ajansı (NSA) 2 Aralık’ta, yapay zekâ şirketlerinin buluşlarını gerekçe göstererek kuantuma dayanıklı şifrelemeye geçişin hemen hızlandırılmasını istedi. İnternette kullanılan şifrelerin kırıldığına dair açık bir kanıt yok.",
+  "bugun": [
+   "OpenAI ve Anthropic 5 Aralık’ta, yayımlanmamış modellerinin bazı yaygın şifrelerin dayandığı matematikte zayıflıklar bulduğunu açıkladı. Hangi yöntemin etkilendiği ve saldırının maliyeti paylaşılmadı. ABD kurumları gelişmelerin “acil ve yaygın bir tehdit oluşturmadığını” söylüyor; yeni kuantum sonrası standartların etkilenmediği belirtiliyor.",
+   "Şirketler takvimi öne çekti. Microsoft 18 Aralık’ta kritik ürünlerindeki hedefini iki yıl öne alarak 2027 sonuna çekti; Cloudflare da hedefini 2029’dan 2027’ye aldı. Chrome ve Edge, yaygın P-256 eğrisini kullanan kök sertifikalara 15 Mart 2027’den itibaren güvenmeyecek.",
+   "“Yapay zekâ RSA-2048’i kırdı” iddiası doğrulanmadı; yayımlanmış bir yöntem yok. Asıl risk, bugün toplanan şifreli verinin ileride çözülmesi. Google martta, eliptik eğri şifrelerini kırmak için 500 binden az fiziksel kübitin yeteceğini hesapladı. Böyle bir bilgisayar henüz yok."
+  ],
+  "rakam": [
+   {
+    "k": "Microsoft’un yeni hedefi (kritik ürünler)",
+    "v": "2027 sonu"
+   },
+   {
+    "k": "Kuantum sonrası şifreleme kullanan bağlantılar (Cloudflare)",
+    "v": "~%73"
+   },
+   {
+    "k": "256 bit eliptik eğriyi kırmak için gereken kübit (Google)",
+    "v": "<500.000"
+   },
+   {
+    "k": "ABD federal sistemlerinde anahtar geçişi",
+    "v": "31 Aralık 2030"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1994",
+    "d": "Peter Shor, güçlü bir kuantum bilgisayarın RSA’yı kırabileceğini gösterdi."
+   },
+   {
+    "t": "Ağustos 2024",
+    "d": "ABD standart kurumu NIST ilk üç kuantum sonrası standardı yayımladı."
+   },
+   {
+    "t": "Haziran 2025",
+    "d": "AB geçiş yol haritasını kabul etti: başlangıç 2026 sonu, kritik altyapı 2030 sonu."
+   },
+   {
+    "t": "22 Haziran 2026",
+    "d": "ABD’de başkanlık kararnamesi federal kurumlara 2030 ve 2031 için son tarihler koydu."
+   },
+   {
+    "t": "Eylül 2026",
+    "d": "RSA-896 klasik bilgisayarlarla çarpanlarına ayrıldı; RSA-2048 bundan etkilenmiyor."
+   },
+   {
+    "t": "30 Kasım – 5 Aralık 2026",
+    "d": "Anthropic kafes tabanlı şifrelemeye ilişkin dört makale yayımladı; NSA uyarı çıkardı; iki şirket ayrı zayıflıklar bulduğunu duyurdu."
+   },
+   {
+    "t": "18 Aralık 2026",
+    "d": "Microsoft geçiş hedefini iki yıl öne aldı."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Hızlanan ama dengesiz geçiş",
+    "ol": "Daha olası",
+    "d": "Büyük teknoloji şirketleri 2027’ye yetişir; bankalar, kamu kurumları ve eski cihazlar geride kalır."
+   },
+   {
+    "ad": "Etkilenen yöntemin açıklanması",
+    "ol": "Olası",
+    "d": "Ayrıntılar yayımlanırsa sertifikaların ve yazılımların kısa sürede değiştirilmesi gerekebilir."
+   },
+   {
+    "ad": "Yaygın bir şifrenin fiilen kırılması",
+    "ol": "Düşük olasılık",
+    "d": "Bunu yapabilecek bir kuantum bilgisayar ya da yayımlanmış klasik bir yöntem yok."
+   }
+  ],
+  "izle": [
+   "1 Ocak 2027: ABD ulusal güvenlik alımlarında yeni standart zorunluluğu",
+   "15 Mart 2027: Chrome ve Edge’in sertifika değişikliği",
+   "NSA’nın bu alandaki araştırmalara kısıtlama getirmesi",
+   "Laboratuvarların ayrıntıları yayımlaması"
+  ],
+  "kaynak": [
+   {
+    "ad": "Nanosek: doğrulanan ve doğrulanmayan iddialar (Aralık)",
+    "u": "https://www.nanosek.com/blog/post-quantum-encryption-fact-check-2026"
+   },
+   {
+    "ad": "Tech News Hub: Microsoft’un yeni hedefi (26 Aralık)",
+    "u": "https://technewshub.co.uk/post/microsoft-cuts-two-years-off-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats"
+   },
+   {
+    "ad": "Andrea Fortuna: olayların dökümü (9 Aralık)",
+    "u": "https://andreafortuna.org/2026/12/09/ai-quantum-cryptography/"
+   },
+   {
+    "ad": "Wikipedia: kuantum sonrası kriptografi",
+    "u": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+   },
+   {
+    "ad": "AllSecureX: 2026’nın özeti ve ülke takvimleri",
+    "u": "https://allsecurex.com/blog/pqc-2026-year-in-review.html"
    }
   ]
  },

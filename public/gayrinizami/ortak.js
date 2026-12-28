@@ -32,7 +32,7 @@
     h8: "Download the data",
     d1: "all conflicts, in both languages", d2: "yearly counts, 1808–2026", d3: "column descriptions",
     h9: "Sources and further reading",
-    k0: "The notes and codes are an original compilation based on general historical knowledge; no rows were copied from the datasets below. Developments in 2026 come from the sources in the <a href=\"/kuresel/#siddet\">Kızılelma Global</a> files and the news reports below.",
+    k0: "The notes and codes are an original compilation based on general historical knowledge; no rows were copied from the datasets below. Developments in 2026 come from the sources in the <a href=\"/kuresel/#catisma\">Kızılelma Global</a> files and the news reports below.",
     k1: "286 insurgencies, 1800–2005", k2: "intra-state and extra-state wars since 1816", k3: "comparison after 1946",
     k4: "Ministry of Foreign Affairs of Türkiye: the KCK and linked groups",
     alt: "Irregular Warfare Atlas · dataset v0.1 · Kızılelma · 2026",

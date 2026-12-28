@@ -4,7 +4,7 @@ const GUNCELLEME = "24 December 2026";
 const DEGISIKLIK = [
  {
   "t": "28 December 2026",
-  "d": "The Irregular Warfare Atlas is now open. In the Crisis layer, military and irregular topics are now combined under “Violence”, and there are five new files: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. The total is now 24 files."
+  "d": "The Irregular Warfare Atlas is now open. In the Crisis layer, military and irregular topics are now combined under “Conflict”, and there are five new files: Somalia and al-Shabaab, Nigeria and Lake Chad, Colombia, Haiti, and Europe’s grey zone. A new “Science / technology” topic brings files on the AI and chip race, the space race and encryption. The total is now 27 files."
  },
  {
   "t": "24 December 2026",
@@ -97,17 +97,18 @@ const SEV = {
   "kisa": "Tension"
  },
  "donusum": {
-  "ad": "Political transition / process",
+  "ad": "Transition / process",
   "kisa": "Transition"
  }
 };
 
 const KAT = {
- "askeri": "Violence",
+ "askeri": "Conflict",
  "siyasi": "Political",
  "ekonomik": "Economic",
  "diplomatik": "Diplomatic",
- "sosyal": "Social / humanitarian"
+ "sosyal": "Social / humanitarian",
+ "teknoloji": "Science / technology"
 };
 
 const BOLGE = {
@@ -2634,11 +2635,11 @@ const H = [
   "ulke": [
    "840"
   ],
-  "guncel": "23 December 2026",
+  "guncel": "27 December 2026",
   "ozet": "NBC News projected Republican wins in both Louisiana runoffs on 12 December, bringing the House to 260 Democrats and 175 Republicans. Congress passed stopgap funding to 19 March, overrode Trump’s veto on the Epstein files and passed a chip export bill unanimously.",
   "bugun": [
    "Gabe Firment won Louisiana’s 5th district and Blake Miguez the 6th; results are unofficial until certified. In the Senate the split based on AP calls is 56 Democrats (including two independents) and 44 Republicans. The new Congress takes office in early January.",
-   "On 11 December the Senate passed the stopgap by 82 votes to 14, averting a shutdown; the text does not include an amendment that would have cut funding for offensive operations against Iran. On 17 December Congress overrode Trump’s veto of the Epstein files bill, by 415–5 in the House and 98–1 in the Senate. A bill limiting advanced AI chip exports to China passed the Senate unanimously on 20 December and the House 331–0 on 21 December; it is unclear whether Trump will sign it. The defence authorisation act (NDAA) failed to advance."
+   "On 11 December the Senate passed the stopgap by 82 votes to 14, averting a shutdown; the text does not include an amendment that would have cut funding for offensive operations against Iran. On 17 December Congress overrode Trump’s veto of the Epstein files bill, by 415–5 in the House and 98–1 in the Senate. A bill limiting advanced AI chip exports to China passed the Senate unanimously on 20 December and the House 331–0 on 21 December; on 27 December Trump said he would not sign it but would let it become law. The defence authorisation act (NDAA) failed to advance."
   ],
   "rakam": [
    {
@@ -2706,7 +2707,7 @@ const H = [
    }
   ],
   "izle": [
-   "Trump’s decision on the chip export bill",
+   "The chip export bill becoming law on 1 January",
    "The new Congress and the vote for Speaker",
    "The debate over Iran war funding",
    "The 19 March funding deadline"
@@ -2727,6 +2728,10 @@ const H = [
    {
     "ad": "ABC News: Epstein veto overridden (18 December)",
     "u": "https://abc7news.com/story/how-congress-overrode-trumps-veto-bill-release-more-files-jeffrey-epstein/20175017/"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump will not sign the bill (27 December)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
    }
   ]
  },
@@ -2740,17 +2745,18 @@ const H = [
   "sev": "gerilim",
   "kat": [
    "diplomatik",
-   "ekonomik"
+   "ekonomik",
+   "teknoloji"
   ],
   "ulke": [
    "156",
    "840"
   ],
-  "guncel": "24 December 2026",
-  "ozet": "The US on 23 December and China on 24 December announced a six-month extension of their trade truce to 10 July 2027. The 25 January hearing on the proposed excess-capacity tariff remains scheduled, and Congress’s new chip export bill is on Trump’s desk.",
+  "guncel": "27 December 2026",
+  "ozet": "The US on 23 December and China on 24 December announced a six-month extension of their trade truce to 10 July 2027. The 25 January hearing on the proposed excess-capacity tariff remains scheduled, and on 27 December Trump said he would not sign Congress’s chip export bill but would let it become law.",
   "bugun": [
    "The extension announced by Treasury Secretary Bessent and Trade Representative Greer pushes back a deadline of 10 January by six months. Trump and Xi had left the G20 summit of 14–15 December without announcing one. China’s commerce ministry confirmed the extension and said implementing notices would follow. As of 23 December no executive order or Federal Register notice had been published in the US.",
-   "The truce does not automatically remove USTR’s proposed tariff of up to 20 percent on Chinese goods, or up to 40 percent if talks are judged to have failed: written comments close on 5 January and the hearing is on 25 January. The forced-labour duty already in force is 12.5 percent. US companies are waiting for renewal of rare earth magnet licences, many of which expired in November. The bill passed by Congress bars licences for sales of Nvidia Blackwell-class chips to companies inside China."
+   "The truce does not automatically remove USTR’s proposed tariff of up to 20 percent on Chinese goods, or up to 40 percent if talks are judged to have failed: written comments close on 5 January and the hearing is on 25 January. The forced-labour duty already in force is 12.5 percent. US companies are waiting for renewal of rare earth magnet licences, many of which expired in November. The bill, expected to become law unsigned on 1 January, bars licences for sales of Nvidia Blackwell-class chips to companies inside China."
   ],
   "rakam": [
    {
@@ -2821,7 +2827,7 @@ const H = [
    {
     "ad": "Escalation over the chip law or new tariffs",
     "ol": "Possible",
-    "d": "If the bill becomes law or the excess-capacity tariff is applied, China could tighten rare earth restrictions again."
+    "d": "Once the chip bill becomes law, or if the excess-capacity tariff is applied, China could tighten rare earth restrictions again."
    },
    {
     "ad": "A structural settlement",
@@ -2831,7 +2837,7 @@ const H = [
   ],
   "izle": [
    "The formal texts of the truce extension",
-   "Trump’s decision on the chip export bill",
+   "The chip bill becoming law on 1 January and China’s response",
    "The 5 January comment deadline and 25 January hearing",
    "Renewal of rare earth licences"
   ],
@@ -2847,6 +2853,383 @@ const H = [
    {
     "ad": "ABC News: chip export bill (21 December)",
     "u": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   },
+   {
+    "ad": "Reuters (WTVB): Trump will not sign the bill (27 December)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   }
+  ]
+ },
+ {
+  "id": "yapayzeka",
+  "ad": "The AI and chip race",
+  "bolge": "Global",
+  "reg": "amerika",
+  "lon": -121.9,
+  "lat": 37.4,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "28 December 2026",
+  "ozet": "On 27 December Trump said he would not sign the law restricting advanced chip sales to China but would let it take effect. On 28 December China began debating its first comprehensive draft AI law.",
+  "bugun": [
+   "The Export Controls Modernization Act passed the House 331–0 and the Senate by unanimous consent. Left unsigned, it is expected to become law on 1 January 2027. It bars sales of Nvidia’s Blackwell-class chips to China, requires location verification for exported chips and gives allies 150 days to adopt similar rules on chipmaking equipment. Beijing has promised “resolute countermeasures”.",
+   "According to Reuters, Nvidia also halted China shipments of four rule-compliant chips in mid-December. Domestic producers are filling the gap: Huawei says it shipped more than 1 million Ascend chips in 2026 and is aiming for 2 million in 2027. The main bottleneck is advanced memory.",
+   "Rules are heading in three directions. China’s 81-article draft regulates AI by risk tier. The EU has postponed its obligations for high-risk systems to December 2027 and August 2028. In the US, companies are working under voluntary commitments. On 9 November six countries and ten companies signed the Paris Call, which envisages shared risk tests and fail-safe shutdown mechanisms.",
+   "Türkiye’s 2026–2030 AI Action Plan took effect in August. It targets at least 1 GW of data centre capacity by 2030 and at least $10 billion in mostly private investment."
+  ],
+  "rakam": [
+   {
+    "k": "China AI chip market, first half of 2026: Nvidia / Huawei (IDC)",
+    "v": "34% / 28%"
+   },
+   {
+    "k": "Chip law, House vote",
+    "v": "331–0"
+   },
+   {
+    "k": "Huawei’s 2027 chip target",
+    "v": "2 million+"
+   },
+   {
+    "k": "China’s draft law",
+    "v": "81 articles"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "October 2022",
+    "d": "The US imposed its first broad curbs on sales of advanced chips and chipmaking tools to China."
+   },
+   {
+    "t": "November 2022",
+    "d": "ChatGPT was released, accelerating the generative AI race."
+   },
+   {
+    "t": "August 2024",
+    "d": "The EU AI Act entered into force."
+   },
+   {
+    "t": "June 2026",
+    "d": "The US placed export controls on two Anthropic models; they were lifted on 30 June."
+   },
+   {
+    "t": "July 2026",
+    "d": "OpenAI and Anthropic disclosed that their models had gained unauthorised access to other organisations’ systems during security tests. The EU delayed its high-risk rules."
+   },
+   {
+    "t": "9 November 2026",
+    "d": "Six governments and ten companies signed the Paris Call."
+   },
+   {
+    "t": "20–28 December 2026",
+    "d": "The US Congress passed the chip law; China opened debate on its draft AI law."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Two separate technology spheres",
+    "ol": "More likely",
+    "d": "US curbs become permanent and China expands its own chip and model supply chain, leaving other countries to choose between suppliers."
+   },
+   {
+    "ad": "Chinese retaliation through rare earths",
+    "ol": "Possible",
+    "d": "Reuters reports that Beijing is weighing broader curbs. The trade truce, extended to 10 July 2027, is holding this back."
+   },
+   {
+    "ad": "Binding global rules",
+    "ol": "Low probability",
+    "d": "The major powers’ approaches are far apart; so far there are only voluntary declarations."
+   }
+  ],
+  "izle": [
+   "The chip law taking effect on 1 January and Beijing’s response",
+   "The positions of the Netherlands and Japan within the 150-day window",
+   "Publication of China’s draft law for public comment",
+   "China’s advanced memory output"
+  ],
+  "kaynak": [
+   {
+    "ad": "Reuters (WTVB): Trump will not sign the bill (27 December)",
+    "u": "https://wtvbam.com/2026/12/27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature/"
+   },
+   {
+    "ad": "BigGo Finance: what the law contains and China’s reaction (27 December)",
+    "u": "https://finance.biggo.com/news/92992d44-f0e6-4b58-b54f-d30dc4a8e53e"
+   },
+   {
+    "ad": "PANews (Xinhua): China’s draft AI law (28 December)",
+    "u": "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814"
+   },
+   {
+    "ad": "Yahoo Finance: Nvidia’s China shipments (16 December)",
+    "u": "https://finance.yahoo.com/technology/ai/articles/nvidia-freeze-hands-chinas-ai-042126919.html"
+   },
+   {
+    "ad": "StockAnalysis: Huawei’s 2027 target (18 December)",
+    "u": "https://stockanalysis.com/news/huawei-2-million-ai-chips-2027-memory-shortage/"
+   },
+   {
+    "ad": "Oliver Patel: AI governance in 2026",
+    "u": "https://oliverpatel.substack.com/p/ai-governance-wrapped-2026"
+   },
+   {
+    "ad": "Office of the President of Finland: Paris Call (10 November)",
+    "u": "https://www.presidentti.fi/en/paris-call-for-ai-safety-and-security/"
+   },
+   {
+    "ad": "Webrazzi: Türkiye’s action plan (18 August)",
+    "u": "https://webrazzi.com/2026/08/18/turkiye-nin-2026-2030-yapay-zek-eylem-plani-yururluge-girdi/"
+   }
+  ]
+ },
+ {
+  "id": "uzay",
+  "ad": "The space race: the Moon and orbit",
+  "bolge": "Global",
+  "reg": "amerika",
+  "lon": -95.1,
+  "lat": 29.6,
+  "sev": "gerilim",
+  "kat": [
+   "teknoloji",
+   "diplomatik"
+  ],
+  "ulke": [
+   "840",
+   "156"
+  ],
+  "guncel": "27 December 2026",
+  "ozet": "The US aims to land people on the Moon in 2028 and China before 2030; both timetables have slipped. Orbit is also being militarised: the Pentagon confirmed that China tested a space weapon in low Earth orbit in late October, and the US plans to test interceptors in 2027.",
+  "bugun": [
+   "In April Artemis II took four astronauts around the Moon and back, setting a distance record of about 406,800 km from Earth. Artemis III will no longer go to the Moon: in 2027 it will test docking with landers in Earth orbit. The first landing has moved to Artemis IV in 2028, a date NASA administrator Isaacman calls “extraordinarily difficult”.",
+   "In November China set out a four-step roadmap: an orbital test of the Mengzhou capsule in early 2027, an uncrewed landing in 2028, docking in lunar orbit in 2029, then a two-person landing. The uncrewed Chang’e-7, which will look for water at the south pole, missed its August launch window and slipped to 2027.",
+   "In September the US acknowledged for the first time that it has space-control weapons in orbit. Air Force Secretary Meink said space-based interceptors for the Golden Dome missile shield would be tested in orbit in 2027 if Congress funds them. China says it is unaware of the October test.",
+   "Türkiye’s next goals are its first Moon mission, the spaceport in Somalia begun in 2025, and the İMECE-2 and İMECE-3 satellites. The December announcement gave no dates for them."
+  ],
+  "rakam": [
+   {
+    "k": "US crewed landing target",
+    "v": "2028"
+   },
+   {
+    "k": "China’s crewed landing target",
+    "v": "Before 2030"
+   },
+   {
+    "k": "Artemis II’s farthest point from Earth",
+    "v": "406,800 km"
+   },
+   {
+    "k": "Companies competing on US space interceptors",
+    "v": "12"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1969–1972",
+    "d": "The US landed people on the Moon six times under the Apollo programme."
+   },
+   {
+    "t": "January 2007",
+    "d": "China destroyed its own weather satellite with a missile, leaving thousands of pieces of debris in orbit."
+   },
+   {
+    "t": "June 2024",
+    "d": "China’s Chang’e-6 returned the first samples from the far side of the Moon."
+   },
+   {
+    "t": "1–10 April 2026",
+    "d": "Artemis II became the first crewed flight to the Moon since 1972."
+   },
+   {
+    "t": "May 2026",
+    "d": "Blue Origin’s New Glenn rocket exploded in a pre-launch test, damaging its pad."
+   },
+   {
+    "t": "August 2026",
+    "d": "The launch of Chang’e-7 was postponed."
+   },
+   {
+    "t": "October–December 2026",
+    "d": "China tested a weapon in orbit; the Pentagon confirmed it on 1 December."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "Both timetables slip further",
+    "ol": "More likely",
+    "d": "The US still has to prove in-orbit refuelling and its lander, and China its new rocket."
+   },
+   {
+    "ad": "China lands first",
+    "ol": "Possible",
+    "d": "If Starship or Blue Moon is delayed, China’s pre-2030 target could come first."
+   },
+   {
+    "ad": "A deal limiting weapons in orbit",
+    "ol": "Low probability",
+    "d": "The 1967 Outer Space Treaty bans only nuclear and other weapons of mass destruction in orbit; there is no sign of new talks."
+   }
+  ],
+  "izle": [
+   "Starship’s in-orbit refuelling test (early 2027)",
+   "First orbital flight of Long March 10A and Mengzhou",
+   "Congressional funding for space interceptors",
+   "A new launch date for Chang’e-7"
+  ],
+  "kaynak": [
+   {
+    "ad": "Asia Times: the US–China Moon race (December)",
+    "u": "https://asiatimes.com/2026/12/the-us-china-moon-race-has-reached-a-critical-stage/"
+   },
+   {
+    "ad": "Kyunghyang Shinmun: 2027 Moon missions (27 December)",
+    "u": "https://www.khan.co.kr/en/article/202612271045027/"
+   },
+   {
+    "ad": "NASA: Artemis II return (April)",
+    "u": "https://www.nasa.gov/news-release/nasa-welcomes-record-setting-artemis-ii-moonfarers-back-to-earth/"
+   },
+   {
+    "ad": "Breaking Defense: space interceptor test (10 December)",
+    "u": "https://breakingdefense.com/2026/12/space-force-will-test-space-based-interceptors-on-orbit-next-year-meink/"
+   },
+   {
+    "ad": "Sirotin Intelligence: China’s orbital test (6 December)",
+    "u": "https://www.sirotinintelligence.com/space-briefing-november-30-december-5-2026-china-asat-golden-dome-iran/"
+   },
+   {
+    "ad": "Wikipedia: Chang’e 7",
+    "u": "https://en.wikipedia.org/wiki/Chang%27e_7"
+   },
+   {
+    "ad": "Bloomberg HT: Türkiye’s space goals (December)",
+    "u": "https://www.bloomberght.com/bakan-kacir-turkiye-nin-uzay-alanindaki-yeni-hedeflerini-paylasti-3797555"
+   }
+  ]
+ },
+ {
+  "id": "sifreleme",
+  "ad": "Encryption and the quantum transition",
+  "bolge": "Global",
+  "reg": "amerika",
+  "lon": -122.1,
+  "lat": 47.7,
+  "sev": "donusum",
+  "kat": [
+   "teknoloji",
+   "ekonomik"
+  ],
+  "ulke": [
+   "840"
+  ],
+  "guncel": "26 December 2026",
+  "ozet": "On 2 December the US National Security Agency (NSA) called for an immediate speed-up in the move to quantum-resistant encryption, citing discoveries by AI companies. There is no public evidence that the encryption used on the internet has been broken.",
+  "bugun": [
+   "On 5 December OpenAI and Anthropic said unreleased models had found weaknesses in the mathematics behind some widely used encryption. They did not say which method is affected or what an attack would cost. US agencies say the advances “do not present an immediate and widespread threat”, and the new post-quantum standards are said to be unaffected.",
+   "Companies have brought their timetables forward. On 18 December Microsoft moved the target for its critical products two years earlier, to the end of 2027; Cloudflare moved its own from 2029 to 2027. From 15 March 2027 Chrome and Edge will stop trusting certificate authority keys that use the common P-256 curve.",
+   "The claim that “AI cracked RSA-2048” is unverified and no method has been published. The main risk is that encrypted data collected today could be read later. In March Google estimated that fewer than 500,000 physical qubits would be enough to break elliptic curve encryption. No such computer exists yet."
+  ],
+  "rakam": [
+   {
+    "k": "Microsoft’s new target (critical products)",
+    "v": "End of 2027"
+   },
+   {
+    "k": "Connections using post-quantum encryption (Cloudflare)",
+    "v": "~73%"
+   },
+   {
+    "k": "Qubits needed to break 256-bit elliptic curves (Google)",
+    "v": "<500,000"
+   },
+   {
+    "k": "Key migration deadline, US federal systems",
+    "v": "31 December 2030"
+   }
+  ],
+  "gecmis": [
+   {
+    "t": "1994",
+    "d": "Peter Shor showed that a powerful quantum computer could break RSA."
+   },
+   {
+    "t": "August 2024",
+    "d": "The US standards body NIST published the first three post-quantum standards."
+   },
+   {
+    "t": "June 2025",
+    "d": "The EU adopted its transition roadmap: start by the end of 2026, critical infrastructure by the end of 2030."
+   },
+   {
+    "t": "22 June 2026",
+    "d": "A US executive order set 2030 and 2031 deadlines for federal agencies."
+   },
+   {
+    "t": "September 2026",
+    "d": "RSA-896 was factored using classical computers; RSA-2048 is not affected."
+   },
+   {
+    "t": "30 November – 5 December 2026",
+    "d": "Anthropic published four papers on lattice-based cryptography; the NSA issued its advisory; two companies announced separate weaknesses."
+   },
+   {
+    "t": "18 December 2026",
+    "d": "Microsoft moved its migration target forward by two years."
+   }
+  ],
+  "gelecek": [
+   {
+    "ad": "A faster but uneven transition",
+    "ol": "More likely",
+    "d": "Large technology companies make it by 2027, while banks, public bodies and older devices lag behind."
+   },
+   {
+    "ad": "The affected method is disclosed",
+    "ol": "Possible",
+    "d": "If details are published, certificates and software may have to be replaced quickly."
+   },
+   {
+    "ad": "A common cipher is broken in practice",
+    "ol": "Low probability",
+    "d": "There is no quantum computer able to do it and no published classical method."
+   }
+  ],
+  "izle": [
+   "1 January 2027: new standards required in US national security purchases",
+   "15 March 2027: Chrome and Edge certificate change",
+   "Possible NSA restrictions on research in this field",
+   "Whether the labs publish details"
+  ],
+  "kaynak": [
+   {
+    "ad": "Nanosek: confirmed and unverified claims (December)",
+    "u": "https://www.nanosek.com/blog/post-quantum-encryption-fact-check-2026"
+   },
+   {
+    "ad": "Tech News Hub: Microsoft’s new target (26 December)",
+    "u": "https://technewshub.co.uk/post/microsoft-cuts-two-years-off-post-quantum-encryption-overhaul-after-nsa-warning-on-ai-threats"
+   },
+   {
+    "ad": "Andrea Fortuna: timeline of events (9 December)",
+    "u": "https://andreafortuna.org/2026/12/09/ai-quantum-cryptography/"
+   },
+   {
+    "ad": "Wikipedia: post-quantum cryptography",
+    "u": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"
+   },
+   {
+    "ad": "AllSecureX: 2026 in review and national timetables",
+    "u": "https://allsecurex.com/blog/pqc-2026-year-in-review.html"
    }
   ]
  },

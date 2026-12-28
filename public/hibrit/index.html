@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hibrit Harp Atlası · Kızılelma</title>
+<meta name="description" content="Siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj: beş açık veri setine dayanan etkileşimli harita, grafikler ve bulgular.">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="ortak.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; margin: 4px 0; }
+  .seg button { font: inherit; font-size: 14px; background: none; color: var(--ink-2); border: 0; padding: 7px 14px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--page); font-weight: 600; }
+  .uc { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin: 12px 0; align-items: start; }
+  .uc .card { min-width: 0; }
+  .cubuk { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; font-size: 14px; margin-top: 10px; }
+  .cubuk .n { color: var(--ink-2); font-variant-numeric: tabular-nums; }
+  .cubuk .yol { grid-column: 1 / -1; display: flex; gap: 2px; height: 8px; }
+  .cubuk .yol i { display: block; height: 100%; border-radius: 3px; }
+  #matris table { width: 100%; border-collapse: separate; border-spacing: 2px; }
+  #matris th, #matris td { border: 0; padding: 7px 6px; font-size: 13px; }
+  #matris thead th { vertical-align: bottom; text-align: center; font-weight: 500; }
+  #matris tbody th { white-space: nowrap; color: var(--ink); font-weight: 500; }
+  #matris td { text-align: center; border-radius: 4px; font-variant-numeric: tabular-nums; min-width: 52px; }
+  .liste-satir { border-top: 1px solid var(--grid); padding: 9px 0; font-size: 14px; overflow-wrap: anywhere; }
+  .liste-satir:first-child { border-top: 0; }
+  #liste table { min-width: 720px; }
+  #liste .no { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .gemi table { min-width: 620px; }
+  @media (max-width: 600px) { .filters input[type=search] { width: 100%; min-width: 0 !important; } .filters select { flex: 1 1 45%; min-width: 0; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 data-i="baslik">Hibrit Harp Atlası</h1>
+  <p class="lede" data-i="giris">Açık savaş eşiğinin altında kalan baskı: siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj. Beş açık veri setine dayanır.</p>
+  <p class="muted small" data-i="surum">Ana kaynaklar: EuRepoC 1.3.2 (siber, 2000–2024) ve DE-CONSPIRATOR 2.4.3 (bilgi, 2026 başına kadar)</p>
+  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
+  <div class="tiles" id="tiles"></div>
+  <p class="small muted" data-i="ilgili">Güncel gelişmeler için <a href="/kuresel/#gribolge">Avrupa’da gri bölge</a> dosyasına bak. Kurgusal senaryoları oynamak için <a href="/harp/">HİBRİT-SİM</a>’i aç.</p>
+
+  <h2 data-i="h1">Yıllar içinde nasıl değişti?</h2>
+  <div class="seg" id="segYil" role="group"></div>
+  <p class="muted small" id="yilNot"></p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg1"></div><button class="ghost" id="tabloDugme"></button></div>
+    <div id="g1"></div>
+    <div class="table-scroll" id="tab1" hidden></div>
+  </div>
+
+  <h2 data-i="h2">Kim kimi hedef alıyor?</h2>
+  <p class="muted small" data-i="p2">Satırlar olayın atfedildiği devleti, sütunlar hedef alınan ülkeyi gösterir. Atıf, onu yayımlayan kurumun ya da şirketin iddiasıdır; mahkeme kararı değildir.</p>
+  <div class="seg" id="segMatris" role="group"></div>
+  <div class="card chart-card"><div class="table-scroll" id="matris"></div></div>
+
+  <h2 data-i="h3">Hangi yöntemle, neye karşı?</h2>
+  <p class="muted small" data-i="p3">Siber kutuları yalnız devlet ya da devlet bağlantılı olayları kapsar. Bir olay birden çok alanı ya da konuyu etkileyebildiği için paylar toplamda %100’ü aşabilir.</p>
+  <div class="uc" id="dagilim"></div>
+
+  <h2 data-i="h4">Sahada: hava sahası, deniz ve sabotaj</h2>
+  <p class="muted small" data-i="p4">Bu üç liste siber ve bilgi verisinden çok daha küçük ve ağırlıkla Avrupa’yı kapsıyor. Her hava sahası ihlali kasıtlı değil: bazıları elektronik karıştırma yüzünden yolundan sapan İHA’lar.</p>
+  <div class="uc" id="saha"></div>
+  <div class="card gemi"><h3 id="gemiBaslik"></h3><p class="small muted" id="gemiNot" style="margin:0 0 8px"></p><div class="table-scroll" id="gemiler" style="max-height:360px"></div></div>
+
+  <h2 data-i="h5">Türkiye</h2>
+  <p id="trOzet"></p>
+  <div class="card" id="trListe"></div>
+
+  <h2 data-i="h6">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Beş veri seti farklı şeyleri sayıyor, bu yüzden burada hiçbir yerde toplanmıyor. Kayıt sayısının artması daha çok saldırı kadar daha iyi izleme anlamına da gelebilir.</p>
+
+  <h2 data-i="h7">Olay dizini</h2>
+  <p class="muted small" data-i="p7">Olay başlıkları kaynaktaki gibi İngilizcedir.</p>
+  <div class="filters">
+    <input type="search" id="ara" style="min-width:260px">
+    <select id="fKatman"></select>
+    <select id="fUlke"></select>
+    <span class="small muted" id="say" aria-live="polite"></span>
+  </div>
+  <div class="card"><div class="table-scroll" id="liste" style="max-height:620px"></div><button class="ghost" id="daha" style="margin-top:12px"></button></div>
+
+  <h2 data-i="h8">Yöntem ve sınırlar</h2>
+  <p data-i="y1"><b>Kaynaklara olay eklenmedi, çıkarılmadı.</b> Kayıtlar aşağıdaki veri setlerinden gelir; yalnızca ülke adları ortak kodlara bağlandı ve kategoriler gruplandı. Atlas, özgün dosyalardan tek bir betikle yeniden üretilebilir.</p>
+  <p data-i="y2"><b>Siber.</b> EuRepoC, siyasi boyutu olan olayları ve kritik altyapıya yönelik saldırıları kapsar. Kritik altyapıya yönelik bütün saldırılar <a href="https://eurepoc.eu/methodology/" target="_blank" rel="noopener">Şubat 2023’ten beri</a> sayılıyor; toplamdaki artışın bir bölümü bu kapsam değişikliğidir. “Devlet ya da devlet bağlantılı”, atfedilen failin bir devlet, devlete bağlı bir grup ya da devlet bağı yaygın biçimde öne sürülen bir grup olduğu anlamına gelir. Birden çok özelliği olan olaya şu sırayla tek yöntem verildi: fidye yazılımı, çalıp sızdırma, hizmet kesintisi, veri hırsızlığı, sisteme sızma.</p>
+  <p data-i="y3"><b>Bilgi.</b> Özyeğin Üniversitesi’nde hazırlanan DE-CONSPIRATOR, kurumların kamuoyu önünde bir aktöre atfettiği bilgi manipülasyonunu kaydeder; bu harekâtların ne kadar yaygın olduğunu ölçmez. Yayımlayanların çoğu Avrupa, NATO ve ABD kurumları olduğu için Batılı devletlerin harekâtları bu veride neredeyse görünmez. Kaynağın hedefi kesinleştirmediği kayıtlarda hedef boş bırakıldı.</p>
+  <p data-i="y4"><b>Eksik olan.</b> Ekonomik baskı ve yaptırım katmanı yok: en bilinen veri seti <a href="https://www.globalsanctionsdatabase.com/" target="_blank" rel="noopener">Global Sanctions Data Base</a> verinin başkasına aktarılmasına izin vermiyor. Siber veri 2024’te bitiyor. Sabotaj verisi, internetten ya da tanıdık aracılığıyla devşirilen kişilere ilişkin 40 vakayla sınırlı; sabotajın ne kadar yaygın olduğunu göstermez.</p>
+
+  <h2 data-i="h9">Veriyi indir</h2>
+  <div class="downloads">
+    <a href="indir/hibrit_siber.csv" download>hibrit_siber.csv <span data-i="d1">siber olaylar</span></a>
+    <a href="indir/hibrit_bilgi.csv" download>hibrit_bilgi.csv <span data-i="d2">bilgi manipülasyonu olayları</span></a>
+    <a href="indir/hibrit_hava_sahasi.csv" download>hibrit_hava_sahasi.csv <span data-i="d3">hava sahası ihlalleri</span></a>
+    <a href="indir/hibrit_ulke.csv" download>hibrit_ulke.csv <span data-i="d4">ülkelere göre toplamlar</span></a>
+    <a href="indir/OKUBENI.md">OKUBENI.md <span data-i="d5">sütunlar, kaynaklar ve lisanslar</span></a>
+  </div>
+
+  <h2 data-i="h10">Kaynaklar ve lisanslar</h2>
+  <p class="small muted" data-i="lisans">Siber veri yalnızca ticari olmayan kullanıma açıktır. Yeniden kullanan herkes EuRepoC’yi kaynak göstermeli ve aynı koşula uymalıdır.</p>
+  <ul class="small">
+    <li><a href="https://doi.org/10.5281/zenodo.14965395" target="_blank" rel="noopener">EuRepoC, Global Dataset of Cyber Incidents 1.3.2</a> <span class="muted" data-i="k1">Siber olaylar · CC BY-NC 4.0</span></li>
+    <li><a href="https://doi.org/10.5281/zenodo.25599837" target="_blank" rel="noopener">DE-CONSPIRATOR Consortium (2026), FIMI Attribution Event Dataset 2.4.3</a> <span class="muted" data-i="k2">Bilgi manipülasyonu · CC BY 4.0</span></li>
+    <li><a href="https://doi.org/10.5281/zenodo.22303031" target="_blank" rel="noopener">Heiko Pleines, Violations of non-combatant airspace during the Russo-Ukrainian war 1.2</a> <span class="muted" data-i="k3">Hava sahası ihlalleri, Şubat 2022 – 1 Eylül 2026 · ODC-BY</span></li>
+    <li><a href="https://doi.org/10.5281/zenodo.24800401" target="_blank" rel="noopener">Farzaneh Javadi, Shadow fleet boardings and detentions 1.1</a> <span class="muted" data-i="k4">Gölge filo gemilerine çıkma ve alıkoyma, Aralık 2024 – Aralık 2026 · CC BY 4.0</span></li>
+    <li><a href="https://doi.org/10.5281/zenodo.23701529" target="_blank" rel="noopener">Oleksandr Verholias, Online recruitment of civilians for sabotage 1.2</a> <span class="muted" data-i="k5">Sabotaj için devşirme, 2022–2026 · CC BY 4.0</span></li>
+  </ul>
+</main>
+<footer class="wrap" data-i="alt">Hibrit Harp Atlası · Kızılelma · 2026</footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

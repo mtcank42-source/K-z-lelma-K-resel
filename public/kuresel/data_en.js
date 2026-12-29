@@ -4,7 +4,7 @@ const GUNCELLEME = "29 December 2026";
 const DEGISIKLIK = [
  {
   "t": "29 December 2026",
-  "d": "The Cuba file was renewed after the US strike on the port of Havana on 28 December and Cuba’s severing of diplomatic ties. It was added to the Conflict and Diplomatic topics. The level stays at “fragile” because this was a single, limited strike with no ongoing exchange of fire; it will be raised if Cuba retaliates or the strikes are repeated."
+  "d": "The Cuba file was renewed after the US strike on the port of Havana on 28 December and Cuba’s severing of diplomatic ties; the outcome of the UN Security Council meeting was added in the evening. It was added to the Conflict and Diplomatic topics. The level stays at “fragile” because this was a single, limited strike with no ongoing exchange of fire; it will be raised if Cuba retaliates or the strikes are repeated."
  },
  {
   "t": "28 December 2026",
@@ -2332,11 +2332,12 @@ const H = [
    "192"
   ],
   "guncel": "29 December 2026",
-  "ozet": "On 28 December the US struck a military facility and a shipyard at the port of Havana. Trump said the target was Cuba’s drone and missile programme; the claim has not been independently verified, and Cuba denies developing offensive weapons. Havana reported one person injured and severed diplomatic ties with the US. The UN Security Council is holding an emergency meeting on 29 December.",
+  "ozet": "On 28 December the US struck a military facility and a shipyard at the port of Havana. Trump said the target was Cuba’s drone and missile programme; the claim has not been independently verified, and Cuba denies developing offensive weapons. Havana reported one person injured and severed diplomatic ties with the US. The UN Security Council held an emergency meeting on 29 December; the US defended the strike, and no vote or resolution was reported.",
   "bugun": [
-   "According to Joint Chiefs chairman Caine, four F-35As dropped small-diameter bombs at 02:57 local time (06:57 GMT). Reports speak of 32 bombs and four warehouses hit. Trump said “phase 1 is not the end” and threatened a far heavier attack if Cuba retaliates. Two officials told CBS, however, that no further strikes are planned.",
+   "According to Joint Chiefs chairman Caine, four F-35As dropped small-diameter bombs at 02:57 local time (06:57 GMT). Reports speak of 32 bombs and four warehouses hit. Trump said “phase 1 is not the end” and “we may go all the way”, and threatened a far heavier attack if Cuba retaliates. Two officials told CBS, however, that no further strikes are planned.",
+   "At the UN Security Council’s emergency meeting on 29 December, Secretary-General Guterres said the strike violated international law and urged all sides to step back from further military action. Russia, China and Denmark criticised the strike; Colombia’s envoy turned on Cuba’s government. US ambassador Waltz defended it, saying Cuba would not be allowed to become “the Houthis of the Caribbean”. Cuba’s envoy Soberón called the strike “cowardly”. Reports mention no vote or resolution; the US veto makes a binding resolution unlikely in any case.",
    "Trump says Secretary of State Rubio has spoken with Cuban leaders; Cuban Foreign Minister Rodríguez denied any contact. Díaz-Canel said Cuba will not enter dialogue under pressure and does not want escalation, but will respond to further aggression. US diplomats are being told to leave; Fox News speaks of a 72–96 hour window, while Havana has not announced a deadline.",
-   "Guterres, China, Russia, France and Mexico criticised the strike. Türkiye’s Foreign Ministry said it is following developments closely and supports resolving problems through dialogue and on the basis of international law. The US raised its Cuba travel advisory to Level 3 and told its citizens there to shelter in place. The ban on US airlines in Havana airspace was extended to 14:00 GMT on 29 December. The fuel blockade, long blackouts and food shortages continue."
+   "France and Mexico also criticised the strike; Panama offered to host talks. Türkiye’s Foreign Ministry said it is following developments closely and supports resolving problems through dialogue and on the basis of international law. The US raised its Cuba travel advisory to Level 3 and told its citizens there to shelter in place. The ban on US airlines in Havana airspace was extended to 19:00 GMT on 29 December; Europe’s aviation regulator EASA advised avoiding the airspace until 4 January. The fuel blockade, long blackouts and food shortages continue."
   ],
   "rakam": [
    {
@@ -2396,6 +2397,10 @@ const H = [
    {
     "t": "28 December 2026",
     "d": "The US struck a military facility and shipyard at the port of Havana; Al Jazeera called it the most direct US attack on Cuba since the 1961 Bay of Pigs. Cuba severed diplomatic ties."
+   },
+   {
+    "t": "29 December 2026",
+    "d": "The UN Security Council discussed the strike in an emergency meeting; Guterres, Russia and China condemned it and the US defended it. No vote or resolution was reported."
    }
   ],
   "gelecek": [
@@ -2412,7 +2417,7 @@ const H = [
    {
     "ad": "Negotiation through intermediaries",
     "ol": "Possible",
-    "d": "Russia and CARICOM have offered help. As Havana refuses to talk under pressure, the first step may be indirect contact."
+    "d": "Russia, CARICOM, Mexico and Panama have offered help. As Havana refuses to talk under pressure, the first step may be indirect contact."
    },
    {
     "ad": "A broad operation to topple the government",
@@ -2421,13 +2426,29 @@ const H = [
    }
   ],
   "izle": [
-   "The UN Security Council meeting on 29 December (15:00 GMT)",
+   "Whether the UN General Assembly meets at Cuba’s request",
    "The departure of US diplomats from Havana",
    "Whether Cuba retaliates, and the build-up at Guantánamo",
    "War powers moves in the US Congress",
    "The 1 January revolution anniversary"
   ],
   "kaynak": [
+   {
+    "ad": "TRT World: UN Security Council meeting (29 December)",
+    "u": "https://trtworld.com/article/f1ffa1f80488"
+   },
+   {
+    "ad": "Washington Sun: positions at the Council (29 December)",
+    "u": "https://www.washingtonsun.com/whitehouse/world-leaders-at-un-condemn-us-strikes-on-cuba"
+   },
+   {
+    "ad": "Euronews: Trump’s new threat (29 December)",
+    "u": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+   },
+   {
+    "ad": "Insurance Journal: airspace ban (29 December)",
+    "u": "https://www.insurancejournal.com/news/national/2026/12/29/897320.htm"
+   },
    {
     "ad": "Trump, Hegseth and Caine press conference: full transcript (28 December)",
     "u": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
@@ -2443,10 +2464,6 @@ const H = [
    {
     "ad": "Latin Times: Havana denies talks (28 December)",
     "u": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
-   },
-   {
-    "ad": "Reuters / TimesLIVE: call for emergency UN meeting (29 December)",
-    "u": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
    },
    {
     "ad": "Security Council Report: Council meeting and positions",

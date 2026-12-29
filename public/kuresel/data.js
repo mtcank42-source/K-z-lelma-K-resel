@@ -3,7 +3,7 @@ const GUNCELLEME = "29 Aralık 2026";
 const DEGISIKLIK = [
  {
   "t": "29 Aralık 2026",
-  "d": "Küba dosyası, ABD’nin 28 Aralık’ta Havana limanına düzenlediği saldırı ve Küba’nın diplomatik ilişkileri kesmesi üzerine yenilendi. Çatışma ve Diplomatik konularına eklendi. Tek ve sınırlı bir saldırı olduğu, karşılıklı çatışma sürmediği için düzey “kırılgan”da tutuldu; Küba karşılık verirse ya da saldırı yinelenirse yükseltilecek."
+  "d": "Küba dosyası, ABD’nin 28 Aralık’ta Havana limanına düzenlediği saldırı ve Küba’nın diplomatik ilişkileri kesmesi üzerine yenilendi; akşam BM Güvenlik Konseyi toplantısının sonucu eklendi. Çatışma ve Diplomatik konularına eklendi. Tek ve sınırlı bir saldırı olduğu, karşılıklı çatışma sürmediği için düzey “kırılgan”da tutuldu; Küba karşılık verirse ya da saldırı yinelenirse yükseltilecek."
  },
  {
   "t": "28 Aralık 2026",
@@ -2331,11 +2331,12 @@ const H = [
    "192"
   ],
   "guncel": "29 Aralık 2026",
-  "ozet": "ABD 28 Aralık’ta Havana limanındaki bir askerî tesisi ve tersaneyi vurdu. Trump hedefin Küba’nın drone ve füze programı olduğunu söyledi; bu iddia bağımsız olarak doğrulanmadı ve Küba saldırı amaçlı silah geliştirdiğini reddediyor. Havana bir kişinin yaralandığını açıkladı ve ABD ile diplomatik ilişkileri kesti. BM Güvenlik Konseyi 29 Aralık’ta acil toplanıyor.",
+  "ozet": "ABD 28 Aralık’ta Havana limanındaki bir askerî tesisi ve tersaneyi vurdu. Trump hedefin Küba’nın drone ve füze programı olduğunu söyledi; bu iddia bağımsız olarak doğrulanmadı ve Küba saldırı amaçlı silah geliştirdiğini reddediyor. Havana bir kişinin yaralandığını açıkladı ve ABD ile diplomatik ilişkileri kesti. BM Güvenlik Konseyi 29 Aralık’ta acil toplandı; ABD saldırıyı savundu, oylama ya da karar bildirilmedi.",
   "bugun": [
-   "Genelkurmay Başkanı Caine’e göre dört F-35A, yerel saatle 02.57’de (TSİ 09.57) küçük çaplı bombalar attı. Haberlerde 32 bomba ve vurulan dört depodan söz ediliyor. Trump “birinci aşama son değil” dedi, Küba karşılık verirse çok daha ağır bir saldırı tehdidinde bulundu. CBS’e konuşan iki yetkili ise yeni saldırı planlanmadığını söyledi.",
+   "Genelkurmay Başkanı Caine’e göre dört F-35A, yerel saatle 02.57’de (TSİ 09.57) küçük çaplı bombalar attı. Haberlerde 32 bomba ve vurulan dört depodan söz ediliyor. Trump “birinci aşama son değil” ve “sonuna kadar gidebiliriz” dedi, Küba karşılık verirse çok daha ağır bir saldırı tehdidinde bulundu. CBS’e konuşan iki yetkili ise yeni saldırı planlanmadığını söyledi.",
+   "BM Güvenlik Konseyi’nin 29 Aralık’taki acil toplantısında Genel Sekreter Guterres saldırının uluslararası hukuku ihlal ettiğini söyledi ve yeni askerî adımlardan kaçınılmasını istedi. Rusya, Çin ve Danimarka saldırıyı eleştirdi; Kolombiya temsilcisi Küba yönetimini hedef aldı. ABD temsilcisi Waltz saldırıyı savundu, Küba’nın “Karayipler’in Husileri” olmasına izin vermeyeceklerini söyledi. Küba temsilcisi Soberón saldırıyı “korkakça” diye niteledi. Haberlerde oylama ya da karar yok; ABD’nin veto hakkı bağlayıcı bir kararı zaten zorlaştırıyor.",
    "Trump, Dışişleri Bakanı Rubio’nun Kübalı liderlerle görüştüğünü söylüyor; Küba Dışişleri Bakanı Rodríguez herhangi bir temas olduğunu yalanladı. Díaz-Canel baskı altında diyaloğa girmeyeceklerini, tırmanma istemediklerini ama yeni bir saldırıya karşılık vereceklerini açıkladı. ABD’li diplomatların ülkeden ayrılması isteniyor; Fox News 72–96 saatlik bir süreden söz ediyor, Havana süreyi açıklamadı.",
-   "Guterres, Çin, Rusya, Fransa ve Meksika saldırıyı eleştirdi. T.C. Dışişleri gelişmeleri yakından izlediğini, sorunların uluslararası hukuk temelinde ve diyalogla çözülmesini desteklediğini bildirdi. ABD, Küba için seyahat uyarısını Seviye 3’e çıkardı ve ülkedeki vatandaşlarına bulundukları yerde kalmalarını söyledi. ABD havayollarına Havana hava sahası yasağı 29 Aralık 17.00’ye (TSİ) uzatıldı. Yakıt ablukası, uzun elektrik kesintileri ve gıda kıtlığı sürüyor."
+   "Fransa ve Meksika da saldırıyı eleştirdi; Panama görüşmelere ev sahipliği önerdi. T.C. Dışişleri gelişmeleri yakından izlediğini, sorunların uluslararası hukuk temelinde ve diyalogla çözülmesini desteklediğini bildirdi. ABD, Küba için seyahat uyarısını Seviye 3’e çıkardı ve ülkedeki vatandaşlarına bulundukları yerde kalmalarını söyledi. ABD havayollarına Havana hava sahası yasağı 29 Aralık 22.00’ye (TSİ) uzatıldı; Avrupa’nın havacılık otoritesi EASA 4 Ocak’a kadar bu hava sahasından kaçınılmasını önerdi. Yakıt ablukası, uzun elektrik kesintileri ve gıda kıtlığı sürüyor."
   ],
   "rakam": [
    {
@@ -2395,6 +2396,10 @@ const H = [
    {
     "t": "28 Aralık 2026",
     "d": "ABD Havana limanındaki askerî tesisi ve tersaneyi vurdu; Al Jazeera bunu 1961 Domuzlar Körfezi’nden beri Küba’ya en doğrudan ABD saldırısı olarak niteledi. Küba diplomatik ilişkileri kesti."
+   },
+   {
+    "t": "29 Aralık 2026",
+    "d": "BM Güvenlik Konseyi saldırıyı acil toplantıda görüştü; Guterres, Rusya ve Çin saldırıyı kınadı, ABD savundu. Oylama ya da karar bildirilmedi."
    }
   ],
   "gelecek": [
@@ -2411,7 +2416,7 @@ const H = [
    {
     "ad": "Aracılarla müzakere",
     "ol": "Olası",
-    "d": "Rusya ve CARICOM yardım önerdi. Havana baskı altında görüşmeyi reddettiği için ilk adım dolaylı temas olabilir."
+    "d": "Rusya, CARICOM, Meksika ve Panama yardım önerdi. Havana baskı altında görüşmeyi reddettiği için ilk adım dolaylı temas olabilir."
    },
    {
     "ad": "Yönetimi devirmeye yönelik geniş operasyon",
@@ -2420,13 +2425,29 @@ const H = [
    }
   ],
   "izle": [
-   "29 Aralık’taki BM Güvenlik Konseyi toplantısı (TSİ 18.00)",
+   "BM Genel Kurulu’nun Küba’nın çağrısıyla toplanıp toplanmayacağı",
    "ABD’li diplomatların Havana’dan ayrılması",
    "Küba’nın karşılık verip vermeyeceği ve Guantánamo’daki yığınak",
    "ABD Kongresi’nde savaş yetkisi girişimi",
    "1 Ocak devrim yıldönümü"
   ],
   "kaynak": [
+   {
+    "ad": "TRT World: BM Güvenlik Konseyi toplantısı (29 Aralık)",
+    "u": "https://trtworld.com/article/f1ffa1f80488"
+   },
+   {
+    "ad": "Washington Sun: Konsey’deki tutumlar (29 Aralık)",
+    "u": "https://www.washingtonsun.com/whitehouse/world-leaders-at-un-condemn-us-strikes-on-cuba"
+   },
+   {
+    "ad": "Euronews: Trump’ın yeni tehdidi (29 Aralık)",
+    "u": "https://www.euronews.com/2026/12/29/cuba-defiant-as-trump-threatens-to-go-all-the-way-with-more-us-air-strikes"
+   },
+   {
+    "ad": "Insurance Journal: hava sahası yasağı (29 Aralık)",
+    "u": "https://www.insurancejournal.com/news/national/2026/12/29/897320.htm"
+   },
    {
     "ad": "Trump, Hegseth ve Caine’in basın toplantısı: tam metin (28 Aralık)",
     "u": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
@@ -2442,10 +2463,6 @@ const H = [
    {
     "ad": "Latin Times: Havana görüşme iddiasını yalanladı (28 Aralık)",
     "u": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
-   },
-   {
-    "ad": "Reuters / TimesLIVE: acil BM toplantısı çağrısı (29 Aralık)",
-    "u": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
    },
    {
     "ad": "Security Council Report: Konsey toplantısı ve tutumlar",

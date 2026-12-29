@@ -1,6 +1,10 @@
-const GUNCELLEME = "28 Aralık 2026";
+const GUNCELLEME = "29 Aralık 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "29 Aralık 2026",
+  "d": "Küba dosyası, ABD’nin 28 Aralık’ta Havana limanına düzenlediği saldırı ve Küba’nın diplomatik ilişkileri kesmesi üzerine yenilendi. Çatışma ve Diplomatik konularına eklendi. Tek ve sınırlı bir saldırı olduğu, karşılıklı çatışma sürmediği için düzey “kırılgan”da tutuldu; Küba karşılık verirse ya da saldırı yinelenirse yükseltilecek."
+ },
  {
   "t": "28 Aralık 2026",
   "d": "Haftalık güncelleme: İran, Ukrayna, Lübnan, Yemen ve Sudan dosyaları yenilendi. Lübnan’da İsrail Hizbullah’ın askerî komutanını öldürdü ve Bekaa’yı vurdu; dosya “kırılgan” düzeyinde tutuldu, ancak tırmanma riski yükseldi. Ukrayna’da Noel ateşkesi Kiev’e füze saldırısıyla bitti. Brent 24 Aralık kapanışıyla güncellendi."
@@ -2310,13 +2314,15 @@ const H = [
  },
  {
   "id": "kuba",
-  "ad": "Küba: yakıt ablukası ve çöküş",
+  "ad": "Küba: ABD saldırısı ve yakıt ablukası",
   "bolge": "Amerika",
   "reg": "amerika",
   "lon": -79.5,
   "lat": 21.8,
   "sev": "kirilgan",
   "kat": [
+   "askeri",
+   "diplomatik",
    "ekonomik",
    "sosyal",
    "siyasi"
@@ -2324,28 +2330,29 @@ const H = [
   "ulke": [
    "192"
   ],
-  "guncel": "22 Aralık 2026",
-  "ozet": "New York Times’a göre ABD, Küba’da olası askerî ya da örtülü saldırılar için planlamayı hızlandırdı; yüzlerce deniz piyadesi ve özel kuvvet mensubu Guantánamo’ya gönderiliyor. Trump henüz karar vermedi; Díaz-Canel diyaloğa açık olduklarını ama tehdidi ciddiye aldıklarını söyledi.",
+  "guncel": "29 Aralık 2026",
+  "ozet": "ABD 28 Aralık’ta Havana limanındaki bir askerî tesisi ve tersaneyi vurdu. Trump hedefin Küba’nın drone ve füze programı olduğunu söyledi; bu iddia bağımsız olarak doğrulanmadı ve Küba saldırı amaçlı silah geliştirdiğini reddediyor. Havana bir kişinin yaralandığını açıkladı ve ABD ile diplomatik ilişkileri kesti. BM Güvenlik Konseyi 29 Aralık’ta acil toplanıyor.",
   "bugun": [
-   "Habere göre seçenekler arasında Küba’nın İHA filosuna saldırı var; Maduro operasyonuna benzer bir baskın şimdilik daha az olası görülüyor. ABD keşif uçuşları son haftalarda arttı. Trump, G20 zirvesinde Küba’yı “başarısız bir ülke” olarak niteleyip “önümüzdeki iki yılda” bir şey olacağını söyledi. Üst düzey Kübalı yöneticilerin Türkiye’ye sürgüne gitmesini öngören ABD planının önemli engellere takıldığı bildirildi.",
-   "Küba savunma bölgelerini güçlendirdi, yedekleri ve milisleri hazırladı. Ülkede yaygın elektrik kesintileri ve gıda kıtlığı var; Çin’in desteğiyle güneş enerjisine geçiş sürüyor. ABD Dışişleri aralarında bir Küba–Çin güneş paneli ithalatçısının da bulunduğu beş kişi ve 11 kuruluşa yaptırım uyguladı. Democracy Now’a konuşan bir gazeteci, çoğu Kübalının günde yaklaşık iki saat elektrik alabildiğini söyledi."
+   "Genelkurmay Başkanı Caine’e göre dört F-35A, yerel saatle 02.57’de (TSİ 09.57) küçük çaplı bombalar attı. Haberlerde 32 bomba ve vurulan dört depodan söz ediliyor. Trump “birinci aşama son değil” dedi, Küba karşılık verirse çok daha ağır bir saldırı tehdidinde bulundu. CBS’e konuşan iki yetkili ise yeni saldırı planlanmadığını söyledi.",
+   "Trump, Dışişleri Bakanı Rubio’nun Kübalı liderlerle görüştüğünü söylüyor; Küba Dışişleri Bakanı Rodríguez herhangi bir temas olduğunu yalanladı. Díaz-Canel baskı altında diyaloğa girmeyeceklerini, tırmanma istemediklerini ama yeni bir saldırıya karşılık vereceklerini açıkladı. ABD’li diplomatların ülkeden ayrılması isteniyor; Fox News 72–96 saatlik bir süreden söz ediyor, Havana süreyi açıklamadı.",
+   "Guterres, Çin, Rusya, Fransa ve Meksika saldırıyı eleştirdi. T.C. Dışişleri gelişmeleri yakından izlediğini, sorunların uluslararası hukuk temelinde ve diyalogla çözülmesini desteklediğini bildirdi. ABD, Küba için seyahat uyarısını Seviye 3’e çıkardı ve ülkedeki vatandaşlarına bulundukları yerde kalmalarını söyledi. ABD havayollarına Havana hava sahası yasağı 29 Aralık 17.00’ye (TSİ) uzatıldı. Yakıt ablukası, uzun elektrik kesintileri ve gıda kıtlığı sürüyor."
   ],
   "rakam": [
+   {
+    "k": "Saldırıda yaralanan (Havana’nın açıklaması)",
+    "v": "1"
+   },
+   {
+    "k": "ABD uçağı / bomba",
+    "v": "4 F-35A / 32"
+   },
    {
     "k": "ABD’nin yakıt ablukası",
     "v": "Ocak 2026’dan beri"
    },
    {
-    "k": "Son yaptırımlar (kişi / kuruluş)",
-    "v": "5 / 11"
-   },
-   {
     "k": "2026 küçülme tahmini (ECLAC)",
     "v": "%11,5"
-   },
-   {
-    "k": "Guantánamo’ya gönderilen ABD askeri (NYT)",
-    "v": "Yüzlerce"
    }
   ],
   "gecmis": [
@@ -2384,35 +2391,73 @@ const H = [
    {
     "t": "13–22 Aralık 2026",
     "d": "ABD’nin olası saldırı planlamasını hızlandırdığı ve Guantánamo’ya asker gönderdiği bildirildi; Küba savunma hazırlığını artırdı."
+   },
+   {
+    "t": "28 Aralık 2026",
+    "d": "ABD Havana limanındaki askerî tesisi ve tersaneyi vurdu; Al Jazeera bunu 1961 Domuzlar Körfezi’nden beri Küba’ya en doğrudan ABD saldırısı olarak niteledi. Küba diplomatik ilişkileri kesti."
    }
   ],
   "gelecek": [
    {
-    "ad": "Uzayan insani kriz",
+    "ad": "Yeni büyük saldırı olmadan uzayan kriz",
     "ol": "Daha olası",
-    "d": "Yakıt baskısı sürer; elektrik kesintileri, bütçe açığı ve göç baskısı derinleşir."
+    "d": "Diplomatik kopuş, abluka ve karşılıklı tehditler sürer; elektrik kesintileri, kıtlık ve göç baskısı derinleşir."
    },
    {
-    "ad": "Sınırlı ABD saldırısı ya da örtülü operasyon",
+    "ad": "Yeni ABD saldırıları",
     "ol": "Olası",
-    "d": "Planlama ve asker sevkiyatı ihtimali artırdı; yetkililere göre karar verilmedi ve hazırlık baskı kampanyasının parçası da olabilir."
+    "d": "Trump “birinci aşama son değil” diyor. Küba’nın karşılık vermesi ya da görüşmelerin sonuçsuz kalması ikinci bir saldırıyı tetikleyebilir."
    },
    {
-    "ad": "Ekonomik taviz karşılığı gevşeme",
+    "ad": "Aracılarla müzakere",
     "ol": "Olası",
-    "d": "Yönetim ayakta kalmak için ekonomik serbestleşmeyi genişletir ve yardım kanallarını büyütür."
+    "d": "Rusya ve CARICOM yardım önerdi. Havana baskı altında görüşmeyi reddettiği için ilk adım dolaylı temas olabilir."
+   },
+   {
+    "ad": "Yönetimi devirmeye yönelik geniş operasyon",
+    "ol": "Düşük olasılık",
+    "d": "Trump “Küba’yı özgürleştirme”den söz ediyor, ancak bilinen saldırı sınırlıydı ve açıklanmış bir kara harekâtı planı yok."
    }
   ],
   "izle": [
-   "Trump’ın Küba kararı ve Guantánamo’daki yığınak",
-   "1 Ocak devrim yıldönümü çevresindeki gelişmeler",
-   "Yakıt tedariki ve elektrik kesintileri",
-   "Olası ABD–Küba diyaloğu"
+   "29 Aralık’taki BM Güvenlik Konseyi toplantısı (TSİ 18.00)",
+   "ABD’li diplomatların Havana’dan ayrılması",
+   "Küba’nın karşılık verip vermeyeceği ve Guantánamo’daki yığınak",
+   "ABD Kongresi’nde savaş yetkisi girişimi",
+   "1 Ocak devrim yıldönümü"
   ],
   "kaynak": [
    {
-    "ad": "Inquirer (NYT): ABD’nin saldırı planlaması (22 Aralık)",
-    "u": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
+    "ad": "Trump, Hegseth ve Caine’in basın toplantısı: tam metin (28 Aralık)",
+    "u": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
+   },
+   {
+    "ad": "Al Jazeera: ABD’nin Küba’ya saldırısı (28 Aralık)",
+    "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   },
+   {
+    "ad": "Axios: Küba diplomatik ilişkileri kesti (28 Aralık)",
+    "u": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+   },
+   {
+    "ad": "Latin Times: Havana görüşme iddiasını yalanladı (28 Aralık)",
+    "u": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
+   },
+   {
+    "ad": "Reuters / TimesLIVE: acil BM toplantısı çağrısı (29 Aralık)",
+    "u": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
+   },
+   {
+    "ad": "Security Council Report: Konsey toplantısı ve tutumlar",
+    "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+   },
+   {
+    "ad": "ABC Avustralya: canlı anlatım (29 Aralık)",
+    "u": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+   },
+   {
+    "ad": "Sözcü: T.C. Dışişleri’nin açıklaması (28 Aralık)",
+    "u": "https://www.sozcu.com.tr/disisleri-bakanligi-kuba-aciklamasi-p394428"
    },
    {
     "ad": "Democracy Now: Küba’da insani durum (22 Aralık)",
@@ -2421,10 +2466,6 @@ const H = [
    {
     "ad": "Diario de Cuba: ECLAC büyüme tahminleri (17 Aralık)",
     "u": "https://diariodecuba.com/economia/1797535913_70308.html"
-   },
-   {
-    "ad": "Fox News: yeni yaptırımlar ve Trump’ın sözleri (18 Aralık)",
-    "u": "https://foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
    }
   ]
  },
@@ -2744,7 +2785,7 @@ const H = [
    {
     "ad": "Dış politikada hızlanma",
     "ol": "Olası",
-    "d": "Yönetim ocakta İran ve Küba dosyalarında karar almaya yönelebilir."
+    "d": "28 Aralık’taki Küba saldırısının ardından yönetim ocakta İran ve Küba’da yeni adımlara yönelebilir."
    }
   ],
   "izle": [

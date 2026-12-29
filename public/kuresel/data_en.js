@@ -1,7 +1,11 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "28 December 2026";
+const GUNCELLEME = "29 December 2026";
 
 const DEGISIKLIK = [
+ {
+  "t": "29 December 2026",
+  "d": "The Cuba file was renewed after the US strike on the port of Havana on 28 December and Cuba’s severing of diplomatic ties. It was added to the Conflict and Diplomatic topics. The level stays at “fragile” because this was a single, limited strike with no ongoing exchange of fire; it will be raised if Cuba retaliates or the strikes are repeated."
+ },
  {
   "t": "28 December 2026",
   "d": "Weekly update: the Iran, Ukraine, Lebanon, Yemen and Sudan files were refreshed. In Lebanon, Israel killed Hezbollah’s military commander and struck the Bekaa; the file stays at “fragile”, but the risk of escalation has risen. In Ukraine, the Christmas ceasefire ended with a missile strike on Kyiv. Brent was updated to the 24 December close."
@@ -2311,13 +2315,15 @@ const H = [
  },
  {
   "id": "kuba",
-  "ad": "Cuba: fuel blockade and collapse",
+  "ad": "Cuba: US strike and fuel blockade",
   "bolge": "Americas",
   "reg": "amerika",
   "lon": -79.5,
   "lat": 21.8,
   "sev": "kirilgan",
   "kat": [
+   "askeri",
+   "diplomatik",
    "ekonomik",
    "sosyal",
    "siyasi"
@@ -2325,28 +2331,29 @@ const H = [
   "ulke": [
    "192"
   ],
-  "guncel": "22 December 2026",
-  "ozet": "The New York Times reports that the US has stepped up planning for possible military or covert strikes in Cuba; hundreds of Marines and special forces are being sent to Guantánamo. Trump has not decided; Díaz-Canel said dialogue was possible but that Cuba takes the threat seriously.",
+  "guncel": "29 December 2026",
+  "ozet": "On 28 December the US struck a military facility and a shipyard at the port of Havana. Trump said the target was Cuba’s drone and missile programme; the claim has not been independently verified, and Cuba denies developing offensive weapons. Havana reported one person injured and severed diplomatic ties with the US. The UN Security Council is holding an emergency meeting on 29 December.",
   "bugun": [
-   "Options reportedly include an attack on Cuba’s drone fleet; a raid like the one on Maduro is seen as less likely for now. US surveillance flights have increased in recent weeks. At the G20 summit Trump called Cuba “a failed nation” and said something would happen “over the next two years”. A US plan for top Cuban officials to go into exile in Türkiye was reported to have hit significant obstacles.",
-   "Cuba has reinforced defence zones and readied reservists and militia. The country faces widespread blackouts and food shortages and is turning to solar power with Chinese help. The State Department sanctioned five people and 11 entities, including a Cuban-Chinese solar panel importer. A journalist told Democracy Now that most Cubans get a couple of hours of electricity a day."
+   "According to Joint Chiefs chairman Caine, four F-35As dropped small-diameter bombs at 02:57 local time (06:57 GMT). Reports speak of 32 bombs and four warehouses hit. Trump said “phase 1 is not the end” and threatened a far heavier attack if Cuba retaliates. Two officials told CBS, however, that no further strikes are planned.",
+   "Trump says Secretary of State Rubio has spoken with Cuban leaders; Cuban Foreign Minister Rodríguez denied any contact. Díaz-Canel said Cuba will not enter dialogue under pressure and does not want escalation, but will respond to further aggression. US diplomats are being told to leave; Fox News speaks of a 72–96 hour window, while Havana has not announced a deadline.",
+   "Guterres, China, Russia, France and Mexico criticised the strike. Türkiye’s Foreign Ministry said it is following developments closely and supports resolving problems through dialogue and on the basis of international law. The US raised its Cuba travel advisory to Level 3 and told its citizens there to shelter in place. The ban on US airlines in Havana airspace was extended to 14:00 GMT on 29 December. The fuel blockade, long blackouts and food shortages continue."
   ],
   "rakam": [
+   {
+    "k": "Injured in the strike (according to Havana)",
+    "v": "1"
+   },
+   {
+    "k": "US aircraft / bombs",
+    "v": "4 F-35A / 32"
+   },
    {
     "k": "US fuel blockade",
     "v": "Since January 2026"
    },
    {
-    "k": "Latest sanctions (people / entities)",
-    "v": "5 / 11"
-   },
-   {
     "k": "Forecast 2026 contraction (ECLAC)",
     "v": "11.5%"
-   },
-   {
-    "k": "US troops being sent to Guantánamo (NYT)",
-    "v": "Hundreds"
    }
   ],
   "gecmis": [
@@ -2385,35 +2392,73 @@ const H = [
    {
     "t": "13–22 December 2026",
     "d": "The US was reported to have stepped up strike planning and to be sending troops to Guantánamo; Cuba increased its defence preparations."
+   },
+   {
+    "t": "28 December 2026",
+    "d": "The US struck a military facility and shipyard at the port of Havana; Al Jazeera called it the most direct US attack on Cuba since the 1961 Bay of Pigs. Cuba severed diplomatic ties."
    }
   ],
   "gelecek": [
    {
-    "ad": "A prolonged humanitarian crisis",
+    "ad": "A prolonged crisis without another major strike",
     "ol": "More likely",
-    "d": "Fuel pressure continues; blackouts, the budget deficit and migration pressure deepen."
+    "d": "The diplomatic rupture, blockade and mutual threats continue; blackouts, shortages and migration pressure deepen."
    },
    {
-    "ad": "A limited US strike or covert operation",
+    "ad": "Further US strikes",
     "ol": "Possible",
-    "d": "Planning and deployments have raised the likelihood; officials say no decision has been made, and the preparations may also be part of a pressure campaign."
+    "d": "Trump says “phase 1 is not the end”. Cuban retaliation or a failure of talks could trigger a second strike."
    },
    {
-    "ad": "Easing in return for economic concessions",
+    "ad": "Negotiation through intermediaries",
     "ol": "Possible",
-    "d": "To survive, the government widens economic liberalisation and expands aid channels."
+    "d": "Russia and CARICOM have offered help. As Havana refuses to talk under pressure, the first step may be indirect contact."
+   },
+   {
+    "ad": "A broad operation to topple the government",
+    "ol": "Low probability",
+    "d": "Trump speaks of “freeing Cuba”, but the known strike was limited and no ground operation has been announced."
    }
   ],
   "izle": [
-   "Trump’s decision on Cuba and the build-up at Guantánamo",
-   "Developments around the 1 January revolution anniversary",
-   "Fuel supply and blackouts",
-   "A possible US–Cuba dialogue"
+   "The UN Security Council meeting on 29 December (15:00 GMT)",
+   "The departure of US diplomats from Havana",
+   "Whether Cuba retaliates, and the build-up at Guantánamo",
+   "War powers moves in the US Congress",
+   "The 1 January revolution anniversary"
   ],
   "kaynak": [
    {
-    "ad": "Inquirer (NYT): US strike planning (22 December)",
-    "u": "https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html"
+    "ad": "Trump, Hegseth and Caine press conference: full transcript (28 December)",
+    "u": "https://singjupost.com/full-transcript-of-president-trumps-press-conference-on-strikes-in-cuba/"
+   },
+   {
+    "ad": "Al Jazeera: US strike on Cuba (28 December)",
+    "u": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   },
+   {
+    "ad": "Axios: Cuba severs diplomatic ties (28 December)",
+    "u": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+   },
+   {
+    "ad": "Latin Times: Havana denies talks (28 December)",
+    "u": "https://www.latintimes.com/cuba-denies-talks-washington-after-havana-strike-603563"
+   },
+   {
+    "ad": "Reuters / TimesLIVE: call for emergency UN meeting (29 December)",
+    "u": "https://www.timeslive.co.za/news/world/2026-12-29-cuba-calls-for-emergency-meeting-of-un-security-council-after-us-strikes/"
+   },
+   {
+    "ad": "Security Council Report: Council meeting and positions",
+    "u": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php"
+   },
+   {
+    "ad": "ABC Australia: live updates (29 December)",
+    "u": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794"
+   },
+   {
+    "ad": "Sözcü: Türkiye’s Foreign Ministry statement (28 December, in Turkish)",
+    "u": "https://www.sozcu.com.tr/disisleri-bakanligi-kuba-aciklamasi-p394428"
    },
    {
     "ad": "Democracy Now: humanitarian conditions in Cuba (22 December)",
@@ -2422,10 +2467,6 @@ const H = [
    {
     "ad": "Diario de Cuba: ECLAC growth forecasts (17 December)",
     "u": "https://diariodecuba.com/economia/1797535913_70308.html"
-   },
-   {
-    "ad": "Fox News: new sanctions and Trump’s remarks (18 December)",
-    "u": "https://foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions"
    }
   ]
  },
@@ -2745,7 +2786,7 @@ const H = [
    {
     "ad": "Faster moves in foreign policy",
     "ol": "Possible",
-    "d": "The administration may move towards decisions on Iran and Cuba in January."
+    "d": "After the 28 December strike on Cuba, the administration may move towards further steps on Iran and Cuba in January."
    }
   ],
   "izle": [

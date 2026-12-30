@@ -6,6 +6,7 @@
 <title>Gayrinizami Harp Atlası · Kızılelma</title>
 <meta name="description" content="1808’den bugüne gerilla savaşları, ayaklanmalar ve direniş hareketleri: etkileşimli harita, grafikler, bulgular ve veri.">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
 <script src="ortak.js"></script>
 <script src="/assets/shell.js" defer></script>
 <style>
@@ -24,11 +25,61 @@
 </style>
 </head>
 <body>
-<main class="wrap">
-  <h1 data-i="baslik">Gayrinizami Harp Atlası</h1>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin" aria-label="+">+</button><button id="zout" aria-label="−">−</button><button id="zreset" aria-label="⟲">⟲</button></div>
+  </div>
+  <aside>
+    <h1 data-i="baslik">Gayrinizami Harp Atlası</h1>
+    <p class="small muted" data-i="mGiris">1808’den bugüne gayrinizami çatışmalar, bugünkü sınırlara göre. Ayrıntı için bir ülkeye dokun.</p>
+
+    <div class="ctl">
+      <label class="t" data-i="mDonem">Dönem</label>
+      <div class="range"><span id="y0l">1808</span><input type="range" id="y0" min="1808" max="2026" value="1808"><span></span></div>
+      <div class="range"><span id="y1l">2026</span><input type="range" id="y1" min="1808" max="2026" value="2026"><span></span></div>
+      <div class="seg" role="group" style="margin-top:8px">
+        <button data-p="1808-2026" aria-pressed="true" data-i="mTum">Tümü</button>
+        <button data-p="1808-1945" aria-pressed="false" data-i="mOnce">1946 öncesi</button>
+        <button data-p="1946-1989" aria-pressed="false" data-i="mSoguk">Soğuk Savaş</button>
+        <button data-p="1990-2026" aria-pressed="false" data-i="mSonra">1990 sonrası</button>
+      </div>
+      <div><button class="ghost oynat" type="button" id="oynat" data-i="mOyna">▶ Onar yıl oynat</button></div>
+    </div>
+
+    <div class="ctl">
+      <label class="t" data-i="mRenk">Ülkeleri renklendir</label>
+      <div class="seg" role="group">
+        <button data-mode="hedef" aria-pressed="true" data-i="mHedef">Çatışma yaşanan</button>
+        <button data-mode="destekci" aria-pressed="false" data-i="mDestek">Destek veren</button>
+        <button data-mode="kirilgan" aria-pressed="false" data-i="mKirik">Kırılganlık</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
+    </div>
+
+    <div class="ctl">
+      <label class="t" for="tur" data-i="mAmac">İsyancıların amacı</label>
+      <select id="tur"></select>
+      <label class="chk"><input type="checkbox" id="yaylar" checked> <span data-i="mYay">Devlet desteği çizgileri</span></label>
+      <label class="chk"><input type="checkbox" id="suren"> <span data-i="mSuren">Yalnız bugün sürenler</span></label>
+      <div class="key"><span><i style="height:3px;background:var(--s2);border-radius:2px"></i><span data-i="mAnahtar">Destekçi devletten çatışmaya (kalınlık = çatışma sayısı)</span></span></div>
+    </div>
+
+    <div id="panel" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: UCDP (1946–2017 eşleştirmesi), açık kaynaklar, Kızılelma derlemesi, <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Harita geçmişteki çatışmaları da bugünkü sınırlarla gösterir.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu" data-i="h4">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar ham oranlardır, neden-sonuç göstermez: devletler çoğu zaman zaten kazanma şansı olan isyancıları destekler. <a href="/vekalet/">Vekalet Savaşları Atlası</a>’ndaki daha ayrıntılı 1946–2017 modelinde dış destek hükümet zaferini zorlaştırıyor, ama isyancı zaferini tek başına getirmiyor. Ünlü çatışmaların bu listeye girme olasılığı da daha yüksek.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
   <p class="lede" data-i="giris">Gerilla savaşları, ayaklanmalar, işgale direniş ve sömürge karşıtı mücadeleler. İspanya’da “gerilla” sözcüğünün doğduğu 1808’den bugüne, <span data-say="hepsi"></span> çatışma.</p>
   <p class="muted small" data-i="surum">Sürüm 0.4 · Yıl ve sonuçlar UCDP’den ve açık kaynaklardan, doğrulanmayanlar işaretli · 1946 sonrası destek UCDP’den · Seçilmiş çatışmalar, eksiksiz bir döküm değil</p>
-  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
 
   <div class="filters" style="margin-top:32px">
@@ -71,10 +122,6 @@
     <div id="omur"></div>
   </div>
 
-  <h2 data-i="h4">Öne çıkan bulgular</h2>
-  <ul class="findings" id="bulgular"></ul>
-  <p class="notice" data-i="uyari">Bunlar ham oranlardır, neden-sonuç göstermez: devletler çoğu zaman zaten kazanma şansı olan isyancıları destekler. <a href="/vekalet/">Vekalet Savaşları Atlası</a>’ndaki daha ayrıntılı 1946–2017 modelinde dış destek hükümet zaferini zorlaştırıyor, ama isyancı zaferini tek başına getirmiyor. Ünlü çatışmaların bu listeye girme olasılığı da daha yüksek.</p>
-
   <h2 data-i="h5">Kavramın kısa tarihi</h2>
   <ol class="zaman" id="zaman"></ol>
 
@@ -95,7 +142,7 @@
   <p data-i="y3b"><b>Yıllar.</b> 1946 sonrasında başlangıç ve bitiş yılları, bizimkilerle farkı iki yılı geçmediğinde UCDP’den alındı; UCDP’nin kapsamadığı bazı savaşlarda açık kaynağa bakıldı. 1946 öncesindeki <span data-say="once"></span> çatışmanın <span data-say="onceAcik"></span> tanesi kartta bağlantısı verilen açık kaynakla karşılaştırıldı. Geri kalan yıllar bizim derlememizdir ve “doğrulanmadı” diye işaretlidir. Eksik savaşları bulmak için <a href="https://correlatesofwar.org/data-sets/cow-war/" rel="noopener" target="_blank">Correlates of War</a> (COW) savaş listesine de bakıldı. COW verisi izinsiz dağıtılamadığı için burada COW’dan alınmış yıl ya da sonuç yok.</p>
   <p class="muted small" data-i="y4">Sınırlılıklar: hangi çatışmaların listeye alındığı, amaçları ve kısa notlar hâlâ editoryal değerlendirmedir. 1946 öncesindeki dış destek bilgileri ayrıca doğrulanmadı. Destekçilerin komşuluğu bugünkü kara sınırlarına (Natural Earth) göre hesaplandı; tarihî sınırlar farklı olabilir, deniz komşuları sayılmaz ve destekçi devletin artık var olmadığı kayıtlar dışarıda kalır. Can kaybı sayıları güvenilir biçimde karşılaştırılamadığı için eklenmedi.</p>
 
-  <h2 data-i="h8">Veriyi indir</h2>
+  <h2 id="veri" data-i="h8">Veriyi indir</h2>
   <div class="downloads">
     <a href="indir/gayrinizami_catismalar.csv" download>gayrinizami_catismalar.csv <span data-i="d1">bütün çatışmalar, iki dilde</span></a>
     <a href="indir/gayrinizami_yil.csv" download>gayrinizami_yil.csv <span data-i="d2">1808–2026 yıllık sayılar</span></a>
@@ -114,10 +161,16 @@
     <li><a href="https://mei.edu/backgrounder/western-sahara/" target="_blank" rel="noopener">Western Sahara backgrounder</a> <span class="muted">Middle East Institute, 2026</span></li>
     <li><a href="https://mfa.gov.tr/pkk.en.mfa" target="_blank" rel="noopener">PKK</a> <span class="muted" data-i="k4">T.C. Dışişleri Bakanlığı: KCK ve bağlı yapılar</span></li>
   </ul>
+</div>
 </main>
 <footer class="wrap" data-i="alt">Gayrinizami Harp Atlası · veri seti v0.4 · Kızılelma · 2026</footer>
 <div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
 <script src="/assets/kirilganlik.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

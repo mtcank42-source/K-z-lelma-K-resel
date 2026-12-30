@@ -6,6 +6,7 @@
 <title>Hibrit Harp Atlası · Kızılelma</title>
 <meta name="description" content="Siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj: beş açık veri setine dayanan etkileşimli harita, grafikler ve bulgular.">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
 <script src="ortak.js"></script>
 <script src="/assets/shell.js" defer></script>
 <style>
@@ -32,11 +33,59 @@
 </style>
 </head>
 <body>
-<main class="wrap">
-  <h1 data-i="baslik">Hibrit Harp Atlası</h1>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin">+</button><button id="zout">−</button><button id="zreset">⟲</button></div>
+  </div>
+  <aside>
+    <h1 data-i="baslik">Hibrit Harp Atlası</h1>
+    <p class="small muted" data-i="mGiris">Bir ülkeye dokun: onu hedef alan ve ona atfedilen olaylar listelenir.</p>
+
+    <div class="ctl">
+      <span class="t" data-i="mKatman">Katman</span>
+      <div class="seg" role="group">
+        <button data-kat="siber" aria-pressed="true" data-i="mSiber">Siber</button>
+        <button data-kat="bilgi" aria-pressed="false" data-i="mBilgi">Bilgi</button>
+        <button data-kat="hava" aria-pressed="false" data-i="mHava">Hava sahası</button>
+      </div>
+      <p class="small muted" id="katNot" style="margin:8px 0 0"></p>
+      <label class="chk" id="devletSatir"><input type="checkbox" id="devlet" checked> <span data-i="mDevlet">Yalnız devlet ya da devlet bağlantılı</span></label>
+    </div>
+
+    <div class="ctl">
+      <span class="t" data-i="mDonem">Dönem</span>
+      <div class="range"><span id="y0l"></span><input type="range" id="y0"><span></span></div>
+      <div class="range"><span id="y1l"></span><input type="range" id="y1"><span></span></div>
+    </div>
+
+    <div class="ctl">
+      <span class="t" data-i="mRenk">Ülkeleri renklendir</span>
+      <div class="seg" role="group">
+        <button data-mode="hedef" aria-pressed="true" data-i="mHedef">Hedef alınan</button>
+        <button data-mode="kaynak" aria-pressed="false" data-i="mKaynakU">Atfedilen</button>
+        <button data-mode="kirilgan" aria-pressed="false" data-i="mKirik">Kırılganlık</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
+      <label class="chk"><input type="checkbox" id="yaylar" checked> <span data-i="mYay">Kaynaktan hedefe çizgiler</span></label>
+      <div class="key"><span><i style="height:3px;background:var(--s2);border-radius:2px"></i><span data-i="mAnahtar">Kaynaktan hedefe (kalınlık = olay sayısı)</span></span></div>
+    </div>
+
+    <div id="panel" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Atıflar yayımlayan kurumların iddiasıdır.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu" data-i="h6">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Beş veri seti farklı şeyleri sayıyor, bu yüzden burada hiçbir yerde toplanmıyor. Kayıt sayısının artması daha çok saldırı kadar daha iyi izleme anlamına da gelebilir.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
   <p class="lede" data-i="giris">Açık savaş eşiğinin altında kalan baskı: siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj. Beş açık veri setine dayanır.</p>
   <p class="muted small" data-i="surum">Ana kaynaklar: EuRepoC 1.3.2 (siber, 2000–2024) ve DE-CONSPIRATOR 2.4.3 (bilgi, 2026 başına kadar)</p>
-  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
   <p class="small muted" data-i="ilgili">Güncel gelişmeler için <a href="/kuresel/#gribolge">Avrupa’da gri bölge</a> dosyasına bak. Kurgusal senaryoları oynamak için <a href="/harp/">HİBRİT-SİM</a>’i aç.</p>
 
@@ -67,10 +116,6 @@
   <p id="trOzet"></p>
   <div class="card" id="trListe"></div>
 
-  <h2 data-i="h6">Öne çıkan bulgular</h2>
-  <ul class="findings" id="bulgular"></ul>
-  <p class="notice" data-i="uyari">Beş veri seti farklı şeyleri sayıyor, bu yüzden burada hiçbir yerde toplanmıyor. Kayıt sayısının artması daha çok saldırı kadar daha iyi izleme anlamına da gelebilir.</p>
-
   <h2 data-i="h7">Olay dizini</h2>
   <p class="muted small" data-i="p7">Olay başlıkları kaynaktaki gibi İngilizcedir.</p>
   <div class="filters">
@@ -87,7 +132,7 @@
   <p data-i="y3"><b>Bilgi.</b> Özyeğin Üniversitesi’nde hazırlanan DE-CONSPIRATOR, kurumların kamuoyu önünde bir aktöre atfettiği bilgi manipülasyonunu kaydeder; bu harekâtların ne kadar yaygın olduğunu ölçmez. Yayımlayanların çoğu Avrupa, NATO ve ABD kurumları olduğu için Batılı devletlerin harekâtları bu veride neredeyse görünmez. Kaynağın hedefi kesinleştirmediği kayıtlarda hedef boş bırakıldı.</p>
   <p data-i="y4"><b>Eksik olan.</b> Ekonomik baskı ve yaptırım katmanı yok: en bilinen veri seti <a href="https://www.globalsanctionsdatabase.com/" target="_blank" rel="noopener">Global Sanctions Data Base</a> verinin başkasına aktarılmasına izin vermiyor. Siber veri 2024’te bitiyor. Sabotaj verisi, internetten ya da tanıdık aracılığıyla devşirilen kişilere ilişkin 40 vakayla sınırlı; sabotajın ne kadar yaygın olduğunu göstermez.</p>
 
-  <h2 data-i="h9">Veriyi indir</h2>
+  <h2 id="veri" data-i="h9">Veriyi indir</h2>
   <div class="downloads">
     <a href="indir/hibrit_siber.csv" download>hibrit_siber.csv <span data-i="d1">siber olaylar</span></a>
     <a href="indir/hibrit_bilgi.csv" download>hibrit_bilgi.csv <span data-i="d2">bilgi manipülasyonu olayları</span></a>
@@ -105,9 +150,16 @@
     <li><a href="https://doi.org/10.5281/zenodo.24800401" target="_blank" rel="noopener">Farzaneh Javadi, Shadow fleet boardings and detentions 1.1</a> <span class="muted" data-i="k4">Gölge filo gemilerine çıkma ve alıkoyma, Aralık 2024 – Aralık 2026 · CC BY 4.0</span></li>
     <li><a href="https://doi.org/10.5281/zenodo.23701529" target="_blank" rel="noopener">Oleksandr Verholias, Online recruitment of civilians for sabotage 1.2</a> <span class="muted" data-i="k5">Sabotaj için devşirme, 2022–2026 · CC BY 4.0</span></li>
   </ul>
+</div>
 </main>
 <footer class="wrap" data-i="alt">Hibrit Harp Atlası · Kızılelma · 2026</footer>
 <div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
+<script src="/assets/kirilganlik.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

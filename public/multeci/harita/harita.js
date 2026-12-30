@@ -10,7 +10,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const renkler = () => (document.documentElement.getAttribute("data-theme") === "light" ? ACIK : KOYU);
 
-  Promise.all([fetch("../data/multeci.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(G.hazirla(D)));
+  Promise.all([fetch("data/multeci.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(G.hazirla(D)));
 
   function basla(D) {
     st.yil = D.y1;
@@ -102,7 +102,7 @@
       proj.fitExtent([[8, 8], [w - 8, h - 8]], { type: "FeatureCollection", features: ulkeler });
       uSec.attr("d", path); kSec.attr("cx", (x) => proj(x.k)[0]).attr("cy", (x) => proj(x.k)[1]); ciz();
     }
-    const zoom = d3.zoom().scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); if (ev.transform.k !== olcek) { olcek = ev.transform.k; noktalar(); } });
+    const zoom = ATLAS.zoom(host).scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); if (ev.transform.k !== olcek) { olcek = ev.transform.k; noktalar(); } });
     svg.call(zoom);
     $("zin").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
     $("zout").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
@@ -110,7 +110,7 @@
     $("zin").setAttribute("aria-label", L("Yakınlaştır", "Zoom in")); $("zout").setAttribute("aria-label", L("Uzaklaştır", "Zoom out")); $("zreset").setAttribute("aria-label", L("Haritayı sıfırla", "Reset map"));
 
     function ciz() {
-      $("yilL").textContent = D.yilAd(st.yil); $("yil").setAttribute("aria-valuetext", D.yilAd(st.yil));
+      $("hYilL").textContent = D.yilAd(st.yil); $("hYil").setAttribute("aria-valuetext", D.yilAd(st.yil));
       [uSec, kSec].forEach((s) => s.attr("fill", (f) => renk(f.id)).classed("sel", (f) => f.id === st.sec));
       uSec.filter((f) => f.id === st.sec).raise();
       cizgiler();
@@ -169,7 +169,7 @@
     }
 
     // ---------- Denetimler ----------
-    const yil = $("yil"), oynat = $("oynat"), yaz = oynat.textContent;
+    const yil = $("hYil"), oynat = $("oynat"), yaz = oynat.textContent;
     yil.min = D.y0; yil.max = D.y1; yil.value = st.yil;
     let sayac = null;
     const dur = () => { clearInterval(sayac); sayac = null; oynat.textContent = yaz; };
@@ -180,13 +180,15 @@
       const adim = () => { yil.value = st.yil = y; ciz(); if (y >= D.y1) return dur(); y++; };
       sayac = setInterval(adim, 450); adim();
     };
-    G.gruplar($("gruplar"), st.gr, ciz);
+    G.gruplar($("hGruplar"), st.gr, ciz);
     document.querySelectorAll("[data-mode]").forEach((b) => (b.onclick = () => {
       st.mod = b.dataset.mode; document.querySelectorAll("[data-mode]").forEach((x) => x.setAttribute("aria-pressed", x === b)); ciz();
     }));
     new MutationObserver(ciz).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(boyutla, 150); });
-    const ilk = location.hash.slice(1); if (kimlik.has(ilk) || (D.ulke[ilk] && D.gercek(ilk))) st.sec = ilk;
+    ATLAS.boyut(host, boyutla);
+    const varMi = (ilk) => kimlik.has(ilk) || (D.ulke[ilk] && D.gercek(ilk));
+    ATLAS.ulke(varMi, (n) => sec(n));
+    if (varMi(location.hash.slice(1))) st.sec = location.hash.slice(1);
     boyutla(); if (st.sec) odakla(false);
   }
 })();

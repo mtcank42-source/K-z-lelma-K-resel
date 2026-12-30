@@ -205,14 +205,14 @@
       ["2023", "729", L("Sudan", "Sudan"), L(`Nisanda başlayan savaşla 2022 sonundaki ${c("729", 2022)}, bir yılda ${c("729", 2023)}, ${D.yilAd(D.y1)} itibarıyla ${c("729", D.y1)} oldu.`, `War broke out in April. The figure was ${c("729", 2022)} at the end of 2022, ${c("729", 2023)} a year later and ${c("729", D.y1)} by ${D.yilAd(D.y1)}.`)],
       ["2025", "760", L("Suriye’ye dönüş", "Return to Syria"), L(`Esad yönetiminin Aralık 2024’te devrilmesinden sonra bir yılda ${d("760", 2025)} mülteci döndü.`, `After the Assad government fell in December 2024, ${d("760", 2025)} refugees went back within a year.`)],
     ];
-    $("zaman").innerHTML = z.map(([y, n, b, t]) => `<li><b>${y}, <a href="harita/#${n}">${b}</a></b>${t}</li>`).join("");
+    $("zaman").innerHTML = z.map(([y, n, b, t]) => `<li><b>${y}, <a href="#${n}">${b}</a></b>${t}</li>`).join("");
   }
 
   function dizin() {
     const kucuk = (s) => s.toLocaleLowerCase(G.en ? "en" : "tr"), q = kucuk($("ara").value.trim());
     const l = akislar(st.yil, gr()).filter(({ a }) => !q || kucuk(D.ad(a.o) + " " + D.ad(a.a)).includes(q)), ILK = 300;
     $("say").textContent = `${D.yilAd(st.yil)} · ${fmt(l.length)} ${L("akış", "flows")}${l.length > ILK ? L(`, en büyük ${ILK} tanesi`, `, largest ${ILK} shown`) : ""}`;
-    const ad = (n) => (D.gercek(n) ? `<a href="harita/#${n}">${esc(D.ad(n))}</a>` : esc(D.ad(n)));
+    const ad = (n) => (D.gercek(n) ? `<a href="#${n}">${esc(D.ad(n))}</a>` : esc(D.ad(n)));
     $("liste").innerHTML = `<table><thead><tr><th>${L("Köken", "Origin")}</th><th>${L("Yaşadığı ülke", "Lives in")}</th><th class="num">${L("Kişi", "People")}</th></tr></thead><tbody>${l.slice(0, ILK).map(({ a, n }) => `<tr><td>${ad(a.o)}</td><td>${ad(a.a)}</td><td class="num">${fmt(n)}</td></tr>`).join("")}</tbody></table>`;
   }
 })();

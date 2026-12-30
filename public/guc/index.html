@@ -6,6 +6,7 @@
 <title>Güç Geçişi Atlası · Kızılelma</title>
 <meta name="description" content="1870’ten bugüne dünya üretiminde güç payları, 2100’e uzanan nüfus, güç geçişleri ve iki klasik kitabın öngörü karnesi.">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
 <script src="ortak.js"></script>
 <script src="/assets/shell.js" defer></script>
 <style>
@@ -33,12 +34,48 @@
 </style>
 </head>
 <body>
-<main class="wrap">
-  <h1 data-i="baslik">Güç Geçişi Atlası</h1>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin" aria-label="+">+</button><button id="zout" aria-label="−">−</button><button id="zreset" aria-label="⟲">⟲</button></div>
+  </div>
+  <aside>
+    <h1 data-i="baslik">Güç Geçişi Atlası</h1>
+    <p class="small muted" data-i="mGiris">1950’den 2100’e üretim ve nüfus. Ayrıntı için bir ülkeye dokun.</p>
+
+    <div class="ctl">
+      <label class="t" data-i="mRenk">Ülkeleri renklendir</label>
+      <div class="iki" role="group">
+        <button data-mode="g" aria-pressed="true" data-i="mPay">Üretim payı</button>
+        <button data-mode="n" aria-pressed="false" data-i="mNufus">Nüfus payı</button>
+        <button data-mode="kb" aria-pressed="false" data-i="mKisi">Kişi başına üretim</button>
+        <button data-mode="d" aria-pressed="false" data-i="mDeg">Nüfus değişimi</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="not" style="margin:6px 0 0"></p>
+    </div>
+
+    <div class="ctl">
+      <label class="t" for="yil" data-i="mYil">Yıl</label>
+      <div class="range"><b id="yl">2022</b><input type="range" id="yil" min="1950" max="2022" value="2022"><span id="ys">2022</span></div>
+      <div><button class="ghost oynat" type="button" id="oynat" data-i="mOyna">▶ Beşer yıl oynat</button></div>
+    </div>
+
+    <div id="panel" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project 2023</a> (CC BY 4.0), <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">BM World Population Prospects 2024</a> (CC BY 3.0 IGO), Dünya Bankası (CC BY 4.0), Natural Earth. Geçmiş yıllar da bugünkü sınırlarla gösterilir.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu" data-i="h6">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar pay ve sıralamadır, neden-sonuç göstermez. 1950 öncesi tahminler kaba, 2100 için nüfus projeksiyonları çok belirsizdir.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
   <p class="lede" data-i="giris">1870’ten bugüne dünya üretiminin ve nüfusunun ne kadarı kimdeydi, kim kimi geçti, nüfus 2100’e doğru nereye gidiyor? İki klasik kitap bu konuda öngörülerde bulunmuştu; onları bugünün verisiyle sınadık.</p>
   <p class="muted small" data-i="surum">Sürüm 0.1 · Kaynaklar: Maddison Project 2023, BM World Population Prospects 2024, Dünya Bankası · Kapsam: üretim 1870–2025, nüfus 1950–2100</p>
   <p class="notice" data-i="tanim"><b>Buradaki “güç”, ekonomik ağırlık ve nüfus demek.</b> Askerî güç, teknoloji, ittifaklar ve devletin etkinliği ölçülmüyor. Üretimin nasıl karşılaştırıldığı da sırayı değiştiriyor: fiyat farkları düzeltilince (SGP) Çin birinci, cari dolarla ABD birinci.</p>
-  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
 
   <h2 data-i="h1">Güç nasıl paylaşılıyor?</h2>
@@ -75,10 +112,6 @@
     <div class="card chart-card"><h3 id="trB2"></h3><div id="g4"></div></div>
   </div>
 
-  <h2 data-i="h6">Öne çıkan bulgular</h2>
-  <ul class="findings" id="bulgular"></ul>
-  <p class="notice" data-i="uyari">Bunlar pay ve sıralamadır, neden-sonuç göstermez. 1950 öncesi tahminler kaba, 2100 için nüfus projeksiyonları çok belirsizdir.</p>
-
   <h2 data-i="h7">Ölçemediğimiz şey</h2>
   <p data-i="y0">Kennedy’nin en bilinen fikri “aşırı yayılma”: taahhütleri ekonomisini aşan devlet zamanla zayıflar. Bunu sınamak için uzun dönemli askerî harcama ve denizaşırı taahhüt verisi gerekiyor. Serbestçe yayımlayabileceğimiz bir kaynak bulamadık, bu yüzden burada bir aşırı yayılma puanı yok.</p>
 
@@ -89,7 +122,7 @@
   <p data-i="y4"><b>Bizim eklediklerimiz.</b> Paylar, sıralar, geçiş yılları, “nüfusun açıkladığı pay” ve karnedeki değerlendirmeler bize ait. Veriyi datahub’ın GitHub’daki kopyalarından okuduk, on iki Maddison değerini Our World in Data’daki kopyayla karşılaştırdık; tuttu.</p>
   <p class="muted small" data-i="y5">Sınırlılıklar: Sınırlar kaynağa ve döneme göre değişiyor; 1950–1990’da Almanya, iki Almanya’nın toplamıdır. İki ekonomi birbirine yakınken geçiş yılı, tahminlerdeki küçük bir değişiklikle kayabilir.</p>
 
-  <h2 data-i="h9">Veriyi indir</h2>
+  <h2 id="veri" data-i="h9">Veriyi indir</h2>
   <div class="downloads">
     <a href="indir/guc_uretim.csv" download>guc_uretim.csv <span data-i="d1">ülke ve yıla göre üretim, dünya payı ve kişi başına üretim</span></a>
     <a href="indir/guc_nufus.csv" download>guc_nufus.csv <span data-i="d2">nüfus, ortanca yaş ve doğurganlık, 1950–2100</span></a>
@@ -106,9 +139,15 @@
     <li><a href="https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now" target="_blank" rel="noopener">SIPRI Yearbook 2026</a> <span class="muted" data-i="k5">nükleer silahlı devletlerin listesi için</span></li>
     <li>datahub: <a href="https://github.com/datasets/gdp-per-capita-long-run" target="_blank" rel="noopener">Maddison</a>, <a href="https://github.com/datasets/world-population-prospects" target="_blank" rel="noopener">WPP</a>, <a href="https://github.com/datasets/gdp" target="_blank" rel="noopener">GDP</a> <span class="muted" data-i="k6">verinin okunduğu kopyalar</span></li>
   </ul>
+</div>
 </main>
 <footer class="wrap" data-i="alt">Güç Geçişi Atlası · veri seti v0.1 · Kızılelma · 2026</footer>
 <div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

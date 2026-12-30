@@ -12,7 +12,6 @@
     baslik: "Hybrid Warfare Atlas",
     giris: "Pressure below the threshold of open war: cyberattacks, information manipulation, airspace violations, the shadow fleet and sabotage. Built on five open datasets.",
     surum: "Main sources: EuRepoC 1.3.2 (cyber, 2000–2024) and DE-CONSPIRATOR 2.4.3 (information, to early 2026)",
-    ac: "Open the interactive map →",
     ilgili: "For current events, see the <a href=\"/kuresel/#gribolge\">Grey zone in Europe</a> file. To play through fictional scenarios, open <a href=\"/harp/\">HYBRID-SIM</a>.",
     h1: "How has it changed over the years?",
     h2: "Who targets whom?",
@@ -38,13 +37,12 @@
     k1: "Cyber incidents · CC BY-NC 4.0", k2: "Information manipulation · CC BY 4.0", k3: "Airspace violations, Feb 2022 – 1 Sep 2026 · ODC-BY",
     k4: "Boardings and detentions of shadow fleet ships, Dec 2024 – Dec 2026 · CC BY 4.0", k5: "Online recruitment for sabotage, 2022–2026 · CC BY 4.0",
     alt: "Hybrid Warfare Atlas · Kızılelma · 2026",
-    mBaslik: "Hybrid Warfare Map",
     mGiris: "Tap a country to see the incidents that targeted it and those attributed to it.",
     mKatman: "Layer", mSiber: "Cyber", mBilgi: "Information", mHava: "Airspace",
     mDonem: "Period", mRenk: "Colour countries by", mHedef: "Targeted", mKaynakU: "Attributed to", mKirik: "Fragility",
     mDevlet: "State or state-linked only", mYay: "Lines from source to target",
     mAnahtar: "From source to target (thickness = number of incidents)",
-    mKaynak: "Sources: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Attributions are the claims of the publishing institutions. <a href=\"../\">Findings, method and data →</a>",
+    mKaynak: "Sources: EuRepoC, DE-CONSPIRATOR, H. Pleines (Discuss Data), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Attributions are the claims of the publishing institutions.",
   };
 
   const FAIL = {
@@ -102,7 +100,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     if (!en) return;
-    document.title = document.title.replace("Hibrit Harp Atlası", EN.baslik).replace("Hibrit Harp Haritası", EN.mBaslik);
+    document.title = document.title.replace("Hibrit Harp Atlası", EN.baslik);
     document.querySelectorAll("[data-i]").forEach((n) => { if (EN[n.dataset.i]) n.innerHTML = EN[n.dataset.i]; });
   });
 })();

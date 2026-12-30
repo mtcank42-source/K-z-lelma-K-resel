@@ -37,27 +37,25 @@
     var lang = window.getLang ? window.getLang() : (root.lang || 'tr');
     var en = lang === 'en';
 
+    // Atlaslar üst menüde tek başlıktır; bölümleri altındaki satırda durur
+    var atlaslar = [
+      { href: '/vekalet/', label: en ? 'Proxy wars' : 'Vekalet' },
+      { href: '/gayrinizami/', label: en ? 'Irregular warfare' : 'Gayrinizami' },
+      { href: '/hibrit/', label: en ? 'Hybrid warfare' : 'Hibrit' },
+      { href: '/darbe/', label: en ? 'Coups' : 'Darbeler' },
+      { href: '/guc/', label: en ? 'Power transition' : 'Güç geçişi' },
+      { href: '/multeci/', label: en ? 'Refugee flows' : 'Mülteci akışları' },
+    ];
+    var atlas = atlaslar.filter(function (a) { return path.indexOf(a.href) === 0; })[0];
+
     var links = [
       { href: '/', label: en ? 'Home' : 'Ana Sayfa', match: function (p) { return p === '/' || p === '/index.html'; } },
       { href: '/kuresel/', label: en ? 'Global' : 'Küresel', match: function (p) { return p.indexOf('/kuresel') === 0; } },
       { href: '/risk/', label: en ? 'Risk Analysis' : 'Risk Analizi', match: function (p) { return p.indexOf('/risk') === 0; } },
-      { href: '/vekalet/', label: en ? 'Proxy Atlas' : 'Vekalet Atlası', match: function (p) { return p.indexOf('/vekalet') === 0; } },
-      { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
-      { href: '/hibrit/', label: en ? 'Hybrid Warfare Atlas' : 'Hibrit Harp Atlası', match: function (p) { return p.indexOf('/hibrit') === 0; } },
-      { href: '/darbe/', label: en ? 'Coups Atlas' : 'Darbeler Atlası', match: function (p) { return p.indexOf('/darbe') === 0; } },
-      { href: '/guc/', label: en ? 'Power Transition Atlas' : 'Güç Geçişi Atlası', match: function (p) { return p.indexOf('/guc') === 0; } },
-      { href: '/multeci/', label: en ? 'Refugee Flows Atlas' : 'Mülteci Akışları Atlası', match: function (p) { return p.indexOf('/multeci') === 0; } },
+      { href: atlaslar[0].href, label: en ? 'Atlases' : 'Atlaslar', match: function () { return !!atlas; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];
-
-    // Pano ve haritası olan atlaslar üst menüde tek bağlantıdır; ikisi arasında bu alt sekmelerle geçilir
-    var atlas = ['/vekalet/', '/gayrinizami/', '/hibrit/', '/darbe/', '/guc/', '/multeci/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
-    var haritada = !!atlas && path.indexOf(atlas + 'harita') === 0;
-    var tabs = atlas ? [
-      { href: atlas, label: en ? 'Overview' : 'Genel bakış', on: !haritada },
-      { href: atlas + 'harita/', label: en ? 'Map' : 'Harita', on: haritada },
-    ] : [];
 
     // Remove legacy header.site or floating langBtn if shell replaces it
     var legacyHeader = document.querySelector('header.site');
@@ -77,8 +75,9 @@
       '.kl-nav a{color:var(--muted,var(--ink-2,#a9b7b5));text-decoration:none;font-size:13.5px;font-weight:500;white-space:nowrap;flex-shrink:0;padding:4px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}',
       '.kl-nav a:hover{color:var(--ink,#eef2ef)}',
       '.kl-nav a[aria-current="page"]{color:var(--ink,#eef2ef);border-bottom-color:var(--accent,#e3b23c);font-weight:600}',
-      '.kl-tabs{max-width:1240px;margin:0 auto;padding:0 16px;display:flex;gap:4px}',
-      '.kl-tabs a{color:var(--muted,var(--ink-2,#a9b7b5));text-decoration:none;font-size:13.5px;font-weight:500;padding:9px 12px;border-bottom:2px solid transparent}',
+      '.kl-tabs{max-width:1240px;margin:0 auto;padding:0 16px;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}',
+      '.kl-tabs::-webkit-scrollbar{display:none}',
+      '.kl-tabs a{color:var(--muted,var(--ink-2,#a9b7b5));text-decoration:none;font-size:13.5px;font-weight:500;padding:9px 12px;white-space:nowrap;flex-shrink:0;border-bottom:2px solid transparent}',
       '.kl-tabs a:first-child{margin-left:-12px}',
       '.kl-tabs a:hover{color:var(--ink,#eef2ef)}',
       '.kl-tabs a[aria-current="page"]{color:var(--ink,#eef2ef);border-bottom-color:var(--accent,#e3b23c);font-weight:600}',
@@ -111,12 +110,17 @@
           '<button type="button" class="kl-btn" id="klLangBtn">' + (en ? 'TR' : 'EN') + '</button>' +
         '</div>' +
       '</div>' +
-      (tabs.length ? '<nav class="kl-tabs" aria-label="' + (en ? 'Atlas sections' : 'Atlas bölümleri') + '">' +
-        tabs.map(function (t) {
-          return '<a href="' + t.href + '"' + (t.on ? ' aria-current="page"' : '') + '>' + t.label + '</a>';
+      (atlas ? '<nav class="kl-tabs" aria-label="' + (en ? 'Atlases' : 'Atlaslar') + '">' +
+        atlaslar.map(function (t) {
+          return '<a href="' + t.href + '"' + (t === atlas ? ' aria-current="page"' : '') + '>' + t.label + '</a>';
         }).join('') + '</nav>' : '');
 
     document.body.insertBefore(bar, document.body.firstChild);
+    // Dar ekranda seçili bölüm satırın görünen kısmına gelsin
+    bar.querySelectorAll('nav').forEach(function (n) {
+      var a = n.querySelector('[aria-current]');
+      if (a) n.scrollLeft = a.offsetLeft - (n.clientWidth - a.offsetWidth) / 2;
+    });
     applyTheme(getStoredTheme());
 
     document.getElementById('klThemeBtn').addEventListener('click', function () {

@@ -10,7 +10,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const acikMi = () => document.documentElement.getAttribute("data-theme") === "light";
 
-  Promise.all([fetch("../data/atlas.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(D));
+  Promise.all([fetch("data/atlas.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(D));
 
   function basla(D) {
     const O = D.olay;
@@ -79,7 +79,7 @@
       proj.fitExtent([[8, 8], [w - 8, h - 8]], { type: "FeatureCollection", features: ulkeler });
       uSec.attr("d", path); ciz();
     }
-    const zoom = d3.zoom().scaleExtent([1, 12]).on("zoom", (ev) => g.attr("transform", ev.transform));
+    const zoom = ATLAS.zoom(host).scaleExtent([1, 12]).on("zoom", (ev) => g.attr("transform", ev.transform));
     svg.call(zoom);
     $("zin").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
     $("zout").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
@@ -171,8 +171,10 @@
     $("yaylar").onchange = (e) => { st.yay = e.target.checked; ciz(); };
     $("suren").onchange = (e) => { st.suren = e.target.checked; ciz(); };
     new MutationObserver(ciz).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(boyutla, 150); });
-    const ilk = location.hash.slice(1); if (kimlik.has(ilk)) st.sec = ilk;
+    ATLAS.boyut(host, boyutla);
+    const varMi = (ilk) => kimlik.has(ilk);
+    ATLAS.ulke(varMi, (n) => sec(n));
+    if (varMi(location.hash.slice(1))) st.sec = location.hash.slice(1);
     boyutla();
   }
 })();

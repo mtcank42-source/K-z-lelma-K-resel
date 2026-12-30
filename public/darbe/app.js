@@ -176,7 +176,7 @@
       el("text", { x, y: 13, "text-anchor": "middle", "font-size": 12, fill: css("--ink-2") }, svg).textContent = y;
     }
     l.forEach(([n, ol], i) => {
-      const y = 24 + i * sh + sh / 2, bag = el("a", { href: "harita/#" + n }, svg);
+      const y = 24 + i * sh + sh / 2, bag = el("a", { href: "#" + n }, svg);
       let ad = D.ad(n); if (dar && ad.length > 14) ad = ad.slice(0, 13) + "…";
       el("text", { x: labW - 6, y: y + 4, "text-anchor": "end", "font-size": dar ? 12 : 13, fill: css("--ink") }, bag).textContent = ad;
       el("text", { x: W - 2, y: y + 4, "text-anchor": "end", "font-size": 12, fill: css("--ink-2") }, svg).textContent = ol.length;
@@ -249,6 +249,6 @@
     const l = O.filter((o) => (!s || o.o === s) && (!t || o.t.includes(+t)) && (!q || kucuk([o.ad, D.ad(o.u), G.gun(o.g), (G.en ? o.ne : o.nt) || "", G.bolgeAd(o.b)].join(" ")).includes(q))).reverse();
     $("say").textContent = `${fmt(l.length)} ${L("olay", "events")}`;
     $("liste").innerHTML = `<table><thead><tr><th>${L("Tarih", "Date")}</th><th>${L("Ülke", "Country")}</th><th>${L("Sonuç", "Outcome")}</th><th>${L("Tür", "Type")}</th><th>${L("Yöneticinin akıbeti", "Leader’s fate")}</th></tr></thead><tbody>${l.map((o) =>
-      `<tr><td class="no">${G.gun(o.g)}</td><td><a href="harita/#${o.u}">${esc(o.ad)}</a>${o.nt ? `<div class="not">${esc(G.en ? o.ne : o.nt)}</div>` : ""}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${SONUC[o.o].ad}</td><td>${G.turler(o)}</td><td class="muted">${G.akibet(o) || "–"}</td></tr>`).join("")}</tbody></table>`;
+      `<tr><td class="no">${G.gun(o.g)}</td><td><a href="#${o.u}">${esc(o.ad)}</a>${o.nt ? `<div class="not">${esc(G.en ? o.ne : o.nt)}</div>` : ""}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${SONUC[o.o].ad}</td><td>${G.turler(o)}</td><td class="muted">${G.akibet(o) || "–"}</td></tr>`).join("")}</tbody></table>`;
   }
 })();

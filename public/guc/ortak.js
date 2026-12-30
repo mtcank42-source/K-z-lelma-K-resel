@@ -13,7 +13,6 @@
     giris: "Who has held how much of the world’s output and people since 1870, who overtook whom, and where is population heading by 2100? Two classic books made forecasts about this. We checked them against today’s data.",
     surum: "Version 0.1 · Sources: Maddison Project 2023, UN World Population Prospects 2024, World Bank · Coverage: output 1870–2025, population 1950–2100",
     tanim: "<b>“Power” here means economic weight and population.</b> Military strength, technology, alliances and the quality of government are not measured. The way output is compared also changes the ranking: adjusted for price differences (PPP), China is first; in current dollars, the United States is.",
-    ac: "Open the interactive map →",
     h1: "How is power shared out?",
     p1: "Each line is a country’s share of the world total. Pick a measure and the countries. The source gives a world total for only four years before 1950; those points are joined by straight lines.",
     h2: "Who overtook whom?",
@@ -39,11 +38,10 @@
     h10: "Sources",
     k1: "the main source of the scorecard; we use its ideas, not its text or tables", k2: "GDP and population, CC BY 4.0", k3: "population, CC BY 3.0 IGO", k4: "GDP in current dollars, CC BY 4.0", k5: "for the list of nuclear-armed states", k6: "copies of the data we read",
     alt: "Power Transition Atlas · dataset v0.1 · Kızılelma · 2026",
-    mBaslik: "Power Map",
     mGiris: "Output and population from 1950 to 2100. Tap a country for details.",
     mRenk: "Colour countries by", mPay: "Share of output", mNufus: "Share of population", mKisi: "Output per person", mDeg: "Population change",
     mYil: "Year", mOyna: "▶ Play in 5-year steps",
-    mKaynak: "Sources: <a href=\"https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023\" target=\"_blank\" rel=\"noopener\">Maddison Project 2023</a> (CC BY 4.0), <a href=\"https://population.un.org/wpp/\" target=\"_blank\" rel=\"noopener\">UN World Population Prospects 2024</a> (CC BY 3.0 IGO), World Bank (CC BY 4.0), Natural Earth. Past years are also shown on today’s borders. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Sources: <a href=\"https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023\" target=\"_blank\" rel=\"noopener\">Maddison Project 2023</a> (CC BY 4.0), <a href=\"https://population.un.org/wpp/\" target=\"_blank\" rel=\"noopener\">UN World Population Prospects 2024</a> (CC BY 3.0 IGO), World Bank (CC BY 4.0), Natural Earth. Past years are also shown on today’s borders.",
   };
 
   // Renk ülkeye bağlıdır, sıraya göre değişmez
@@ -97,7 +95,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     if (!en) return;
-    document.title = document.title.replace("Güç Geçişi Atlası", EN.baslik).replace("Güç Haritası", EN.mBaslik);
+    document.title = document.title.replace("Güç Geçişi Atlası", EN.baslik);
     document.querySelectorAll("[data-i]").forEach((n) => { if (EN[n.dataset.i]) n.innerHTML = EN[n.dataset.i]; });
   });
 })();

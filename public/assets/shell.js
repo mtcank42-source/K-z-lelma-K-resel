@@ -45,12 +45,13 @@
       { href: '/gayrinizami/', label: en ? 'Irregular Warfare Atlas' : 'Gayrinizami Harp Atlası', match: function (p) { return p.indexOf('/gayrinizami') === 0; } },
       { href: '/hibrit/', label: en ? 'Hybrid Warfare Atlas' : 'Hibrit Harp Atlası', match: function (p) { return p.indexOf('/hibrit') === 0; } },
       { href: '/darbe/', label: en ? 'Coups Atlas' : 'Darbeler Atlası', match: function (p) { return p.indexOf('/darbe') === 0; } },
+      { href: '/multeci/', label: en ? 'Refugee Flows Atlas' : 'Mülteci Akışları Atlası', match: function (p) { return p.indexOf('/multeci') === 0; } },
       { href: '/harp/', label: en ? 'HYBRID-SIM' : 'HİBRİT-SİM', match: function (p) { return p.indexOf('/harp') === 0; } },
       { href: '/wargame/', label: 'Wargaming', match: function (p) { return p.indexOf('/wargame') === 0; } },
     ];
 
     // Pano ve haritası olan atlaslar üst menüde tek bağlantıdır; ikisi arasında bu alt sekmelerle geçilir
-    var atlas = ['/vekalet/', '/gayrinizami/', '/hibrit/', '/darbe/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
+    var atlas = ['/vekalet/', '/gayrinizami/', '/hibrit/', '/darbe/', '/multeci/'].filter(function (a) { return path.indexOf(a) === 0; })[0];
     var haritada = !!atlas && path.indexOf(atlas + 'harita') === 0;
     var tabs = atlas ? [
       { href: atlas, label: en ? 'Overview' : 'Genel bakış', on: !haritada },

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mülteci Akışları Atlası · Kızılelma</title>
+<meta name="description" content="1951’den 2026 ortasına kim nereden nereye kaçtı: etkileşimli akış haritası, grafikler, bulgular ve veri.">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="ortak.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+  .chk { display: inline-flex; gap: 6px; align-items: center; font-size: 14px; }
+  .chk i { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+  #gruplar { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  .secim { position: sticky; top: 90px; z-index: 5; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 14px; margin: 32px 0 0; }
+  .secim input[type=range] { width: 220px; accent-color: var(--accent); }
+  #yilL { font-weight: 650; font-variant-numeric: tabular-nums; min-width: 92px; }
+  .zaman { list-style: none; margin: 16px 0 0; padding: 0; border-left: 2px solid var(--axis); }
+  .zaman li { position: relative; padding: 0 0 18px 20px; max-width: 760px; }
+  .zaman li::before { content: ""; position: absolute; left: -6px; top: 7px; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); }
+  .zaman b { display: block; }
+  .matris td, .matris th { text-align: center; font-variant-numeric: tabular-nums; }
+  .matris th:first-child { text-align: left; }
+  #liste table { min-width: 560px; }
+  h3.alt { margin: 20px 0 4px; }
+  @media (max-width: 600px) { .secim { position: static; } .secim input[type=range] { flex: 1 1 100%; width: 100%; } .filters input[type=search] { width: 100%; min-width: 0 !important; } .matris { font-size: 12px; } .matris th, .matris td { padding: 6px 4px; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 data-i="baslik">Mülteci Akışları Atlası</h1>
+  <p class="lede" data-i="giris">1951’den bugüne kim nereden nereye kaçtı? 2026 ortasında <span data-say="toplam"></span> mülteci ve uluslararası koruma ihtiyacı olan kişi, ülkesinin dışında yaşıyordu.</p>
+  <p class="muted small" data-i="surum">Sürüm 0.1 · Kaynak: BM Mülteci Örgütü (UNHCR) Refugee Population Statistics Database (CC BY 4.0) · Kapsam: 1951 – 2026 ortası</p>
+  <p class="notice" data-i="tanim"><b>Sayılar, belirli bir tarihte o ülkede yaşayanları gösterir, sınırdan geçişleri değil.</b> Her yılın değeri yıl sonuna, 2026’nınki haziran sonuna aittir. <a href="https://www.unhcr.org/europe/mid-year-trends" target="_blank" rel="noopener">UNRWA</a>’ya kayıtlı yaklaşık 6 milyon Filistinli mülteci ayrı bir sistemde tutulduğu için bu sayılarda yok.</p>
+  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
+  <div class="tiles" id="tiles"></div>
+
+  <h2 data-i="h1">Kaç kişi ülkesinin dışında mülteci olarak yaşadı?</h2>
+  <p class="muted small" data-i="p1">Yıllara göre dünya toplamı. “Uluslararası koruma ihtiyacı olan diğer kişiler” grubu ancak 2018’den beri ayrı sayılıyor ve çoğu Venezuelalı; sığınmacılar kaynakta 1993’ten itibaren var.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg1"></div><button class="ghost" data-tablo="tab1"></button></div>
+    <div id="g1"></div>
+    <div class="table-scroll" id="tab1" hidden></div>
+  </div>
+
+  <div>
+  <div class="filters secim">
+    <label for="yil" class="small muted" data-i="yil">Yıl</label>
+    <span id="yilL"></span><input type="range" id="yil">
+    <span class="small muted" data-i="kapsam">Sayılanlar</span><span id="gruplar"></span>
+  </div>
+
+  <h2 style="margin-top:28px" data-i="h2">Nereden geliyorlar?</h2>
+  <p class="muted small" data-i="p2">Seçilen yılda en çok kişinin geldiği 15 köken ülkesi.</p>
+  <div class="card chart-card"><div class="chart-head"><span></span><button class="ghost" data-tablo="tab2"></button></div><div id="g2"></div><div class="table-scroll" id="tab2" hidden></div></div>
+
+  <h2 data-i="h3">Nerede yaşıyorlar?</h2>
+  <p class="muted small" data-i="p3">Seçilen yılda en çok kişiyi barındıran 15 ülke.</p>
+  <div class="card chart-card"><div class="chart-head"><span></span><button class="ghost" data-tablo="tab3"></button></div><div id="g3"></div><div class="table-scroll" id="tab3" hidden></div></div>
+
+  <h2 data-i="h4">En büyük akışlar</h2>
+  <p class="muted small" data-i="p4">Seçilen yılda en büyük 20 köken–sığınma ülkesi çifti.</p>
+  <div class="card chart-card"><div class="chart-head"><span></span><button class="ghost" data-tablo="tab4"></button></div><div id="g4"></div><div class="table-scroll" id="tab4" hidden></div></div>
+
+  <h2 data-i="h5">Kendi bölgelerinde mi kalıyorlar?</h2>
+  <p class="muted small" data-i="p5">Her köken bölgesinden gelenlerin yaşadıkları bölgelere dağılımı. Satırların toplamı yüzde 100’dür.</p>
+  <div class="card"><div class="table-scroll" id="matris"></div></div>
+
+  </div>
+
+  <h2 data-i="h6">Bir ülkeye yakından bak</h2>
+  <p class="muted small" data-i="p6">Bir ülke seç: Kimleri barındırıyor, kendi insanları nereye gitti? Burada sığınmacılar her zaman sayılır.</p>
+  <div class="filters"><label for="ulke" class="small muted" data-i="ulke">Ülke</label><select id="ulke"></select></div>
+  <div class="card chart-card">
+    <h3 data-i="gA">Barındırdığı kişiler, kökenlerine göre</h3><div class="legend" id="legA"></div><div id="gA"></div>
+    <h3 class="alt" data-i="gB">Bu ülkeden gelenler, yaşadıkları ülkeye göre</h3><div class="legend" id="legB"></div><div id="gB"></div>
+  </div>
+
+  <h2 data-i="h7">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar ham sayı ve oranlardır, neden-sonuç göstermez. Ülkelerin nüfusuna ya da gelirine göre düzeltilmemiştir.</p>
+
+  <h2 data-i="h8">Dönüm noktaları</h2>
+  <p class="muted small" data-i="h8p">Sayılar veri setinden, kısa açıklamalar bizden.</p>
+  <ol class="zaman" id="zaman"></ol>
+
+  <h2 data-i="h9">Akış dizini</h2>
+  <div class="filters"><input type="search" id="ara" style="min-width:260px"><span class="small muted" id="say"></span></div>
+  <div class="card"><div class="table-scroll" id="liste" style="max-height:620px"></div></div>
+
+  <h2 data-i="h10">Yöntem</h2>
+  <p data-i="y1">Bütün sayılar <a href="https://api.unhcr.org/docs/refugee-statistics.html" target="_blank" rel="noopener">BM Mülteci Örgütü’nün nüfus istatistiklerinden</a> 30 Aralık 2026’da indirildi; hiçbir sayı eklenmedi ya da değiştirilmedi. Ülke çiftlerinin toplamı her yıl kaynağın dünya toplamını tutuyor.</p>
+  <p data-i="y2"><b>Gruplar.</b> Mülteci: mülteci olarak tanınan ya da geçici koruma altındaki kişiler; mülteci benzeri durumda olanlar da dahildir. Uluslararası koruma ihtiyacı olan diğer kişiler: ülkesinin dışında olup korunmaya ihtiyaç duyan ama mülteci ve sığınmacı sayılarına girmeyenler. Sığınmacı: başvurusu hakkında karar bekleyenler. Türkiye’deki Suriyeliler geçici koruma altındadır ve kaynakta mülteci grubunda sayılır.</p>
+  <p data-i="y3"><b>Bizim eklediklerimiz.</b> Türkçe ülke adları, bölgeler, dönüm noktalarının açıklamaları ve öteki Kızılelma verileriyle karşılaştırma.</p>
+  <p class="muted small" data-i="y4">Sınırlılıklar: 1960’lara kadar köken çoğunlukla bilinmiyor; 1970’lerin büyük bölümünde de mültecilerin yarıya yakını ya da daha fazlası için yazılmamış. Bu yüzden 1956 Macaristan, 1962 öncesi Cezayir ve 1971 Doğu Bengal gibi bazı kitlesel göçler o ülkelerin altında görünmez. Aynı yıl içinde gidip dönenler de görünmez. BM Mülteci Örgütü Kosova’yı Sırbistan’la birlikte verir. Sayfada, en az bir yılda 100 kişiye ulaşan akışlar listelenir; ülke toplamları ve indirilebilir dosyalar bütün kayıtları kapsar. Ani sıçramalar kayıt yönteminin değişmesinden de gelebilir; Almanya’daki Türkiye kökenli mültecilerin 2002’deki artışı da böyle olabilir. Çok küçük sayılar daha az güvenilirdir.</p>
+
+  <h2 data-i="h11">Veriyi indir</h2>
+  <div class="downloads">
+    <a href="indir/multeci_akis.csv" download>multeci_akis.csv <span data-i="d1">bütün köken–sığınma ülkesi çiftleri, yıl yıl</span></a>
+    <a href="indir/multeci_ulke.csv" download>multeci_ulke.csv <span data-i="d2">ülkelerin yıllık toplamları, dönüşler ve ülke içinde yerinden edilenler</span></a>
+    <a href="indir/OKUBENI.md">OKUBENI.md <span data-i="d4">sütun açıklamaları</span></a>
+  </div>
+
+  <h2 data-i="h12">Kaynaklar</h2>
+  <ul class="small">
+    <li>UNHCR Refugee Population Statistics Database, <a href="https://www.unhcr.org/terms-use-datasets" target="_blank" rel="noopener">Terms of Use</a> <span class="muted" data-i="k1">ana kaynak, CC BY 4.0</span></li>
+    <li><a href="https://www.unhcr.org/europe/mid-year-trends" target="_blank" rel="noopener">UNHCR, Mid-Year Trends 2026</a> <span class="muted" data-i="k3">2026 ortası toplamları ve UNRWA sayısı</span></li>
+    <li><a href="/gayrinizami/">Gayrinizami Harp Atlası</a> <span class="muted" data-i="k5">çakışma bulgusu için, süren gayrinizami çatışmalar</span></li>
+    <li><a href="https://fragilestatesindex.org/excel/" target="_blank" rel="noopener">The Fund for Peace, Fragile States Index</a> <span class="muted" data-i="k2">ülke kırılganlık puanları, 2006–2023 (CC BY-NC-SA 4.0)</span></li>
+  </ul>
+</main>
+<footer class="wrap" data-i="alt">Mülteci Akışları Atlası · veri seti v0.1 · Kızılelma · 2026</footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="/assets/kirilganlik.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

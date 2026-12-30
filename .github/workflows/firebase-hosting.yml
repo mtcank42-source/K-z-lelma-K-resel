@@ -22,6 +22,7 @@ jobs:
           for f in data data_en risk risk_en gayri gayri_en; do node --check "public/kuresel/$f.js"; done
           for f in ortak app harita/harita; do node --check "public/gayrinizami/$f.js"; done
           for f in ortak app harita/harita; do node --check "public/hibrit/$f.js"; done
+          for f in ortak app harita/harita; do node --check "public/darbe/$f.js"; done
           for f in motor senaryolar wargame harekat/harita harekat/motor harekat/harekat; do node --check "public/wargame/$f.js"; done
       # Zamanlanmış çalışmada başlık alınamazsa yayın yapılmaz, önceki başlıklar sitede kalır
       - name: Canlı akış başlıklarını topla

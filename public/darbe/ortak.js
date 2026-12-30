@@ -13,7 +13,6 @@
     giris: "Coups, failed attempts and plots since 1945: <span data-say=\"hepsi\"></span> events in <span data-say=\"ulke\"></span> countries. When coups happened, who carried them out, which ones worked and what became of the leader.",
     surum: "Version 0.1 · Source: Cline Center Coup d’État Project v2.2.2 (University of Illinois, CC BY) · Coverage: 1945 to early January 2026",
     tanim: "<b>“Coup” is broad here.</b> The source counts any irregular removal of those in power: not only military coups but also popular revolts that topple a leader, rebel takeovers of the capital and leaders seizing extra powers for themselves. That is why Syria in 2024 and Bangladesh in 2024 are on the list.",
-    ac: "Open the interactive map →",
     bolge: "Region", donem: "Period",
     h1: "How many coups each year?",
     p1: "Events by year and outcome. Failed attempts and plots go unrecorded more easily, so their real number is higher.",
@@ -40,13 +39,12 @@
     k1: "dataset, CC BY", k2: "country fragility scores, 2006–2023 (CC BY-NC-SA 4.0)", k3: "outcome of the Balyoz (Sledgehammer) case",
     k4: "the source’s statement on why it counts 6 January 2021 as an attempted coup", k5: "ongoing irregular conflicts, for the overlap finding",
     alt: "Coups Atlas · dataset v0.1 · Kızılelma · 2026",
-    mBaslik: "Coups Map",
     mGiris: "Coups, attempts and plots since 1945, by today’s borders. Tap a country for details.",
     mDonem: "Period", mTum: "All",
     mOyna: "▶ Play in 5-year steps",
     mRenk: "Colour countries by", mSayi: "Number of events", mKirik: "Fragility",
     mSonuc: "Include outcomes", mTur: "Type",
-    mKaynak: "Source: <a href=\"https://doi.org/10.13012/B2IDB-9651987_V10\" target=\"_blank\" rel=\"noopener\">Cline Center Coup d’État Project v2.2.2</a> (CC BY; data to early January 2026), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Past events are also shown on today’s borders. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Source: <a href=\"https://doi.org/10.13012/B2IDB-9651987_V10\" target=\"_blank\" rel=\"noopener\">Cline Center Coup d’État Project v2.2.2</a> (CC BY; data to early January 2026), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Past events are also shown on today’s borders.",
   };
 
   const SONUC = {
@@ -109,7 +107,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     if (!en) return;
-    document.title = document.title.replace("Darbeler Atlası", EN.baslik).replace("Darbeler Haritası", EN.mBaslik);
+    document.title = document.title.replace("Darbeler Atlası", EN.baslik);
     document.querySelectorAll("[data-i]").forEach((n) => { if (EN[n.dataset.i]) n.innerHTML = EN[n.dataset.i]; });
   });
 })();

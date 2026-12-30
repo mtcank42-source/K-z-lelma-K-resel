@@ -23,7 +23,7 @@
     return out.join(", ");
   };
 
-  Promise.all([fetch("../data/harita.json").then((r) => r.json()), fetch("../data/yurtlar.json").then((r) => r.json()), KIRIK.yukle()])
+  Promise.all([fetch("data/harita.json").then((r) => r.json()), fetch("data/yurtlar.json").then((r) => r.json()), KIRIK.yukle()])
     .then(([D, Y]) => init(D, Y));
 
   function init(D, Y) {
@@ -64,7 +64,7 @@
       countries.attr("d", path); yurt.attr("d", path);
       render();
     }
-    const zoom = d3.zoom().scaleExtent([1, 12]).on("zoom", (ev) => g.attr("transform", ev.transform));
+    const zoom = ATLAS.zoom(host).scaleExtent([1, 12]).on("zoom", (ev) => g.attr("transform", ev.transform));
     svg.call(zoom);
     document.getElementById("zin").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
     document.getElementById("zout").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
@@ -219,7 +219,7 @@
     document.getElementById("showArcs").onchange = (e) => { state.arcs = e.target.checked; render(); };
     document.getElementById("onlyHeavy").onchange = (e) => { state.heavy = e.target.checked; render(); };
     document.getElementById("showYurt").onchange = (e) => { state.yurt = e.target.checked; render(); };
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(resize, 150); });
+    ATLAS.boyut(host, resize);
     resize();
   }
 })();

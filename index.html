@@ -69,8 +69,11 @@ a.card:hover .media img{transform:scale(1.02)}
 .body p{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
 .go{margin-top:auto;padding-top:12px;color:var(--acc);font-weight:600;font-size:14.5px;white-space:nowrap}
 
-a.card.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
-.ladder{display:flex;align-items:flex-end;gap:6px;padding:24px;background:var(--surface-2);border-left:1px solid var(--line)}
+.ladder{display:flex;align-items:flex-end;gap:6px;padding:24px;background:var(--surface-2);border-bottom:1px solid var(--line);aspect-ratio:16/9}
+#atlaslar{margin-top:52px}
+a.card.atlas{grid-column:span 4}
+.atlas .media,.atlas .ladder{aspect-ratio:auto;height:130px}
+.atlas .ladder{padding:18px 20px}
 .ladder i{flex:1;background:var(--acc);border-radius:3px 3px 0 0;height:14%;opacity:.35}
 .ladder i:nth-child(2){height:30%;opacity:.5}.ladder i:nth-child(3){height:48%;opacity:.65}.ladder i:nth-child(4){height:70%;opacity:.8}.ladder i:nth-child(5){height:100%;opacity:1}
 
@@ -78,13 +81,12 @@ footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border
 
 @media(max-width:940px){
   .hero{grid-template-columns:1fr;gap:24px}
-  a.card{grid-column:span 6}
+  a.card,a.card.atlas{grid-column:span 6}
 }
 @media(max-width:620px){
   .stats{grid-template-columns:1fr;gap:12px}
-  a.card{grid-column:span 12}
-  a.card.wide{grid-template-columns:1fr}
-  .ladder{height:90px;border-left:0;border-top:1px solid var(--line)}
+  a.card,a.card.atlas{grid-column:span 12}
+  .atlas .media,.atlas .ladder{height:96px}
 }
 @media(prefers-reduced-motion:reduce){
   .cta,a.card,.media img{transition:none}
@@ -144,88 +146,88 @@ footer{color:var(--mut);font-size:13.5px;margin-top:48px;padding-top:20px;border
       </div>
     </a>
 
-    <a class="card" href="vekalet/">
-      <div class="media">
-        <img src="/assets/images/card_vekalet_atlas_1796935461191.jpg" alt="Tarihsel vekalet savaşları atlası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
-      </div>
-      <div class="body">
-        <span class="card-kicker">03 · Tarihsel Atlas</span>
-        <h3>Vekalet Savaşları Atlası</h3>
-        <p>1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.</p>
-        <span class="go">Aç →</span>
-      </div>
-    </a>
-
     <a class="card" href="harp/">
       <div class="media">
         <img src="/assets/images/card_hibrit_sim_1796935460179.jpg" alt="HİBRİT-SİM taktik harekât masası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
       </div>
       <div class="body">
-        <span class="card-kicker">04 · Harekât Masası</span>
+        <span class="card-kicker">03 · Harekât Masası</span>
         <h3>HİBRİT-SİM Harekât Masası</h3>
         <p>Kurgusal hibrit senaryolarda kara, deniz, siber ve bilgi boyutlarını birlikte işleten harekât simülatörü: durum haritası, PMESII panosu, değerlendirme raporu ve Monte Carlo analizi.</p>
         <span class="go">Aç →</span>
       </div>
     </a>
 
-    <a class="card wide" href="gayrinizami/">
+    <a class="card" href="wargame/">
+      <div class="ladder" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
       <div class="body">
-        <span class="card-kicker">05 · Tarihsel Atlas</span>
-        <h3>Gayrinizami Harp Atlası</h3>
-        <p>1808’den bugüne gerilla savaşları, ayaklanmalar ve direniş hareketleri: 318 çatışma, etkileşimli harita, sonuçlar, dış destek ve indirilebilir veri seti.</p>
-        <span class="go">Aç →</span>
-      </div>
-      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><polygon points="0,100 0,96 6,91 11,96 17,95 22,93 28,93 33,93 39,86 44,86 50,93 55,95 61,93 66,89 72,91 77,78 83,82 88,84 94,86 99,91 105,91 110,91 116,91 121,82 127,86 132,89 138,89 143,89 149,89 154,80 160,95 165,87 171,89 176,91 182,86 187,69 193,75 198,77 204,71 209,73 215,55 220,41 226,35 231,33 237,26 242,12 248,10 253,17 259,10 264,33 270,30 275,33 281,30 286,24 292,26 297,32 300,37 300,100" fill="var(--acc)" opacity=".75"/></svg></div>
-    </a>
-
-    <a class="card wide" href="hibrit/">
-      <div class="body">
-        <span class="card-kicker">06 · Güncel Atlas</span>
-        <h3>Hibrit Harp Atlası</h3>
-        <p>Siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj: kim kimi hedef alıyor, etkileşimli harita, bulgular ve indirilebilir veri.</p>
-        <span class="go">Aç →</span>
-      </div>
-      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" style="width:100%;height:100%"><g fill="none" stroke="var(--acc)" stroke-width="2" opacity=".7"><path d="M40 70Q100 0 160 40"/><path d="M40 70Q130 20 250 30"/><path d="M40 70Q120 100 200 80"/><path d="M250 30Q230 60 200 80"/><path d="M160 40Q210 10 250 30"/></g><g fill="var(--acc)"><circle cx="40" cy="70" r="7"/><circle cx="160" cy="40" r="5"/><circle cx="250" cy="30" r="6"/><circle cx="200" cy="80" r="4"/></g></svg></div>
-    </a>
-
-    <a class="card wide" href="darbe/">
-      <div class="body">
-        <span class="card-kicker">07 · Tarihsel Atlas</span>
-        <h3>Darbeler Atlası</h3>
-        <p>1945’ten bugüne darbeler, başarısız girişimler ve komplolar: 1.161 olay, etkileşimli harita, başarı oranları, yöneticilerin akıbeti ve indirilebilir veri.</p>
-        <span class="go">Aç →</span>
-      </div>
-      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><g fill="var(--acc)" opacity=".75"><rect x="0.0" y="97" width="2.8" height="3"/><rect x="3.7" y="69" width="2.8" height="31"/><rect x="7.3" y="55" width="2.8" height="45"/><rect x="11.0" y="55" width="2.8" height="45"/><rect x="14.6" y="50" width="2.8" height="50"/><rect x="18.3" y="58" width="2.8" height="42"/><rect x="22.0" y="66" width="2.8" height="34"/><rect x="25.6" y="64" width="2.8" height="36"/><rect x="29.3" y="66" width="2.8" height="34"/><rect x="32.9" y="66" width="2.8" height="34"/><rect x="36.6" y="64" width="2.8" height="36"/><rect x="40.3" y="64" width="2.8" height="36"/><rect x="43.9" y="50" width="2.8" height="50"/><rect x="47.6" y="41" width="2.8" height="59"/><rect x="51.2" y="61" width="2.8" height="39"/><rect x="54.9" y="33" width="2.8" height="67"/><rect x="58.6" y="38" width="2.8" height="62"/><rect x="62.2" y="22" width="2.8" height="78"/><rect x="65.9" y="22" width="2.8" height="78"/><rect x="69.5" y="44" width="2.8" height="56"/><rect x="73.2" y="41" width="2.8" height="59"/><rect x="76.9" y="33" width="2.8" height="67"/><rect x="80.5" y="55" width="2.8" height="45"/><rect x="84.2" y="58" width="2.8" height="42"/><rect x="87.8" y="41" width="2.8" height="59"/><rect x="91.5" y="41" width="2.8" height="59"/><rect x="95.2" y="41" width="2.8" height="59"/><rect x="98.8" y="50" width="2.8" height="50"/><rect x="102.5" y="55" width="2.8" height="45"/><rect x="106.1" y="50" width="2.8" height="50"/><rect x="109.8" y="5" width="2.8" height="95"/><rect x="113.5" y="64" width="2.8" height="36"/><rect x="117.1" y="52" width="2.8" height="48"/><rect x="120.8" y="52" width="2.8" height="48"/><rect x="124.4" y="30" width="2.8" height="70"/><rect x="128.1" y="19" width="2.8" height="81"/><rect x="131.8" y="41" width="2.8" height="59"/><rect x="135.4" y="44" width="2.8" height="56"/><rect x="139.1" y="55" width="2.8" height="45"/><rect x="142.7" y="61" width="2.8" height="39"/><rect x="146.4" y="64" width="2.8" height="36"/><rect x="150.1" y="58" width="2.8" height="42"/><rect x="153.7" y="55" width="2.8" height="45"/><rect x="157.4" y="66" width="2.8" height="34"/><rect x="161.0" y="52" width="2.8" height="48"/><rect x="164.7" y="33" width="2.8" height="67"/><rect x="168.4" y="30" width="2.8" height="70"/><rect x="172.0" y="36" width="2.8" height="64"/><rect x="175.7" y="64" width="2.8" height="36"/><rect x="179.3" y="69" width="2.8" height="31"/><rect x="183.0" y="66" width="2.8" height="34"/><rect x="186.7" y="64" width="2.8" height="36"/><rect x="190.3" y="78" width="2.8" height="22"/><rect x="194.0" y="86" width="2.8" height="14"/><rect x="197.6" y="78" width="2.8" height="22"/><rect x="201.3" y="61" width="2.8" height="39"/><rect x="205.0" y="66" width="2.8" height="34"/><rect x="208.6" y="78" width="2.8" height="22"/><rect x="212.3" y="78" width="2.8" height="22"/><rect x="215.9" y="78" width="2.8" height="22"/><rect x="219.6" y="75" width="2.8" height="25"/><rect x="223.3" y="72" width="2.8" height="28"/><rect x="226.9" y="89" width="2.8" height="11"/><rect x="230.6" y="83" width="2.8" height="17"/><rect x="234.2" y="83" width="2.8" height="17"/><rect x="237.9" y="86" width="2.8" height="14"/><rect x="241.6" y="83" width="2.8" height="17"/><rect x="245.2" y="75" width="2.8" height="25"/><rect x="248.9" y="83" width="2.8" height="17"/><rect x="252.5" y="83" width="2.8" height="17"/><rect x="256.2" y="80" width="2.8" height="20"/><rect x="259.9" y="83" width="2.8" height="17"/><rect x="263.5" y="94" width="2.8" height="6"/><rect x="267.2" y="94" width="2.8" height="6"/><rect x="270.8" y="80" width="2.8" height="20"/><rect x="274.5" y="92" width="2.8" height="8"/><rect x="278.2" y="55" width="2.8" height="45"/><rect x="281.8" y="55" width="2.8" height="45"/><rect x="285.5" y="61" width="2.8" height="39"/><rect x="289.1" y="52" width="2.8" height="48"/><rect x="292.8" y="64" width="2.8" height="36"/><rect x="296.5" y="94" width="2.8" height="6"/></g></svg></div>
-    </a>
-
-    <a class="card wide" href="guc/">
-      <div class="body">
-        <span class="card-kicker">08 · Tarihsel Atlas</span>
-        <h3>Güç Geçişi Atlası</h3>
-        <p>1870’ten bugüne dünya üretiminde güç payları, 2100’e uzanan nüfus, kimin kimi geçtiği, iki klasik kitabın öngörü karnesi ve etkileşimli harita.</p>
-        <span class="go">Aç →</span>
-      </div>
-      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><g fill="none" stroke="var(--acc)" stroke-width="2.5"><path d="M0 41L59 60L158 79L166 76L174 76L182 82L189 79L197 79L205 79L213 78L221 75L229 71L237 71L245 66L253 65L261 62L268 57L276 50L284 43L292 36L300 30" opacity=".8" vector-effect="non-scaling-stroke"/><path d="M0 64L59 40L99 24L138 29L158 8L166 11L174 17L182 17L189 17L197 24L205 27L213 26L221 30L229 27L237 27L245 27L253 27L261 29L268 34L276 42L284 45L292 47L300 48" opacity=".45" vector-effect="non-scaling-stroke"/></g></svg></div>
-    </a>
-
-    <a class="card wide" href="multeci/">
-      <div class="body">
-        <span class="card-kicker">09 · Tarihsel Atlas</span>
-        <h3>Mülteci Akışları Atlası</h3>
-        <p>1951’den 2026 ortasına kim nereden nereye kaçtı: yıl yıl oynayan akış haritası, köken ve sığınma ülkeleri, bulgular ve indirilebilir veri.</p>
-        <span class="go">Aç →</span>
-      </div>
-      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><polygon points="0,100 0.0,95.6 4.0,95.9 8.0,96.1 12.0,96.3 16.0,96.4 20.0,96.3 24.0,96.3 28.0,96.4 32.0,96.5 36.0,96.5 40.0,96.2 44.0,96.3 48.0,96.5 52.0,93.5 56.0,92.6 60.0,92.6 64.0,95.0 68.0,94.8 72.0,94.7 76.0,94.8 80.0,93.1 84.0,93.2 88.0,93.9 92.0,93.7 96.0,92.6 100.0,91.0 104.0,90.5 108.0,89.3 112.0,86.8 116.0,82.2 120.0,79.6 124.0,78.3 128.0,77.7 132.0,77.4 136.0,75.1 140.0,73.4 144.0,72.4 148.0,69.8 152.0,69.0 156.0,63.4 160.0,64.6 164.0,62.5 168.0,64.1 172.0,65.5 176.0,66.6 180.0,69.9 184.0,72.6 188.0,73.8 192.0,73.3 196.0,72.5 200.0,72.5 204.0,75.4 208.0,77.7 212.0,78.0 216.0,80.1 220.0,77.7 224.0,74.5 228.0,76.2 232.0,76.1 236.0,76.1 240.0,76.2 244.0,76.0 248.0,73.0 252.0,66.0 256.0,59.4 260.0,58.1 264.0,51.6 268.0,44.4 272.0,40.8 276.0,39.6 280.0,36.2 284.0,15.7 288.0,7.0 292.0,5.0 296.0,6.2 300.0,7.0 300,100" fill="var(--acc)" opacity=".75"/></svg></div>
-    </a>
-
-    <a class="card wide" href="wargame/">
-      <div class="body">
-        <span class="card-kicker">10 · Harp Oyunu</span>
+        <span class="card-kicker">04 · Harp Oyunu</span>
         <h3>Wargaming</h3>
         <p>Hürmüz harekât alanında kara, deniz ve hava birliklerini altıgen harita üzerinde yönet ya da dört güncel krizde kriz masasının başına geç.</p>
         <span class="go">Oyna →</span>
       </div>
-      <div class="ladder" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </a>
+  </div>
+
+  <div class="sec-head" id="atlaslar">
+    <h2>Atlaslar</h2>
+  </div>
+
+  <div class="grid">
+    <a class="card atlas" href="vekalet/">
+      <div class="media">
+        <img src="/assets/images/card_vekalet_atlas_1796935461191.jpg" alt="Tarihsel vekalet savaşları atlası" referrerpolicy="no-referrer" onerror="this.style.display='none'">
+      </div>
+      <div class="body">
+        <h3>Vekalet Savaşları Atlası</h3>
+        <p>1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: etkileşimli harita, coğrafi analiz, bulgular ve indirilebilir veri seti.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card atlas" href="gayrinizami/">
+      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><polygon points="0,100 0,96 6,91 11,96 17,95 22,93 28,93 33,93 39,86 44,86 50,93 55,95 61,93 66,89 72,91 77,78 83,82 88,84 94,86 99,91 105,91 110,91 116,91 121,82 127,86 132,89 138,89 143,89 149,89 154,80 160,95 165,87 171,89 176,91 182,86 187,69 193,75 198,77 204,71 209,73 215,55 220,41 226,35 231,33 237,26 242,12 248,10 253,17 259,10 264,33 270,30 275,33 281,30 286,24 292,26 297,32 300,37 300,100" fill="var(--acc)" opacity=".75"/></svg></div>
+      <div class="body">
+        <h3>Gayrinizami Harp Atlası</h3>
+        <p>1808’den bugüne gerilla savaşları, ayaklanmalar ve direniş hareketleri: 318 çatışma, etkileşimli harita, sonuçlar, dış destek ve indirilebilir veri seti.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card atlas" href="hibrit/">
+      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" style="width:100%;height:100%"><g fill="none" stroke="var(--acc)" stroke-width="2" opacity=".7"><path d="M40 70Q100 0 160 40"/><path d="M40 70Q130 20 250 30"/><path d="M40 70Q120 100 200 80"/><path d="M250 30Q230 60 200 80"/><path d="M160 40Q210 10 250 30"/></g><g fill="var(--acc)"><circle cx="40" cy="70" r="7"/><circle cx="160" cy="40" r="5"/><circle cx="250" cy="30" r="6"/><circle cx="200" cy="80" r="4"/></g></svg></div>
+      <div class="body">
+        <h3>Hibrit Harp Atlası</h3>
+        <p>Siber saldırılar, bilgi manipülasyonu, hava sahası ihlalleri, gölge filo ve sabotaj: kim kimi hedef alıyor, etkileşimli harita, bulgular ve indirilebilir veri.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card atlas" href="darbe/">
+      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><g fill="var(--acc)" opacity=".75"><rect x="0.0" y="97" width="2.8" height="3"/><rect x="3.7" y="69" width="2.8" height="31"/><rect x="7.3" y="55" width="2.8" height="45"/><rect x="11.0" y="55" width="2.8" height="45"/><rect x="14.6" y="50" width="2.8" height="50"/><rect x="18.3" y="58" width="2.8" height="42"/><rect x="22.0" y="66" width="2.8" height="34"/><rect x="25.6" y="64" width="2.8" height="36"/><rect x="29.3" y="66" width="2.8" height="34"/><rect x="32.9" y="66" width="2.8" height="34"/><rect x="36.6" y="64" width="2.8" height="36"/><rect x="40.3" y="64" width="2.8" height="36"/><rect x="43.9" y="50" width="2.8" height="50"/><rect x="47.6" y="41" width="2.8" height="59"/><rect x="51.2" y="61" width="2.8" height="39"/><rect x="54.9" y="33" width="2.8" height="67"/><rect x="58.6" y="38" width="2.8" height="62"/><rect x="62.2" y="22" width="2.8" height="78"/><rect x="65.9" y="22" width="2.8" height="78"/><rect x="69.5" y="44" width="2.8" height="56"/><rect x="73.2" y="41" width="2.8" height="59"/><rect x="76.9" y="33" width="2.8" height="67"/><rect x="80.5" y="55" width="2.8" height="45"/><rect x="84.2" y="58" width="2.8" height="42"/><rect x="87.8" y="41" width="2.8" height="59"/><rect x="91.5" y="41" width="2.8" height="59"/><rect x="95.2" y="41" width="2.8" height="59"/><rect x="98.8" y="50" width="2.8" height="50"/><rect x="102.5" y="55" width="2.8" height="45"/><rect x="106.1" y="50" width="2.8" height="50"/><rect x="109.8" y="5" width="2.8" height="95"/><rect x="113.5" y="64" width="2.8" height="36"/><rect x="117.1" y="52" width="2.8" height="48"/><rect x="120.8" y="52" width="2.8" height="48"/><rect x="124.4" y="30" width="2.8" height="70"/><rect x="128.1" y="19" width="2.8" height="81"/><rect x="131.8" y="41" width="2.8" height="59"/><rect x="135.4" y="44" width="2.8" height="56"/><rect x="139.1" y="55" width="2.8" height="45"/><rect x="142.7" y="61" width="2.8" height="39"/><rect x="146.4" y="64" width="2.8" height="36"/><rect x="150.1" y="58" width="2.8" height="42"/><rect x="153.7" y="55" width="2.8" height="45"/><rect x="157.4" y="66" width="2.8" height="34"/><rect x="161.0" y="52" width="2.8" height="48"/><rect x="164.7" y="33" width="2.8" height="67"/><rect x="168.4" y="30" width="2.8" height="70"/><rect x="172.0" y="36" width="2.8" height="64"/><rect x="175.7" y="64" width="2.8" height="36"/><rect x="179.3" y="69" width="2.8" height="31"/><rect x="183.0" y="66" width="2.8" height="34"/><rect x="186.7" y="64" width="2.8" height="36"/><rect x="190.3" y="78" width="2.8" height="22"/><rect x="194.0" y="86" width="2.8" height="14"/><rect x="197.6" y="78" width="2.8" height="22"/><rect x="201.3" y="61" width="2.8" height="39"/><rect x="205.0" y="66" width="2.8" height="34"/><rect x="208.6" y="78" width="2.8" height="22"/><rect x="212.3" y="78" width="2.8" height="22"/><rect x="215.9" y="78" width="2.8" height="22"/><rect x="219.6" y="75" width="2.8" height="25"/><rect x="223.3" y="72" width="2.8" height="28"/><rect x="226.9" y="89" width="2.8" height="11"/><rect x="230.6" y="83" width="2.8" height="17"/><rect x="234.2" y="83" width="2.8" height="17"/><rect x="237.9" y="86" width="2.8" height="14"/><rect x="241.6" y="83" width="2.8" height="17"/><rect x="245.2" y="75" width="2.8" height="25"/><rect x="248.9" y="83" width="2.8" height="17"/><rect x="252.5" y="83" width="2.8" height="17"/><rect x="256.2" y="80" width="2.8" height="20"/><rect x="259.9" y="83" width="2.8" height="17"/><rect x="263.5" y="94" width="2.8" height="6"/><rect x="267.2" y="94" width="2.8" height="6"/><rect x="270.8" y="80" width="2.8" height="20"/><rect x="274.5" y="92" width="2.8" height="8"/><rect x="278.2" y="55" width="2.8" height="45"/><rect x="281.8" y="55" width="2.8" height="45"/><rect x="285.5" y="61" width="2.8" height="39"/><rect x="289.1" y="52" width="2.8" height="48"/><rect x="292.8" y="64" width="2.8" height="36"/><rect x="296.5" y="94" width="2.8" height="6"/></g></svg></div>
+      <div class="body">
+        <h3>Darbeler Atlası</h3>
+        <p>1945’ten bugüne darbeler, başarısız girişimler ve komplolar: 1.161 olay, etkileşimli harita, başarı oranları, yöneticilerin akıbeti ve indirilebilir veri.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card atlas" href="guc/">
+      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><g fill="none" stroke="var(--acc)" stroke-width="2.5"><path d="M0 41L59 60L158 79L166 76L174 76L182 82L189 79L197 79L205 79L213 78L221 75L229 71L237 71L245 66L253 65L261 62L268 57L276 50L284 43L292 36L300 30" opacity=".8" vector-effect="non-scaling-stroke"/><path d="M0 64L59 40L99 24L138 29L158 8L166 11L174 17L182 17L189 17L197 24L205 27L213 26L221 30L229 27L237 27L245 27L253 27L261 29L268 34L276 42L284 45L292 47L300 48" opacity=".45" vector-effect="non-scaling-stroke"/></g></svg></div>
+      <div class="body">
+        <h3>Güç Geçişi Atlası</h3>
+        <p>1870’ten bugüne dünya üretiminde güç payları, 2100’e uzanan nüfus, kimin kimi geçtiği, iki klasik kitabın öngörü karnesi ve etkileşimli harita.</p>
+        <span class="go">Aç →</span>
+      </div>
+    </a>
+
+    <a class="card atlas" href="multeci/">
+      <div class="ladder" aria-hidden="true"><svg viewBox="0 0 300 100" preserveAspectRatio="none" style="width:100%;height:100%"><polygon points="0,100 0.0,95.6 4.0,95.9 8.0,96.1 12.0,96.3 16.0,96.4 20.0,96.3 24.0,96.3 28.0,96.4 32.0,96.5 36.0,96.5 40.0,96.2 44.0,96.3 48.0,96.5 52.0,93.5 56.0,92.6 60.0,92.6 64.0,95.0 68.0,94.8 72.0,94.7 76.0,94.8 80.0,93.1 84.0,93.2 88.0,93.9 92.0,93.7 96.0,92.6 100.0,91.0 104.0,90.5 108.0,89.3 112.0,86.8 116.0,82.2 120.0,79.6 124.0,78.3 128.0,77.7 132.0,77.4 136.0,75.1 140.0,73.4 144.0,72.4 148.0,69.8 152.0,69.0 156.0,63.4 160.0,64.6 164.0,62.5 168.0,64.1 172.0,65.5 176.0,66.6 180.0,69.9 184.0,72.6 188.0,73.8 192.0,73.3 196.0,72.5 200.0,72.5 204.0,75.4 208.0,77.7 212.0,78.0 216.0,80.1 220.0,77.7 224.0,74.5 228.0,76.2 232.0,76.1 236.0,76.1 240.0,76.2 244.0,76.0 248.0,73.0 252.0,66.0 256.0,59.4 260.0,58.1 264.0,51.6 268.0,44.4 272.0,40.8 276.0,39.6 280.0,36.2 284.0,15.7 288.0,7.0 292.0,5.0 296.0,6.2 300.0,7.0 300,100" fill="var(--acc)" opacity=".75"/></svg></div>
+      <div class="body">
+        <h3>Mülteci Akışları Atlası</h3>
+        <p>1951’den 2026 ortasına kim nereden nereye kaçtı: yıl yıl oynayan akış haritası, köken ve sığınma ülkeleri, bulgular ve indirilebilir veri.</p>
+        <span class="go">Aç →</span>
+      </div>
     </a>
   </div>
 

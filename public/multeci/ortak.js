@@ -13,7 +13,6 @@
     giris: "Who fled from where to where since 1951? By mid-2026, <span data-say=\"toplam\"></span> refugees and other people in need of international protection were living outside their country.",
     surum: "Version 0.1 · Source: UNHCR Refugee Population Statistics Database (CC BY 4.0) · Coverage: 1951 to mid-2026",
     tanim: "<b>The numbers count people living in a country on a given date, not border crossings.</b> Each figure is for the end of the year; 2026 is for the end of June. About 6 million Palestine refugees registered with <a href=\"https://www.unhcr.org/europe/mid-year-trends\" target=\"_blank\" rel=\"noopener\">UNRWA</a> are kept in a separate system and are not in these figures.",
-    ac: "Open the interactive map →",
     yil: "Year", kapsam: "Count",
     h1: "How many people lived outside their country as refugees?",
     p1: "World total by year. The “other people in need of international protection” group has only been counted separately since 2018 and is mostly Venezuelans; asylum-seekers are in the source from 1993.",
@@ -37,12 +36,11 @@
     h12: "Sources",
     k1: "main source, CC BY 4.0", k2: "country fragility scores, 2006–2023 (CC BY-NC-SA 4.0)", k3: "mid-2026 totals and the UNRWA figure", k5: "ongoing irregular conflicts, for the overlap finding",
     alt: "Refugee Flows Atlas · dataset v0.1 · Kızılelma · 2026",
-    mBaslik: "Refugee Flows Map",
     mGiris: "Lines run from the country people fled to the country where they live, and get stronger towards the destination. Tap a country to see its own flows.",
     mYil: "Year", mOyna: "▶ Play from 1951",
     mRenk: "Colour countries by", mGelen: "People hosted", mGiden: "People who left", mKirik: "Fragility",
     mGrup: "Groups counted",
-    mKaynak: "Source: <a href=\"https://www.unhcr.org/terms-use-datasets\" target=\"_blank\" rel=\"noopener\">UNHCR Refugee Population Statistics Database</a> (CC BY 4.0; 2026 is mid-year), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Palestine refugees registered with UNRWA are not included. Lines link the middle of each country and do not show routes. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Source: <a href=\"https://www.unhcr.org/terms-use-datasets\" target=\"_blank\" rel=\"noopener\">UNHCR Refugee Population Statistics Database</a> (CC BY 4.0; 2026 is mid-year), <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. Palestine refugees registered with UNRWA are not included. Lines link the middle of each country and do not show routes.",
   };
 
   // Sıra derle.py içindeki ALAN ile aynıdır
@@ -96,7 +94,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     if (!en) return;
-    document.title = document.title.replace("Mülteci Akışları Atlası", EN.baslik).replace("Mülteci Akışları Haritası", EN.mBaslik);
+    document.title = document.title.replace("Mülteci Akışları Atlası", EN.baslik);
     document.querySelectorAll("[data-i]").forEach((n) => { if (EN[n.dataset.i]) n.innerHTML = EN[n.dataset.i]; });
   });
 })();

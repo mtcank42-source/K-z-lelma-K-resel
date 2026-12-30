@@ -20,6 +20,7 @@ jobs:
       - name: Veri dosyalarının sözdizimini doğrula
         run: |
           for f in data data_en risk risk_en gayri gayri_en; do node --check "public/kuresel/$f.js"; done
+          for f in shell atlas kirilganlik; do node --check "public/assets/$f.js"; done
           for f in ortak app harita/harita; do node --check "public/gayrinizami/$f.js"; done
           for f in ortak app harita/harita; do node --check "public/hibrit/$f.js"; done
           for f in ortak app harita/harita; do node --check "public/darbe/$f.js"; done

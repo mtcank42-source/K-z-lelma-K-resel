@@ -8,12 +8,14 @@ public/
   harp/                        ← HİBRİT-SİM Harekât Masası (değiştirilmedi)
   wargame/                     ← Wargaming: kriz dosyalarına dayanan strateji oyunu (durum düzeyini kuresel/data.js'ten okur)
   wargame/harekat/             ← Harekât alanı: Hürmüz (harita.js araclar/harekat_harita.mjs ile üretilir)
-  vekalet/                     ← Vekalet Savaşları Atlası: bulgular, grafikler, veri indirme
-  vekalet/harita/              ← etkileşimli harita (dünya sınırlarını /kuresel/geo.js'ten alır)
+  vekalet/                     ← Vekalet Savaşları Atlası: harita, bulgular, grafikler, veri indirme
+  vekalet/harita/              ← harita betiği (dünya sınırlarını /kuresel/geo.js'ten alır)
   darbe/, darbe/harita/        ← Darbeler Atlası (veriyi araclar/darbe/derle.py üretir)
   guc/, guc/harita/            ← Güç Geçişi Atlası (veriyi araclar/guc/derle.py üretir)
   multeci/, multeci/harita/    ← Mülteci Akışları Atlası (veriyi araclar/multeci/derle.py indirir ve üretir)
-  assets/site.css              ← vekalet sayfalarının stili
+  assets/site.css              ← atlas sayfalarının genel stili
+  assets/atlas.css, atlas.js   ← altı atlasın ortak düzeni: üstte harita, altında bulgular ve grafikler
+  (atlas)/harita/              ← haritanın betiği (harita.js); eski harita adresleri atlas sayfasına yönlenir
 araclar/                       ← veriyi yeniden üreten betikler (yayınlanmaz)
 firebase.json, .firebaserc
 ```

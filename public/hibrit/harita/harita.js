@@ -14,7 +14,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const acikMi = () => document.documentElement.getAttribute("data-theme") === "light";
 
-  Promise.all([G.yukle("../data/hibrit.json"), KIRIK.yukle()]).then(([D]) => basla(D)).catch(() => { $("panel").textContent = L("Veri yüklenemedi. Sayfayı yenile.", "The data could not be loaded. Please refresh the page."); });
+  Promise.all([G.yukle("data/hibrit.json"), KIRIK.yukle()]).then(([D]) => basla(D)).catch(() => { $("panel").textContent = L("Veri yüklenemedi. Sayfayı yenile.", "The data could not be loaded. Please refresh the page."); });
 
   function basla(D) {
     const host = $("map");
@@ -77,7 +77,7 @@
       uSec.attr("d", path); kSec.attr("cx", (d) => proj(d.k)[0]).attr("cy", (d) => proj(d.k)[1]);
       ciz();
     }
-    const zoom = d3.zoom().scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); kSec.attr("r", 3.2 / Math.sqrt(ev.transform.k)); });
+    const zoom = ATLAS.zoom(host).scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); kSec.attr("r", 3.2 / Math.sqrt(ev.transform.k)); });
     svg.call(zoom);
     [["zin", L("Yakınlaştır", "Zoom in"), () => svg.transition().call(zoom.scaleBy, 1.6)], ["zout", L("Uzaklaştır", "Zoom out"), () => svg.transition().call(zoom.scaleBy, 1 / 1.6)],
       ["zreset", L("Haritayı sıfırla", "Reset map"), () => svg.transition().call(zoom.transform, d3.zoomIdentity)]].forEach(([id, ad, f]) => { $(id).setAttribute("aria-label", ad); $(id).onclick = f; });
@@ -161,8 +161,10 @@
     $("yaylar").onchange = (e) => { st.yay = e.target.checked; ciz(); };
     $("devlet").onchange = (e) => { st.devlet = e.target.checked; ciz(); };
     new MutationObserver(ciz).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(boyutla, 150); });
-    const ilk = location.hash.slice(1); if (D.ulke[ilk] || kimlik.has(ilk)) st.sec = ilk;
+    ATLAS.boyut(host, boyutla);
+    const varMi = (ilk) => D.ulke[ilk] || kimlik.has(ilk);
+    ATLAS.ulke(varMi, (n) => sec(n));
+    if (varMi(location.hash.slice(1))) st.sec = location.hash.slice(1);
     katman("siber"); boyutla();
   }
 })();

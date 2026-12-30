@@ -276,6 +276,6 @@
     const l = O.filter((o) => (!t || o.t === t) && (!s || o.o === s) && (!k || (k === "u" ? !!o.uc : !!o.s && o.sd === (k === "p" ? "u" : k))) && (!q || [G.ad(o), o.ulkeAd, G.destek(o), G.not(o), o.b, G.bolgeAd(o.bo)].join(" ").toLocaleLowerCase(G.en ? "en" : "tr").includes(q)));
     $("say").textContent = `${l.length} ${L("çatışma", "conflicts")}`;
     $("liste").innerHTML = `<table><thead><tr><th>${L("Yıl", "Years")}</th><th>${L("Çatışma", "Conflict")}</th><th>${L("Ülke", "Country")}</th><th>${L("İsyancıya destek", "Support for insurgents")}</th><th>${L("Sonuç", "Outcome")}</th></tr></thead><tbody>${l.map((o) =>
-      `<tr><td class="no">${G.yillar(o)}</td><td><b>${esc(G.ad(o))}</b><div class="not">${esc(G.not(o))}</div><div class="muted small">${G.kaynak(o)}</div></td><td><a href="harita/#${o.u[0]}">${esc(o.ulkeAd)}</a></td><td class="muted">${esc(G.destek(o))}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)}</td></tr>`).join("")}</tbody></table>`;
+      `<tr><td class="no">${G.yillar(o)}</td><td><b>${esc(G.ad(o))}</b><div class="not">${esc(G.not(o))}</div><div class="muted small">${G.kaynak(o)}</div></td><td><a href="#${o.u[0]}">${esc(o.ulkeAd)}</a></td><td class="muted">${esc(G.destek(o))}</td><td class="no"><i style="background:var(${SONUC[o.o].c})"></i>${G.sonuc(o)}</td></tr>`).join("")}</tbody></table>`;
   }
 })();

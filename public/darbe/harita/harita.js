@@ -9,7 +9,7 @@
   const css = (v) => getComputedStyle(document.body).getPropertyValue(v).trim();
   const renkler = () => (document.documentElement.getAttribute("data-theme") === "light" ? ACIK : KOYU);
 
-  Promise.all([fetch("../data/darbe.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(G.hazirla(D)));
+  Promise.all([fetch("data/darbe.json").then((r) => r.json()), KIRIK.yukle()]).then(([D]) => basla(G.hazirla(D)));
 
   function basla(D) {
     const O = D.olay, host = $("map");
@@ -63,7 +63,7 @@
       proj.fitExtent([[8, 8], [w - 8, h - 8]], { type: "FeatureCollection", features: ulkeler });
       uSec.attr("d", path); kSec.attr("cx", (x) => proj(x.k)[0]).attr("cy", (x) => proj(x.k)[1]); nokta(); ciz();
     }
-    const zoom = d3.zoom().scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); if (ev.transform.k !== olcek) { olcek = ev.transform.k; nokta(); } });
+    const zoom = ATLAS.zoom(host).scaleExtent([1, 12]).on("zoom", (ev) => { g.attr("transform", ev.transform); if (ev.transform.k !== olcek) { olcek = ev.transform.k; nokta(); } });
     svg.call(zoom);
     $("zin").onclick = () => svg.transition().call(zoom.scaleBy, 1.6);
     $("zout").onclick = () => svg.transition().call(zoom.scaleBy, 1 / 1.6);
@@ -136,8 +136,10 @@
     $("tur").innerHTML = `<option value="">${L("Bütün türler", "All types")}</option>` + TUR.map((t, i) => `<option value="${i}">${t.ad}</option>`).join("");
     $("tur").onchange = (e) => { st.tur = e.target.value; ciz(); };
     new MutationObserver(ciz).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(boyutla, 150); });
-    const ilk = location.hash.slice(1); if (kimlik.has(ilk) || D.ulke[ilk]) st.sec = ilk;
+    ATLAS.boyut(host, boyutla);
+    const varMi = (ilk) => kimlik.has(ilk) || D.ulke[ilk];
+    ATLAS.ulke(varMi, (n) => sec(n));
+    if (varMi(location.hash.slice(1))) st.sec = location.hash.slice(1);
     boyutla();
   }
 })();

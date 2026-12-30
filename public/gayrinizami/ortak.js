@@ -12,7 +12,6 @@
     baslik: "Irregular Warfare Atlas",
     giris: "Guerrilla wars, insurgencies, resistance to occupation and anti-colonial struggles: <span data-say=\"hepsi\"></span> conflicts from 1808, when the word “guerrilla” emerged in Spain, to today.",
     surum: "Version 0.4 · years and outcomes from UCDP and open sources, unverified ones marked · support after 1946 from UCDP · a selection, not a complete list",
-    ac: "Open the interactive map →",
     bolge: "Region", donem: "Period",
     h1: "How many conflicts were under way at once?",
     p1: "Irregular conflicts active in each year, by the insurgents’ aim. Recent years are better documented, so the 19th century looks quieter than it was.",
@@ -39,14 +38,13 @@
     k1: "286 insurgencies, 1800–2005", k2: "consulted only to find missing wars; its data is not used", k5: "country fragility scores, 2006–2023 (CC BY-NC-SA 4.0)", k3: "matching for 1946–2017 and the outcome chart",
     k4: "Ministry of Foreign Affairs of Türkiye: the KCK and linked groups",
     alt: "Irregular Warfare Atlas · dataset v0.4 · Kızılelma · 2026",
-    mBaslik: "Irregular Warfare Map",
     mGiris: "Irregular conflicts since 1808, by today’s borders. Tap a country for details.",
     mRenk: "Colour countries by", mHedef: "Conflicts there", mDestek: "Support given", mKirik: "Fragility",
     mDonem: "Period", mTum: "All", mOnce: "Before 1946", mSoguk: "Cold War", mSonra: "After 1990",
     mOyna: "▶ Play in 10-year steps", mAmac: "Insurgents’ aim",
     mYay: "Lines of state support", mSuren: "Ongoing conflicts only",
     mAnahtar: "From supporting state to conflict (thickness = number of conflicts)",
-    mKaynak: "Source: UCDP (matched for 1946–2017), open sources, Kızılelma compilation, <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. The map shows today’s borders, including for past conflicts. <a href=\"../\">Method, findings and data →</a>",
+    mKaynak: "Source: UCDP (matched for 1946–2017), open sources, Kızılelma compilation, <a href=\"https://fragilestatesindex.org/\" target=\"_blank\" rel=\"noopener\">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. The map shows today’s borders, including for past conflicts.",
   };
 
   const TUR = {
@@ -112,7 +110,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     if (!en) return;
-    document.title = document.title.replace("Gayrinizami Harp Atlası", EN.baslik).replace("Gayrinizami Harp Haritası", EN.mBaslik);
+    document.title = document.title.replace("Gayrinizami Harp Atlası", EN.baslik);
     document.querySelectorAll("[data-i]").forEach((n) => { if (EN[n.dataset.i]) n.innerHTML = EN[n.dataset.i]; });
   });
 })();

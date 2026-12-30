@@ -6,6 +6,7 @@
 <title>Mülteci Akışları Atlası · Kızılelma</title>
 <meta name="description" content="1951’den 2026 ortasına kim nereden nereye kaçtı: etkileşimli akış haritası, grafikler, bulgular ve veri.">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
 <script src="ortak.js"></script>
 <script src="/assets/shell.js" defer></script>
 <style>
@@ -27,12 +28,53 @@
 </style>
 </head>
 <body>
-<main class="wrap">
-  <h1 data-i="baslik">Mülteci Akışları Atlası</h1>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin" aria-label="+">+</button><button id="zout" aria-label="−">−</button><button id="zreset" aria-label="⟲">⟲</button></div>
+  </div>
+  <aside>
+    <h1 data-i="baslik">Mülteci Akışları Atlası</h1>
+    <p class="small muted" data-i="mGiris">Çizgiler insanların kaçtığı ülkeden yaşadığı ülkeye uzanır ve hedefe doğru belirginleşir. Bir ülkenin kendi akışlarını görmek için üzerine dokun.</p>
+    <div class="ok" id="ok"></div>
+
+    <div class="ctl">
+      <label class="t" for="hYil" data-i="mYil">Yıl</label>
+      <div class="range"><span id="hYilL" style="min-width:86px;font-weight:650"></span><input type="range" id="hYil"><span></span></div>
+      <div><button class="ghost oynat" type="button" id="oynat" data-i="mOyna">▶ 1951’den oynat</button></div>
+    </div>
+
+    <div class="ctl">
+      <label class="t" data-i="mGrup">Sayılan gruplar</label>
+      <div id="hGruplar"></div>
+    </div>
+
+    <div class="ctl">
+      <label class="t" data-i="mRenk">Ülkeleri renklendir</label>
+      <div class="seg" role="group">
+        <button data-mode="g" aria-pressed="true" data-i="mGelen">Barındırdığı</button>
+        <button data-mode="c" aria-pressed="false" data-i="mGiden">Ülkesinden giden</button>
+        <button data-mode="k" aria-pressed="false" data-i="mKirik">Kırılganlık</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
+    </div>
+
+    <div id="panel" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: <a href="https://www.unhcr.org/terms-use-datasets" target="_blank" rel="noopener">UNHCR Refugee Population Statistics Database</a> (CC BY 4.0; 2026 yıl ortasıdır), <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth. UNRWA’ya kayıtlı Filistinli mülteciler dahil değil. Çizgiler ülkelerin ortasını birleştirir, izlenen yolu göstermez.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu" data-i="h7">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar ham sayı ve oranlardır, neden-sonuç göstermez. Ülkelerin nüfusuna ya da gelirine göre düzeltilmemiştir.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
   <p class="lede" data-i="giris">1951’den bugüne kim nereden nereye kaçtı? 2026 ortasında <span data-say="toplam"></span> mülteci ve uluslararası koruma ihtiyacı olan kişi, ülkesinin dışında yaşıyordu.</p>
   <p class="muted small" data-i="surum">Sürüm 0.1 · Kaynak: BM Mülteci Örgütü (UNHCR) Refugee Population Statistics Database (CC BY 4.0) · Kapsam: 1951 – 2026 ortası</p>
   <p class="notice" data-i="tanim"><b>Sayılar, belirli bir tarihte o ülkede yaşayanları gösterir, sınırdan geçişleri değil.</b> Her yılın değeri yıl sonuna, 2026’nınki haziran sonuna aittir. <a href="https://www.unhcr.org/europe/mid-year-trends" target="_blank" rel="noopener">UNRWA</a>’ya kayıtlı yaklaşık 6 milyon Filistinli mülteci ayrı bir sistemde tutulduğu için bu sayılarda yok.</p>
-  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
 
   <h2 data-i="h1">Kaç kişi ülkesinin dışında mülteci olarak yaşadı?</h2>
@@ -76,10 +118,6 @@
     <h3 class="alt" data-i="gB">Bu ülkeden gelenler, yaşadıkları ülkeye göre</h3><div class="legend" id="legB"></div><div id="gB"></div>
   </div>
 
-  <h2 data-i="h7">Öne çıkan bulgular</h2>
-  <ul class="findings" id="bulgular"></ul>
-  <p class="notice" data-i="uyari">Bunlar ham sayı ve oranlardır, neden-sonuç göstermez. Ülkelerin nüfusuna ya da gelirine göre düzeltilmemiştir.</p>
-
   <h2 data-i="h8">Dönüm noktaları</h2>
   <p class="muted small" data-i="h8p">Sayılar veri setinden, kısa açıklamalar bizden.</p>
   <ol class="zaman" id="zaman"></ol>
@@ -94,7 +132,7 @@
   <p data-i="y3"><b>Bizim eklediklerimiz.</b> Türkçe ülke adları, bölgeler, dönüm noktalarının açıklamaları ve öteki Kızılelma verileriyle karşılaştırma.</p>
   <p class="muted small" data-i="y4">Sınırlılıklar: 1960’lara kadar köken çoğunlukla bilinmiyor; 1970’lerin büyük bölümünde de mültecilerin yarıya yakını ya da daha fazlası için yazılmamış. Bu yüzden 1956 Macaristan, 1962 öncesi Cezayir ve 1971 Doğu Bengal gibi bazı kitlesel göçler o ülkelerin altında görünmez. Aynı yıl içinde gidip dönenler de görünmez. BM Mülteci Örgütü Kosova’yı Sırbistan’la birlikte verir. Sayfada, en az bir yılda 100 kişiye ulaşan akışlar listelenir; ülke toplamları ve indirilebilir dosyalar bütün kayıtları kapsar. Ani sıçramalar kayıt yönteminin değişmesinden de gelebilir; Almanya’daki Türkiye kökenli mültecilerin 2002’deki artışı da böyle olabilir. Çok küçük sayılar daha az güvenilirdir.</p>
 
-  <h2 data-i="h11">Veriyi indir</h2>
+  <h2 id="veri" data-i="h11">Veriyi indir</h2>
   <div class="downloads">
     <a href="indir/multeci_akis.csv" download>multeci_akis.csv <span data-i="d1">bütün köken–sığınma ülkesi çiftleri, yıl yıl</span></a>
     <a href="indir/multeci_ulke.csv" download>multeci_ulke.csv <span data-i="d2">ülkelerin yıllık toplamları, dönüşler ve ülke içinde yerinden edilenler</span></a>
@@ -108,10 +146,16 @@
     <li><a href="/gayrinizami/">Gayrinizami Harp Atlası</a> <span class="muted" data-i="k5">çakışma bulgusu için, süren gayrinizami çatışmalar</span></li>
     <li><a href="https://fragilestatesindex.org/excel/" target="_blank" rel="noopener">The Fund for Peace, Fragile States Index</a> <span class="muted" data-i="k2">ülke kırılganlık puanları, 2006–2023 (CC BY-NC-SA 4.0)</span></li>
   </ul>
+</div>
 </main>
 <footer class="wrap" data-i="alt">Mülteci Akışları Atlası · veri seti v0.1 · Kızılelma · 2026</footer>
 <div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
 <script src="/assets/kirilganlik.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

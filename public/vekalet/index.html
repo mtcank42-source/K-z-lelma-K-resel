@@ -6,25 +6,76 @@
 <title>Vekalet Savaşları Atlası · Kızılelma</title>
 <meta name="description" content="1946–2017 iç savaşlarında rakip devletlerin isyancılara verdiği destek: interaktif pano, bulgular ve veri.">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
+<style>:root[data-theme="light"] { --deniz: #0d1417; --bos: #22313a; --sinir: #10171a; }</style>
 <script src="/assets/shell.js" defer></script>
 </head>
 <body>
-<header class="site"><div class="wrap">
-  <a class="brand" href="/">Kızılelma</a>
-  <nav class="top">
-    <a href="/kuresel/">Küresel</a>
-    <a href="/vekalet/" aria-current="page">Vekalet Atlası</a>
-    <a href="/vekalet/harita/">Harita</a>
-    <a href="/harp/">HİBRİT-SİM</a>
-  </nav>
-</div></header>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin" aria-label="Yakınlaştır">+</button><button id="zout" aria-label="Uzaklaştır">−</button><button id="zreset" aria-label="Haritayı sıfırla">⟲</button></div>
+  </div>
+  <aside>
+    <h1>Vekalet Savaşları Atlası</h1>
+    <p class="small muted">Turuncu yaylar, rakip bir devletten komşusundaki isyancılara giden teyitli desteği gösteriyor. Ülkeye dokununca ayrıntılar açılır.</p>
 
-<main class="wrap">
-  <h1>Vekalet Savaşları Atlası</h1>
+    <div class="ctl">
+      <label class="t">Ülkeleri renklendir</label>
+      <div class="seg" role="group" aria-label="Renklendirme">
+        <button data-mode="hedef" aria-pressed="true">Vekalet yaşanan</button>
+        <button data-mode="destekci" aria-pressed="false">Destek veren</button>
+        <button data-mode="kirilgan" aria-pressed="false">Kırılganlık</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0" hidden></p>
+    </div>
+
+    <div class="ctl">
+      <label class="t">Dönem</label>
+      <div class="range"><span id="y0l">1946</span><input type="range" id="y0" min="1946" max="2017" value="1946" aria-label="Başlangıç yılı"><span></span></div>
+      <div class="range"><span id="y1l">2017</span><input type="range" id="y1" min="1946" max="2017" value="2017" aria-label="Bitiş yılı"><span></span></div>
+      <div class="seg" role="group" aria-label="Hazır dönemler" style="margin-top:8px">
+        <button data-p="1946-2017" aria-pressed="true">Tümü</button>
+        <button data-p="1946-1989" aria-pressed="false">Soğuk Savaş</button>
+        <button data-p="1990-2017" aria-pressed="false">1990 sonrası</button>
+      </div>
+    </div>
+
+    <div class="ctl">
+      <label class="chk"><input type="checkbox" id="showArcs" checked> Destek yayları</label>
+      <label class="chk"><input type="checkbox" id="onlyHeavy"> Yalnız ağır destek (asker, silah, toprak)</label>
+      <label class="chk"><input type="checkbox" id="showYurt" checked> İsyancıların etnik yurtları (GeoEPR)</label>
+      <div class="key">
+        <span><i style="height:3px;background:var(--s2);border-radius:2px"></i>Rakip devletten isyancıya destek (kalınlık = yıl sayısı)</span>
+        <span><i style="height:12px;background:rgba(0,168,136,.35);border:1px solid var(--s3);border-radius:2px"></i>Vekalet desteği alan isyancıların dayandığı etnik grubun yurdu</span>
+      </div>
+    </div>
+
+    <div id="panel"></div>
+    <p class="small muted" style="margin-top:24px">KCK/PKK/HPG/PYD/YPG/YPJ/PJAK/SDG, PKK ile bağlantılı yapıları birlikte gösterir (SDG, YPG öncülüğündeki koalisyondur). Türkiye kayıtlarındaki destek 1984–1999 dönemine ve PKK'ya aittir; diğer yapılar sonradan kuruldu.</p>
+    <p class="small muted">Kaynak: UCDP ESD (1975–2017), NSA v3.4 (1946–1974), UCDP Dyadic, Thompson stratejik rekabetler, GeoEPR 2021, <a href="https://fragilestatesindex.org/" target="_blank" rel="noopener">Fragile States Index</a> (The Fund for Peace, CC BY-NC-SA 4.0), Natural Earth.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu">Öne çıkan bulgular</h2>
+  <ul class="findings">
+    <li><b>1946'ya uzatınca bulgular korunuyor.</b> 732 epizodun tamamında da dış destek hükümet zaferini yavaşlatıyor (HR 0,48, p=0,004), vekalet ise isyancı zaferini değiştirmiyor (p=0,98). Rekabetçi müdahalede medyan süre 6 yıl. Erken Soğuk Savaş'ta (1946–74) dyad-yılların %16'sı vekalet.</li>
+    <li class="muted small" style="list-style:none;margin-left:-20px">Aşağıdakiler 1975–2017 (ESD) analizinden:</li>
+    <li><b>Dış destek hükümet zaferini engelliyor, isyancı zaferini getirmiyor.</b> İsyancıya devlet desteği varsa hükümetin kazanma hızı yaklaşık %70 düşüyor (HR 0,31, p=0,001). Vekaletin isyancı zaferine ek bir etkisi görülmüyor (p=0,86).</li>
+    <li><b>Vekalet savaşları çoğunlukla sönerek bitiyor.</b> Vekalet epizotlarının %55'i "düşük aktivite" ile sona eriyor. Hükümet zaferi yalnızca %4,5 (desteksiz epizotlarda %19).</li>
+    <li><b>Rekabetçi müdahale en uzun savaşları üretiyor.</b> Her iki tarafı da birbirine rakip devletlerin desteklediği epizotlarda medyan süre 5 yıl, isyancı zaferi %12,5.</li>
+    <li><b>Soğuk Savaş en güçlü belirleyici.</b> 1990 öncesinde vekalet olasılığı yaklaşık 2,7 kat daha yüksek (p=0,013).</li>
+    <li><b>Etnik boyut.</b> Dışlanmış etnik grupları temsil eden isyancıları hükümetin yenme hızı yaklaşık yarı yarıya daha düşük (HR 0,54, p=0,014). Devlet desteklerinin %27'sinde destekçi ülkede isyancının etnik akrabaları yaşıyor.</li>
+  </ul>
+  <p class="notice">Bulgular ilişkiseldir, nedensel değildir: rakip devletler zaten uzun sürecek çatışmaları seçiyor olabilir.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
   <p class="lede">1946–2017 arasındaki iç savaşlarda devletlerin isyancılara verdiği dış destek. Destekçi devlet, hükümetin stratejik rakibiyse o yıl <b>vekalet</b> olarak kodlandı.</p>
   <p class="muted small">Sürüm 0.5 · UCDP ESD (1975–2017), NSA (1946–1974), Dyadic, Termination · Thompson stratejik rekabetler · EPR · GeoEPR · EOSV</p>
 
-  <p><a class="cta" href="harita/">Etkileşimli haritayı aç →</a></p>
   <div class="tiles" id="tiles"></div>
 
   <h2>Zaman içinde dış destek ve vekalet</h2>
@@ -69,18 +120,6 @@
     <div class="table-scroll" id="table2" hidden></div>
   </div>
 
-  <h2>Öne çıkan bulgular</h2>
-  <ul class="findings">
-    <li><b>1946'ya uzatınca bulgular korunuyor.</b> 732 epizodun tamamında da dış destek hükümet zaferini yavaşlatıyor (HR 0,48, p=0,004), vekalet ise isyancı zaferini değiştirmiyor (p=0,98). Rekabetçi müdahalede medyan süre 6 yıl. Erken Soğuk Savaş'ta (1946–74) dyad-yılların %16'sı vekalet.</li>
-    <li class="muted small" style="list-style:none;margin-left:-20px">Aşağıdakiler 1975–2017 (ESD) analizinden:</li>
-    <li><b>Dış destek hükümet zaferini engelliyor, isyancı zaferini getirmiyor.</b> İsyancıya devlet desteği varsa hükümetin kazanma hızı yaklaşık %70 düşüyor (HR 0,31, p=0,001). Vekaletin isyancı zaferine ek bir etkisi görülmüyor (p=0,86).</li>
-    <li><b>Vekalet savaşları çoğunlukla sönerek bitiyor.</b> Vekalet epizotlarının %55'i "düşük aktivite" ile sona eriyor. Hükümet zaferi yalnızca %4,5 (desteksiz epizotlarda %19).</li>
-    <li><b>Rekabetçi müdahale en uzun savaşları üretiyor.</b> Her iki tarafı da birbirine rakip devletlerin desteklediği epizotlarda medyan süre 5 yıl, isyancı zaferi %12,5.</li>
-    <li><b>Soğuk Savaş en güçlü belirleyici.</b> 1990 öncesinde vekalet olasılığı yaklaşık 2,7 kat daha yüksek (p=0,013).</li>
-    <li><b>Etnik boyut.</b> Dışlanmış etnik grupları temsil eden isyancıları hükümetin yenme hızı yaklaşık yarı yarıya daha düşük (HR 0,54, p=0,014). Devlet desteklerinin %27'sinde destekçi ülkede isyancının etnik akrabaları yaşıyor.</li>
-  </ul>
-  <p class="notice">Bulgular ilişkiseldir, nedensel değildir: rakip devletler zaten uzun sürecek çatışmaları seçiyor olabilir.</p>
-
   <h2>Coğrafya: vekalet sınırdan beslenir</h2>
   <ul class="findings">
     <li><b>Destekçiler çoğunlukla komşu.</b> İsyancıya destek veren rakip devletlerin %75'i hedef ülkeyle sınır komşusu; rakip olmayan destekçilerde bu oran %27. Destekçi ile hedef arasındaki medyan uzaklık 1.100 km, rakip olmayan destekçilerde 2.275 km.</li>
@@ -103,7 +142,7 @@
   <p><b>1946–1974:</b> ESD bu dönemi kapsamadığı için dış destek Non-State Actor (NSA v3.4) verisinden alındı. NSA dyad dönemleri yıllara açıldı, destekçi adları ülke kodlarına çevrildi ve isyancılar güncel UCDP dyad kimlikleriyle ad üzerinden eşleştirildi (erken dönemde %80 kapsam). NSA yalnızca asker / askerî / askerî olmayan destek ayrımı yaptığı için askerî olmayan destek sayılmadı. Etnik ve coğrafi değişkenler şimdilik yalnızca 1975 sonrası için var.</p>
   <p class="muted small">Sınırlılıklar: ESD 2017'de bitiyor. Rekabet listesi devletlerarası rekabetlerle sınırlı. Rakip olmayan büyük güç müdahaleleri vekalet sayılmıyor.</p>
 
-  <h2>Veriyi indir</h2>
+  <h2 id="veri">Veriyi indir</h2>
   <div class="downloads">
     <a href="indir/vekalet_veri_seti_v05.zip" download>vekalet_veri_seti_v05.zip <span>tüm dosyalar, kod kitabı ve betikler</span></a>
     <a href="indir/dyad_yil_vekalet_1946_2017.csv" download>dyad_yil_vekalet_1946_2017.csv <span>NSA + ESD birleşik, `kaynak` sütunuyla</span></a>
@@ -121,10 +160,17 @@
   Thompson, Sakuwa &amp; Suhas (2021), Strategic Rivalries, <code>peacesciencer</code> üzerinden ·
   Vogt ve ark. (2015), EPR Dataset Family, <i>JCR</i> 59(7) · Wucherpfennig ve ark. (2012), ACD2EPR, <i>World Politics</i> 64(1) ·
   Fjelde ve ark. (2019), Ethnic One-Sided Violence, <i>CMPS</i> · Cunningham, Gleditsch &amp; Salehyan (2013), Non-State Actor Data v3.4, <i>CMPS</i> 30(5) · GeoEPR 2021 · Natural Earth.</p>
+</div>
 </main>
 <footer class="wrap">Vekalet Savaşları Atlası · veri seti v0.5 · Kızılelma · 2026</footer>
 
 <div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
+<script src="/assets/kirilganlik.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
 <script src="app.js" defer></script>
 </body>
 </html>

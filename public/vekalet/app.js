@@ -44,7 +44,7 @@
     renderRelations();
     matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
     new MutationObserver(renderAll).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    let t; addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderAll, 150); });
+    let t, w = innerWidth; addEventListener("resize", () => { if (innerWidth === w) return; w = innerWidth; clearTimeout(t); t = setTimeout(renderAll, 150); });
   });
 
   document.querySelectorAll("[data-toggle]").forEach((b) => b.addEventListener("click", () => {

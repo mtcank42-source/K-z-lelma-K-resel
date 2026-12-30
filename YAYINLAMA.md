@@ -10,6 +10,7 @@ public/
   wargame/harekat/             ← Harekât alanı: Hürmüz (harita.js araclar/harekat_harita.mjs ile üretilir)
   vekalet/                     ← Vekalet Savaşları Atlası: bulgular, grafikler, veri indirme
   vekalet/harita/              ← etkileşimli harita (dünya sınırlarını /kuresel/geo.js'ten alır)
+  darbe/, darbe/harita/        ← Darbeler Atlası (veriyi araclar/darbe/derle.py üretir)
   assets/site.css              ← vekalet sayfalarının stili
 araclar/                       ← veriyi yeniden üreten betikler (yayınlanmaz)
 firebase.json, .firebaserc

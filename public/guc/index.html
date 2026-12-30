@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Güç Geçişi Atlası · Kızılelma</title>
+<meta name="description" content="1870’ten bugüne dünya üretiminde güç payları, 2100’e uzanan nüfus, güç geçişleri ve iki klasik kitabın öngörü karnesi.">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="ortak.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+  :root { --s7: #9887ef; --s8: #eb6263; }
+  :root[data-theme="light"] { --s7: #6a4ce2; --s8: #ec4647; }
+  .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+  .seg button { font: inherit; font-size: 14px; background: none; color: var(--ink-2); border: 0; padding: 7px 12px; cursor: pointer; }
+  .seg button[aria-pressed="true"] { background: var(--accent); color: var(--page); font-weight: 600; }
+  .cip { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+  .cip button { font: inherit; font-size: 13px; display: inline-flex; align-items: center; gap: 7px; background: none; border: 1px solid var(--border); border-radius: 999px; padding: 5px 12px; color: var(--ink-2); cursor: pointer; opacity: .7; }
+  .cip button[aria-pressed="true"] { color: var(--ink); opacity: 1; border-color: var(--axis); background: var(--surface); }
+  .cip i { width: 14px; height: 3px; border-radius: 2px; background: var(--r); }
+  .cip button[aria-pressed="false"] i { background: var(--axis); }
+  .iki { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .iki h3 { font-size: 15px; }
+  .karne { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin: 16px 0; }
+  .karne .card { padding: 16px 18px; }
+  .karne .ust { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; font-size: 13px; color: var(--ink-2); }
+  .karne .sonuc { font-weight: 650; color: var(--ink); white-space: nowrap; }
+  .karne h3 { margin: 8px 0 6px; }
+  .karne p { margin: 0; font-size: 14px; color: var(--ink-2); }
+  #gecis table { min-width: 640px; }
+  #gecis .yil { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  @media (max-width: 760px) { .iki { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1 data-i="baslik">Güç Geçişi Atlası</h1>
+  <p class="lede" data-i="giris">1870’ten bugüne dünya üretiminin ve nüfusunun ne kadarı kimdeydi, kim kimi geçti, nüfus 2100’e doğru nereye gidiyor? İki klasik kitap bu konuda öngörülerde bulunmuştu; onları bugünün verisiyle sınadık.</p>
+  <p class="muted small" data-i="surum">Sürüm 0.1 · Kaynaklar: Maddison Project 2023, BM World Population Prospects 2024, Dünya Bankası · Kapsam: üretim 1870–2025, nüfus 1950–2100</p>
+  <p class="notice" data-i="tanim"><b>Buradaki “güç”, ekonomik ağırlık ve nüfus demek.</b> Askerî güç, teknoloji, ittifaklar ve devletin etkinliği ölçülmüyor. Üretimin nasıl karşılaştırıldığı da sırayı değiştiriyor: fiyat farkları düzeltilince (SGP) Çin birinci, cari dolarla ABD birinci.</p>
+  <p><a class="cta" href="harita/" data-i="ac">Etkileşimli haritayı aç →</a></p>
+  <div class="tiles" id="tiles"></div>
+
+  <h2 data-i="h1">Güç nasıl paylaşılıyor?</h2>
+  <p class="muted small" data-i="p1">Her çizgi bir ülkenin dünya toplamındaki payı. Ölçüyü ve ülkeleri seç. Kaynak 1950’den önce yalnızca dört yıl için dünya toplamı veriyor; o noktalar düz çizgiyle birleştirildi.</p>
+  <div class="seg" id="olcu" role="group"></div>
+  <div class="cip" id="ulkeSec" role="group"></div>
+  <div class="card chart-card">
+    <div class="chart-head"><span class="small muted" id="olcuNot"></span><button class="ghost" data-tablo="tab1"></button></div>
+    <div id="g1"></div>
+    <div class="table-scroll" id="tab1" hidden></div>
+  </div>
+
+  <h2 data-i="h2">Kim kimi geçti?</h2>
+  <p class="muted small" data-i="p2">Bir ülkenin üretiminin, fiyat farkları düzeltilince, ötekini ilk geçtiği yıl. Organski’ye göre savaş tehlikesi, güç böyle el değiştirirken en yüksektir. Çiftleri kitapların tartıştığı güçler arasından biz seçtik; liste tam değil, buradan bir oran çıkarılamaz.</p>
+  <div class="card"><div class="table-scroll" id="gecis" style="max-height:none"></div></div>
+
+  <h2 data-i="h3">Öngörü karnesi</h2>
+  <p class="muted small" data-i="p3">İki kitabın beklentileri, kendi cümlelerimizle, ve verinin gösterdiği. Sayfa numaraları Kaynaklar bölümündeki baskılara aittir.</p>
+  <div class="karne" id="karne"></div>
+
+  <h2 data-i="h4">Nüfus gücü belirliyor mu?</h2>
+  <p class="muted small" data-i="p4">Ülkeler arasındaki üretim farkının ne kadarını tek başına nüfus açıklıyor? %100 olsaydı en kalabalık ülke her zaman en büyük ekonomi olurdu.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend lines" id="leg2"></div><button class="ghost" data-tablo="tab2"></button></div>
+    <div id="g2"></div>
+    <div class="table-scroll" id="tab2" hidden></div>
+  </div>
+
+  <h2 data-i="h5">Türkiye nerede?</h2>
+  <p class="muted small" data-i="p5">Solda Türkiye’nin dünya üretimindeki payı, fiyat farkları düzeltilmiş olarak. Sağda nüfusu; kesikli bölüm BM’nin orta senaryosu.</p>
+  <div class="tiles" id="trKutu"></div>
+  <div class="iki">
+    <div class="card chart-card"><h3 id="trB1"></h3><div id="g3"></div></div>
+    <div class="card chart-card"><h3 id="trB2"></h3><div id="g4"></div></div>
+  </div>
+
+  <h2 data-i="h6">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar pay ve sıralamadır, neden-sonuç göstermez. 1950 öncesi tahminler kaba, 2100 için nüfus projeksiyonları çok belirsizdir.</p>
+
+  <h2 data-i="h7">Ölçemediğimiz şey</h2>
+  <p data-i="y0">Kennedy’nin en bilinen fikri “aşırı yayılma”: taahhütleri ekonomisini aşan devlet zamanla zayıflar. Bunu sınamak için uzun dönemli askerî harcama ve denizaşırı taahhüt verisi gerekiyor. Serbestçe yayımlayabileceğimiz bir kaynak bulamadık, bu yüzden burada bir aşırı yayılma puanı yok.</p>
+
+  <h2 data-i="h8">Yöntem</h2>
+  <p data-i="y1"><b>Üretim (SGP).</b> Maddison Project Database 2023’ün GSYH verisi; 2011 fiyatlarıyla ve ülkeler arası fiyat farkları düzeltilmiş olarak. Dünya toplamı, verisi olan ülkelerin toplamıdır ve kaynağın kendi toplamından en çok %1 sapar. 1991’e kadar SSCB, Çekoslovakya ve Yugoslavya tek devlet, sonrasında ardılları ayrı ayrı sayılır.</p>
+  <p data-i="y2"><b>Üretim (cari dolar).</b> Dünya Bankası’nın piyasa kuruyla GSYH verisi, 1960–2025. Kur dalgalanması, gerçek üretim değişmeden payı oynatabilir.</p>
+  <p data-i="y3"><b>Nüfus.</b> BM World Population Prospects 2024: 2023’e kadar tahmin, 2024’ten sonra orta senaryo. Rusya’nın nüfusu her yıl için bugünkü sınırlarıyladır.</p>
+  <p data-i="y4"><b>Bizim eklediklerimiz.</b> Paylar, sıralar, geçiş yılları, “nüfusun açıkladığı pay” ve karnedeki değerlendirmeler bize ait. Veriyi datahub’ın GitHub’daki kopyalarından okuduk, on iki Maddison değerini Our World in Data’daki kopyayla karşılaştırdık; tuttu.</p>
+  <p class="muted small" data-i="y5">Sınırlılıklar: Sınırlar kaynağa ve döneme göre değişiyor; 1950–1990’da Almanya, iki Almanya’nın toplamıdır. İki ekonomi birbirine yakınken geçiş yılı, tahminlerdeki küçük bir değişiklikle kayabilir.</p>
+
+  <h2 data-i="h9">Veriyi indir</h2>
+  <div class="downloads">
+    <a href="indir/guc_uretim.csv" download>guc_uretim.csv <span data-i="d1">ülke ve yıla göre üretim, dünya payı ve kişi başına üretim</span></a>
+    <a href="indir/guc_nufus.csv" download>guc_nufus.csv <span data-i="d2">nüfus, ortanca yaş ve doğurganlık, 1950–2100</span></a>
+    <a href="indir/guc_gecis.csv" download>guc_gecis.csv <span data-i="d3">güç geçişleri ve notlar</span></a>
+    <a href="indir/OKUBENI.md">OKUBENI.md <span data-i="d4">sütun açıklamaları</span></a>
+  </div>
+
+  <h2 data-i="h10">Kaynaklar</h2>
+  <ul class="small">
+    <li>Katherine Organski ve A. F. K. Organski, <i>Population and World Power</i>, Knopf, 1961; Paul Kennedy, <i>The Rise and Fall of the Great Powers</i>, Unwin Hyman, 1988 <span class="muted" data-i="k1">karnenin kaynağı; metin ve tabloları değil, fikirleri kullanıldı</span></li>
+    <li>Bolt, Jutta ve Jan Luiten van Zanden (2024), “Maddison style estimates of the evolution of the world economy: A new 2023 update”, <a href="https://doi.org/10.1111/joes.12618" target="_blank" rel="noopener">Journal of Economic Surveys</a> · <a href="https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023" target="_blank" rel="noopener">Maddison Project Database 2023</a> <span class="muted" data-i="k2">GSYH ve nüfus, CC BY 4.0</span></li>
+    <li>United Nations, Department of Economic and Social Affairs, Population Division (2024), <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">World Population Prospects 2024</a> <span class="muted" data-i="k3">nüfus, CC BY 3.0 IGO</span></li>
+    <li>World Bank, World Development Indicators, <a href="https://data.worldbank.org/indicator/NY.GDP.MKTP.CD" target="_blank" rel="noopener">NY.GDP.MKTP.CD</a> <span class="muted" data-i="k4">cari dolarla GSYH, CC BY 4.0</span></li>
+    <li><a href="https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now" target="_blank" rel="noopener">SIPRI Yearbook 2026</a> <span class="muted" data-i="k5">nükleer silahlı devletlerin listesi için</span></li>
+    <li>datahub: <a href="https://github.com/datasets/gdp-per-capita-long-run" target="_blank" rel="noopener">Maddison</a>, <a href="https://github.com/datasets/world-population-prospects" target="_blank" rel="noopener">WPP</a>, <a href="https://github.com/datasets/gdp" target="_blank" rel="noopener">GDP</a> <span class="muted" data-i="k6">verinin okunduğu kopyalar</span></li>
+  </ul>
+</main>
+<footer class="wrap" data-i="alt">Güç Geçişi Atlası · veri seti v0.1 · Kızılelma · 2026</footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

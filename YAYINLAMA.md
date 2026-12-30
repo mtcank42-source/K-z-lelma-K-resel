@@ -12,6 +12,7 @@ public/
   vekalet/harita/              ← etkileşimli harita (dünya sınırlarını /kuresel/geo.js'ten alır)
   darbe/, darbe/harita/        ← Darbeler Atlası (veriyi araclar/darbe/derle.py üretir)
   guc/, guc/harita/            ← Güç Geçişi Atlası (veriyi araclar/guc/derle.py üretir)
+  multeci/, multeci/harita/    ← Mülteci Akışları Atlası (veriyi araclar/multeci/derle.py indirir ve üretir)
   assets/site.css              ← vekalet sayfalarının stili
 araclar/                       ← veriyi yeniden üreten betikler (yayınlanmaz)
 firebase.json, .firebaserc

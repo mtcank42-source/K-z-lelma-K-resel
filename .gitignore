@@ -5,3 +5,4 @@ node_modules/
 __pycache__/
 public/kuresel/live.json
 araclar/hibrit/.onbellek/
+araclar/multeci/.onbellek/

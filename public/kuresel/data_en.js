@@ -1,7 +1,11 @@
 /* English version — generated from data.js */
-const GUNCELLEME = "29 December 2026";
+const GUNCELLEME = "2 January 2027";
 
 const DEGISIKLIK = [
+ {
+  "t": "2 January 2027",
+  "d": "The Iran file was renewed after the US and Israel launched new strikes on 2 January and Iran’s retaliation reached the Gulf states; the scenarios were rewritten. Mojtaba Khamenei’s death is unconfirmed. Figures are as of the evening of 2 January and are changing fast. Brent was updated to the 31 December settlement."
+ },
  {
   "t": "29 December 2026",
   "d": "The Cuba file was renewed after the US strike on the port of Havana on 28 December and Cuba’s severing of diplomatic ties; the outcome of the UN Security Council meeting was added in the evening. It was added to the Conflict and Diplomatic topics. The level stays at “fragile” because this was a single, limited strike with no ongoing exchange of fire; it will be raised if Cuba retaliates or the strikes are repeated."
@@ -71,9 +75,9 @@ const KURESEL = [
  },
  {
   "k": "Brent crude",
-  "v": "$90.80",
-  "n": "Close on 24 December 2026, ICE February contract · WTI $80.93 · markets were closed on 25 December",
-  "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  "v": "$90.33",
+  "n": "Close on 31 December 2026, ICE March contract · WTI $80.87 · markets have not yet opened since the 2 January strikes",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
  },
  {
   "k": "Türkiye annual CPI",
@@ -169,34 +173,40 @@ const H = [
   "kat": [
    "askeri",
    "ekonomik",
-   "diplomatik"
+   "diplomatik",
+   "siyasi"
   ],
   "ulke": [
    "364"
   ],
-  "guncel": "28 December 2026",
-  "ozet": "Iran’s nuclear chief Eslami said on 27 December that nuclear work would continue “stronger than before”; Trump questioned the remark. Tanker attacks in the Gulf continue: tankers were hit off Jubail on 25 December and off the Saudi coast and in Hormuz on 27 December.",
+  "guncel": "2 January 2027",
+  "ozet": "The US and Israel launched a new large-scale attack on Iran on 2 January; Supreme Leader Mojtaba Khamenei was targeted in Mashhad, and his death is unconfirmed. Iran hit back at Israel and the Gulf states with missiles and drones. At least 161 people were killed in Iran and 16 in Gulf states on the first day.",
   "bugun": [
-   "Attacks at sea have been intense since mid-December. UKMTO said a Saudi tanker was hit 66 nautical miles northeast of Jubail on 25 December; the fire was put out and the crew are safe. On 27 December two more tankers were struck by unknown projectiles, one off Saudi Arabia and one while transiting Hormuz. The Revolutionary Guards claimed four more tankers hit mines on 25 December; Washington disputes Iran’s earlier mine claims. Qatar has written to the UN Secretary-General and the Security Council over the Al Shamal LNG carrier, hit on 22 December.",
-   "US Central Command (CENTCOM) disabled the Panama-flagged Ken G in the Gulf of Oman on 22 December, saying it was trying to run the blockade; since July 175 ships have been turned back and eight disabled. On 21 December a strike on a vehicle in Iraq’s Dhi Qar province killed four people, including Iranians and a Kataeb Hezbollah commander. Tehran blamed the US and the Revolutionary Guards promised a “decisive and harsh” response; Washington has not claimed responsibility.",
-   "There is no movement in diplomacy. Mohammad Eslami, head of Iran’s Atomic Energy Organisation, said on 27 December that nuclear work would continue “stronger than before”, with no cut in pace or scale; Trump asked on Truth Social, “What is that all about?” Iran condemned Israel’s killing of a Hezbollah commander as a “terrorist act”. Brent settled at $90.80 on 24 December before markets closed for Christmas."
+   "The US and Israel launched a joint attack on Iran in the early hours of 2 January; AFP says it is the first time Israel has taken part since June. Israel’s military named the operation “True Alliance” and said more than 200 aircraft hit missile launchers, command centres and air defences, and that it targeted Mojtaba Khamenei in Mashhad. His fate is unclear: Trump put the chance that he was killed at “50-50, maybe 70-30”, the White House has not confirmed it, and Iranian Foreign Minister Araghchi said he was confident the leader is alive. Iran confirmed the deaths of former chief negotiators Saeed Jalili and Ali Bagheri Kani. Israel said it struck Natanz; Iran said Fordow and Isfahan were also hit. The US dropped a GBU-43 bomb on Revolutionary Guard positions on an Iranian island.",
+   "Iran’s emergency organisation reported 161 dead and 765 injured; AP could not verify the figure independently. The Iranian Red Crescent said at least 27 of 31 provinces were hit. Iran fired missiles and drones at Israel, the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Jordan. Interception debris killed 12 people in Riyadh, three in Kuwait and one in the UAE. In Israel the ambulance service treated 40 people. Drones hit the US embassies in Riyadh and Doha and targeted the one in Baghdad; no injuries were reported. Attacks across Iraq during the day killed 42 people and injured 165; no one has claimed them.",
+   "The Revolutionary Guards banned tankers from berthing at oil terminals in the Gulf and the Sea of Oman and claimed to have hit eight ships (unverified). Araghchi said Hormuz was closed; Bloomberg reports that the US military has suspended its security support for commercial ships and that crossings appear to have halted. Saudi Arabia said the Ras Tanura refinery was hit and the Tanajib gas plant targeted. QatarEnergy halted operations at the ports of Ras Laffan and Mesaieed. Oil markets are closed for the weekend; Brent last settled at $90.33 on 31 December.",
+   "Trump said the strikes would continue until “total victory” and that he was no longer looking for a deal; Israeli Prime Minister Eisenkot called the campaign limited in scope but said that could change. Iran called for an emergency UN Security Council meeting. Hezbollah condemned the strikes but did not say it would join the war. Türkiye called for an immediate ceasefire and a return to talks; Turkish Defence Ministry sources denied claims that Turkish airspace was used in the strikes."
   ],
   "rakam": [
    {
-    "k": "Length of the war (28 December)",
-    "v": "304 days"
+    "k": "Length of the war (2 January)",
+    "v": "309 days"
    },
    {
-    "k": "Ship incidents in the Gulf and Hormuz, 14–20 December",
-    "v": "14"
+    "k": "Killed / injured in Iran, 2 January (Iranian figures)",
+    "v": "161 / 765"
    },
    {
-    "k": "Ships turned back / disabled by the US (since July)",
-    "v": "175 / 8"
+    "k": "Killed in Gulf states, 2 January (AP)",
+    "v": "16"
    },
    {
-    "k": "Brent (24 December settlement)",
-    "v": "$90.80"
+    "k": "Killed / injured in Iraq, 2 January",
+    "v": "42 / 165"
+   },
+   {
+    "k": "Brent (31 December settlement)",
+    "v": "$90.33"
    }
   ],
   "gecmis": [
@@ -247,59 +257,97 @@ const H = [
    {
     "t": "24–27 December 2026",
     "d": "New tanker attacks off Jubail and in Hormuz; Iran claimed four tankers hit mines; Eslami said nuclear work would speed up."
+   },
+   {
+    "t": "28–31 December 2026",
+    "d": "Tanker attacks in the Gulf of Oman and Hormuz became more frequent; EOS Risk says Iran hit 49 ships in December, the worst month of the war."
+   },
+   {
+    "t": "2 January 2027",
+    "d": "The US and Israel launched a new large-scale attack on Iran and targeted Mojtaba Khamenei; Saeed Jalili was killed. Iran struck back at Israel and the Gulf states and said Hormuz was closed."
    }
   ],
   "gelecek": [
    {
-    "ad": "Prolonged attrition",
+    "ad": "Air campaign lasting weeks",
     "ol": "More likely",
-    "d": "The blockade, mine claims and scattered attacks continue; limited US-escorted transit goes on. Oil stays sensitive to the news flow."
+    "d": "The US and Israel keep striking missile, nuclear and command targets while Iran targets bases and energy sites in the Gulf. Hormuz stays closed, and oil and LNG prices jump."
    },
    {
-    "ad": "Phased deal via Qatar and Pakistan",
+    "ad": "The war spreads across the region",
     "ol": "Possible",
-    "d": "If indirect contacts turn into formal negotiations, the blockade eases gradually and the strait reopens. Mine clearance, insurance costs and shipowners’ reluctance mean it will take months for flows to return to normal."
+    "d": "If Hezbollah, Iraqi militias or the Houthis join, Lebanon, Iraq and the Red Sea become fronts again. If deaths rise in the Gulf states, they could also respond directly."
    },
    {
-    "ad": "Attempt to break the blockade and new fighting",
+    "ad": "Short campaign and a new mediated ceasefire",
     "ol": "Possible",
-    "d": "If Iranian commanders act on their threat to break the blockade and the tanker convoy option, a direct naval clash with the US and new air strikes come into play."
+    "d": "Israeli officials say the operation is planned to be shorter than February’s. If contact is made through Qatar, Pakistan or Türkiye, the fighting could stop; reopening Hormuz would still take months."
+   },
+   {
+    "ad": "Leadership crisis in Iran",
+    "ol": "Possible",
+    "d": "If Khamenei’s death is confirmed, a second succession within a year begins. The Revolutionary Guards could gain weight, or decision-making could fragment."
    }
   ],
   "izle": [
-   "The decision on Iran that Trump says he will make in January",
-   "The Revolutionary Guards’ response to the strike in Iraq",
-   "The state of oil loadings at Basra",
-   "The UN safe-passage mechanism for Hormuz and Qatari mediation"
+   "The fate of Mojtaba Khamenei and Revolutionary Guards commander Vahidi",
+   "Whether Hezbollah, Iraqi militias and the Houthis join the war",
+   "The emergency UN Security Council meeting",
+   "Oil and LNG prices when markets open",
+   "Whether US security support in Hormuz resumes"
   ],
   "kaynak": [
+   {
+    "ad": "AP: at least 16 dead in the Gulf, Iran’s leaders targeted (2 January)",
+    "u": "https://sentinelcolorado.com/nation-world/world/us-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf/"
+   },
+   {
+    "ad": "Gulf News live: casualties and attacks in the Gulf (2 January)",
+    "u": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   },
+   {
+    "ad": "AFP/Malay Mail: war reignites (2 January)",
+    "u": "https://www.malaymail.com/news/world/2027/01/02/middle-east-war-reignites-as-us-israel-strike-iran-tehran-fires-back-at-gulf-and-israel/249327"
+   },
+   {
+    "ad": "Al Jazeera: what we know so far (2 January)",
+    "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+   },
+   {
+    "ad": "CBS News live updates (2 January)",
+    "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   },
+   {
+    "ad": "Iran International: 42 dead in Iraq, Lebanon’s appeal (2 January)",
+    "u": "https://www.iranintl.com/en/202701026091"
+   },
+   {
+    "ad": "Shipping Telegraph: Hormuz and the tanker ban (2 January)",
+    "u": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
+   },
+   {
+    "ad": "ROIC (citing Bloomberg): US suspends security support for ships (2 January)",
+    "u": "https://www.roic.ai/news/hormuz-shipping-freezes-as-us-suspends-security-support-oil-surges-01-02-2027"
+   },
+   {
+    "ad": "Anadolu Agency: Türkiye calls for a ceasefire (2 January)",
+    "u": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137"
+   },
+   {
+    "ad": "Milliyet: Defence Ministry denies airspace claim (2 January)",
+    "u": "https://www.milliyet.com.tr/gundem/abd-ve-israil-saldirilarinda-turk-hava-sahasi-kullanildi-iddialarina-msbden-yalanlama-7838120"
+   },
+   {
+    "ad": "Global Oil Shock: last Brent settlement (31 December)",
+    "u": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
+   },
    {
     "ad": "Khaleej Times: developments on 27 December",
     "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
    },
    {
-    "ad": "Gulf News: Kuwait drone attacks and Hormuz (26 December)",
-    "u": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
-   },
-   {
-    "ad": "Gulf News: key updates (23 December)",
-    "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
-   },
-   {
-    "ad": "Al Jazeera: three tankers hit off Basra (23 December)",
-    "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-   },
-   {
     "ad": "Zona Militar: Ken G and blockade figures (22 December)",
     "u": "https://www.zona-militar.com/en/2026/12/22/centcom-disables-ken-g-gulf-oman"
-   },
-   {
-    "ad": "Al-Monitor (Reuters): Eisenkot–Trump meeting (23 December)",
-    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
-   },
-   {
-    "ad": "Palaemon Maritime: 14–20 December report",
-    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    }
   ]
  },

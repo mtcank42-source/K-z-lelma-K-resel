@@ -1,6 +1,10 @@
-const GUNCELLEME = "29 Aralık 2026";
+const GUNCELLEME = "2 Ocak 2027";
 
 const DEGISIKLIK = [
+ {
+  "t": "2 Ocak 2027",
+  "d": "İran dosyası, ABD ve İsrail’in 2 Ocak’ta başlattığı yeni saldırılar ve İran’ın Körfez ülkelerine uzanan misillemesi üzerine yenilendi; gelecek senaryoları yeniden yazıldı. Mücteba Hamaney’in öldüğü doğrulanmadı. Sayılar 2 Ocak akşamına aittir ve hızla değişiyor. Brent 31 Aralık kapanışıyla güncellendi."
+ },
  {
   "t": "29 Aralık 2026",
   "d": "Küba dosyası, ABD’nin 28 Aralık’ta Havana limanına düzenlediği saldırı ve Küba’nın diplomatik ilişkileri kesmesi üzerine yenilendi; akşam BM Güvenlik Konseyi toplantısının sonucu eklendi. Çatışma ve Diplomatik konularına eklendi. Tek ve sınırlı bir saldırı olduğu, karşılıklı çatışma sürmediği için düzey “kırılgan”da tutuldu; Küba karşılık verirse ya da saldırı yinelenirse yükseltilecek."
@@ -70,9 +74,9 @@ const KURESEL = [
  },
  {
   "k": "Brent petrol",
-  "v": "90,80 $",
-  "n": "24 Aralık 2026 kapanışı, ICE şubat vadeli · WTI 80,93 $ · piyasalar 25 Aralık’ta kapalıydı",
-  "u": "https://globaloilshock.com/en/news/brent-crude-price-gulf-tanker-hit-jeddah-substation-27-december-2026/"
+  "v": "90,33 $",
+  "n": "31 Aralık 2026 kapanışı, ICE mart vadeli · WTI 80,87 $ · 2 Ocak saldırılarından sonra piyasa henüz açılmadı",
+  "u": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
  },
  {
   "k": "Türkiye yıllık TÜFE",
@@ -168,34 +172,40 @@ const H = [
   "kat": [
    "askeri",
    "ekonomik",
-   "diplomatik"
+   "diplomatik",
+   "siyasi"
   ],
   "ulke": [
    "364"
   ],
-  "guncel": "28 Aralık 2026",
-  "ozet": "İran Atom Enerjisi Kurumu Başkanı Eslami 27 Aralık’ta nükleer çalışmaların “eskisinden güçlü” süreceğini söyledi; Trump bu sözleri sorguladı. Körfez’de tanker saldırıları sürüyor: 25 Aralık’ta Cübeyl açığında, 27 Aralık’ta Suudi kıyısında ve Hürmüz’de birer tanker vuruldu.",
+  "guncel": "2 Ocak 2027",
+  "ozet": "ABD ve İsrail 2 Ocak’ta İran’a yeniden geniş çaplı saldırı başlattı; dini lider Mücteba Hamaney Meşhed’de hedef alındı, öldüğü doğrulanmadı. İran İsrail’e ve Körfez ülkelerine füze ve İHA’larla karşılık verdi. İlk gün İran’da en az 161, Körfez ülkelerinde 16 kişi öldü.",
   "bugun": [
-   "Denizdeki saldırılar aralık ortasından beri yoğun. UKMTO’ya göre 25 Aralık’ta Cübeyl’in 66 deniz mili kuzeydoğusunda bir Suudi tankeri vuruldu, yangın söndürüldü ve mürettebat güvende. 27 Aralık’ta biri Suudi Arabistan açığında, biri Hürmüz’den geçerken iki tanker daha kimliği belirsiz cisimlerle vuruldu. Devrim Muhafızları 25 Aralık’ta dört tankerin daha mayına çarptığını öne sürdü; Washington İran’ın önceki mayın iddialarına itiraz ediyor. Katar, 22 Aralık’ta vurulan Al Shamal LNG tankeri için BM Genel Sekreteri’ne ve Güvenlik Konseyi’ne başvurdu.",
-   "ABD Merkez Kuvvetler Komutanlığı (CENTCOM) 22 Aralık’ta ablukayı delmeye çalıştığını söylediği Panama bayraklı Ken G’yi Umman Körfezi’nde etkisiz hâle getirdi; temmuzdan bu yana 175 gemi geri çevrildi, sekizi etkisiz hâle getirildi. 21 Aralık’ta Irak’ın Zikar ilinde bir araca düzenlenen saldırıda İranlılar ve Ketaib Hizbullah’tan bir komutan dahil dört kişi öldü. Tahran ABD’yi suçladı, Devrim Muhafızları “kararlı ve sert” yanıt sözü verdi; Washington sorumluluğu üstlenmedi.",
-   "Diplomaside hareket yok. İran Atom Enerjisi Kurumu Başkanı Muhammed Eslami 27 Aralık’ta nükleer çalışmaların hız ve ölçek kaybetmeden “eskisinden güçlü” süreceğini söyledi; Trump Truth Social’da “Bu da ne demek?” diye sordu. İran, İsrail’in Hizbullah komutanını öldürmesini “terör eylemi” olarak kınadı. Brent piyasalar Noel’de kapanmadan önce 24 Aralık’ta 90,80 dolardan kapandı."
+   "ABD ve İsrail 2 Ocak’ın ilk saatlerinde İran’a ortak saldırı başlattı; AFP’ye göre İsrail hazirandan beri ilk kez katılıyor. İsrail ordusu harekâta “Gerçek İttifak” adını verdi, 200’den fazla uçakla füze rampalarını, komuta merkezlerini ve hava savunmasını vurduğunu, Meşhed’de Mücteba Hamaney’i hedef aldığını açıkladı. Hamaney’in akıbeti belirsiz: Trump öldürülmüş olma ihtimalini “yüzde 50, belki 70” olarak verdi, Beyaz Saray doğrulamadı, İran Dışişleri Bakanı Arakçi hayatta olduğundan emin olduğunu söyledi. İran, eski başmüzakereciler Said Celili ve Ali Bakıri Keni’nin öldüğünü doğruladı. İsrail Natanz’ı vurduğunu açıkladı; İran Fordo ve İsfahan’ın da vurulduğunu bildirdi. ABD, bir İran adasındaki Devrim Muhafızları mevzilerine GBU-43 bombası attı.",
+   "İran acil durum kurumu 161 ölü ve 765 yaralı açıkladı; AP bu sayıyı bağımsız olarak doğrulayamadı. İran Kızılayı 31 ilin en az 27’sinin vurulduğunu söyledi. İran İsrail’e, BAE’ye, Suudi Arabistan’a, Katar’a, Kuveyt’e, Bahreyn’e ve Ürdün’e füze ve İHA gönderdi. Önleme enkazı Riyad’da 12, Kuveyt’te 3, BAE’de 1 kişiyi öldürdü. İsrail’de acil servis 40 kişiye müdahale etti. Riyad ve Doha’daki ABD büyükelçilikleri İHA’larla vuruldu, Bağdat’taki hedef alındı; yaralanan bildirilmedi. Irak’ta gün boyu süren saldırılarda 42 kişi öldü, 165 kişi yaralandı; bu saldırıları üstlenen olmadı.",
+   "Devrim Muhafızları tankerlerin Körfez ve Umman Denizi’ndeki petrol terminallerine yanaşmasını yasakladı ve sekiz gemiyi vurduğunu öne sürdü (doğrulanmadı). Arakçi Hürmüz’ün kapalı olduğunu söyledi; Bloomberg’e göre ABD ordusu ticari gemilere verdiği güvenlik desteğini askıya aldı ve geçişler durmuş görünüyor. Suudi Arabistan Ras Tanura rafinerisinin vurulduğunu, Tanacib gaz tesisinin hedef alındığını açıkladı. QatarEnergy Ras Laffan ve Mesaid limanlarında faaliyeti durdurdu. Petrol piyasası hafta sonu kapalı; Brent’in son kapanışı 31 Aralık’ta 90,33 dolar.",
+   "Trump saldırıların “tam zafere” kadar süreceğini ve artık anlaşma aramadığını söyledi; İsrail Başbakanı Eisenkot harekâtın kapsamının sınırlı olduğunu, ancak değişebileceğini belirtti. İran BM Güvenlik Konseyi’ni acil toplantıya çağırdı. Hizbullah saldırıları kınadı, savaşa katılacağını söylemedi. Türkiye taraflara derhal ateşkes ve müzakereye dönüş çağrısı yaptı; Millî Savunma Bakanlığı kaynakları Türk hava sahasının saldırılarda kullanıldığı iddialarını yalanladı."
   ],
   "rakam": [
    {
-    "k": "Savaşın süresi (28 Aralık)",
-    "v": "304 gün"
+    "k": "Savaşın süresi (2 Ocak)",
+    "v": "309 gün"
    },
    {
-    "k": "Körfez ve Hürmüz’de gemi olayı, 14–20 Aralık",
-    "v": "14"
+    "k": "İran’da ölü / yaralı, 2 Ocak (İran açıklaması)",
+    "v": "161 / 765"
    },
    {
-    "k": "ABD’nin geri çevirdiği / etkisiz hâle getirdiği gemi (temmuzdan beri)",
-    "v": "175 / 8"
+    "k": "Körfez ülkelerinde ölü, 2 Ocak (AP)",
+    "v": "16"
    },
    {
-    "k": "Brent (24 Aralık kapanışı)",
-    "v": "90,80 $"
+    "k": "Irak’ta ölü / yaralı, 2 Ocak",
+    "v": "42 / 165"
+   },
+   {
+    "k": "Brent (31 Aralık kapanışı)",
+    "v": "90,33 $"
    }
   ],
   "gecmis": [
@@ -246,59 +256,97 @@ const H = [
    {
     "t": "24–27 Aralık 2026",
     "d": "Cübeyl açığında ve Hürmüz’de yeni tanker saldırıları; İran dört tankerin mayına çarptığını iddia etti; Eslami nükleer çalışmaların hızlanacağını söyledi."
+   },
+   {
+    "t": "28–31 Aralık 2026",
+    "d": "Umman Körfezi ve Hürmüz’de tanker saldırıları sıklaştı; EOS Risk’e göre İran aralıkta 49 gemiyi vurdu, bu savaşın en kötü ayı oldu."
+   },
+   {
+    "t": "2 Ocak 2027",
+    "d": "ABD ve İsrail İran’a yeniden geniş çaplı saldırı başlattı, Mücteba Hamaney’i hedef aldı; Said Celili öldürüldü. İran İsrail’e ve Körfez ülkelerine karşılık verdi, Hürmüz’ün kapalı olduğunu açıkladı."
    }
   ],
   "gelecek": [
    {
-    "ad": "Uzayan yıpratma",
+    "ad": "Haftalara yayılan hava harekâtı",
     "ol": "Daha olası",
-    "d": "Abluka, mayın iddiaları ve dağınık saldırılar sürer; ABD eşliğinde sınırlı geçiş devam eder. Petrol haber akışına duyarlı kalır."
+    "d": "ABD ve İsrail füze, nükleer ve komuta hedeflerini vurmayı sürdürür, İran Körfez’deki üsleri ve enerji tesislerini hedef alır. Hürmüz kapalı kalır, petrol ve LNG fiyatları sert yükselir."
    },
    {
-    "ad": "Katar–Pakistan hattından aşamalı anlaşma",
+    "ad": "Savaşın bölgeye yayılması",
     "ol": "Olası",
-    "d": "Dolaylı temaslar resmî müzakereye dönüşürse abluka kademeli gevşer, boğaz açılır. Mayın temizliği, sigorta maliyeti ve armatörlerin isteksizliği yüzünden akışın normale dönmesi aylar alır."
+    "d": "Hizbullah, Irak’taki milisler ya da Husiler katılırsa Lübnan, Irak ve Kızıldeniz yeniden cephe olur. Körfez ülkelerinde can kaybı artarsa bu ülkeler de doğrudan karşılık verebilir."
    },
    {
-    "ad": "Ablukayı kırma girişimi ve yeni çatışma",
+    "ad": "Kısa harekât ve arabulucuyla yeni ateşkes",
     "ol": "Olası",
-    "d": "İran komutanlarının ablukayı kırma tehdidi ve tanker konvoyu seçeneği hayata geçerse ABD ile doğrudan deniz çatışması ve yeni hava saldırıları gündeme gelir."
+    "d": "İsrailli yetkililer harekâtın şubattakinden kısa planlandığını söylüyor. Katar, Pakistan ya da Türkiye üzerinden temas kurulursa çatışma durabilir; Hürmüz’ün açılması yine aylar alır."
+   },
+   {
+    "ad": "İran’da liderlik krizi",
+    "ol": "Olası",
+    "d": "Hamaney’in öldüğü doğrulanırsa bir yıl içinde ikinci halefiyet süreci başlar. Devrim Muhafızları’nın ağırlığı artabilir ya da karar alma dağılabilir."
    }
   ],
   "izle": [
-   "Trump’ın ocakta vereceğini söylediği İran kararı",
-   "Devrim Muhafızları’nın Irak’taki saldırıya vereceği yanıt",
-   "Basra’dan petrol yüklemelerinin durumu",
-   "BM’nin Hürmüz güvenli geçiş mekanizması ve Katar arabuluculuğu"
+   "Mücteba Hamaney’in ve Devrim Muhafızları komutanı Vahidi’nin akıbeti",
+   "Hizbullah’ın, Irak’taki milislerin ve Husilerin savaşa katılıp katılmayacağı",
+   "BM Güvenlik Konseyi’nin acil toplantısı",
+   "Piyasalar açıldığında petrol ve LNG fiyatları",
+   "Hürmüz’de ABD güvenlik desteğinin yeniden başlaması"
   ],
   "kaynak": [
+   {
+    "ad": "AP: Körfez’de en az 16 ölü, İran’ın liderleri hedefte (2 Ocak)",
+    "u": "https://sentinelcolorado.com/nation-world/world/us-and-israel-target-irans-leaders-as-tehrans-retaliation-kills-at-least-16-across-the-gulf/"
+   },
+   {
+    "ad": "Gulf News canlı akış: ölü sayıları ve Körfez’deki saldırılar (2 Ocak)",
+    "u": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+   },
+   {
+    "ad": "AFP/Malay Mail: savaş yeniden alevlendi (2 Ocak)",
+    "u": "https://www.malaymail.com/news/world/2027/01/02/middle-east-war-reignites-as-us-israel-strike-iran-tehran-fires-back-at-gulf-and-israel/249327"
+   },
+   {
+    "ad": "Al Jazeera: şimdiye kadar bilinenler (2 Ocak)",
+    "u": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far"
+   },
+   {
+    "ad": "CBS News canlı akış (2 Ocak)",
+    "u": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+   },
+   {
+    "ad": "Iran International: Irak’ta 42 ölü, Lübnan’ın çağrısı (2 Ocak)",
+    "u": "https://www.iranintl.com/en/202701026091"
+   },
+   {
+    "ad": "Shipping Telegraph: Hürmüz ve tanker yasağı (2 Ocak)",
+    "u": "https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/"
+   },
+   {
+    "ad": "ROIC (Bloomberg’den): ABD gemilere güvenlik desteğini askıya aldı (2 Ocak)",
+    "u": "https://www.roic.ai/news/hormuz-shipping-freezes-as-us-suspends-security-support-oil-surges-01-02-2027"
+   },
+   {
+    "ad": "Anadolu Ajansı: Türkiye’den ateşkes çağrısı (2 Ocak)",
+    "u": "https://www.aa.com.tr/tr/gundem/turkiyeden-abd-israil-ve-irana-ateskes-cagrisi/4180137"
+   },
+   {
+    "ad": "Milliyet: MSB’den hava sahası yalanlaması (2 Ocak)",
+    "u": "https://www.milliyet.com.tr/gundem/abd-ve-israil-saldirilarinda-turk-hava-sahasi-kullanildi-iddialarina-msbden-yalanlama-7838120"
+   },
+   {
+    "ad": "Global Oil Shock: Brent’in son kapanışı (31 Aralık)",
+    "u": "https://globaloilshock.com/en/news/brent-crude-price-uk-withdraws-iran-staff-1-january-2027/"
+   },
    {
     "ad": "Khaleej Times: 27 Aralık gelişmeleri",
     "u": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026"
    },
    {
-    "ad": "Gulf News: Kuveyt’e İHA saldırıları ve Hürmüz (26 Aralık)",
-    "u": "https://gulfnews.com/world/mena/middle-east-war-from-kuwait-drone-attacks-to-hormuz-tensions-the-latest-updates-for-uae-residents-1.500796502"
-   },
-   {
-    "ad": "Gulf News: günün gelişmeleri (23 Aralık)",
-    "u": "https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418"
-   },
-   {
-    "ad": "Al Jazeera: Basra açığında üç tanker vuruldu (23 Aralık)",
-    "u": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-   },
-   {
     "ad": "Zona Militar: Ken G ve abluka verileri (22 Aralık)",
     "u": "https://www.zona-militar.com/en/2026/12/22/centcom-disables-ken-g-gulf-oman"
-   },
-   {
-    "ad": "Al-Monitor (Reuters): Eisenkot–Trump görüşmesi (23 Aralık)",
-    "u": "https://www.al-monitor.com/originals/2026/12/israel-agrees-syria-dialogue-eisenkot-says-after-meeting-trump"
-   },
-   {
-    "ad": "Palaemon Maritime: 14–20 Aralık raporu",
-    "u": "https://palaemonmaritime.com/post/maritime-security-report-14th-20th-december-2026"
    }
   ]
  },

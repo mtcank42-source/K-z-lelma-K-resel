@@ -1,6 +1,10 @@
-const RISK_GUNCELLEME = "1 Ocak 2027";
+const RISK_GUNCELLEME = "2 Ocak 2027";
 
 const RISK_DEGISIKLIK = [
+ {
+  "t": "2 Ocak 2027",
+  "d": "Seyahat uyarılarında değişiklik yok (ABD akışı okundu). Suhar açığında 31 Aralık’ta vurulan tankerin Liberya bayraklı Al Faya olduğu ve üç mürettebatın kayıp olduğu açıklandı; aynı bölgede bir cisim başka bir tankerin yakınına düştü."
+ },
  {
   "t": "1 Ocak 2027",
   "d": "Seyahat uyarılarında değişiklik yok (ABD akışı okundu). 30 Aralık’ta Fuceyre açığında bir araç taşıyıcı gemi vurulup yandı, Cizan’da bir tanker isabet aldı; 31 Aralık’ta Suhar açığında bir tankerin yakınında patlama oldu. EOS Risk’e göre İran aralıkta 49 gemiyi vurdu."
@@ -28,10 +32,6 @@ const RISK_DEGISIKLIK = [
  {
   "t": "24 Aralık 2026",
   "d": "ABD ve Almanya listeleri yeniden okundu: ABD BAE (21 Aralık) ve Umman (11 Aralık) uyarılarını Seviye 3’te yeniledi; Almanya Nijer, Etiyopya, Kenya ve Kongo Demokratik Cumhuriyeti uyarılarını 11 Aralık’ta güncelledi. Hürmüz’de 21 Aralık’ta Suhar açığında bir ADNOC tankeri vuruldu."
- },
- {
-  "t": "24 Aralık 2026",
-  "d": "Deniz yollarının tamamı yenilendi: Romanya sularında üç gemi vuruldu (18 Aralık), Basra açıklarında üç tankere saldırıldı, Süveyş geliri 1–15 Aralık’ta ikiye katlandı. İngiltere tavsiyelerinde Lübnan, Pakistan, Irak, Suudi Arabistan, Ukrayna ve Venezuela güncellendi, Kolombiya eklendi. ABD’de Trinidad ve Tobago 3’ten 2’ye indi, Barbados 1’den 2’ye çıktı (ikincil kaynak). Almanya ve T.C. Dışişleri listeleri ile ABD’nin tam listesi en son 11 Aralık’ta kontrol edildi."
  }
 ];
 
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı. 24 Aralık’ta Umman Körfezi’nde iki olay bildirildi: UKMTO’ya göre Suhar’ın 22 deniz mili kuzeyinde demirli bir tanker kimliği belirsiz bir mermiyle vuruldu ve çok sayıda yaralı var; aynı sabah Şinas açığında Nikaragua bayraklı Al Tarf tankeri olaya karıştı. Hindistan Denizcilik Bakanı iki Hintli denizcinin kayıp, üçünün yaralı olduğunu açıkladı; UKMTO ise önce tankerin vurulduğunu söyleyip sonra isabetin tankere bağlı bir römorköre olduğunu ve tanker mürettebatının güvende olduğunu bildirdi. Al Tarf’tan kayıp iki denizci için Umman Sahil Güvenliği arama sürdürüyor. UKMTO’ya göre 25 Aralık gecesi Suudi Arabistan’ın Cübeyl kentinin 66 deniz mili kuzeydoğusunda bir tanker kimliği belirsiz bir mermiyle vuruldu; yangın söndürüldü, mürettebat güvende. Devrim Muhafızları aynı gün iki tankerin Ganem Adası’nın kuzeyinde mayına çarptığını, İran ordusu da iki günde 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Bessent bunu reddetti ve boğazın Devrim Muhafızları’na ait olmayan gemilere açık olduğunu söyledi. İddiaların hiçbiri bağımsız olarak doğrulanmadı. Marisks’e göre 22 Aralık’ta Hor Fakkan’ın 10 deniz mili doğusunda demirli Charlotte Maersk konteyner gemisi kimliği belirsiz bir cisimle (büyük olasılıkla enkaz) vuruldu; mürettebat güvende, Maersk hasarın yüzeysel olduğunu söyledi. Devrim Muhafızları 25 Aralık için dört tankerin daha mayına çarptığını öne sürdü (doğrulanmadı). UKMTO 27 Aralık’ta biri Suudi Arabistan açığında, biri Hürmüz’den geçerken iki tankerin daha kimliği belirsiz cisimlerle vurulduğunu bildirdi. UKMTO’ya göre 28 Aralık’ta iki tanker daha vuruldu: boğazdan çıkan bir tankerin köprüüstü isabet aldı ve bir mürettebat yaralandı (yer Kumzar’ın 9 deniz mili doğusu olarak verildi; aynı kaynağın başka bir haberinde Hasab), akşam da Hasab’ın 7 deniz mili kuzeyinde bir tanker vuruldu, mürettebat güvende. Hasab açığında 28 Aralık’ta vurulan tankerde çıkan yangın söndürüldü. 29 Aralık’ta boğazdan giren bir tanker vuruldu (mürettebat güvende); aynı gün Irak’ın Fav limanının 42 deniz mili güneyinde bir tankerin sancak tarafında bir cisim patladı, hasar bildirilmedi. Gulf News aralıkta 11 tanker olayı sayıyor. İran Deniz Kuvvetleri 29–30 Aralık gecesi boğazın doğusundaki yasak bölgede dört tankerin mayına çarptığını, Devrim Muhafızları da 30 Aralık sabahı iki tankerin daha patlayıp yandığını öne sürdü; gemi adı verilmedi, iddialar doğrulanmadı ve ABD bunları reddediyor. 30 Aralık’ta Fuceyre’nin 5 deniz mili doğusunda demirli, yaklaşık 3.000 araç taşıyan Panama bayraklı YT Victory (analistlerin tespiti) kimliği belirsiz bir cisimle vurulup yandı; gövdesinde büyük bir delik açıldı, ilk haberlere göre mürettebat helikopterle tahliye edildi. 31 Aralık gecesi Suhar’ın 9 deniz mili kuzeyinde bir tanker yakınında patlama bildirdi; kayıp bildirilmedi. EOS Risk Group’a göre İran aralıkta 49 gemiyi vurdu; bu, savaşın en kötü ayı.",
+  "ozet": "ABD’nin İran limanlarına ablukası sürüyor ve boğaz ticari gemilere fiilen kapalı; geçişler büyük ölçüde ABD refakatiyle yapılıyor. UKMTO 10–16 Aralık’ta en az 174 geçiş kaydetti; bu, savaş öncesinin yaklaşık %80 altında. 14–20 Aralık’ta bölgede 14 olay bildirildi. 22–23 Aralık’ta Basra açıklarında üç petrol tankeri İHA’larla vuruldu; Irak’ın ihracatı durdurup durdurmadığı tartışmalı. ABD Merkez Kuvvetler Komutanlığı Umman Körfezi’nde Ken G adlı tankeri etkisiz hale getirdi. Devrim Muhafızları’nın mayın iddiaları doğrulanmadı. IMO, savaşın başından 3 Aralık’a kadar en az 150 doğrulanmış gemi olayı kaydetti. 21 Aralık’ta ADNOC’a ait Bani Yas tankeri Suhar’ın 8 deniz mili kuzeyinde vuruldu (mürettebat güvende); gemiden gemiye aktarmalar Fujeyre’den Suhar açığına kaydı. 24 Aralık’ta Umman Körfezi’nde iki olay bildirildi: UKMTO’ya göre Suhar’ın 22 deniz mili kuzeyinde demirli bir tanker kimliği belirsiz bir mermiyle vuruldu ve çok sayıda yaralı var; aynı sabah Şinas açığında Nikaragua bayraklı Al Tarf tankeri olaya karıştı. Hindistan Denizcilik Bakanı iki Hintli denizcinin kayıp, üçünün yaralı olduğunu açıkladı; UKMTO ise önce tankerin vurulduğunu söyleyip sonra isabetin tankere bağlı bir römorköre olduğunu ve tanker mürettebatının güvende olduğunu bildirdi. Al Tarf’tan kayıp iki denizci için Umman Sahil Güvenliği arama sürdürüyor. UKMTO’ya göre 25 Aralık gecesi Suudi Arabistan’ın Cübeyl kentinin 66 deniz mili kuzeydoğusunda bir tanker kimliği belirsiz bir mermiyle vuruldu; yangın söndürüldü, mürettebat güvende. Devrim Muhafızları aynı gün iki tankerin Ganem Adası’nın kuzeyinde mayına çarptığını, İran ordusu da iki günde 14 geminin mayına çarptığını öne sürdü; ABD Hazine Bakanı Bessent bunu reddetti ve boğazın Devrim Muhafızları’na ait olmayan gemilere açık olduğunu söyledi. İddiaların hiçbiri bağımsız olarak doğrulanmadı. Marisks’e göre 22 Aralık’ta Hor Fakkan’ın 10 deniz mili doğusunda demirli Charlotte Maersk konteyner gemisi kimliği belirsiz bir cisimle (büyük olasılıkla enkaz) vuruldu; mürettebat güvende, Maersk hasarın yüzeysel olduğunu söyledi. Devrim Muhafızları 25 Aralık için dört tankerin daha mayına çarptığını öne sürdü (doğrulanmadı). UKMTO 27 Aralık’ta biri Suudi Arabistan açığında, biri Hürmüz’den geçerken iki tankerin daha kimliği belirsiz cisimlerle vurulduğunu bildirdi. UKMTO’ya göre 28 Aralık’ta iki tanker daha vuruldu: boğazdan çıkan bir tankerin köprüüstü isabet aldı ve bir mürettebat yaralandı (yer Kumzar’ın 9 deniz mili doğusu olarak verildi; aynı kaynağın başka bir haberinde Hasab), akşam da Hasab’ın 7 deniz mili kuzeyinde bir tanker vuruldu, mürettebat güvende. Hasab açığında 28 Aralık’ta vurulan tankerde çıkan yangın söndürüldü. 29 Aralık’ta boğazdan giren bir tanker vuruldu (mürettebat güvende); aynı gün Irak’ın Fav limanının 42 deniz mili güneyinde bir tankerin sancak tarafında bir cisim patladı, hasar bildirilmedi. Gulf News aralıkta 11 tanker olayı sayıyor. İran Deniz Kuvvetleri 29–30 Aralık gecesi boğazın doğusundaki yasak bölgede dört tankerin mayına çarptığını, Devrim Muhafızları da 30 Aralık sabahı iki tankerin daha patlayıp yandığını öne sürdü; gemi adı verilmedi, iddialar doğrulanmadı ve ABD bunları reddediyor. 30 Aralık’ta Fuceyre’nin 5 deniz mili doğusunda demirli, yaklaşık 3.000 araç taşıyan Panama bayraklı YT Victory (analistlerin tespiti) kimliği belirsiz bir cisimle vurulup yandı; gövdesinde büyük bir delik açıldı, ilk haberlere göre mürettebat helikopterle tahliye edildi. 31 Aralık gecesi Suhar’ın 9 deniz mili kuzeyinde bir tanker yakınında patlama bildirdi; kayıp bildirilmedi. EOS Risk Group’a göre İran aralıkta 49 gemiyi vurdu; bu, savaşın en kötü ayı. Hindistan Denizcilik Bakanı Sonowal, Suhar açığında vurulan tankerin 13 Hint denizci taşıyan Liberya bayraklı dev ham petrol tankeri Al Faya olduğunu, aralarında iki Hintlinin bulunduğu üç mürettebatın kayıp olduğunu açıkladı; yangınla mücadele ve arama sürüyor. UKMTO’ya göre Suhar’ın yaklaşık 10 deniz mili kuzeyinde bir cisim başka bir tankerin yakınına düştü, hasar yok. İran Deniz Kuvvetleri iki tankerin daha mayına çarpıp yandığını öne sürdü (doğrulanmadı).",
   "rakam": [
    {
     "k": "Geçiş, 10–16 Aralık (UKMTO)",
@@ -72,6 +72,14 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "Anadolu/Express Tribune: Al Faya’da üç denizci kayıp (1 Ocak)",
+    "u": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
+   },
+   {
+    "ad": "Reuters/Arab News: Suhar açığında iki tanker olayı (1 Ocak)",
+    "u": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516"
+   },
    {
     "ad": "Gulf News: Suhar açığında tanker yakınında patlama (31 Aralık)",
     "u": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
@@ -531,7 +539,7 @@ const RISK_KAYNAK = {
    "ad": "ABD Dışişleri Bakanlığı",
    "d": "Seviye 1–4 · resmî açık veri servisi (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "1 Ocak 2027"
+   "t": "2 Ocak 2027"
   },
   {
    "ad": "Almanya Dışişleri (Auswärtiges Amt)",

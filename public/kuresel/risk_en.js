@@ -1,6 +1,10 @@
-const RISK_GUNCELLEME = "1 January 2027";
+const RISK_GUNCELLEME = "2 January 2027";
 
 const RISK_DEGISIKLIK = [
+ {
+  "t": "2 January 2027",
+  "d": "No change to travel advisories (US feed read). The tanker hit off Sohar on 31 December was named as the Liberia-flagged Al Faya, with three crew missing; in the same area a projectile landed near another tanker."
+ },
  {
   "t": "1 January 2027",
   "d": "No change to travel advisories (US feed read). On 30 December a vehicle carrier was hit and set on fire off Fujairah and a tanker was struck at Jazan; on 31 December an explosion was reported near a tanker off Sohar. EOS Risk says Iran hit 49 ships in December."
@@ -28,10 +32,6 @@ const RISK_DEGISIKLIK = [
  {
   "t": "24 December 2026",
   "d": "US and German lists re-read: the US reissued its UAE (21 December) and Oman (11 December) advisories at Level 3; Germany updated its warnings for Niger, Ethiopia, Kenya and the Democratic Republic of the Congo on 11 December. In Hormuz, an ADNOC tanker was hit off Sohar on 21 December."
- },
- {
-  "t": "24 December 2026",
-  "d": "All sea routes were renewed: three ships were hit in Romanian waters (18 December), three tankers were attacked off Basra, and Suez revenue doubled on 1–15 December. UK advice was updated for Lebanon, Pakistan, Iraq, Saudi Arabia, Ukraine and Venezuela, and Colombia was added. The US lowered Trinidad and Tobago from 3 to 2 and raised Barbados from 1 to 2 (secondary source). The German and Turkish foreign ministry lists and the full US list were last checked on 11 December."
  }
 ];
 
@@ -48,7 +48,7 @@ const BOGAZLAR = [
   "lat": 26.5,
   "d": "kapali",
   "dosya": "iran",
-  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar. Two incidents were reported in the Gulf of Oman on 24 December: according to UKMTO, an anchored tanker 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; the same morning the Nicaragua-flagged tanker Al Tarf was involved in an incident off Shinas. India’s shipping minister said two Indian seafarers were missing and three injured; UKMTO first said the tanker had been hit, then said a tug attached to it was struck and the tanker’s crew were safe. Oman’s coast guard is still searching for the two missing seafarers from the Al Tarf. According to UKMTO, a tanker was hit by an unknown projectile 66 nautical miles northeast of Jubail, Saudi Arabia, on the night of 25 December; the fire was put out and the crew are safe. The same day the Revolutionary Guards claimed two tankers hit mines north of Ghanam Island, and Iran’s military claimed 14 vessels had struck mines in two days; US Treasury Secretary Bessent rejected this and said the strait is open to vessels not belonging to the Revolutionary Guards. None of the claims have been independently verified. According to Marisks, the container ship Charlotte Maersk, anchored 10 nautical miles east of Khor Fakkan, was hit by an unknown object (probably debris) on 22 December; the crew are safe and Maersk said the damage was superficial. The Revolutionary Guards claimed four more tankers hit mines on 25 December (unverified). UKMTO reported on 27 December that two more tankers were hit by unknown projectiles, one off Saudi Arabia and one while transiting Hormuz. According to UKMTO, two more tankers were hit on 28 December: a tanker leaving the strait was struck on its bridge and one crew member was injured (the location was given as 9 nautical miles east of Kumzar; another report from the same outlet says Khasab), and in the evening a tanker was hit 7 nautical miles north of Khasab, with the crew safe. A fire on the tanker hit off Khasab on 28 December was put out. On 29 December an inbound tanker was hit in the strait (crew safe); the same day a projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq’s Al Faw, with no damage reported. Gulf News counts 11 tanker incidents in December. Iran’s navy claimed four tankers hit mines in a prohibited area east of the strait overnight on 29–30 December, and the Revolutionary Guards claimed two more tankers exploded and caught fire on the morning of 30 December; no ships were named, the claims are unverified and the US rejects them. On 30 December the Panama-flagged YT Victory (as identified by analysts), anchored 5 nautical miles east of Fujairah with about 3,000 cars aboard, was hit by an unknown projectile and set on fire; a large hole was opened in its hull, and early reports said the crew were evacuated by helicopter. On the night of 31 December a tanker reported an explosion 9 nautical miles north of Sohar; no casualties were reported. EOS Risk Group says Iran hit 49 ships in December, the worst month of the war.",
+  "ozet": "The US blockade of Iranian ports continues and the strait is effectively closed to commercial shipping; transits are largely under US escort. UKMTO recorded at least 174 transits on 10–16 December, about 80% below pre-war levels. Fourteen incidents were reported in the area on 14–20 December. On 22–23 December three oil tankers were hit by drones off Basra; whether Iraq halted oil exports is disputed. US Central Command disabled the tanker Ken G in the Gulf of Oman. The Revolutionary Guards’ mine claims are unverified. The IMO recorded at least 150 verified ship incidents from the start of the war to 3 December. On 21 December the ADNOC tanker Bani Yas was hit 8 nautical miles north of Sohar (crew safe); ship-to-ship transfers have moved from Fujairah to off Sohar. Two incidents were reported in the Gulf of Oman on 24 December: according to UKMTO, an anchored tanker 22 nautical miles north of Sohar was hit by an unknown projectile, with multiple casualties; the same morning the Nicaragua-flagged tanker Al Tarf was involved in an incident off Shinas. India’s shipping minister said two Indian seafarers were missing and three injured; UKMTO first said the tanker had been hit, then said a tug attached to it was struck and the tanker’s crew were safe. Oman’s coast guard is still searching for the two missing seafarers from the Al Tarf. According to UKMTO, a tanker was hit by an unknown projectile 66 nautical miles northeast of Jubail, Saudi Arabia, on the night of 25 December; the fire was put out and the crew are safe. The same day the Revolutionary Guards claimed two tankers hit mines north of Ghanam Island, and Iran’s military claimed 14 vessels had struck mines in two days; US Treasury Secretary Bessent rejected this and said the strait is open to vessels not belonging to the Revolutionary Guards. None of the claims have been independently verified. According to Marisks, the container ship Charlotte Maersk, anchored 10 nautical miles east of Khor Fakkan, was hit by an unknown object (probably debris) on 22 December; the crew are safe and Maersk said the damage was superficial. The Revolutionary Guards claimed four more tankers hit mines on 25 December (unverified). UKMTO reported on 27 December that two more tankers were hit by unknown projectiles, one off Saudi Arabia and one while transiting Hormuz. According to UKMTO, two more tankers were hit on 28 December: a tanker leaving the strait was struck on its bridge and one crew member was injured (the location was given as 9 nautical miles east of Kumzar; another report from the same outlet says Khasab), and in the evening a tanker was hit 7 nautical miles north of Khasab, with the crew safe. A fire on the tanker hit off Khasab on 28 December was put out. On 29 December an inbound tanker was hit in the strait (crew safe); the same day a projectile exploded near the starboard side of a tanker 42 nautical miles south of Iraq’s Al Faw, with no damage reported. Gulf News counts 11 tanker incidents in December. Iran’s navy claimed four tankers hit mines in a prohibited area east of the strait overnight on 29–30 December, and the Revolutionary Guards claimed two more tankers exploded and caught fire on the morning of 30 December; no ships were named, the claims are unverified and the US rejects them. On 30 December the Panama-flagged YT Victory (as identified by analysts), anchored 5 nautical miles east of Fujairah with about 3,000 cars aboard, was hit by an unknown projectile and set on fire; a large hole was opened in its hull, and early reports said the crew were evacuated by helicopter. On the night of 31 December a tanker reported an explosion 9 nautical miles north of Sohar; no casualties were reported. EOS Risk Group says Iran hit 49 ships in December, the worst month of the war. India’s shipping minister Sonowal said the tanker hit off Sohar was the Liberia-flagged very large crude carrier Al Faya, with 13 Indian seafarers aboard, and that three crew, including two Indians, are missing; firefighting and search operations are under way. UKMTO said a projectile landed near another tanker about 10 nautical miles north of Sohar, with no damage. Iran’s navy claimed two more tankers hit mines and caught fire (unverified).",
   "rakam": [
    {
     "k": "Transits, 10–16 December (UKMTO)",
@@ -72,6 +72,14 @@ const BOGAZLAR = [
    }
   ],
   "kaynak": [
+   {
+    "ad": "Anadolu/Express Tribune: three seafarers missing from Al Faya (1 January)",
+    "u": "https://tribune.com.pk/story/2648403/2-indian-seafarers-missing-after-liberia-flagged-tanker-attacked-near-strait-of-hormuz"
+   },
+   {
+    "ad": "Reuters/Arab News: two tanker incidents off Sohar (1 January)",
+    "u": "https://www.arabnews.com/middle-east/two-tanker-incidents-reported-off-omans-sohar-ukmto-says-3018516"
+   },
    {
     "ad": "Gulf News: explosion near a tanker off Sohar (31 December)",
     "u": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
@@ -531,7 +539,7 @@ const RISK_KAYNAK = {
    "ad": "US Department of State",
    "d": "Levels 1–4 · official open data service (cadataapi.state.gov)",
    "u": "https://travel.state.gov/en/international-travel/travel-advisories.html",
-   "t": "1 January 2027"
+   "t": "2 January 2027"
   },
   {
    "ad": "German Federal Foreign Office (Auswärtiges Amt)",

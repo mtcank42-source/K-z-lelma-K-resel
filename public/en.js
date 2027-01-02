@@ -1,7 +1,7 @@
 window.I18N_EN=[
   ["Kızılelma", "Kızılelma"],
   ["Kriz, risk, çatışma ve harekât analizi", "Crisis, risk, conflict and operations analysis"],
-  ["Güncel kriz, seyahat ve ticaret haritası, ülke risk analizi, üç harp atlası (vekalet, gayrinizami, hibrit), darbeler, güç geçişi ve mülteci akışları atlasları, hibrit harekât simülatörü ve harp oyunları tek çalışma masasında.", "Current crisis, travel and trade map, country risk analysis, three warfare atlases (proxy, irregular, hybrid), atlases of coups, power transitions and refugee flows, a hybrid operations simulator and wargames on a single desk."],
+  ["Güncel kriz, seyahat ve ticaret haritası, ülke risk analizi, üç harp atlası (vekalet, gayrinizami, hibrit), darbeler, güç geçişi, mülteci akışları ve liderler atlasları, hibrit harekât simülatörü ve harp oyunları tek çalışma masasında.", "Current crisis, travel and trade map, country risk analysis, three warfare atlases (proxy, irregular, hybrid), atlases of coups, power transitions, refugee flows and leaders, a hybrid operations simulator and wargames on a single desk."],
   ["Küresel haritayı aç →", "Open global map →"],
   ["Risk analizi yap →", "Run risk analysis →"],
   ["Kriz dosyası", "Crisis files"],
@@ -31,6 +31,8 @@ window.I18N_EN=[
   ["1870’ten bugüne dünya üretiminde güç payları, 2100’e uzanan nüfus, kimin kimi geçtiği, iki klasik kitabın öngörü karnesi ve etkileşimli harita.", "Shares of world output since 1870, population to 2100, who overtook whom, a scorecard for the forecasts of two classic books, and an interactive map."],
   ["Mülteci Akışları Atlası", "Refugee Flows Atlas"],
   ["1951’den 2026 ortasına kim nereden nereye kaçtı: yıl yıl oynayan akış haritası, köken ve sığınma ülkeleri, bulgular ve indirilebilir veri.", "Who fled from where to where, from 1951 to mid-2026: a flow map that plays year by year, countries of origin and asylum, findings and downloadable data."],
+  ["Liderler Atlası", "Leaders Atlas"],
+  ["1875’ten 2015’e ülkeleri kim yönetti, iktidara nasıl geldi, nasıl gitti: 2.802 lider, etkileşimli harita, ülke zaman çizgileri, bulgular ve indirilebilir veri.", "Who ran each country from 1875 to 2015, how they came to power and how they left: 2,802 leaders with an interactive map, country timelines, findings and downloadable data."],
   ["04 · Harp Oyunu", "04 · Wargame"],
   ["Hürmüz harekât alanında kara, deniz ve hava birliklerini altıgen harita üzerinde yönet ya da dört güncel krizde kriz masasının başına geç.", "Command land, sea and air units on a hex map of the Hormuz theatre, or take over the crisis desk in four current crises."],
   ["Oyna →", "Play →"],

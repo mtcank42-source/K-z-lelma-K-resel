@@ -45,6 +45,7 @@
       { href: '/darbe/', label: en ? 'Coups' : 'Darbeler' },
       { href: '/guc/', label: en ? 'Power transition' : 'Güç geçişi' },
       { href: '/multeci/', label: en ? 'Refugee flows' : 'Mülteci akışları' },
+      { href: '/lider/', label: en ? 'Leaders' : 'Liderler' },
     ];
     var atlas = atlaslar.filter(function (a) { return path.indexOf(a.href) === 0; })[0];
 

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liderler Atlası · Kızılelma</title>
+<meta name="description" content="1875–2015 arasında ülkeleri kim yönetti, iktidara nasıl geldi, nasıl gitti: etkileşimli harita, zaman çizgileri, bulgular ve veri.">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/atlas.css">
+<script src="ortak.js"></script>
+<script src="/assets/shell.js" defer></script>
+<style>
+  #liste table { min-width: 760px; }
+  #liste .no { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  #liste i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 6px; }
+  #liste .not { color: var(--ink-2); font-size: 13px; }
+  @media (max-width: 600px) { .filters input[type=search] { width: 100%; min-width: 0 !important; } .filters select { flex: 1 1 60%; min-width: 0; } .filters label { flex: 0 0 60px; } }
+</style>
+</head>
+<body>
+<main>
+<section class="app" id="harita">
+  <div id="map">
+    <div class="zoom"><button id="zin" aria-label="+">+</button><button id="zout" aria-label="−">−</button><button id="zreset" aria-label="⟲">⟲</button></div>
+  </div>
+  <aside>
+    <h1 data-i="baslik">Liderler Atlası</h1>
+    <p class="small muted" data-i="mGiris">1875–2015 arasında ülkeleri kim yönetti, iktidara nasıl geldi, nasıl gitti? Zaman çizgisi için bir ülkeye dokun.</p>
+
+    <div class="ctl">
+      <label class="t" data-i="mDonem">Dönem</label>
+      <div class="range"><span id="y0l">1875</span><input type="range" id="y0" min="1875" max="2015" value="1875"><span></span></div>
+      <div class="range"><span id="y1l">2015</span><input type="range" id="y1" min="1875" max="2015" value="2015"><span></span></div>
+      <div class="seg" role="group" style="margin-top:8px">
+        <button data-p="1875-2015" aria-pressed="true" data-i="mTum">Tümü</button>
+        <button data-p="1875-1913" aria-pressed="false">1875–13</button>
+        <button data-p="1914-1945" aria-pressed="false">1914–45</button>
+        <button data-p="1946-1989" aria-pressed="false">1946–89</button>
+        <button data-p="1990-2015" aria-pressed="false">1990+</button>
+      </div>
+      <div><button class="ghost oynat" type="button" id="oynat" data-i="mOyna">▶ Onar yıl oynat</button></div>
+    </div>
+
+    <div class="ctl">
+      <label class="t" data-i="mRenk">Ülkeleri renklendir</label>
+      <div class="seg" role="group">
+        <button data-mode="kural" aria-pressed="true" data-i="mKural">Kural dışı geliş</button>
+        <button data-mode="sure" aria-pressed="false" data-i="mSure">Ortalama süre</button>
+        <button data-mode="sayi" aria-pressed="false" data-i="mSayi">Lider sayısı</button>
+      </div>
+      <div class="scale" id="scale"></div>
+      <div class="scale-l" id="scaleL"></div>
+      <p class="small muted" id="kNot" style="margin:6px 0 0"></p>
+    </div>
+
+    <div id="panel" aria-live="polite"></div>
+    <p class="small muted" style="margin-top:24px" data-i="mKaynak">Kaynak: <a href="https://rochester.edu/college/faculty/hgoemans/data.htm" target="_blank" rel="noopener">Archigos 4.1</a> ve <a href="https://doi.org/10.7910/DVN/SYZZEY" target="_blank" rel="noopener">LEAD</a>, <a href="https://cran.r-project.org/package=peacesciencer" target="_blank" rel="noopener">peacesciencer</a> paketinden (GPL-2); Natural Earth. Geçmişteki devletler bugünkü sınırlarla gösterilir.</p>
+  </aside>
+</section>
+
+<div class="wrap">
+  <h2 id="bulgu" data-i="h6">Öne çıkan bulgular</h2>
+  <ul class="findings" id="bulgular"></ul>
+  <p class="notice" data-i="uyari">Bunlar ham sayı ve oranlardır, neden-sonuç göstermez. Ülke sayısı zamanla arttığı için dönemler arasında sayıları değil oranları karşılaştır.</p>
+
+  <h2 id="kapsam">Bu atlas neyi kapsıyor?</h2>
+  <p class="lede" data-i="giris">Bugünkü <span data-say="ulke"></span> ülkede, 1875–2015 arasında iktidarda bulunmuş <span data-say="kisi"></span> lider ve <span data-say="hepsi"></span> görev dönemi.</p>
+  <p class="muted small" data-i="surum">Sürüm 0.1 · Kaynaklar: Archigos 4.1 ve LEAD · Kapsam: 1875 – 31 Aralık 2015</p>
+  <p class="notice" data-i="tanim"><b>Veri 2015’te bitiyor; bugünkü liderler yok.</b> “Lider”, kaynağın ülkeyi fiilen yönettiğini düşündüğü tek kişidir: çoğu parlamenter sistemde başbakan, başkanlık sisteminde başkan, bazı ülkelerde hükümdar ya da parti lideri. Resmî unvan her zaman belirleyici değildir.</p>
+  <div class="tiles" id="tiles"></div>
+
+  <div class="filters" style="margin-top:32px">
+    <label for="bolge" class="small muted" data-i="bolge">Bölge</label>
+    <select id="bolge"></select>
+    <span class="small muted" id="ozet"></span>
+  </div>
+
+  <h2 style="margin-top:16px" data-i="h1">İktidara nasıl geldiler?</h2>
+  <p class="muted small" data-i="p1">Göreve başlanan döneme göre pay. “Kurallı”, ülkenin o günkü kurallarına uygun demektir; seçim kadar veraset ya da parti içi atama da olabilir.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg1"></div><button class="ghost" data-tablo="tab1"></button></div>
+    <div id="g1"></div>
+    <div class="table-scroll" id="tab1" hidden></div>
+  </div>
+
+  <h2 data-i="h2">İktidardan nasıl gittiler?</h2>
+  <p class="muted small" data-i="p2">Görevin bittiği döneme göre pay. 2015 sonunda hâlâ görevde olanlar sayılmaz.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg2"></div><button class="ghost" data-tablo="tab2"></button></div>
+    <div id="g2"></div>
+    <div class="table-scroll" id="tab2" hidden></div>
+  </div>
+
+  <h2 data-i="h3">Kim ne kadar dayandı?</h2>
+  <p class="muted small" data-i="p3">Göreve geldikten sonra geçen yıla göre hâlâ iktidarda olanların yüzdesi. Herkes 20 yıl izlenebilsin diye yalnızca 1995’e kadar başlayan dönemler alındı.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend lines" id="leg3"></div><button class="ghost" data-tablo="tab3"></button></div>
+    <div id="g3"></div>
+    <div class="table-scroll" id="tab3" hidden></div>
+  </div>
+
+  <h2 data-i="h4">Asker ve silahlı hareket kökenliler</h2>
+  <p class="muted small" data-i="p4">Göreve başlanan on yıla göre yüzde. “Askerlik” meslekten asker demek değildir; zorunlu askerlik her kayıtta sayılmamış olabilir. LEAD verisi 2000’lerde seyreldiği için çizgiler 1999’da biter.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend lines" id="leg4"></div><button class="ghost" data-tablo="tab4"></button></div>
+    <div id="g4"></div>
+    <div class="table-scroll" id="tab4" hidden></div>
+  </div>
+
+  <h2 data-i="h5">En uzun süre iktidarda kalanlar</h2>
+  <p class="muted small" data-i="p5">Bütün görev dönemlerinin toplamı, yıl olarak. Renk, ilk gelişin biçimidir. Bazı dönemler 1875’ten önce başladı, 2015’te görevde olanların süresi orada kesilir.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><div class="legend" id="leg5"></div><button class="ghost" data-tablo="tab5"></button></div>
+    <div id="g5"></div>
+    <div class="table-scroll" id="tab5" hidden></div>
+  </div>
+
+  <h2 data-i="h7">Kadın liderler</h2>
+  <p class="muted small" data-i="p7">Her yılın 1 Temmuz’unda görevde olan kadın liderlerin sayısı. Yalnızca fiilen yöneten kişi sayıldığı için sembolik cumhurbaşkanları ve kraliçeler listede yoktur.</p>
+  <div class="card chart-card">
+    <div class="chart-head"><span></span><button class="ghost" data-tablo="tab6"></button></div>
+    <div id="g6"></div>
+    <div class="table-scroll" id="tab6" hidden></div>
+  </div>
+
+  <h2 data-i="h8">Lider dizini</h2>
+  <div class="filters">
+    <input type="search" id="ara" style="min-width:260px">
+    <select id="fGiris"></select>
+    <select id="fCikis"></select>
+    <span class="small muted" id="say"></span>
+  </div>
+  <div class="card"><div class="table-scroll" id="liste" style="max-height:620px"></div></div>
+
+  <h2 data-i="h9">Yöntem</h2>
+  <p data-i="y1">Görev dönemleri, geliş ve gidiş biçimleri <a href="https://rochester.edu/college/faculty/hgoemans/data.htm" target="_blank" rel="noopener">Archigos</a> 4.1’den, askerlik ve silahlı hareket bilgileri <a href="https://doi.org/10.7910/DVN/SYZZEY" target="_blank" rel="noopener">LEAD</a>’den geliyor. İkisini de CRAN’daki <a href="https://cran.r-project.org/package=peacesciencer" target="_blank" rel="noopener">peacesciencer</a> paketinden aldık; paket sütunların bir bölümünü içeriyor. Lider eklemedik. Yalnızca 1871’de biten tek kaydı (Bavyera) dışarıda bıraktık.</p>
+  <p data-i="y2"><b>Geliş ve gidiş.</b> Kural dışı: darbe, isyan, suikast, zorla uzaklaştırma gibi yerleşik kuralların dışındaki yollar. Yabancı müdahale: liderin başka bir devlet tarafından getirilmesi ya da indirilmesi. Ölüm ya da hastalık, doğal ölümü, sağlık nedeniyle çekilmeyi ve intiharı kapsar.</p>
+  <p data-i="y3"><b>Bizim eklediklerimiz.</b> Türkçe ülke ve dönem adları, bugünkü sınırlarla eşleştirme, bazı liderlerin okunaklı adı ve “Kızılelma notu” diye işaretli açıklamalar. Kaynaktaki <span data-say="duz"></span> açık cinsiyet hatasını düzelttik (örneğin Mauricio Macri kadın, Cixi erkek yazılmıştı); özgün değerler indirilebilir dosyada duruyor.</p>
+  <p class="muted small" data-i="y4">Sınırlılıklar: Adların çoğu kaynaktaki gibi, aksansız ve bazen yalnızca soyadıyla yazılı. İsviçre ve Bosna-Hersek’te başkanlık dönüşümlü olduğu için çok sayıda kısa dönem var. Kıbrıs’ta kaynak yalnızca Kıbrıs Cumhuriyeti yönetimini içeriyor. LEAD kodları kişi hakkında kesin hüküm değildir; “silahlı hareket” kurtuluş savaşlarını, direnişi ve isyanı ayırmaz. Eğitim sütununu, gözle görülür hatalar içerdiği için kullanmadık (üniversite diploması olmayan Bülent Ecevit lisansüstü yazılmış). Liderlerin sağlık durumuna ilişkin sütunları ise bilerek almadık.</p>
+
+  <h2 id="veri" data-i="h10">Veriyi indir</h2>
+  <div class="downloads">
+    <a href="indir/liderler.csv" download>liderler.csv <span data-i="d1">bütün görev dönemleri, iki dilde adlar ve notlarla</span></a>
+    <a href="indir/lider_ulke.csv" download>lider_ulke.csv <span data-i="d3">ülkelere göre toplamlar</span></a>
+    <a href="indir/OKUBENI.md">OKUBENI.md <span data-i="d4">sütun açıklamaları ve lisans</span></a>
+  </div>
+
+  <h2 data-i="h11">Kaynaklar</h2>
+  <ul class="small">
+    <li>Goemans, Henk E., Kristian Skrede Gleditsch ve Giacomo Chiozza (2009), “Introducing Archigos: A Dataset of Political Leaders”, <i>Journal of Peace Research</i> 46(2): 269–283 <span class="muted" data-i="k1">liderler ve görev dönemleri</span></li>
+    <li>Ellis, Cali Mortenson, Michael C. Horowitz ve Allan C. Stam (2015), “Introducing the LEAD Data Set”, <i>International Interactions</i> 41(4): 718–741 <span class="muted" data-i="k2">askerlik ve silahlı hareket geçmişi</span></li>
+    <li>Miller, Steven V., <a href="https://cran.r-project.org/package=peacesciencer" target="_blank" rel="noopener">peacesciencer</a> 1.2.0 <span class="muted" data-i="k3">verinin alındığı R paketi, GPL-2</span></li>
+    <li><a href="/darbe/">Darbeler Atlası</a> <span class="muted" data-i="k5">kural dışı gidişlerle darbe tarihlerinin karşılaştırılması için</span></li>
+  </ul>
+</div>
+</main>
+<footer class="wrap" data-i="alt">Liderler Atlası · veri seti v0.1 · Kızılelma · 2027</footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/topojson/3.0.2/topojson.min.js" defer></script>
+<script src="/kuresel/geo.js" defer></script>
+<script src="/assets/atlas.js" defer></script>
+<script src="harita/harita.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
